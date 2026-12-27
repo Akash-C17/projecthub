@@ -1,0 +1,17 @@
+{
+  "id": 28,
+  "slug": "task-management-app",
+  "difficulty": "Beginner",
+  "name": "Task Management App",
+  "repo": "CleverProgrammers/mern-todo",
+  "url": "https://github.com/CleverProgrammers/mern-todo",
+  "githubRepo": "CleverProgrammers/mern-todo",
+  "status": "not_found",
+  "error": "GitHub API 404: Not Found",
+  "syncedAt": "2026-12-27T19:00:36.233Z",
+  "stats": null,
+  "issues": [],
+  "pullRequests": [],
+  "assignedCoders": [],
+  "contributors": []
+}

@@ -1,0 +1,173 @@
+{
+  "id": 76,
+  "slug": "music-streaming-app",
+  "difficulty": "Advanced",
+  "name": "Music Streaming App",
+  "repo": "muhammederdem/mini-player",
+  "url": "https://github.com/muhammederdem/mini-player",
+  "githubRepo": "muhammederdem/mini-player",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:40.389Z",
+  "stats": {
+    "description": null,
+    "language": "HTML",
+    "stars": 955,
+    "forks": 290,
+    "openIssuesAndPrs": 12,
+    "openIssuesSampled": 10,
+    "openPrsSampled": 2,
+    "assignedCodersCount": 0,
+    "contributorsCount": 1,
+    "license": null,
+    "defaultBranch": "master",
+    "archived": false,
+    "pushedAt": "2024-03-11T03:34:10Z",
+    "updatedAt": "2026-12-18T07:00:57Z"
+  },
+  "issues": [
+    {
+      "number": 14,
+      "title": "Music player ",
+      "url": "https://github.com/muhammed/mini-player/issues/14",
+      "author": "HaroldBg",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2024-01-03T17:26:28Z",
+      "updatedAt": "2024-01-03T17:26:28Z"
+    },
+    {
+      "number": 13,
+      "title": "Weebly installation problems",
+      "url": "https://github.com/muhammed/mini-player/issues/13",
+      "author": "IamJustice743",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2023-12-30T07:28:52Z",
+      "updatedAt": "2023-12-30T07:28:52Z"
+    },
+    {
+      "number": 10,
+      "title": "integrate an API so that the music plays itself ",
+      "url": "https://github.com/muhammed/mini-player/issues/10",
+      "author": "owellandry",
+      "labels": [],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2022-04-21T20:38:28Z",
+      "updatedAt": "2023-06-13T01:05:47Z"
+    },
+    {
+      "number": 11,
+      "title": "Not all the songs are able to play",
+      "url": "https://github.com/muhammed/mini-player/issues/11",
+      "author": "Mbiakop1",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2022-09-29T13:58:51Z",
+      "updatedAt": "2022-09-29T13:58:51Z"
+    },
+    {
+      "number": 4,
+      "title": "Add Screenshots and CODEPEN link",
+      "url": "https://github.com/muhammed/mini-player/issues/4",
+      "author": "mikoloism",
+      "labels": [],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2021-04-12T16:25:48Z",
+      "updatedAt": "2021-10-20T05:37:25Z"
+    },
+    {
+      "number": 7,
+      "title": "Problems on Android Firefox",
+      "url": "https://github.com/muhammed/mini-player/issues/7",
+      "author": "LukaJag",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2021-07-05T15:41:51Z",
+      "updatedAt": "2021-07-05T15:51:10Z"
+    },
+    {
+      "number": 6,
+      "title": "Mini player\n",
+      "url": "https://github.com/muhammed/mini-player/issues/6",
+      "author": "medamaz",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2021-05-26T08:48:30Z",
+      "updatedAt": "2021-05-26T08:48:30Z"
+    },
+    {
+      "number": 5,
+      "title": "Heart Icon Stays Clicked (under certain conditions)",
+      "url": "https://github.com/muhammed/mini-player/issues/5",
+      "author": "RiggsWebDev",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2021-05-02T05:47:33Z",
+      "updatedAt": "2021-05-02T05:50:46Z"
+    },
+    {
+      "number": 1,
+      "title": "Great job, can I ask you something?",
+      "url": "https://github.com/muhammed/mini-player/issues/1",
+      "author": "RALMAZ",
+      "labels": [],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2019-09-04T08:09:59Z",
+      "updatedAt": "2020-09-17T20:29:58Z"
+    },
+    {
+      "number": 2,
+      "title": "Awesome  ！！！ i like it",
+      "url": "https://github.com/muhammed/mini-player/issues/2",
+      "author": "dirkhe1051931999",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2020-05-27T01:38:42Z",
+      "updatedAt": "2020-05-27T01:38:42Z"
+    }
+  ],
+  "pullRequests": [
+    {
+      "number": 15,
+      "title": "miniplayerz.ridhkrnwn",
+      "url": "https://github.com/muhammed/mini-player/pull/15",
+      "author": "Ridhookas",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2024-03-11T03:34:09Z",
+      "updatedAt": "2024-03-11T03:34:39Z"
+    },
+    {
+      "number": 12,
+      "title": "Create Aditya",
+      "url": "https://github.com/muhammed/mini-player/pull/12",
+      "author": "Aditya4m",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2023-01-20T06:39:29Z",
+      "updatedAt": "2024-09-08T18:59:49Z"
+    }
+  ],
+  "assignedCoders": [],
+  "contributors": [
+    {
+      "login": "muhammed",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/34653781?v=4",
+      "profileUrl": "https://github.com/muhammed",
+      "contributions": 16
+    }
+  ]
+}

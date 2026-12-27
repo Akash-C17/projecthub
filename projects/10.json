@@ -1,0 +1,17 @@
+{
+  "id": 10,
+  "slug": "news-aggregator",
+  "difficulty": "Beginner",
+  "name": "News Aggregator",
+  "repo": "machadop1407/News-App-Full-Stack",
+  "url": "https://github.com/machadop1407/News-App-Full-Stack",
+  "githubRepo": "machadop1407/News-App-Full-Stack",
+  "status": "not_found",
+  "error": "GitHub API 404: Not Found",
+  "syncedAt": "2026-12-27T19:00:34.600Z",
+  "stats": null,
+  "issues": [],
+  "pullRequests": [],
+  "assignedCoders": [],
+  "contributors": []
+}

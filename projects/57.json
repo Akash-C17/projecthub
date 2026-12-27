@@ -1,0 +1,129 @@
+{
+  "id": 57,
+  "slug": "sentiment-analysis-tool",
+  "difficulty": "Intermediate",
+  "name": "Sentiment Analysis Tool",
+  "repo": "vivekn/sentiment",
+  "url": "https://github.com/vivekn/sentiment",
+  "githubRepo": "vivekn/sentiment",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:39.180Z",
+  "stats": {
+    "description": "Sentiment analysis using machine learning techniques.",
+    "language": "Python",
+    "stars": 507,
+    "forks": 191,
+    "openIssuesAndPrs": 8,
+    "openIssuesSampled": 7,
+    "openPrsSampled": 1,
+    "assignedCodersCount": 0,
+    "contributorsCount": 1,
+    "license": "BSD-2-Clause",
+    "defaultBranch": "master",
+    "archived": false,
+    "pushedAt": "2020-10-01T02:12:26Z",
+    "updatedAt": "2026-12-06T22:48:48Z"
+  },
+  "issues": [
+    {
+      "number": 13,
+      "title": "not able to execute",
+      "url": "https://github.com/vivekn/sentiment/issues/13",
+      "author": "samdash",
+      "labels": [],
+      "assignees": [],
+      "comments": 5,
+      "createdAt": "2017-06-22T02:37:42Z",
+      "updatedAt": "2019-11-02T14:04:45Z"
+    },
+    {
+      "number": 16,
+      "title": "Demo sight down + ConnectionError in Python",
+      "url": "https://github.com/vivekn/sentiment/issues/16",
+      "author": "bellwolf",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2018-11-29T10:37:08Z",
+      "updatedAt": "2018-11-29T10:37:08Z"
+    },
+    {
+      "number": 15,
+      "title": "Input is -ve but output showing +ve",
+      "url": "https://github.com/vivekn/sentiment/issues/15",
+      "author": "bharathjatoth",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2018-04-04T09:39:26Z",
+      "updatedAt": "2018-04-04T09:39:26Z"
+    },
+    {
+      "number": 9,
+      "title": "negate_sequence() function buggy.",
+      "url": "https://github.com/vivekn/sentiment/issues/9",
+      "author": "josmithua",
+      "labels": [],
+      "assignees": [],
+      "comments": 4,
+      "createdAt": "2015-10-31T01:17:13Z",
+      "updatedAt": "2017-08-10T10:28:24Z"
+    },
+    {
+      "number": 12,
+      "title": "Novice getting started",
+      "url": "https://github.com/vivekn/sentiment/issues/12",
+      "author": "ucaswxk",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2016-12-29T02:09:42Z",
+      "updatedAt": "2017-08-10T10:26:59Z"
+    },
+    {
+      "number": 2,
+      "title": "\"oh my god i love brazil\" is considered negative with high confidence",
+      "url": "https://github.com/vivekn/sentiment/issues/2",
+      "author": "divijan",
+      "labels": [],
+      "assignees": [],
+      "comments": 6,
+      "createdAt": "2014-06-26T16:54:21Z",
+      "updatedAt": "2016-10-24T10:36:53Z"
+    },
+    {
+      "number": 6,
+      "title": "How the \"trained\" is obtained? ",
+      "url": "https://github.com/vivekn/sentiment/issues/6",
+      "author": "Marvinsky",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2014-06-28T04:42:53Z",
+      "updatedAt": "2014-06-28T04:50:00Z"
+    }
+  ],
+  "pullRequests": [
+    {
+      "number": 10,
+      "title": "Fix issue #9 (negate_sequence bug)",
+      "url": "https://github.com/vivekn/sentiment/pull/10",
+      "author": "josmithua",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2015-12-19T19:22:06Z",
+      "updatedAt": "2016-12-10T20:47:43Z"
+    }
+  ],
+  "assignedCoders": [],
+  "contributors": [
+    {
+      "login": "vivekn",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/380627?v=4",
+      "profileUrl": "https://github.com/vivekn",
+      "contributions": 18
+    }
+  ]
+}

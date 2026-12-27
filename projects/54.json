@@ -1,0 +1,127 @@
+{
+  "id": 54,
+  "slug": "admin-dashboard",
+  "difficulty": "Intermediate",
+  "name": "Admin Dashboard",
+  "repo": "flatlogic/sing-app-react",
+  "url": "https://github.com/flatlogic/sing-app-react",
+  "githubRepo": "flatlogic/sing-app-react",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:38.588Z",
+  "stats": {
+    "description": "Sing App React - Admin Dashboard Template built with React",
+    "language": "JavaScript",
+    "stars": 37,
+    "forks": 22,
+    "openIssuesAndPrs": 3,
+    "openIssuesSampled": 3,
+    "openPrsSampled": 0,
+    "assignedCodersCount": 0,
+    "contributorsCount": 10,
+    "license": "MIT",
+    "defaultBranch": "master",
+    "archived": false,
+    "pushedAt": "2026-11-05T14:39:16Z",
+    "updatedAt": "2026-12-16T05:28:12Z"
+  },
+  "issues": [
+    {
+      "number": 17,
+      "title": "can you please upgrade it to react 19?",
+      "url": "https://github.com/flatlogic/sing-app-react/issues/17",
+      "author": "stellaf",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2025-02-18T09:33:44Z",
+      "updatedAt": "2025-02-18T09:55:44Z"
+    },
+    {
+      "number": 12,
+      "title": "can't use npm install",
+      "url": "https://github.com/flatlogic/sing-app-react/issues/12",
+      "author": "Maxiglider",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2022-08-11T20:57:21Z",
+      "updatedAt": "2022-08-11T20:57:21Z"
+    },
+    {
+      "number": 10,
+      "title": "Reset Password/OTP page",
+      "url": "https://github.com/flatlogic/sing-app-react/issues/10",
+      "author": "nosyminotaur",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2021-09-14T19:28:51Z",
+      "updatedAt": "2021-09-28T05:40:29Z"
+    }
+  ],
+  "pullRequests": [],
+  "assignedCoders": [],
+  "contributors": [
+    {
+      "login": "guardofparadise",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/27496705?v=4",
+      "profileUrl": "https://github.com/guardofparadise",
+      "contributions": 107
+    },
+    {
+      "login": "shoudaos",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/9693810?v=4",
+      "profileUrl": "https://github.com/shoudaos",
+      "contributions": 38
+    },
+    {
+      "login": "Blari",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/12595579?v=4",
+      "profileUrl": "https://github.com/Blari",
+      "contributions": 16
+    },
+    {
+      "login": "kulgavy",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/24964748?v=4",
+      "profileUrl": "https://github.com/kulgavy",
+      "contributions": 14
+    },
+    {
+      "login": "okendoken",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1212194?v=4",
+      "profileUrl": "https://github.com/okendoken",
+      "contributions": 11
+    },
+    {
+      "login": "M-Numonov",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/27615720?v=4",
+      "profileUrl": "https://github.com/M-Numonov",
+      "contributions": 4
+    },
+    {
+      "login": "vladyslavWare",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/61329076?v=4",
+      "profileUrl": "https://github.com/vladyslavWare",
+      "contributions": 2
+    },
+    {
+      "login": "bay-uladsemenik",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/171119498?v=4",
+      "profileUrl": "https://github.com/bay-uladsemenik",
+      "contributions": 2
+    },
+    {
+      "login": "michaeldaineka",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/43149862?v=4",
+      "profileUrl": "https://github.com/michaeldaineka",
+      "contributions": 2
+    },
+    {
+      "login": "TonyMockingbird",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3331620?v=4",
+      "profileUrl": "https://github.com/TonyMockingbird",
+      "contributions": 1
+    }
+  ]
+}

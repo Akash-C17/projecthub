@@ -1,0 +1,78 @@
+{
+  "id": 55,
+  "slug": "analytics-platform",
+  "difficulty": "Intermediate",
+  "name": "Analytics Platform",
+  "repo": "keen/keen-js",
+  "url": "https://github.com/keen/keen-js",
+  "githubRepo": "keen/keen-js",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:38.607Z",
+  "stats": {
+    "description": "https://keen.io/ JavaScript SDKs. Track users and visualise the results. Demo http://keen.github.io/keen-dataviz.js/",
+    "language": null,
+    "stars": 572,
+    "forks": 139,
+    "openIssuesAndPrs": 2,
+    "openIssuesSampled": 2,
+    "openPrsSampled": 0,
+    "assignedCodersCount": 0,
+    "contributorsCount": 3,
+    "license": "MIT",
+    "defaultBranch": "master",
+    "archived": false,
+    "pushedAt": "2019-06-18T10:10:53Z",
+    "updatedAt": "2026-12-11T17:46:55Z"
+  },
+  "issues": [
+    {
+      "number": 441,
+      "title": "How to avoid shipping 400kb of unused Keen.js",
+      "url": "https://github.com/keen/keen-js/issues/441",
+      "author": "TheLarkInn",
+      "labels": [
+        "enhancement"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2018-02-15T06:51:19Z",
+      "updatedAt": "2019-07-04T13:14:29Z"
+    },
+    {
+      "number": 442,
+      "title": "Provide Typescript Definitions",
+      "url": "https://github.com/keen/keen-js/issues/442",
+      "author": "luiz-brasil",
+      "labels": [
+        "enhancement"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2018-02-17T23:12:12Z",
+      "updatedAt": "2018-04-24T11:08:26Z"
+    }
+  ],
+  "pullRequests": [],
+  "assignedCoders": [],
+  "contributors": [
+    {
+      "login": "xrapz",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/37408506?v=4",
+      "profileUrl": "https://github.com/xrapz",
+      "contributions": 8
+    },
+    {
+      "login": "dustinlarimer",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/180438?v=4",
+      "profileUrl": "https://github.com/dustinlarimer",
+      "contributions": 8
+    },
+    {
+      "login": "kylehotchkiss",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/108172?v=4",
+      "profileUrl": "https://github.com/kylehotchkiss",
+      "contributions": 1
+    }
+  ]
+}

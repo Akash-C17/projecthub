@@ -1,0 +1,546 @@
+{
+  "id": 34,
+  "slug": "real-time-chat-application",
+  "difficulty": "Intermediate",
+  "name": "Real-Time Chat Application",
+  "repo": "adrianhajdin/project_chat_application",
+  "url": "https://github.com/adrianhajdin/project_chat_application",
+  "githubRepo": "adrianhajdin/project_chat_application",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:36.831Z",
+  "stats": {
+    "description": "This is a code repository for the corresponding YouTube video. In this tutorial we are going to build and deploy a real time chat application. Covered topics: React.js, Node.js, Express.js, and Socket.io.",
+    "language": "JavaScript",
+    "stars": 4127,
+    "forks": 1851,
+    "openIssuesAndPrs": 111,
+    "openIssuesSampled": 13,
+    "openPrsSampled": 30,
+    "assignedCodersCount": 0,
+    "contributorsCount": 1,
+    "license": null,
+    "defaultBranch": "master",
+    "archived": false,
+    "pushedAt": "2024-10-29T08:38:41Z",
+    "updatedAt": "2026-12-25T17:40:43Z"
+  },
+  "issues": [
+    {
+      "number": 172,
+      "title": "live site broken",
+      "url": "https://github.com/adrianhajdin/project_chat_application/issues/172",
+      "author": "aqplemine",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-02-25T03:53:19Z",
+      "updatedAt": "2026-02-25T03:53:19Z"
+    },
+    {
+      "number": 163,
+      "title": "Join link builds unencoded query params (breaks names/rooms with spaces or special chars)",
+      "url": "https://github.com/adrianhajdin/project_chat_application/issues/163",
+      "author": "Jeelislive",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2025-09-21T13:14:35Z",
+      "updatedAt": "2026-02-19T12:36:39Z"
+    },
+    {
+      "number": 168,
+      "title": "LIVE SITE LINK NOT WORKING",
+      "url": "https://github.com/adrianhajdin/project_chat_application/issues/168",
+      "author": "KinshukK15",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2025-10-22T10:28:26Z",
+      "updatedAt": "2025-10-22T10:28:26Z"
+    },
+    {
+      "number": 162,
+      "title": "Socket connection and listeners are never cleaned up (memory leak/duplicate events)",
+      "url": "https://github.com/adrianhajdin/project_chat_application/issues/162",
+      "author": "Jeelislive",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2025-09-21T13:13:51Z",
+      "updatedAt": "2025-09-21T13:13:51Z"
+    },
+    {
+      "number": 161,
+      "title": "Server crash when sending message if user not found",
+      "url": "https://github.com/adrianhajdin/project_chat_application/issues/161",
+      "author": "Jeelislive",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2025-09-21T13:13:16Z",
+      "updatedAt": "2025-09-21T13:13:16Z"
+    },
+    {
+      "number": 158,
+      "title": "check",
+      "url": "https://github.com/adrianhajdin/project_chat_application/issues/158",
+      "author": "Speedtrust",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2025-09-20T05:30:23Z",
+      "updatedAt": "2025-09-20T05:30:23Z"
+    },
+    {
+      "number": 156,
+      "title": "files cant import",
+      "url": "https://github.com/adrianhajdin/project_chat_application/issues/156",
+      "author": "Srishti-Gupta-learner",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2025-08-24T06:24:10Z",
+      "updatedAt": "2025-09-01T11:36:32Z"
+    },
+    {
+      "number": 144,
+      "title": "After running npm start i got this error",
+      "url": "https://github.com/adrianhajdin/project_chat_application/issues/144",
+      "author": "Itzsaggy",
+      "labels": [],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2025-02-04T04:21:40Z",
+      "updatedAt": "2025-08-10T06:50:30Z"
+    },
+    {
+      "number": 148,
+      "title": "mujhe mere project topic - mordern teaching techniques ka application bnana hai",
+      "url": "https://github.com/adrianhajdin/project_chat_application/issues/148",
+      "author": "ujjwal1234-hue",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2025-04-03T17:00:42Z",
+      "updatedAt": "2025-04-03T17:01:05Z"
+    },
+    {
+      "number": 147,
+      "title": "ordern teaching techniques",
+      "url": "https://github.com/adrianhajdin/project_chat_application/issues/147",
+      "author": "ujjwal1234-hue",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2025-04-03T16:57:09Z",
+      "updatedAt": "2025-04-03T16:57:09Z"
+    },
+    {
+      "number": 146,
+      "title": "mordern teaching techniques",
+      "url": "https://github.com/adrianhajdin/project_chat_application/issues/146",
+      "author": "ujjwal1234-hue",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2025-04-03T16:55:15Z",
+      "updatedAt": "2025-04-03T16:55:15Z"
+    },
+    {
+      "number": 145,
+      "title": "help",
+      "url": "https://github.com/adrianhajdin/project_chat_application/issues/145",
+      "author": "canlody",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2025-02-18T12:44:37Z",
+      "updatedAt": "2025-02-18T12:44:37Z"
+    },
+    {
+      "number": 90,
+      "title": "After 4 messages sent the app breaks for some reason",
+      "url": "https://github.com/adrianhajdin/project_chat_application/issues/90",
+      "author": "karimdakroury",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2022-10-24T11:13:37Z",
+      "updatedAt": "2024-11-20T16:40:50Z"
+    }
+  ],
+  "pullRequests": [
+    {
+      "number": 4,
+      "title": "Update README.md",
+      "url": "https://github.com/adrianhajdin/project_chat_application/pull/4",
+      "author": "ANG95",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2020-02-12T21:48:41Z",
+      "updatedAt": "2020-02-12T21:48:41Z"
+    },
+    {
+      "number": 13,
+      "title": "fixed issue of page not found",
+      "url": "https://github.com/adrianhajdin/project_chat_application/pull/13",
+      "author": "akshaybhat301094",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2020-07-12T15:58:03Z",
+      "updatedAt": "2020-07-12T15:58:03Z"
+    },
+    {
+      "number": 15,
+      "title": "Deploy whole app only on heroku",
+      "url": "https://github.com/adrianhajdin/project_chat_application/pull/15",
+      "author": "jewells07",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2020-07-25T15:24:39Z",
+      "updatedAt": "2020-07-25T15:24:39Z"
+    },
+    {
+      "number": 23,
+      "title": "Shown different admin message differently ",
+      "url": "https://github.com/adrianhajdin/project_chat_application/pull/23",
+      "author": "sev7enwonder",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2020-09-05T08:04:00Z",
+      "updatedAt": "2020-09-05T08:04:00Z"
+    },
+    {
+      "number": 27,
+      "title": "Update README.md",
+      "url": "https://github.com/adrianhajdin/project_chat_application/pull/27",
+      "author": "nishant199775",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2020-09-30T18:32:52Z",
+      "updatedAt": "2020-09-30T18:32:52Z"
+    },
+    {
+      "number": 28,
+      "title": "Change from my side",
+      "url": "https://github.com/adrianhajdin/project_chat_application/pull/28",
+      "author": "vighneshdeepweb",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2020-10-03T15:35:39Z",
+      "updatedAt": "2020-10-03T15:35:39Z"
+    },
+    {
+      "number": 33,
+      "title": "commit cli",
+      "url": "https://github.com/adrianhajdin/project_chat_application/pull/33",
+      "author": "TadjerouniMohamedAdel",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2021-01-04T09:37:47Z",
+      "updatedAt": "2021-01-04T09:37:47Z"
+    },
+    {
+      "number": 36,
+      "title": "Bump socket.io from 2.2.0 to 2.4.0 in /server",
+      "url": "https://github.com/adrianhajdin/project_chat_application/pull/36",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2021-01-21T10:48:22Z",
+      "updatedAt": "2021-01-21T10:48:23Z"
+    },
+    {
+      "number": 43,
+      "title": "Feature: add initialize setMessage, and add conditional return parameter",
+      "url": "https://github.com/adrianhajdin/project_chat_application/pull/43",
+      "author": "Yongsullee",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2021-05-28T13:20:35Z",
+      "updatedAt": "2021-05-28T13:20:35Z"
+    },
+    {
+      "number": 52,
+      "title": "init users and auth module module",
+      "url": "https://github.com/adrianhajdin/project_chat_application/pull/52",
+      "author": "mohamedelbalshy",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2021-10-03T19:52:02Z",
+      "updatedAt": "2021-10-04T07:04:29Z"
+    },
+    {
+      "number": 68,
+      "title": "Bump handlebars from 4.1.2 to 4.7.7 in /client",
+      "url": "https://github.com/adrianhajdin/project_chat_application/pull/68",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-02-11T10:50:48Z",
+      "updatedAt": "2022-02-11T10:50:49Z"
+    },
+    {
+      "number": 69,
+      "title": "Bump ajv from 6.10.2 to 6.12.6 in /client",
+      "url": "https://github.com/adrianhajdin/project_chat_application/pull/69",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-02-14T01:06:49Z",
+      "updatedAt": "2022-02-14T01:06:50Z"
+    },
+    {
+      "number": 70,
+      "title": "Bump follow-redirects from 1.8.1 to 1.14.8 in /client",
+      "url": "https://github.com/adrianhajdin/project_chat_application/pull/70",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-02-14T17:06:05Z",
+      "updatedAt": "2022-02-14T17:06:06Z"
+    },
+    {
+      "number": 72,
+      "title": "Bump url-parse from 1.4.7 to 1.5.10 in /client",
+      "url": "https://github.com/adrianhajdin/project_chat_application/pull/72",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-02-27T19:12:04Z",
+      "updatedAt": "2022-02-27T19:12:05Z"
+    },
+    {
+      "number": 77,
+      "title": "Bump eventsource from 1.0.7 to 1.1.1 in /client",
+      "url": "https://github.com/adrianhajdin/project_chat_application/pull/77",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-06-01T21:47:56Z",
+      "updatedAt": "2022-06-01T21:47:58Z"
+    },
+    {
+      "number": 78,
+      "title": "Changed the title for Project in Index File",
+      "url": "https://github.com/adrianhajdin/project_chat_application/pull/78",
+      "author": "l33t-c0d3r-66",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2022-06-18T12:59:16Z",
+      "updatedAt": "2022-06-18T12:59:16Z"
+    },
+    {
+      "number": 80,
+      "title": "Bump terser from 4.2.1 to 4.8.1 in /client",
+      "url": "https://github.com/adrianhajdin/project_chat_application/pull/80",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-07-21T16:31:05Z",
+      "updatedAt": "2022-07-21T16:31:06Z"
+    },
+    {
+      "number": 47,
+      "title": "Update Chat.js",
+      "url": "https://github.com/adrianhajdin/project_chat_application/pull/47",
+      "author": "fatih51",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2021-07-21T18:31:19Z",
+      "updatedAt": "2022-08-23T19:01:23Z"
+    },
+    {
+      "number": 83,
+      "title": "Update README.md",
+      "url": "https://github.com/adrianhajdin/project_chat_application/pull/83",
+      "author": "SuchitraSwain",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2022-08-26T02:45:42Z",
+      "updatedAt": "2022-08-26T02:45:42Z"
+    },
+    {
+      "number": 86,
+      "title": "Bump @hapi/hoek from 8.2.1 to 8.5.1 in /client",
+      "url": "https://github.com/adrianhajdin/project_chat_application/pull/86",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-09-30T18:12:10Z",
+      "updatedAt": "2022-09-30T18:12:11Z"
+    },
+    {
+      "number": 89,
+      "title": "Added feature: \"About Us\" page on the main Join page",
+      "url": "https://github.com/adrianhajdin/project_chat_application/pull/89",
+      "author": "courtneygiang",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2022-10-02T17:44:42Z",
+      "updatedAt": "2022-10-02T17:44:42Z"
+    },
+    {
+      "number": 93,
+      "title": "Bump socket.io-parser from 3.3.0 to 3.3.3 in /server",
+      "url": "https://github.com/adrianhajdin/project_chat_application/pull/93",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-11-12T03:37:46Z",
+      "updatedAt": "2022-11-12T03:37:46Z"
+    },
+    {
+      "number": 94,
+      "title": "Bump socket.io-parser from 3.3.0 to 3.3.3 in /client",
+      "url": "https://github.com/adrianhajdin/project_chat_application/pull/94",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-11-12T09:09:45Z",
+      "updatedAt": "2022-11-12T09:09:46Z"
+    },
+    {
+      "number": 95,
+      "title": "Dev",
+      "url": "https://github.com/adrianhajdin/project_chat_application/pull/95",
+      "author": "sankardevvinu",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2022-11-12T15:58:50Z",
+      "updatedAt": "2022-11-12T15:58:50Z"
+    },
+    {
+      "number": 96,
+      "title": "Bump loader-utils and react-scripts in /client",
+      "url": "https://github.com/adrianhajdin/project_chat_application/pull/96",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-11-19T20:13:56Z",
+      "updatedAt": "2022-11-19T20:13:58Z"
+    },
+    {
+      "number": 97,
+      "title": "Bump engine.io from 3.3.2 to 3.6.1 in /server",
+      "url": "https://github.com/adrianhajdin/project_chat_application/pull/97",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-11-23T16:59:48Z",
+      "updatedAt": "2022-11-23T16:59:49Z"
+    },
+    {
+      "number": 99,
+      "title": "Bump qs from 6.7.0 to 6.11.0 in /server",
+      "url": "https://github.com/adrianhajdin/project_chat_application/pull/99",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-12-06T22:23:24Z",
+      "updatedAt": "2022-12-06T22:23:25Z"
+    },
+    {
+      "number": 100,
+      "title": "Bump decode-uri-component from 0.2.0 to 0.2.2 in /client",
+      "url": "https://github.com/adrianhajdin/project_chat_application/pull/100",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-12-07T21:36:51Z",
+      "updatedAt": "2022-12-07T21:36:52Z"
+    },
+    {
+      "number": 101,
+      "title": "Bump express from 4.17.1 to 4.17.3 in /server",
+      "url": "https://github.com/adrianhajdin/project_chat_application/pull/101",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-12-11T03:38:11Z",
+      "updatedAt": "2022-12-11T03:38:12Z"
+    },
+    {
+      "number": 102,
+      "title": "Bump qs from 6.5.2 to 6.5.3 in /client",
+      "url": "https://github.com/adrianhajdin/project_chat_application/pull/102",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-12-12T10:48:19Z",
+      "updatedAt": "2022-12-12T10:48:20Z"
+    }
+  ],
+  "assignedCoders": [],
+  "contributors": [
+    {
+      "login": "adrianhajdin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/24898559?v=4",
+      "profileUrl": "https://github.com/adrianhajdin",
+      "contributions": 25
+    }
+  ]
+}

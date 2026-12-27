@@ -1,0 +1,526 @@
+{
+  "id": 96,
+  "slug": "image-recognition-app",
+  "difficulty": "Advanced",
+  "name": "Image Recognition App",
+  "repo": "tensorflow/tfjs-examples",
+  "url": "https://github.com/tensorflow/tfjs-examples",
+  "githubRepo": "tensorflow/tfjs-examples",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:42.418Z",
+  "stats": {
+    "description": "Examples built with TensorFlow.js",
+    "language": "JavaScript",
+    "stars": 6776,
+    "forks": 2315,
+    "openIssuesAndPrs": 208,
+    "openIssuesSampled": 0,
+    "openPrsSampled": 30,
+    "assignedCodersCount": 1,
+    "contributorsCount": 15,
+    "license": "Apache-2.0",
+    "defaultBranch": "master",
+    "archived": false,
+    "pushedAt": "2026-09-22T17:21:45Z",
+    "updatedAt": "2026-12-27T15:05:33Z"
+  },
+  "issues": [],
+  "pullRequests": [
+    {
+      "number": 129,
+      "title": "[Blocked] Add initial code for mnist on a web worker",
+      "url": "https://github.com/tensorflow/tfjs-examples/pull/129",
+      "author": "bkazi",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2018-08-14T21:13:09Z",
+      "updatedAt": "2018-08-14T21:13:14Z"
+    },
+    {
+      "number": 162,
+      "title": "Add Linear-Regression-Visualisation Example",
+      "url": "https://github.com/tensorflow/tfjs-examples/pull/162",
+      "author": "hrishikeshshekhar",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2018-10-24T13:15:59Z",
+      "updatedAt": "2019-03-25T12:35:59Z"
+    },
+    {
+      "number": 276,
+      "title": "Include windows command scripts",
+      "url": "https://github.com/tensorflow/tfjs-examples/pull/276",
+      "author": "gb96",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2019-05-06T05:28:04Z",
+      "updatedAt": "2019-05-09T05:34:40Z"
+    },
+    {
+      "number": 281,
+      "title": "Make it easy to try and tinker with examples by having an Online IDE (Gitpod)",
+      "url": "https://github.com/tensorflow/tfjs-examples/pull/281",
+      "author": "meysholdt",
+      "draft": false,
+      "labels": [],
+      "assignees": [
+        {
+          "login": "caisq",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/16824702?v=4",
+          "profileUrl": "https://github.com/caisq"
+        }
+      ],
+      "createdAt": "2019-05-30T05:32:46Z",
+      "updatedAt": "2019-05-31T20:45:22Z"
+    },
+    {
+      "number": 447,
+      "title": "Balance",
+      "url": "https://github.com/tensorflow/tfjs-examples/pull/447",
+      "author": "MkLahane",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2021-04-15T04:57:32Z",
+      "updatedAt": "2021-04-15T04:57:39Z"
+    },
+    {
+      "number": 924,
+      "title": "Update storage link to npm",
+      "url": "https://github.com/tensorflow/tfjs-examples/pull/924",
+      "author": "butanoid",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2022-11-24T13:15:23Z",
+      "updatedAt": "2022-11-24T13:15:30Z"
+    },
+    {
+      "number": 1068,
+      "title": "fix data-generator example",
+      "url": "https://github.com/tensorflow/tfjs-examples/pull/1068",
+      "author": "alicialics",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2023-04-11T19:13:15Z",
+      "updatedAt": "2023-05-24T21:43:51Z"
+    },
+    {
+      "number": 1067,
+      "title": "fix tsne-mnist-canvas",
+      "url": "https://github.com/tensorflow/tfjs-examples/pull/1067",
+      "author": "alicialics",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2023-04-10T23:42:48Z",
+      "updatedAt": "2023-06-27T12:49:20Z"
+    },
+    {
+      "number": 1108,
+      "title": "Remove 'main' field from addition-rnn",
+      "url": "https://github.com/tensorflow/tfjs-examples/pull/1108",
+      "author": "mattsoulanille",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2023-07-28T19:57:40Z",
+      "updatedAt": "2023-07-28T20:04:29Z"
+    },
+    {
+      "number": 1120,
+      "title": "Corrected cart pole angle",
+      "url": "https://github.com/tensorflow/tfjs-examples/pull/1120",
+      "author": "GregorAltstaedt",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2023-09-03T17:11:49Z",
+      "updatedAt": "2023-09-13T20:06:14Z"
+    },
+    {
+      "number": 1221,
+      "title": "Bump msgpackr from 1.5.5 to 1.10.1 in /cart-pole",
+      "url": "https://github.com/tensorflow/tfjs-examples/pull/1221",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2023-12-28T21:36:59Z",
+      "updatedAt": "2023-12-29T01:47:30Z"
+    },
+    {
+      "number": 1222,
+      "title": "Bump msgpackr from 1.5.5 to 1.10.1 in /tsne-mnist-canvas",
+      "url": "https://github.com/tensorflow/tfjs-examples/pull/1222",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2023-12-28T21:37:06Z",
+      "updatedAt": "2023-12-29T01:47:31Z"
+    },
+    {
+      "number": 1223,
+      "title": "Bump msgpackr from 1.5.5 to 1.10.1 in /visualize-convnet",
+      "url": "https://github.com/tensorflow/tfjs-examples/pull/1223",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2023-12-28T21:37:07Z",
+      "updatedAt": "2023-12-29T01:47:32Z"
+    },
+    {
+      "number": 1224,
+      "title": "Bump msgpackr from 1.5.5 to 1.10.1 in /webcam-transfer-learning",
+      "url": "https://github.com/tensorflow/tfjs-examples/pull/1224",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2023-12-28T21:37:10Z",
+      "updatedAt": "2023-12-29T01:47:33Z"
+    },
+    {
+      "number": 1225,
+      "title": "Bump msgpackr from 1.5.5 to 1.10.1 in /translation",
+      "url": "https://github.com/tensorflow/tfjs-examples/pull/1225",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2023-12-28T21:37:13Z",
+      "updatedAt": "2023-12-29T01:47:34Z"
+    },
+    {
+      "number": 1226,
+      "title": "Bump msgpackr from 1.5.5 to 1.10.1 in /lstm-text-generation",
+      "url": "https://github.com/tensorflow/tfjs-examples/pull/1226",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2023-12-28T21:37:14Z",
+      "updatedAt": "2023-12-29T01:47:35Z"
+    },
+    {
+      "number": 1227,
+      "title": "Bump msgpackr from 1.5.5 to 1.10.1 in /boston-housing",
+      "url": "https://github.com/tensorflow/tfjs-examples/pull/1227",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2023-12-28T21:37:23Z",
+      "updatedAt": "2023-12-29T01:47:36Z"
+    },
+    {
+      "number": 1228,
+      "title": "Bump msgpackr from 1.5.5 to 1.10.1 in /iris-fitDataset",
+      "url": "https://github.com/tensorflow/tfjs-examples/pull/1228",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2023-12-28T21:37:27Z",
+      "updatedAt": "2023-12-29T01:47:37Z"
+    },
+    {
+      "number": 1229,
+      "title": "Bump msgpackr from 1.5.5 to 1.10.1 in /website-phishing",
+      "url": "https://github.com/tensorflow/tfjs-examples/pull/1229",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2023-12-28T21:37:29Z",
+      "updatedAt": "2023-12-29T01:47:38Z"
+    },
+    {
+      "number": 1230,
+      "title": "Bump msgpackr from 1.5.5 to 1.10.1 in /polynomial-regression-core",
+      "url": "https://github.com/tensorflow/tfjs-examples/pull/1230",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2023-12-28T21:37:31Z",
+      "updatedAt": "2023-12-29T01:47:39Z"
+    },
+    {
+      "number": 1231,
+      "title": "Bump msgpackr from 1.5.5 to 1.10.1 in /date-conversion-attention",
+      "url": "https://github.com/tensorflow/tfjs-examples/pull/1231",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2023-12-28T21:37:36Z",
+      "updatedAt": "2023-12-29T01:47:40Z"
+    },
+    {
+      "number": 1232,
+      "title": "Bump msgpackr from 1.5.5 to 1.10.1 in /jena-weather",
+      "url": "https://github.com/tensorflow/tfjs-examples/pull/1232",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2023-12-28T21:37:42Z",
+      "updatedAt": "2023-12-29T01:47:41Z"
+    },
+    {
+      "number": 1233,
+      "title": "Bump msgpackr from 1.5.5 to 1.10.1 in /chrome-extension",
+      "url": "https://github.com/tensorflow/tfjs-examples/pull/1233",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2023-12-28T21:37:56Z",
+      "updatedAt": "2023-12-29T01:47:42Z"
+    },
+    {
+      "number": 1234,
+      "title": "Bump msgpackr from 1.5.5 to 1.10.1 in /mobilenet",
+      "url": "https://github.com/tensorflow/tfjs-examples/pull/1234",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2023-12-28T21:38:08Z",
+      "updatedAt": "2023-12-29T01:47:43Z"
+    },
+    {
+      "number": 1235,
+      "title": "Bump msgpackr from 1.5.5 to 1.10.1 in /mnist",
+      "url": "https://github.com/tensorflow/tfjs-examples/pull/1235",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2023-12-28T21:38:17Z",
+      "updatedAt": "2023-12-29T01:47:43Z"
+    },
+    {
+      "number": 1236,
+      "title": "Bump msgpackr from 1.5.5 to 1.10.1 in /addition-rnn-webworker",
+      "url": "https://github.com/tensorflow/tfjs-examples/pull/1236",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2023-12-28T21:38:42Z",
+      "updatedAt": "2023-12-29T01:47:45Z"
+    },
+    {
+      "number": 1237,
+      "title": "Bump msgpackr from 1.5.5 to 1.10.1 in /mnist-acgan",
+      "url": "https://github.com/tensorflow/tfjs-examples/pull/1237",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2023-12-28T21:38:44Z",
+      "updatedAt": "2023-12-29T01:47:45Z"
+    },
+    {
+      "number": 1238,
+      "title": "Bump msgpackr from 1.5.5 to 1.10.1 in /polynomial-regression",
+      "url": "https://github.com/tensorflow/tfjs-examples/pull/1238",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2023-12-28T21:38:45Z",
+      "updatedAt": "2023-12-29T01:47:51Z"
+    },
+    {
+      "number": 1239,
+      "title": "Bump msgpackr from 1.5.5 to 1.10.1 in /iris",
+      "url": "https://github.com/tensorflow/tfjs-examples/pull/1239",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2023-12-28T21:38:46Z",
+      "updatedAt": "2023-12-29T01:47:52Z"
+    },
+    {
+      "number": 1240,
+      "title": "Bump msgpackr from 1.5.5 to 1.10.1 in /simple-object-detection",
+      "url": "https://github.com/tensorflow/tfjs-examples/pull/1240",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2023-12-28T21:38:51Z",
+      "updatedAt": "2023-12-29T01:47:53Z"
+    }
+  ],
+  "assignedCoders": [
+    {
+      "login": "caisq",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/16824702?v=4",
+      "profileUrl": "https://github.com/caisq"
+    }
+  ],
+  "contributors": [
+    {
+      "login": "dependabot[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/29110?v=4",
+      "profileUrl": "https://github.com/apps/dependabot",
+      "contributions": 413
+    },
+    {
+      "login": "caisq",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/16824702?v=4",
+      "profileUrl": "https://github.com/caisq",
+      "contributions": 116
+    },
+    {
+      "login": "nkreeger",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/306276?v=4",
+      "profileUrl": "https://github.com/nkreeger",
+      "contributions": 29
+    },
+    {
+      "login": "bileschi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/547150?v=4",
+      "profileUrl": "https://github.com/bileschi",
+      "contributions": 20
+    },
+    {
+      "login": "tafsiri",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/26408?v=4",
+      "profileUrl": "https://github.com/tafsiri",
+      "contributions": 20
+    },
+    {
+      "login": "dsmilkov",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2294279?v=4",
+      "profileUrl": "https://github.com/dsmilkov",
+      "contributions": 18
+    },
+    {
+      "login": "cbeausei",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/11316499?v=4",
+      "profileUrl": "https://github.com/cbeausei",
+      "contributions": 15
+    },
+    {
+      "login": "jinjingforever",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8752427?v=4",
+      "profileUrl": "https://github.com/jinjingforever",
+      "contributions": 12
+    },
+    {
+      "login": "gaikwadrahul8",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/115997457?v=4",
+      "profileUrl": "https://github.com/gaikwadrahul8",
+      "contributions": 9
+    },
+    {
+      "login": "davidsoergel",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1347381?v=4",
+      "profileUrl": "https://github.com/davidsoergel",
+      "contributions": 9
+    },
+    {
+      "login": "pyu10055",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4018?v=4",
+      "profileUrl": "https://github.com/pyu10055",
+      "contributions": 8
+    },
+    {
+      "login": "lina128",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1606283?v=4",
+      "profileUrl": "https://github.com/lina128",
+      "contributions": 5
+    },
+    {
+      "login": "jenperson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/18298474?v=4",
+      "profileUrl": "https://github.com/jenperson",
+      "contributions": 4
+    },
+    {
+      "login": "hereismari",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8157164?v=4",
+      "profileUrl": "https://github.com/hereismari",
+      "contributions": 4
+    },
+    {
+      "login": "manrajgrover",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5673050?v=4",
+      "profileUrl": "https://github.com/manrajgrover",
+      "contributions": 3
+    }
+  ]
+}

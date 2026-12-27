@@ -1,0 +1,732 @@
+{
+  "id": 23,
+  "slug": "map-visualization-tool",
+  "difficulty": "Beginner",
+  "name": "Map Visualization Tool",
+  "repo": "uber/kepler.gl",
+  "url": "https://github.com/uber/kepler.gl",
+  "githubRepo": "uber/kepler.gl",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:35.631Z",
+  "stats": {
+    "description": "Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets.",
+    "language": "TypeScript",
+    "stars": 12175,
+    "forks": 1972,
+    "openIssuesAndPrs": 215,
+    "openIssuesSampled": 21,
+    "openPrsSampled": 14,
+    "assignedCodersCount": 4,
+    "contributorsCount": 15,
+    "license": "MIT",
+    "defaultBranch": "master",
+    "archived": false,
+    "pushedAt": "2026-12-27T08:42:50Z",
+    "updatedAt": "2026-12-27T13:40:34Z"
+  },
+  "issues": [
+    {
+      "number": 4899,
+      "title": "Graphic Annotation for editable, data-driven legends and indicators",
+      "url": "https://github.com/keplergl/kepler.gl/issues/4899",
+      "author": "lixun910",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-20T05:59:08Z",
+      "updatedAt": "2026-12-20T05:59:08Z"
+    },
+    {
+      "number": 4857,
+      "title": "Explore layer-specific elevation thresholds beyond H3",
+      "url": "https://github.com/keplergl/kepler.gl/issues/4857",
+      "author": "lixun910",
+      "labels": [],
+      "assignees": [
+        {
+          "login": "lixun910",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/2423887?v=4",
+          "profileUrl": "https://github.com/lixun910"
+        }
+      ],
+      "comments": 0,
+      "createdAt": "2026-12-17T18:54:47Z",
+      "updatedAt": "2026-12-17T18:58:44Z"
+    },
+    {
+      "number": 4828,
+      "title": "feat(bitmap): infer bitmap bounds from GeoTIFF metadata and world files",
+      "url": "https://github.com/keplergl/kepler.gl/issues/4828",
+      "author": "igorDykhta",
+      "labels": [
+        "enhancement"
+      ],
+      "assignees": [
+        {
+          "login": "igorDykhta",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
+          "profileUrl": "https://github.com/igorDykhta"
+        }
+      ],
+      "comments": 0,
+      "createdAt": "2026-12-17T12:35:51Z",
+      "updatedAt": "2026-12-17T12:35:51Z"
+    },
+    {
+      "number": 4825,
+      "title": "perf(timeline): investigate timeline widget slowdown after recent changes",
+      "url": "https://github.com/keplergl/kepler.gl/issues/4825",
+      "author": "igorDykhta",
+      "labels": [
+        "enhancement"
+      ],
+      "assignees": [
+        {
+          "login": "igorDykhta",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
+          "profileUrl": "https://github.com/igorDykhta"
+        }
+      ],
+      "comments": 0,
+      "createdAt": "2026-12-17T11:30:57Z",
+      "updatedAt": "2026-12-17T11:30:58Z"
+    },
+    {
+      "number": 4824,
+      "title": "test(export): verify effects, basemaps, tile layers, and Google 3D tiles in image and video export",
+      "url": "https://github.com/keplergl/kepler.gl/issues/4824",
+      "author": "igorDykhta",
+      "labels": [
+        "enhancement"
+      ],
+      "assignees": [
+        {
+          "login": "igorDykhta",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
+          "profileUrl": "https://github.com/igorDykhta"
+        }
+      ],
+      "comments": 0,
+      "createdAt": "2026-12-17T11:30:25Z",
+      "updatedAt": "2026-12-17T11:30:25Z"
+    },
+    {
+      "number": 4823,
+      "title": "investigate(attribution): show attribution from raster tile, WMS, and other data sources",
+      "url": "https://github.com/keplergl/kepler.gl/issues/4823",
+      "author": "igorDykhta",
+      "labels": [
+        "enhancement"
+      ],
+      "assignees": [
+        {
+          "login": "igorDykhta",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
+          "profileUrl": "https://github.com/igorDykhta"
+        }
+      ],
+      "comments": 0,
+      "createdAt": "2026-12-17T11:29:50Z",
+      "updatedAt": "2026-12-17T11:29:51Z"
+    },
+    {
+      "number": 4684,
+      "title": "Bump maplibre-gl to >=5.24.1 (GHSA-jrc7-96c5-q579, critical XSS)",
+      "url": "https://github.com/keplergl/kepler.gl/issues/4684",
+      "author": "ilyabo",
+      "labels": [],
+      "assignees": [
+        {
+          "login": "igorDykhta",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
+          "profileUrl": "https://github.com/igorDykhta"
+        }
+      ],
+      "comments": 2,
+      "createdAt": "2026-12-06T14:17:07Z",
+      "updatedAt": "2026-12-06T20:57:54Z"
+    },
+    {
+      "number": 557,
+      "title": "Error install keplergl jupyter widget in windows: Failed building wheel",
+      "url": "https://github.com/keplergl/kepler.gl/issues/557",
+      "author": "ruvenguna",
+      "labels": [],
+      "assignees": [
+        {
+          "login": "heshan0131",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
+          "profileUrl": "https://github.com/heshan0131"
+        }
+      ],
+      "comments": 19,
+      "createdAt": "2019-06-14T02:26:27Z",
+      "updatedAt": "2026-12-04T10:12:29Z"
+    },
+    {
+      "number": 707,
+      "title": "Pip install fails in Windows 10 in Anaconda3",
+      "url": "https://github.com/keplergl/kepler.gl/issues/707",
+      "author": "ywb1016",
+      "labels": [],
+      "assignees": [
+        {
+          "login": "heshan0131",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
+          "profileUrl": "https://github.com/heshan0131"
+        }
+      ],
+      "comments": 2,
+      "createdAt": "2019-09-03T08:03:35Z",
+      "updatedAt": "2026-12-04T10:12:24Z"
+    },
+    {
+      "number": 717,
+      "title": "[Bug][Jupyter Widget] Map not rendering in AWS Sagemaker Notebook",
+      "url": "https://github.com/keplergl/kepler.gl/issues/717",
+      "author": "eWizardII",
+      "labels": [],
+      "assignees": [
+        {
+          "login": "heshan0131",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
+          "profileUrl": "https://github.com/heshan0131"
+        }
+      ],
+      "comments": 9,
+      "createdAt": "2019-09-06T07:35:28Z",
+      "updatedAt": "2026-12-04T10:12:22Z"
+    },
+    {
+      "number": 793,
+      "title": "[ Feature Request ] Get the object ID ",
+      "url": "https://github.com/keplergl/kepler.gl/issues/793",
+      "author": "qxlsz",
+      "labels": [],
+      "assignees": [
+        {
+          "login": "heshan0131",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
+          "profileUrl": "https://github.com/heshan0131"
+        }
+      ],
+      "comments": 1,
+      "createdAt": "2019-10-16T21:58:11Z",
+      "updatedAt": "2026-12-04T10:12:19Z"
+    },
+    {
+      "number": 803,
+      "title": "[Bug][Jupyter Widget][100% width on maps in splitMaps]",
+      "url": "https://github.com/keplergl/kepler.gl/issues/803",
+      "author": "RussellMolaei",
+      "labels": [],
+      "assignees": [
+        {
+          "login": "macrigiuseppe",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/2554552?v=4",
+          "profileUrl": "https://github.com/macrigiuseppe"
+        }
+      ],
+      "comments": 0,
+      "createdAt": "2019-10-24T01:54:18Z",
+      "updatedAt": "2026-12-04T10:12:17Z"
+    },
+    {
+      "number": 814,
+      "title": "[Bug][Jupyter Widget] Legend color schema changes with respect to data",
+      "url": "https://github.com/keplergl/kepler.gl/issues/814",
+      "author": "qxlsz",
+      "labels": [],
+      "assignees": [
+        {
+          "login": "heshan0131",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
+          "profileUrl": "https://github.com/heshan0131"
+        }
+      ],
+      "comments": 0,
+      "createdAt": "2019-11-01T16:22:31Z",
+      "updatedAt": "2026-12-04T10:12:14Z"
+    },
+    {
+      "number": 904,
+      "title": "[Feature request, Jupyter Widget] Add event callbacks from Kepler widget back to Jupyter",
+      "url": "https://github.com/keplergl/kepler.gl/issues/904",
+      "author": "mliubchych",
+      "labels": [],
+      "assignees": [
+        {
+          "login": "heshan0131",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
+          "profileUrl": "https://github.com/heshan0131"
+        }
+      ],
+      "comments": 4,
+      "createdAt": "2020-01-14T13:42:44Z",
+      "updatedAt": "2026-12-04T10:12:09Z"
+    },
+    {
+      "number": 949,
+      "title": "Polygon geojson display timeseries filter",
+      "url": "https://github.com/keplergl/kepler.gl/issues/949",
+      "author": "Ariel505",
+      "labels": [],
+      "assignees": [
+        {
+          "login": "heshan0131",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
+          "profileUrl": "https://github.com/heshan0131"
+        }
+      ],
+      "comments": 1,
+      "createdAt": "2020-02-11T15:34:09Z",
+      "updatedAt": "2026-12-04T10:12:06Z"
+    },
+    {
+      "number": 1105,
+      "title": "[Bug][Jupyter Widget] Can not show the map",
+      "url": "https://github.com/keplergl/kepler.gl/issues/1105",
+      "author": "thaonhunguyen",
+      "labels": [],
+      "assignees": [
+        {
+          "login": "heshan0131",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
+          "profileUrl": "https://github.com/heshan0131"
+        }
+      ],
+      "comments": 1,
+      "createdAt": "2020-05-07T02:33:38Z",
+      "updatedAt": "2026-12-04T10:12:04Z"
+    },
+    {
+      "number": 1146,
+      "title": "[Bug] Exported html file from KeplerGL v0.2.0 not rendering in Plotly Dash app",
+      "url": "https://github.com/keplergl/kepler.gl/issues/1146",
+      "author": "anasm-17",
+      "labels": [
+        "bug"
+      ],
+      "assignees": [],
+      "comments": 4,
+      "createdAt": "2020-06-10T20:17:34Z",
+      "updatedAt": "2026-12-04T10:12:01Z"
+    },
+    {
+      "number": 1246,
+      "title": "custom  add data  using loaddatafactory  getting ",
+      "url": "https://github.com/keplergl/kepler.gl/issues/1246",
+      "author": "vikashsingh009",
+      "labels": [],
+      "assignees": [
+        {
+          "login": "heshan0131",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
+          "profileUrl": "https://github.com/heshan0131"
+        }
+      ],
+      "comments": 0,
+      "createdAt": "2020-08-24T14:46:58Z",
+      "updatedAt": "2026-12-04T10:11:58Z"
+    },
+    {
+      "number": 1400,
+      "title": "[Bug][Jupyter Widget]",
+      "url": "https://github.com/keplergl/kepler.gl/issues/1400",
+      "author": "Babakfifoo",
+      "labels": [],
+      "assignees": [
+        {
+          "login": "heshan0131",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
+          "profileUrl": "https://github.com/heshan0131"
+        }
+      ],
+      "comments": 2,
+      "createdAt": "2021-01-23T14:16:51Z",
+      "updatedAt": "2026-12-04T10:11:56Z"
+    },
+    {
+      "number": 1488,
+      "title": "[Bug][Jupyter Widget] localStorage causing SecurityError",
+      "url": "https://github.com/keplergl/kepler.gl/issues/1488",
+      "author": "chrisgervang",
+      "labels": [],
+      "assignees": [
+        {
+          "login": "macrigiuseppe",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/2554552?v=4",
+          "profileUrl": "https://github.com/macrigiuseppe"
+        }
+      ],
+      "comments": 3,
+      "createdAt": "2021-05-20T19:43:05Z",
+      "updatedAt": "2026-12-04T10:11:54Z"
+    },
+    {
+      "number": 1506,
+      "title": "issue with regular geojson",
+      "url": "https://github.com/keplergl/kepler.gl/issues/1506",
+      "author": "mafe1480",
+      "labels": [],
+      "assignees": [
+        {
+          "login": "heshan0131",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
+          "profileUrl": "https://github.com/heshan0131"
+        }
+      ],
+      "comments": 6,
+      "createdAt": "2021-06-10T21:16:52Z",
+      "updatedAt": "2026-12-04T10:11:51Z"
+    }
+  ],
+  "pullRequests": [
+    {
+      "number": 2965,
+      "title": "[Docs] New documentation site with vitepress",
+      "url": "https://github.com/keplergl/kepler.gl/pull/2965",
+      "author": "distefanodevinj",
+      "draft": true,
+      "labels": [
+        "investigation needed",
+        "docs"
+      ],
+      "assignees": [],
+      "createdAt": "2025-01-30T06:04:26Z",
+      "updatedAt": "2026-05-25T10:36:26Z"
+    },
+    {
+      "number": 3186,
+      "title": "Create new Documentation using Docusaurus",
+      "url": "https://github.com/keplergl/kepler.gl/pull/3186",
+      "author": "indranildeveloper",
+      "draft": true,
+      "labels": [
+        "investigation needed",
+        "docs"
+      ],
+      "assignees": [],
+      "createdAt": "2025-08-19T09:48:04Z",
+      "updatedAt": "2026-05-25T10:36:55Z"
+    },
+    {
+      "number": 4032,
+      "title": "feat(schemas): migrate saved-map definitions to Zod",
+      "url": "https://github.com/keplergl/kepler.gl/pull/4032",
+      "author": "igorDykhta",
+      "draft": false,
+      "labels": [
+        "investigation needed"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-07T12:59:25Z",
+      "updatedAt": "2026-11-07T23:18:26Z"
+    },
+    {
+      "number": 4179,
+      "title": "Upgrade Kepler.gl to deck.gl 10 alpha",
+      "url": "https://github.com/keplergl/kepler.gl/pull/4179",
+      "author": "ibgreen",
+      "draft": true,
+      "labels": [
+        "investigation needed",
+        "3.4"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-13T21:49:44Z",
+      "updatedAt": "2026-11-29T15:25:21Z"
+    },
+    {
+      "number": 3436,
+      "title": "feat: support MapLibre V5 in hubble.gl tool ",
+      "url": "https://github.com/keplergl/kepler.gl/pull/3436",
+      "author": "lixun910",
+      "draft": true,
+      "labels": [
+        "investigation needed"
+      ],
+      "assignees": [],
+      "createdAt": "2026-05-13T00:21:30Z",
+      "updatedAt": "2026-12-04T08:13:02Z"
+    },
+    {
+      "number": 2942,
+      "title": "[chore] DuckDB demo app",
+      "url": "https://github.com/keplergl/kepler.gl/pull/2942",
+      "author": "igorDykhta",
+      "draft": false,
+      "labels": [
+        "DuckDB"
+      ],
+      "assignees": [],
+      "createdAt": "2025-01-27T16:05:52Z",
+      "updatedAt": "2026-12-10T08:28:50Z"
+    },
+    {
+      "number": 4981,
+      "title": "fix(globe): make polygon fills follow the globe surface",
+      "url": "https://github.com/keplergl/kepler.gl/pull/4981",
+      "author": "igorDykhta",
+      "draft": false,
+      "labels": [
+        "bug",
+        "investigation needed"
+      ],
+      "assignees": [
+        {
+          "login": "igorDykhta",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
+          "profileUrl": "https://github.com/igorDykhta"
+        }
+      ],
+      "createdAt": "2026-12-24T15:35:21Z",
+      "updatedAt": "2026-12-26T02:58:03Z"
+    },
+    {
+      "number": 4980,
+      "title": "feat(raster): build terrain from DEM tiles without a mesh server",
+      "url": "https://github.com/keplergl/kepler.gl/pull/4980",
+      "author": "igorDykhta",
+      "draft": false,
+      "labels": [
+        "feature",
+        "investigation needed"
+      ],
+      "assignees": [
+        {
+          "login": "igorDykhta",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
+          "profileUrl": "https://github.com/igorDykhta"
+        }
+      ],
+      "createdAt": "2026-12-24T15:35:10Z",
+      "updatedAt": "2026-12-26T03:00:29Z"
+    },
+    {
+      "number": 5016,
+      "title": "feat(layers): add ArcGIS image layer",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5016",
+      "author": "igorDykhta",
+      "draft": false,
+      "labels": [
+        "feature",
+        "investigation needed"
+      ],
+      "assignees": [
+        {
+          "login": "igorDykhta",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
+          "profileUrl": "https://github.com/igorDykhta"
+        }
+      ],
+      "createdAt": "2026-12-25T20:07:42Z",
+      "updatedAt": "2026-12-26T07:24:50Z"
+    },
+    {
+      "number": 5036,
+      "title": "chore(deps): Bump es-toolkit from 1.51.0 to 1.53.1 in /examples/demo-app-sqlrooms",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5036",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-27T07:07:05Z",
+      "updatedAt": "2026-12-27T07:07:06Z"
+    },
+    {
+      "number": 5038,
+      "title": "fix(components): include effects in the first exported image",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5038",
+      "author": "igorDykhta",
+      "draft": false,
+      "labels": [
+        "bug"
+      ],
+      "assignees": [
+        {
+          "login": "igorDykhta",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
+          "profileUrl": "https://github.com/igorDykhta"
+        }
+      ],
+      "createdAt": "2026-12-27T08:04:42Z",
+      "updatedAt": "2026-12-27T08:06:35Z"
+    },
+    {
+      "number": 5037,
+      "title": "fix(processors): keep decimals in mostly whole-number columns",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5037",
+      "author": "igorDykhta",
+      "draft": false,
+      "labels": [
+        "bug"
+      ],
+      "assignees": [
+        {
+          "login": "igorDykhta",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
+          "profileUrl": "https://github.com/igorDykhta"
+        }
+      ],
+      "createdAt": "2026-12-27T08:04:33Z",
+      "updatedAt": "2026-12-27T08:38:43Z"
+    },
+    {
+      "number": 5039,
+      "title": "fix(processors): report cut-off JSON files instead of loading part of them",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5039",
+      "author": "igorDykhta",
+      "draft": false,
+      "labels": [
+        "bug"
+      ],
+      "assignees": [
+        {
+          "login": "igorDykhta",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
+          "profileUrl": "https://github.com/igorDykhta"
+        }
+      ],
+      "createdAt": "2026-12-27T08:04:50Z",
+      "updatedAt": "2026-12-27T08:42:59Z"
+    },
+    {
+      "number": 5040,
+      "title": "fix(filters): refresh time histograms after loading a saved map",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5040",
+      "author": "igorDykhta",
+      "draft": false,
+      "labels": [
+        "bug"
+      ],
+      "assignees": [
+        {
+          "login": "igorDykhta",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
+          "profileUrl": "https://github.com/igorDykhta"
+        }
+      ],
+      "createdAt": "2026-12-27T08:04:58Z",
+      "updatedAt": "2026-12-27T16:02:54Z"
+    }
+  ],
+  "assignedCoders": [
+    {
+      "login": "lixun910",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2423887?v=4",
+      "profileUrl": "https://github.com/lixun910"
+    },
+    {
+      "login": "igorDykhta",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
+      "profileUrl": "https://github.com/igorDykhta"
+    },
+    {
+      "login": "heshan0131",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
+      "profileUrl": "https://github.com/heshan0131"
+    },
+    {
+      "login": "macrigiuseppe",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2554552?v=4",
+      "profileUrl": "https://github.com/macrigiuseppe"
+    }
+  ],
+  "contributors": [
+    {
+      "login": "igorDykhta",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
+      "profileUrl": "https://github.com/igorDykhta",
+      "contributions": 1793
+    },
+    {
+      "login": "heshan0131",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
+      "profileUrl": "https://github.com/heshan0131",
+      "contributions": 537
+    },
+    {
+      "login": "dependabot[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/29110?v=4",
+      "profileUrl": "https://github.com/apps/dependabot",
+      "contributions": 196
+    },
+    {
+      "login": "macrigiuseppe",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2554552?v=4",
+      "profileUrl": "https://github.com/macrigiuseppe",
+      "contributions": 105
+    },
+    {
+      "login": "lixun910",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2423887?v=4",
+      "profileUrl": "https://github.com/lixun910",
+      "contributions": 57
+    },
+    {
+      "login": "dariaterekhova-actionengine",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/98411986?v=4",
+      "profileUrl": "https://github.com/dariaterekhova-actionengine",
+      "contributions": 46
+    },
+    {
+      "login": "chrisirhc",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/132584?v=4",
+      "profileUrl": "https://github.com/chrisirhc",
+      "contributions": 16
+    },
+    {
+      "login": "indranildeveloper",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/73965619?v=4",
+      "profileUrl": "https://github.com/indranildeveloper",
+      "contributions": 15
+    },
+    {
+      "login": "javandres",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2380626?v=4",
+      "profileUrl": "https://github.com/javandres",
+      "contributions": 15
+    },
+    {
+      "login": "akre54",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/931368?v=4",
+      "profileUrl": "https://github.com/akre54",
+      "contributions": 15
+    },
+    {
+      "login": "ibgreen",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7025232?v=4",
+      "profileUrl": "https://github.com/ibgreen",
+      "contributions": 14
+    },
+    {
+      "login": "manassra",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1332450?v=4",
+      "profileUrl": "https://github.com/manassra",
+      "contributions": 14
+    },
+    {
+      "login": "pierreeurope",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/248892285?v=4",
+      "profileUrl": "https://github.com/pierreeurope",
+      "contributions": 13
+    },
+    {
+      "login": "ilyabo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/351828?v=4",
+      "profileUrl": "https://github.com/ilyabo",
+      "contributions": 12
+    },
+    {
+      "login": "jonsadka",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6504944?v=4",
+      "profileUrl": "https://github.com/jonsadka",
+      "contributions": 11
+    }
+  ]
+}

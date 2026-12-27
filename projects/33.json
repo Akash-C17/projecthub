@@ -1,0 +1,17 @@
+{
+  "id": 33,
+  "slug": "twitter-clone",
+  "difficulty": "Intermediate",
+  "name": "Twitter Clone",
+  "repo": "ooloth/twitter-clone",
+  "url": "https://github.com/ooloth/twitter-clone",
+  "githubRepo": "ooloth/twitter-clone",
+  "status": "not_found",
+  "error": "GitHub API 404: Not Found",
+  "syncedAt": "2026-12-27T19:00:36.730Z",
+  "stats": null,
+  "issues": [],
+  "pullRequests": [],
+  "assignedCoders": [],
+  "contributors": []
+}

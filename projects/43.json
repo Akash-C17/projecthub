@@ -1,0 +1,559 @@
+{
+  "id": 43,
+  "slug": "invoice-management-system",
+  "difficulty": "Intermediate",
+  "name": "Invoice Management System",
+  "repo": "invoiceninja/invoiceninja",
+  "url": "https://github.com/invoiceninja/invoiceninja",
+  "githubRepo": "invoiceninja/invoiceninja",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:37.493Z",
+  "stats": {
+    "description": "A source-available invoice, quote, project and time-tracking app built with Laravel",
+    "language": "PHP",
+    "stars": 10807,
+    "forks": 2889,
+    "openIssuesAndPrs": 262,
+    "openIssuesSampled": 7,
+    "openPrsSampled": 30,
+    "assignedCodersCount": 0,
+    "contributorsCount": 15,
+    "license": "NOASSERTION",
+    "defaultBranch": "v5-stable",
+    "archived": false,
+    "pushedAt": "2026-12-26T05:04:20Z",
+    "updatedAt": "2026-12-27T16:03:12Z"
+  },
+  "issues": [
+    {
+      "number": 13589,
+      "title": "Number::parseFloat() parses \"7,9\" as 79 instead of 7.9 (single decimal digit, comma locale)",
+      "url": "https://github.com/invoiceninja/invoiceninja/issues/13589",
+      "author": "mdsaifullislam",
+      "labels": [],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-12-11T06:57:16Z",
+      "updatedAt": "2026-12-27T08:37:43Z"
+    },
+    {
+      "number": 13642,
+      "title": "is_deleted=true list filter returns the records that are not deleted",
+      "url": "https://github.com/invoiceninja/invoiceninja/issues/13642",
+      "author": "SparshKesari",
+      "labels": [
+        "triage"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-26T19:48:23Z",
+      "updatedAt": "2026-12-26T19:48:23Z"
+    },
+    {
+      "number": 13621,
+      "title": "Refunding a payment on a cancelled invoice reopens it with a balance due",
+      "url": "https://github.com/invoiceninja/invoiceninja/issues/13621",
+      "author": "arnavsharma93",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-19T18:44:37Z",
+      "updatedAt": "2026-12-24T18:47:16Z"
+    },
+    {
+      "number": 13622,
+      "title": "Refunds saved at the same time can refund more than was paid",
+      "url": "https://github.com/invoiceninja/invoiceninja/issues/13622",
+      "author": "arnavsharma93",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-19T20:31:41Z",
+      "updatedAt": "2026-12-24T18:47:13Z"
+    },
+    {
+      "number": 13628,
+      "title": "Refunding a deleted payment over the API makes the client's paid to date negative",
+      "url": "https://github.com/invoiceninja/invoiceninja/issues/13628",
+      "author": "spanflux",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-23T08:53:29Z",
+      "updatedAt": "2026-12-23T08:53:29Z"
+    },
+    {
+      "number": 13623,
+      "title": "Updating a recurring invoice over the API moves its next send date back a day",
+      "url": "https://github.com/invoiceninja/invoiceninja/issues/13623",
+      "author": "arnavsharma93",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-19T22:04:18Z",
+      "updatedAt": "2026-12-19T22:04:18Z"
+    },
+    {
+      "number": 13594,
+      "title": "Peppol UBL with inclusive taxes: invoice lines fail PEPPOL-EN16931-R120 (gross price with line discount, rounded net price without)",
+      "url": "https://github.com/invoiceninja/invoiceninja/issues/13594",
+      "author": "JaanNaets",
+      "labels": [
+        "help wanted",
+        "Pending Revision"
+      ],
+      "assignees": [],
+      "comments": 3,
+      "createdAt": "2026-12-11T13:31:22Z",
+      "updatedAt": "2026-12-17T03:30:50Z"
+    }
+  ],
+  "pullRequests": [
+    {
+      "number": 11771,
+      "title": "V5 mollie",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/11771",
+      "author": "TheNewSound",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-03-11T23:37:16Z",
+      "updatedAt": "2026-03-15T23:00:52Z"
+    },
+    {
+      "number": 11939,
+      "title": "extract \"balance\" from last transaction and update the balance in the Job for the nordigen bank_integration.",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/11939",
+      "author": "syzygyinteractivemedia",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-05-06T15:50:18Z",
+      "updatedAt": "2026-05-12T11:47:32Z"
+    },
+    {
+      "number": 11511,
+      "title": "Add EnableBanking synchronization",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/11511",
+      "author": "FlorientR",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2025-12-21T09:39:26Z",
+      "updatedAt": "2026-07-14T15:44:05Z"
+    },
+    {
+      "number": 13330,
+      "title": "feat: add optional dark mode company logo (#13329)",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13330",
+      "author": "jingyen",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-10-06T16:11:25Z",
+      "updatedAt": "2026-11-19T17:37:27Z"
+    },
+    {
+      "number": 13531,
+      "title": "Add Iranian Rial (IRR) currency",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13531",
+      "author": "massomi",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-01T06:16:33Z",
+      "updatedAt": "2026-12-01T18:35:04Z"
+    },
+    {
+      "number": 13532,
+      "title": "Improve Persian (fa) translation",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13532",
+      "author": "massomi",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-01T06:16:36Z",
+      "updatedAt": "2026-12-01T18:35:04Z"
+    },
+    {
+      "number": 13533,
+      "title": "Use the Jalali (Solar Hijri) calendar for Persian dates",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13533",
+      "author": "massomi",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-01T06:39:28Z",
+      "updatedAt": "2026-12-01T18:35:04Z"
+    },
+    {
+      "number": 13400,
+      "title": "Add Deluxe Payment Platform gateway",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13400",
+      "author": "chooka321",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-10-28T17:06:06Z",
+      "updatedAt": "2026-12-07T19:28:11Z"
+    },
+    {
+      "number": 13558,
+      "title": "Add the send time offset to quote reminders only once",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13558",
+      "author": "kabeer7121",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-05T06:04:35Z",
+      "updatedAt": "2026-12-08T00:21:03Z"
+    },
+    {
+      "number": 13550,
+      "title": "Add Datacap Pay API payment gateway",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13550",
+      "author": "j3019",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-03T16:50:09Z",
+      "updatedAt": "2026-12-10T00:20:07Z"
+    },
+    {
+      "number": 13593,
+      "title": "[Payment Gateway] Vipps payment module",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13593",
+      "author": "mwa85",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-11T12:52:43Z",
+      "updatedAt": "2026-12-11T13:05:10Z"
+    },
+    {
+      "number": 13496,
+      "title": "Preserve Unicode in invoice download filenames",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13496",
+      "author": "shrijayan",
+      "draft": false,
+      "labels": [
+        "Pending Revision"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-24T12:16:22Z",
+      "updatedAt": "2026-12-13T03:04:09Z"
+    },
+    {
+      "number": 13596,
+      "title": "Peppol: net price and line allowance for inclusive taxes",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13596",
+      "author": "zealbala",
+      "draft": false,
+      "labels": [
+        "Pending Revision"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-11T17:47:55Z",
+      "updatedAt": "2026-12-15T05:24:11Z"
+    },
+    {
+      "number": 13605,
+      "title": "feat(postmark): forward docuninja-tagged webhooks to docuninja",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13605",
+      "author": "beganovich",
+      "draft": false,
+      "labels": [
+        "work in progress"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-15T17:33:00Z",
+      "updatedAt": "2026-12-15T17:33:06Z"
+    },
+    {
+      "number": 13586,
+      "title": "Stop user restore and edit from reviving revoked API keys",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13586",
+      "author": "amites",
+      "draft": false,
+      "labels": [
+        "Pending Revision"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-10T17:34:01Z",
+      "updatedAt": "2026-12-17T02:48:28Z"
+    },
+    {
+      "number": 13607,
+      "title": "Refund what was paid when a client switches plans",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13607",
+      "author": "davidcelekli",
+      "draft": false,
+      "labels": [
+        "Pending Revision"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-15T21:51:43Z",
+      "updatedAt": "2026-12-17T03:50:24Z"
+    },
+    {
+      "number": 13602,
+      "title": "Increase report ZIP download link expiration from 1 hour to 24 hours",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13602",
+      "author": "Brovning",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-13T19:15:36Z",
+      "updatedAt": "2026-12-17T06:28:08Z"
+    },
+    {
+      "number": 13577,
+      "title": "[New Feature] Products on clients",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13577",
+      "author": "mwa85",
+      "draft": false,
+      "labels": [
+        "Pending Revision"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-09T15:32:02Z",
+      "updatedAt": "2026-12-18T11:59:34Z"
+    },
+    {
+      "number": 13554,
+      "title": "Binance gateway integration",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13554",
+      "author": "gabriez",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-04T04:15:59Z",
+      "updatedAt": "2026-12-20T21:23:51Z"
+    },
+    {
+      "number": 13627,
+      "title": "Bump hono from 4.13.13 to 4.13.28 in /tools/mcp",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13627",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-23T03:49:57Z",
+      "updatedAt": "2026-12-23T03:50:04Z"
+    },
+    {
+      "number": 13629,
+      "title": "Refuse to refund a deleted payment",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13629",
+      "author": "A-RYAN-1",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-23T13:31:17Z",
+      "updatedAt": "2026-12-23T13:31:17Z"
+    },
+    {
+      "number": 13613,
+      "title": "Count quantity and convert currencies in the product sales report",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13613",
+      "author": "davidcelekli",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-18T06:22:13Z",
+      "updatedAt": "2026-12-24T04:01:47Z"
+    },
+    {
+      "number": 13468,
+      "title": "Add Revolut gateway: card field, Revolut Pay and hosted checkout, with saved methods and auto-billing",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13468",
+      "author": "parasdaryanani",
+      "draft": false,
+      "labels": [
+        "Pending Revision"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-18T00:28:56Z",
+      "updatedAt": "2026-12-24T06:58:17Z"
+    },
+    {
+      "number": 11988,
+      "title": "Add EnableBanking synchronization (continued from #11511)",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/11988",
+      "author": "kr0n092",
+      "draft": false,
+      "labels": [
+        "Pending Revision"
+      ],
+      "assignees": [],
+      "createdAt": "2026-05-29T15:12:16Z",
+      "updatedAt": "2026-12-24T06:59:59Z"
+    },
+    {
+      "number": 13635,
+      "title": "Lock the payment while refunding so parallel refunds cannot over-refund",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13635",
+      "author": "Jeccoman",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-24T17:52:52Z",
+      "updatedAt": "2026-12-25T05:06:51Z"
+    },
+    {
+      "number": 13637,
+      "title": "Bump axios",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13637",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-25T14:27:32Z",
+      "updatedAt": "2026-12-25T14:27:40Z"
+    },
+    {
+      "number": 13638,
+      "title": "fix(einvoice): preserve SEPA direct debit (59) and emit BT-89/BT-90/BT-91 in ZUGFeRD/XRechnung CII",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13638",
+      "author": "Liebreich-dev",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-25T21:07:48Z",
+      "updatedAt": "2026-12-25T21:07:54Z"
+    },
+    {
+      "number": 13581,
+      "title": "[docblock] Remove @param tags that repeat native types",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13581",
+      "author": "TomasVotruba",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-10T10:17:16Z",
+      "updatedAt": "2026-12-26T19:19:35Z"
+    },
+    {
+      "number": 13583,
+      "title": "[docblock] Remove @var tags that repeat native types",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13583",
+      "author": "TomasVotruba",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-10T10:17:22Z",
+      "updatedAt": "2026-12-26T19:19:35Z"
+    },
+    {
+      "number": 13582,
+      "title": "[docblock] Remove @return tags that repeat native types",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13582",
+      "author": "TomasVotruba",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-10T10:17:19Z",
+      "updatedAt": "2026-12-26T19:19:36Z"
+    }
+  ],
+  "assignedCoders": [],
+  "contributors": [
+    {
+      "login": "turbo124",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5827962?v=4",
+      "profileUrl": "https://github.com/turbo124",
+      "contributions": 19832
+    },
+    {
+      "login": "hillelcoren",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4629496?v=4",
+      "profileUrl": "https://github.com/hillelcoren",
+      "contributions": 3116
+    },
+    {
+      "login": "beganovich",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/13711415?v=4",
+      "profileUrl": "https://github.com/beganovich",
+      "contributions": 2871
+    },
+    {
+      "login": "LarsK1",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/28981528?v=4",
+      "profileUrl": "https://github.com/LarsK1",
+      "contributions": 374
+    },
+    {
+      "login": "paulwer",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/52678724?v=4",
+      "profileUrl": "https://github.com/paulwer",
+      "contributions": 280
+    },
+    {
+      "login": "karneaud",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2140016?v=4",
+      "profileUrl": "https://github.com/karneaud",
+      "contributions": 175
+    },
+    {
+      "login": "CirkaN",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/32557332?v=4",
+      "profileUrl": "https://github.com/CirkaN",
+      "contributions": 124
+    },
+    {
+      "login": "cnohall",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/36883813?v=4",
+      "profileUrl": "https://github.com/cnohall",
+      "contributions": 107
+    },
+    {
+      "login": "dshoreman",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1521802?v=4",
+      "profileUrl": "https://github.com/dshoreman",
+      "contributions": 46
+    },
+    {
+      "login": "Marceltov",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17546974?v=4",
+      "profileUrl": "https://github.com/Marceltov",
+      "contributions": 43
+    },
+    {
+      "login": "daninger4995",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/56229990?v=4",
+      "profileUrl": "https://github.com/daninger4995",
+      "contributions": 40
+    },
+    {
+      "login": "kishanmnpatel",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/85978294?v=4",
+      "profileUrl": "https://github.com/kishanmnpatel",
+      "contributions": 26
+    },
+    {
+      "login": "laravel-shift",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/15991828?v=4",
+      "profileUrl": "https://github.com/laravel-shift",
+      "contributions": 22
+    },
+    {
+      "login": "joshuadwire",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3169995?v=4",
+      "profileUrl": "https://github.com/joshuadwire",
+      "contributions": 21
+    },
+    {
+      "login": "benbrummer",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/24470839?v=4",
+      "profileUrl": "https://github.com/benbrummer",
+      "contributions": 20
+    }
+  ]
+}

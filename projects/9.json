@@ -1,0 +1,297 @@
+{
+  "id": 9,
+  "slug": "weather-application",
+  "difficulty": "Beginner",
+  "name": "Weather Application",
+  "repo": "adrianhajdin/project_weather_app",
+  "url": "https://github.com/adrianhajdin/project_weather_app",
+  "githubRepo": "adrianhajdin/project_weather_app",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:34.595Z",
+  "stats": {
+    "description": null,
+    "language": "JavaScript",
+    "stars": 50,
+    "forks": 17,
+    "openIssuesAndPrs": 20,
+    "openIssuesSampled": 1,
+    "openPrsSampled": 19,
+    "assignedCodersCount": 0,
+    "contributorsCount": 1,
+    "license": null,
+    "defaultBranch": "master",
+    "archived": false,
+    "pushedAt": "2023-01-04T19:04:29Z",
+    "updatedAt": "2026-12-21T20:17:19Z"
+  },
+  "issues": [
+    {
+      "number": 18,
+      "title": "Disclosure of API KEY in forecast.js",
+      "url": "https://github.com/adrianhajdin/project_weather_app/issues/18",
+      "author": "Jawad-H",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2022-06-18T14:05:37Z",
+      "updatedAt": "2022-06-18T14:05:37Z"
+    }
+  ],
+  "pullRequests": [
+    {
+      "number": 1,
+      "title": "Bump eslint-utils from 1.3.1 to 1.4.3 in /server",
+      "url": "https://github.com/adrianhajdin/project_weather_app/pull/1",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2020-03-08T09:23:03Z",
+      "updatedAt": "2020-03-08T09:23:04Z"
+    },
+    {
+      "number": 3,
+      "title": "Bump acorn from 6.1.1 to 6.4.1 in /server",
+      "url": "https://github.com/adrianhajdin/project_weather_app/pull/3",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2020-03-14T09:57:12Z",
+      "updatedAt": "2020-03-14T09:57:13Z"
+    },
+    {
+      "number": 5,
+      "title": "Bump axios from 0.18.0 to 0.21.1 in /client",
+      "url": "https://github.com/adrianhajdin/project_weather_app/pull/5",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2021-01-05T07:46:46Z",
+      "updatedAt": "2021-01-05T07:46:47Z"
+    },
+    {
+      "number": 6,
+      "title": "Bump lodash from 4.17.11 to 4.17.21 in /server",
+      "url": "https://github.com/adrianhajdin/project_weather_app/pull/6",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2021-05-08T12:31:08Z",
+      "updatedAt": "2021-05-08T12:31:09Z"
+    },
+    {
+      "number": 7,
+      "title": "Bump hosted-git-info from 2.7.1 to 2.8.9 in /server",
+      "url": "https://github.com/adrianhajdin/project_weather_app/pull/7",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2021-05-10T05:27:05Z",
+      "updatedAt": "2021-05-10T05:27:06Z"
+    },
+    {
+      "number": 8,
+      "title": "Bump path-parse from 1.0.6 to 1.0.7 in /server",
+      "url": "https://github.com/adrianhajdin/project_weather_app/pull/8",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2021-08-10T23:08:10Z",
+      "updatedAt": "2021-08-10T23:08:11Z"
+    },
+    {
+      "number": 10,
+      "title": "Bump handlebars from 4.1.1 to 4.7.7 in /client",
+      "url": "https://github.com/adrianhajdin/project_weather_app/pull/10",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-02-11T11:05:19Z",
+      "updatedAt": "2022-02-11T11:05:20Z"
+    },
+    {
+      "number": 11,
+      "title": "Bump ajv from 6.10.0 to 6.12.6 in /server",
+      "url": "https://github.com/adrianhajdin/project_weather_app/pull/11",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-02-11T19:09:14Z",
+      "updatedAt": "2022-02-11T19:09:15Z"
+    },
+    {
+      "number": 12,
+      "title": "Bump ajv from 6.10.0 to 6.12.6 in /client",
+      "url": "https://github.com/adrianhajdin/project_weather_app/pull/12",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-02-14T01:35:53Z",
+      "updatedAt": "2022-02-14T01:35:54Z"
+    },
+    {
+      "number": 13,
+      "title": "Bump follow-redirects from 1.7.0 to 1.14.8 in /client",
+      "url": "https://github.com/adrianhajdin/project_weather_app/pull/13",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-02-15T01:06:02Z",
+      "updatedAt": "2022-02-15T01:06:04Z"
+    },
+    {
+      "number": 15,
+      "title": "Bump url-parse from 1.4.4 to 1.5.10 in /client",
+      "url": "https://github.com/adrianhajdin/project_weather_app/pull/15",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-02-27T23:27:05Z",
+      "updatedAt": "2022-02-27T23:27:06Z"
+    },
+    {
+      "number": 16,
+      "title": "Bump eventsource from 1.0.7 to 1.1.1 in /client",
+      "url": "https://github.com/adrianhajdin/project_weather_app/pull/16",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-06-01T22:11:47Z",
+      "updatedAt": "2022-06-01T22:11:49Z"
+    },
+    {
+      "number": 17,
+      "title": "Fixed title of Project",
+      "url": "https://github.com/adrianhajdin/project_weather_app/pull/17",
+      "author": "l33t-c0d3r-66",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2022-06-18T13:09:17Z",
+      "updatedAt": "2022-06-18T13:09:17Z"
+    },
+    {
+      "number": 19,
+      "title": "Bump loader-utils and react-scripts in /client",
+      "url": "https://github.com/adrianhajdin/project_weather_app/pull/19",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-11-19T20:57:41Z",
+      "updatedAt": "2022-11-19T20:57:42Z"
+    },
+    {
+      "number": 20,
+      "title": "Bump decode-uri-component from 0.2.0 to 0.2.2 in /client",
+      "url": "https://github.com/adrianhajdin/project_weather_app/pull/20",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-12-08T02:56:41Z",
+      "updatedAt": "2022-12-08T02:56:42Z"
+    },
+    {
+      "number": 21,
+      "title": "Bump qs from 6.5.2 to 6.5.3 in /server",
+      "url": "https://github.com/adrianhajdin/project_weather_app/pull/21",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-12-08T20:58:10Z",
+      "updatedAt": "2022-12-08T20:58:11Z"
+    },
+    {
+      "number": 22,
+      "title": "Bump express from 4.16.4 to 4.17.3 in /server",
+      "url": "https://github.com/adrianhajdin/project_weather_app/pull/22",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-12-09T18:33:27Z",
+      "updatedAt": "2022-12-09T18:33:29Z"
+    },
+    {
+      "number": 23,
+      "title": "Bump express from 4.16.4 to 4.18.2 in /client",
+      "url": "https://github.com/adrianhajdin/project_weather_app/pull/23",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-12-10T12:52:02Z",
+      "updatedAt": "2022-12-10T12:52:03Z"
+    },
+    {
+      "number": 24,
+      "title": "Bump json5 and react-scripts in /client",
+      "url": "https://github.com/adrianhajdin/project_weather_app/pull/24",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2023-01-04T19:04:28Z",
+      "updatedAt": "2023-01-04T19:04:29Z"
+    }
+  ],
+  "assignedCoders": [],
+  "contributors": [
+    {
+      "login": "adrianhajdin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/24898559?v=4",
+      "profileUrl": "https://github.com/adrianhajdin",
+      "contributions": 7
+    }
+  ]
+}

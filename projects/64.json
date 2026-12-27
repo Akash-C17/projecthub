@@ -1,0 +1,624 @@
+{
+  "id": 64,
+  "slug": "data-visualization-dashboard",
+  "difficulty": "Intermediate",
+  "name": "Data Visualization Dashboard",
+  "repo": "apache/superset",
+  "url": "https://github.com/apache/superset",
+  "githubRepo": "apache/superset",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:39.517Z",
+  "stats": {
+    "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
+    "language": "Python",
+    "stars": 76157,
+    "forks": 18772,
+    "openIssuesAndPrs": 503,
+    "openIssuesSampled": 0,
+    "openPrsSampled": 30,
+    "assignedCodersCount": 0,
+    "contributorsCount": 15,
+    "license": "Apache-2.0",
+    "defaultBranch": "master",
+    "archived": false,
+    "pushedAt": "2026-12-27T18:16:06Z",
+    "updatedAt": "2026-12-27T18:48:08Z"
+  },
+  "issues": [],
+  "pullRequests": [
+    {
+      "number": 35613,
+      "title": "fix: Align Russian GeoJSON borders with internationally recognized boundaries",
+      "url": "https://github.com/apache/superset/pull/35613",
+      "author": "dankor",
+      "draft": false,
+      "labels": [
+        "requires:rebase",
+        "size/XS",
+        "viz:charts",
+        "plugins"
+      ],
+      "assignees": [],
+      "createdAt": "2025-10-13T06:37:25Z",
+      "updatedAt": "2026-10-24T09:03:41Z"
+    },
+    {
+      "number": 44471,
+      "title": "feat(dashboard-v2): embeddable widgets for host apps, artifacts and extensions",
+      "url": "https://github.com/apache/superset/pull/44471",
+      "author": "msyavuz",
+      "draft": false,
+      "labels": [
+        "risk:db-migration",
+        "size/XXL",
+        "preset-io",
+        "api",
+        "doc",
+        "dependencies:npm",
+        "packages"
+      ],
+      "assignees": [],
+      "createdAt": "2026-09-21T06:04:26Z",
+      "updatedAt": "2026-11-19T21:41:40Z"
+    },
+    {
+      "number": 45031,
+      "title": "feat(security): add role export and import (SIP prototype)",
+      "url": "https://github.com/apache/superset/pull/45031",
+      "author": "dmunozv04",
+      "draft": true,
+      "labels": [
+        "requires:rebase",
+        "size/XL",
+        "doc",
+        "hold:sip!",
+        "review:draft"
+      ],
+      "assignees": [],
+      "createdAt": "2026-10-06T19:21:20Z",
+      "updatedAt": "2026-11-25T02:19:59Z"
+    },
+    {
+      "number": 44276,
+      "title": "feat(extensions): add `explore` and `dashboard` to core api",
+      "url": "https://github.com/apache/superset/pull/44276",
+      "author": "justinpark",
+      "draft": false,
+      "labels": [
+        "requires:rebase",
+        "size/XXL",
+        "dependencies:npm",
+        "packages"
+      ],
+      "assignees": [],
+      "createdAt": "2026-09-15T02:39:56Z",
+      "updatedAt": "2026-12-01T17:06:32Z"
+    },
+    {
+      "number": 46610,
+      "title": "feat(dashboard): show source-data freshness (\"Data as of\")",
+      "url": "https://github.com/apache/superset/pull/46610",
+      "author": "Brian-Kariu",
+      "draft": true,
+      "labels": [
+        "requires:rebase",
+        "size/XXL",
+        "api",
+        "doc",
+        "embedded",
+        "review:draft"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-26T13:37:39Z",
+      "updatedAt": "2026-12-04T09:21:30Z"
+    },
+    {
+      "number": 44365,
+      "title": "feat(security): one-time login tokens for iframe embedding",
+      "url": "https://github.com/apache/superset/pull/44365",
+      "author": "madhushreeag",
+      "draft": false,
+      "labels": [
+        "requires:rebase",
+        "size/XXL",
+        "api",
+        "doc",
+        "hold:sip!"
+      ],
+      "assignees": [],
+      "createdAt": "2026-09-16T23:03:35Z",
+      "updatedAt": "2026-12-09T22:46:16Z"
+    },
+    {
+      "number": 47291,
+      "title": "docs(knowledge): add an architectural knowledge base with a dashboards pilot",
+      "url": "https://github.com/apache/superset/pull/47291",
+      "author": "EnxDev",
+      "draft": true,
+      "labels": [
+        "size/XXL",
+        "doc",
+        "review:draft"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-10T10:32:19Z",
+      "updatedAt": "2026-12-11T17:15:27Z"
+    },
+    {
+      "number": 47301,
+      "title": "docs(agents): add the knowledge base skills and a knowledge-first workflow",
+      "url": "https://github.com/apache/superset/pull/47301",
+      "author": "EnxDev",
+      "draft": true,
+      "labels": [
+        "size/XXL",
+        "doc",
+        "review:draft"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-10T14:33:29Z",
+      "updatedAt": "2026-12-11T18:09:05Z"
+    },
+    {
+      "number": 47302,
+      "title": "docs(knowledge): check knowledge pages against the page format",
+      "url": "https://github.com/apache/superset/pull/47302",
+      "author": "EnxDev",
+      "draft": true,
+      "labels": [
+        "requires:rebase",
+        "size/XXL",
+        "doc",
+        "review:draft"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-10T14:33:35Z",
+      "updatedAt": "2026-12-12T00:33:39Z"
+    },
+    {
+      "number": 40907,
+      "title": "feat(chart): add server-side column sorting for table and drill-detail views",
+      "url": "https://github.com/apache/superset/pull/40907",
+      "author": "ponichWebKnight",
+      "draft": false,
+      "labels": [
+        "requires:rebase",
+        "size/XL",
+        "api",
+        "plugins"
+      ],
+      "assignees": [],
+      "createdAt": "2026-06-09T16:20:32Z",
+      "updatedAt": "2026-12-12T02:18:07Z"
+    },
+    {
+      "number": 47342,
+      "title": "chore(build): unify OS base image to Debian 13 Trixie",
+      "url": "https://github.com/apache/superset/pull/47342",
+      "author": "hainenber",
+      "draft": false,
+      "labels": [
+        "size/M",
+        "github_actions",
+        "risk:ci-script",
+        "hold:audit-gha",
+        "hold:audit-scripts",
+        "docker"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-11T04:18:35Z",
+      "updatedAt": "2026-12-15T14:44:35Z"
+    },
+    {
+      "number": 47103,
+      "title": "feat(charts): show recent cache usage next to the chart cache timeout",
+      "url": "https://github.com/apache/superset/pull/47103",
+      "author": "seunggabi",
+      "draft": true,
+      "labels": [
+        "i18n",
+        "size/XXL",
+        "api",
+        "doc",
+        "review:draft"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-07T22:18:46Z",
+      "updatedAt": "2026-12-16T14:39:48Z"
+    },
+    {
+      "number": 46646,
+      "title": "fix(helm): harden chart defaults: Redis auth, NetworkPolicy, non-root web pod",
+      "url": "https://github.com/apache/superset/pull/46646",
+      "author": "sha174n",
+      "draft": false,
+      "labels": [
+        "requires:rebase",
+        "size/L",
+        "github_actions"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-27T18:03:46Z",
+      "updatedAt": "2026-12-16T17:36:41Z"
+    },
+    {
+      "number": 44668,
+      "title": "fix(explore): let per-column formatting overrides return to the chart-level setting",
+      "url": "https://github.com/apache/superset/pull/44668",
+      "author": "kokhlo",
+      "draft": false,
+      "labels": [
+        "i18n",
+        "size/XL",
+        "plugins",
+        "risk:chart-metadata"
+      ],
+      "assignees": [],
+      "createdAt": "2026-09-25T22:16:40Z",
+      "updatedAt": "2026-12-17T16:34:12Z"
+    },
+    {
+      "number": 47490,
+      "title": "feat(canvas): add an opt-in sandboxed HTML widget for trusted authors",
+      "url": "https://github.com/apache/superset/pull/47490",
+      "author": "GitMehdi-sys",
+      "draft": true,
+      "labels": [
+        "i18n",
+        "requires:rebase",
+        "size/XXL",
+        "api",
+        "doc",
+        "packages",
+        "review:draft",
+        "hold:audit-config"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-12T20:50:55Z",
+      "updatedAt": "2026-12-17T19:16:00Z"
+    },
+    {
+      "number": 47566,
+      "title": "fix(rls): ignore stale responses when switching rules",
+      "url": "https://github.com/apache/superset/pull/47566",
+      "author": "benjamin-yanh",
+      "draft": true,
+      "labels": [
+        "size/L",
+        "review:draft"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-14T13:32:59Z",
+      "updatedAt": "2026-12-18T12:46:33Z"
+    },
+    {
+      "number": 46950,
+      "title": "ci(integration): run the Postgres integration leg in parallel with pytest-xdist",
+      "url": "https://github.com/apache/superset/pull/46950",
+      "author": "rusackas",
+      "draft": true,
+      "labels": [
+        "size/XL",
+        "preset-io",
+        "doc",
+        "github_actions",
+        "review:draft",
+        "risk:ci-script",
+        "hold:audit-gha",
+        "hold:audit-scripts"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-05T02:34:58Z",
+      "updatedAt": "2026-12-18T12:47:56Z"
+    },
+    {
+      "number": 47567,
+      "title": "fix(dashboard): show editor labels in the dashboard header tooltip",
+      "url": "https://github.com/apache/superset/pull/47567",
+      "author": "benjamin-yanh",
+      "draft": true,
+      "labels": [
+        "size/S",
+        "review:draft"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-14T13:33:02Z",
+      "updatedAt": "2026-12-18T12:48:03Z"
+    },
+    {
+      "number": 47286,
+      "title": "feat(native-filters): optional apply-instantly setting for the time range filter",
+      "url": "https://github.com/apache/superset/pull/47286",
+      "author": "lyndagolomb",
+      "draft": true,
+      "labels": [
+        "i18n",
+        "requires:rebase",
+        "size/M",
+        "packages",
+        "review:draft",
+        "risk:chart-metadata"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-10T10:01:21Z",
+      "updatedAt": "2026-12-18T12:48:49Z"
+    },
+    {
+      "number": 46037,
+      "title": "feat(dashboard): add optional per-dashboard auto-refresh policy",
+      "url": "https://github.com/apache/superset/pull/46037",
+      "author": "DamianPendrak",
+      "draft": false,
+      "labels": [
+        "i18n",
+        "requires:rebase",
+        "size/XXL",
+        "api",
+        "doc",
+        "packages",
+        "hold:audit-config"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-05T11:57:52Z",
+      "updatedAt": "2026-12-18T20:45:58Z"
+    },
+    {
+      "number": 45217,
+      "title": "ci: publish Build Scans to develocity.apache.org",
+      "url": "https://github.com/apache/superset/pull/45217",
+      "author": "jprinet",
+      "draft": false,
+      "labels": [
+        "requires:rebase",
+        "size/L",
+        "dependencies:npm",
+        "github_actions",
+        "hold:audit-gha",
+        "hold:audit-extensions"
+      ],
+      "assignees": [],
+      "createdAt": "2026-10-12T15:04:40Z",
+      "updatedAt": "2026-12-18T23:11:28Z"
+    },
+    {
+      "number": 47622,
+      "title": "feat(security): add scheduled user deprovisioning task",
+      "url": "https://github.com/apache/superset/pull/47622",
+      "author": "seunggabi",
+      "draft": false,
+      "labels": [
+        "size/XXL",
+        "doc",
+        "hold:sip!",
+        "hold:audit-config"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-15T09:04:14Z",
+      "updatedAt": "2026-12-19T16:32:59Z"
+    },
+    {
+      "number": 39231,
+      "title": "fix(a11y): WCAG 1.3.3 — add aria-pressed/expanded to toggle buttons",
+      "url": "https://github.com/apache/superset/pull/39231",
+      "author": "Aitema-gmbh",
+      "draft": false,
+      "labels": [
+        "requires:rebase",
+        "size/XXL",
+        "change:frontend",
+        "design:accessibility"
+      ],
+      "assignees": [],
+      "createdAt": "2026-04-09T19:01:33Z",
+      "updatedAt": "2026-12-19T22:50:23Z"
+    },
+    {
+      "number": 46363,
+      "title": "fix: roll back session after OAuth2 token refresh flush failure",
+      "url": "https://github.com/apache/superset/pull/46363",
+      "author": "eschutho",
+      "draft": false,
+      "labels": [
+        "size/L"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-19T10:05:35Z",
+      "updatedAt": "2026-12-20T00:32:52Z"
+    },
+    {
+      "number": 39236,
+      "title": "fix(a11y): WCAG 1.4.5 — opt-in SVG rendering for ECharts behind ACCESSIBLE_CHART_RENDERING",
+      "url": "https://github.com/apache/superset/pull/39236",
+      "author": "Aitema-gmbh",
+      "draft": false,
+      "labels": [
+        "size/M",
+        "change:frontend",
+        "design:accessibility",
+        "doc",
+        "plugins",
+        "packages",
+        "hold:audit-config"
+      ],
+      "assignees": [],
+      "createdAt": "2026-04-09T19:02:22Z",
+      "updatedAt": "2026-12-20T18:05:13Z"
+    },
+    {
+      "number": 40078,
+      "title": "feat(country-map): redesign with worldview selection, Admin 0/1 support [SIP draft]",
+      "url": "https://github.com/apache/superset/pull/40078",
+      "author": "rusackas",
+      "draft": true,
+      "labels": [
+        "i18n",
+        "requires:rebase",
+        "size/XXL",
+        "plugins",
+        "dependencies:npm",
+        "github_actions",
+        "packages",
+        "dependencies:python",
+        "review:draft",
+        "🎪 ⌛ 48h",
+        "risk:chart-metadata",
+        "hold:audit-gha"
+      ],
+      "assignees": [],
+      "createdAt": "2026-05-12T22:16:40Z",
+      "updatedAt": "2026-12-20T22:13:49Z"
+    },
+    {
+      "number": 46491,
+      "title": "fix(chart-data): roll back db.session after SQLAlchemyError in ChartDataCommand",
+      "url": "https://github.com/apache/superset/pull/46491",
+      "author": "eschutho",
+      "draft": false,
+      "labels": [
+        "size/M"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-23T20:06:36Z",
+      "updatedAt": "2026-12-21T05:30:58Z"
+    },
+    {
+      "number": 45817,
+      "title": "feat: apply chart number formatting to CSV/Excel chart-data exports",
+      "url": "https://github.com/apache/superset/pull/45817",
+      "author": "eugeneo17",
+      "draft": false,
+      "labels": [
+        "requires:rebase",
+        "size/XXL",
+        "doc",
+        "hold:sip!"
+      ],
+      "assignees": [],
+      "createdAt": "2026-10-28T13:06:08Z",
+      "updatedAt": "2026-12-21T05:37:09Z"
+    },
+    {
+      "number": 47830,
+      "title": "fix(api): use handle_api_exception instead of FAB's safe in filter-state endpoints",
+      "url": "https://github.com/apache/superset/pull/47830",
+      "author": "eschutho",
+      "draft": false,
+      "labels": [
+        "size/S",
+        "preset-io",
+        "api"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-18T15:52:45Z",
+      "updatedAt": "2026-12-21T17:31:41Z"
+    },
+    {
+      "number": 47824,
+      "title": "fix(datasource): return 400 instead of 500 when engine rejects column-values SQL",
+      "url": "https://github.com/apache/superset/pull/47824",
+      "author": "eschutho",
+      "draft": false,
+      "labels": [
+        "size/M",
+        "api"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-18T14:21:36Z",
+      "updatedAt": "2026-12-21T20:42:12Z"
+    }
+  ],
+  "assignedCoders": [],
+  "contributors": [
+    {
+      "login": "dependabot[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/29110?v=4",
+      "profileUrl": "https://github.com/apps/dependabot",
+      "contributions": 3546
+    },
+    {
+      "login": "mistercrunch",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/487433?v=4",
+      "profileUrl": "https://github.com/mistercrunch",
+      "contributions": 2423
+    },
+    {
+      "login": "rusackas",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/812905?v=4",
+      "profileUrl": "https://github.com/rusackas",
+      "contributions": 1738
+    },
+    {
+      "login": "villebro",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/33317356?v=4",
+      "profileUrl": "https://github.com/villebro",
+      "contributions": 885
+    },
+    {
+      "login": "kristw",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1659771?v=4",
+      "profileUrl": "https://github.com/kristw",
+      "contributions": 834
+    },
+    {
+      "login": "betodealmeida",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1534870?v=4",
+      "profileUrl": "https://github.com/betodealmeida",
+      "contributions": 801
+    },
+    {
+      "login": "michael-s-molina",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/70410625?v=4",
+      "profileUrl": "https://github.com/michael-s-molina",
+      "contributions": 793
+    },
+    {
+      "login": "john-bodley",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4567245?v=4",
+      "profileUrl": "https://github.com/john-bodley",
+      "contributions": 577
+    },
+    {
+      "login": "kgabryje",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/15073128?v=4",
+      "profileUrl": "https://github.com/kgabryje",
+      "contributions": 561
+    },
+    {
+      "login": "dpgaspar",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4025227?v=4",
+      "profileUrl": "https://github.com/dpgaspar",
+      "contributions": 521
+    },
+    {
+      "login": "eschutho",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5186919?v=4",
+      "profileUrl": "https://github.com/eschutho",
+      "contributions": 505
+    },
+    {
+      "login": "sadpandajoe",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/47334392?v=4",
+      "profileUrl": "https://github.com/sadpandajoe",
+      "contributions": 474
+    },
+    {
+      "login": "aminghadersohi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5183956?v=4",
+      "profileUrl": "https://github.com/aminghadersohi",
+      "contributions": 438
+    },
+    {
+      "login": "ktmud",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/335541?v=4",
+      "profileUrl": "https://github.com/ktmud",
+      "contributions": 393
+    },
+    {
+      "login": "mikebridge",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/213273?v=4",
+      "profileUrl": "https://github.com/mikebridge",
+      "contributions": 384
+    }
+  ]
+}

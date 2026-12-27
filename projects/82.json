@@ -1,0 +1,150 @@
+{
+  "id": 82,
+  "slug": "notion-clone",
+  "difficulty": "Advanced",
+  "name": "Notion Clone",
+  "repo": "konstantinmuenster/notion-clone",
+  "url": "https://github.com/konstantinmuenster/notion-clone",
+  "githubRepo": "konstantinmuenster/notion-clone",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:40.751Z",
+  "stats": {
+    "description": "Edit Notes like in Notion.so. Full-Stack App using React/Express.",
+    "language": "JavaScript",
+    "stars": 2953,
+    "forks": 325,
+    "openIssuesAndPrs": 9,
+    "openIssuesSampled": 8,
+    "openPrsSampled": 1,
+    "assignedCodersCount": 0,
+    "contributorsCount": 1,
+    "license": null,
+    "defaultBranch": "master",
+    "archived": false,
+    "pushedAt": "2023-10-15T13:27:47Z",
+    "updatedAt": "2026-12-19T18:01:50Z"
+  },
+  "issues": [
+    {
+      "number": 27,
+      "title": "Delete User endpoint",
+      "url": "https://github.com/konstantinruge/notion-clone/issues/27",
+      "author": "MoraGames",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2023-03-07T11:30:57Z",
+      "updatedAt": "2023-03-07T11:30:57Z"
+    },
+    {
+      "number": 23,
+      "title": "match-sorter import statement change",
+      "url": "https://github.com/konstantinruge/notion-clone/issues/23",
+      "author": "neerajsangal",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2022-06-06T00:35:14Z",
+      "updatedAt": "2022-06-06T00:35:14Z"
+    },
+    {
+      "number": 22,
+      "title": "Validation enhancement",
+      "url": "https://github.com/konstantinruge/notion-clone/issues/22",
+      "author": "bikkimahato",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2022-04-22T17:25:57Z",
+      "updatedAt": "2022-04-23T09:31:57Z"
+    },
+    {
+      "number": 16,
+      "title": "Rendering links as bookmarks",
+      "url": "https://github.com/konstantinruge/notion-clone/issues/16",
+      "author": "0xrushi",
+      "labels": [
+        "enhancement"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2021-10-23T22:17:17Z",
+      "updatedAt": "2022-03-06T03:33:57Z"
+    },
+    {
+      "number": 17,
+      "title": "Addition of Checkbox and Toggle components",
+      "url": "https://github.com/konstantinruge/notion-clone/issues/17",
+      "author": "0xrushi",
+      "labels": [
+        "enhancement"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2021-10-23T22:19:20Z",
+      "updatedAt": "2021-10-24T07:30:56Z"
+    },
+    {
+      "number": 11,
+      "title": "writing in korean does not work.",
+      "url": "https://github.com/konstantinruge/notion-clone/issues/11",
+      "author": "dhkkim",
+      "labels": [
+        "bug"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2021-02-09T06:27:38Z",
+      "updatedAt": "2021-02-09T09:22:31Z"
+    },
+    {
+      "number": 9,
+      "title": " about adding block freely",
+      "url": "https://github.com/konstantinruge/notion-clone/issues/9",
+      "author": "Shianiiiu",
+      "labels": [
+        "enhancement"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2020-12-04T06:54:55Z",
+      "updatedAt": "2020-12-04T14:37:28Z"
+    },
+    {
+      "number": 3,
+      "title": "Markdown support",
+      "url": "https://github.com/konstantinruge/notion-clone/issues/3",
+      "author": "radiKal07",
+      "labels": [
+        "enhancement"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2020-11-12T08:17:48Z",
+      "updatedAt": "2020-11-14T13:57:19Z"
+    }
+  ],
+  "pullRequests": [
+    {
+      "number": 28,
+      "title": "Update README.md",
+      "url": "https://github.com/konstantinruge/notion-clone/pull/28",
+      "author": "Akr1040317",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2023-10-15T13:27:46Z",
+      "updatedAt": "2023-10-15T13:27:46Z"
+    }
+  ],
+  "assignedCoders": [],
+  "contributors": [
+    {
+      "login": "konstantinruge",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/46243719?v=4",
+      "profileUrl": "https://github.com/konstantinruge",
+      "contributions": 59
+    }
+  ]
+}

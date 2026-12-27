@@ -1,0 +1,17 @@
+{
+  "id": 78,
+  "slug": "podcast-platform",
+  "difficulty": "Advanced",
+  "name": "Podcast Platform",
+  "repo": "johndoe/podcast-app",
+  "url": "https://github.com/johndoe/podcast-app",
+  "githubRepo": "johndoe/podcast-app",
+  "status": "not_found",
+  "error": "GitHub API 404: Not Found",
+  "syncedAt": "2026-12-27T19:00:40.400Z",
+  "stats": null,
+  "issues": [],
+  "pullRequests": [],
+  "assignedCoders": [],
+  "contributors": []
+}

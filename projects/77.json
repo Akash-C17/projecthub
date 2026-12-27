@@ -1,0 +1,39 @@
+{
+  "id": 77,
+  "slug": "video-conferencing-app-zoom-clone",
+  "difficulty": "Advanced",
+  "name": "Video Conferencing App (Zoom Clone)",
+  "repo": "CleverProgrammers/zoom-clone",
+  "url": "https://github.com/CleverProgrammers/zoom-clone",
+  "githubRepo": "CleverProgrammers/zoom-clone",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:40.390Z",
+  "stats": {
+    "description": null,
+    "language": "JavaScript",
+    "stars": 8,
+    "forks": 11,
+    "openIssuesAndPrs": 0,
+    "openIssuesSampled": 0,
+    "openPrsSampled": 0,
+    "assignedCodersCount": 0,
+    "contributorsCount": 1,
+    "license": null,
+    "defaultBranch": "main",
+    "archived": false,
+    "pushedAt": "2021-09-23T22:32:23Z",
+    "updatedAt": "2026-11-01T14:38:39Z"
+  },
+  "issues": [],
+  "pullRequests": [],
+  "assignedCoders": [],
+  "contributors": [
+    {
+      "login": "Nazariy995",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6589966?v=4",
+      "profileUrl": "https://github.com/Nazariy995",
+      "contributions": 2
+    }
+  ]
+}

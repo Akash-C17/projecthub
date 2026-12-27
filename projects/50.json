@@ -1,0 +1,485 @@
+{
+  "id": 50,
+  "slug": "crm-application",
+  "difficulty": "Intermediate",
+  "name": "CRM Application",
+  "repo": "cortezaproject/corteza-server",
+  "url": "https://github.com/cortezaproject/corteza-server",
+  "githubRepo": "cortezaproject/corteza-server",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:38.475Z",
+  "stats": {
+    "description": "Low-code platform",
+    "language": "Go",
+    "stars": 2207,
+    "forks": 544,
+    "openIssuesAndPrs": 27,
+    "openIssuesSampled": 9,
+    "openPrsSampled": 18,
+    "assignedCodersCount": 1,
+    "contributorsCount": 15,
+    "license": "Apache-2.0",
+    "defaultBranch": "2026.9.x",
+    "archived": false,
+    "pushedAt": "2026-12-15T13:09:07Z",
+    "updatedAt": "2026-12-24T00:08:50Z"
+  },
+  "issues": [
+    {
+      "number": 2370,
+      "title": "Password reset is silently discarded when MFA is enforced/pending",
+      "url": "https://github.com/cortezaproject/corteza/issues/2370",
+      "author": "davidkornel",
+      "labels": [],
+      "assignees": [
+        {
+          "login": "Fajfa",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/15791641?v=4",
+          "profileUrl": "https://github.com/Fajfa"
+        }
+      ],
+      "comments": 1,
+      "createdAt": "2026-12-21T08:13:14Z",
+      "updatedAt": "2026-12-21T11:27:18Z"
+    },
+    {
+      "number": 2361,
+      "title": "Record sorted by drag & drop from the Inline options of a Record list aren't saved properly",
+      "url": "https://github.com/cortezaproject/corteza/issues/2361",
+      "author": "French-Asgeir",
+      "labels": [
+        "frontend",
+        "triaged"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-10-09T08:53:26Z",
+      "updatedAt": "2026-10-09T10:48:50Z"
+    },
+    {
+      "number": 1598,
+      "title": "Add option to make and use global blocks",
+      "url": "https://github.com/cortezaproject/corteza/issues/1598",
+      "author": "Fajfa",
+      "labels": [
+        "enhancement",
+        "backend",
+        "frontend",
+        "triaged"
+      ],
+      "assignees": [],
+      "comments": 4,
+      "createdAt": "2024-01-03T07:53:02Z",
+      "updatedAt": "2026-10-02T14:35:14Z"
+    },
+    {
+      "number": 2314,
+      "title": "Feature - File Uniqueness Checks",
+      "url": "https://github.com/cortezaproject/corteza/issues/2314",
+      "author": "Toocky",
+      "labels": [
+        "triaged"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-04-09T02:12:41Z",
+      "updatedAt": "2026-10-02T14:34:50Z"
+    },
+    {
+      "number": 2278,
+      "title": "Add 'Group' block for organizational purpose",
+      "url": "https://github.com/cortezaproject/corteza/issues/2278",
+      "author": "Toocky",
+      "labels": [
+        "frontend",
+        "triaged"
+      ],
+      "assignees": [],
+      "comments": 8,
+      "createdAt": "2026-01-20T16:35:06Z",
+      "updatedAt": "2026-10-02T14:34:15Z"
+    },
+    {
+      "number": 2312,
+      "title": "Feature - Record / Record list block improvements",
+      "url": "https://github.com/cortezaproject/corteza/issues/2312",
+      "author": "Toocky",
+      "labels": [
+        "triaged"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-04-08T04:29:43Z",
+      "updatedAt": "2026-10-02T10:18:44Z"
+    },
+    {
+      "number": 2310,
+      "title": "Feature - New Automation Functions",
+      "url": "https://github.com/cortezaproject/corteza/issues/2310",
+      "author": "Toocky",
+      "labels": [
+        "triaged"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-03-25T01:17:16Z",
+      "updatedAt": "2026-10-02T10:18:41Z"
+    },
+    {
+      "number": 2304,
+      "title": "Feature - Universal Link Input",
+      "url": "https://github.com/cortezaproject/corteza/issues/2304",
+      "author": "Toocky",
+      "labels": [
+        "triaged"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-03-17T17:49:17Z",
+      "updatedAt": "2026-10-02T10:18:35Z"
+    },
+    {
+      "number": 2302,
+      "title": "Feature - Global Fields",
+      "url": "https://github.com/cortezaproject/corteza/issues/2302",
+      "author": "Toocky",
+      "labels": [
+        "triaged"
+      ],
+      "assignees": [],
+      "comments": 3,
+      "createdAt": "2026-03-17T00:17:25Z",
+      "updatedAt": "2026-10-02T10:18:32Z"
+    }
+  ],
+  "pullRequests": [
+    {
+      "number": 1800,
+      "title": "fix broken provisioning",
+      "url": "https://github.com/cortezaproject/corteza/pull/1800",
+      "author": "skamensky",
+      "draft": false,
+      "labels": [
+        "no-pr-activity"
+      ],
+      "assignees": [],
+      "createdAt": "2024-05-22T21:50:52Z",
+      "updatedAt": "2025-07-11T14:36:56Z"
+    },
+    {
+      "number": 1833,
+      "title": "Update http_request_handler.go",
+      "url": "https://github.com/cortezaproject/corteza/pull/1833",
+      "author": "zhao85",
+      "draft": false,
+      "labels": [
+        "no-pr-activity"
+      ],
+      "assignees": [],
+      "createdAt": "2024-06-15T06:13:18Z",
+      "updatedAt": "2025-10-01T00:04:32Z"
+    },
+    {
+      "number": 2311,
+      "title": "Created New automation functions, file to base 64 and JSON tools",
+      "url": "https://github.com/cortezaproject/corteza/pull/2311",
+      "author": "Toocky",
+      "draft": false,
+      "labels": [
+        "no-pr-activity"
+      ],
+      "assignees": [],
+      "createdAt": "2026-03-25T01:37:12Z",
+      "updatedAt": "2026-09-29T10:07:34Z"
+    },
+    {
+      "number": 2313,
+      "title": "Feature - Record / Record list block improvements",
+      "url": "https://github.com/cortezaproject/corteza/pull/2313",
+      "author": "Toocky",
+      "draft": false,
+      "labels": [
+        "no-pr-activity"
+      ],
+      "assignees": [],
+      "createdAt": "2026-04-08T05:12:01Z",
+      "updatedAt": "2026-09-29T10:07:34Z"
+    },
+    {
+      "number": 2320,
+      "title": "2024.9.x fix workflow error surfacing",
+      "url": "https://github.com/cortezaproject/corteza/pull/2320",
+      "author": "Toocky",
+      "draft": false,
+      "labels": [
+        "no-pr-activity"
+      ],
+      "assignees": [],
+      "createdAt": "2026-04-11T23:55:38Z",
+      "updatedAt": "2026-09-29T10:07:34Z"
+    },
+    {
+      "number": 1727,
+      "title": "Add configuration to create and use global block on a namespace",
+      "url": "https://github.com/cortezaproject/corteza/pull/1727",
+      "author": "kelanik8",
+      "draft": false,
+      "labels": [
+        "no-pr-activity"
+      ],
+      "assignees": [],
+      "createdAt": "2024-03-07T14:45:56Z",
+      "updatedAt": "2026-09-29T10:07:35Z"
+    },
+    {
+      "number": 2041,
+      "title": "Improve RBAC sub system to improve memory efficiency",
+      "url": "https://github.com/cortezaproject/corteza/pull/2041",
+      "author": "tjerman",
+      "draft": false,
+      "labels": [
+        "no-pr-activity"
+      ],
+      "assignees": [],
+      "createdAt": "2024-12-03T13:16:25Z",
+      "updatedAt": "2026-09-29T10:07:35Z"
+    },
+    {
+      "number": 2136,
+      "title": "2024.9.3 fix actions store tests",
+      "url": "https://github.com/cortezaproject/corteza/pull/2136",
+      "author": "Fajfa",
+      "draft": false,
+      "labels": [
+        "no-pr-activity"
+      ],
+      "assignees": [],
+      "createdAt": "2025-06-16T14:26:19Z",
+      "updatedAt": "2026-09-29T10:07:35Z"
+    },
+    {
+      "number": 2233,
+      "title": "Vector search and RAG feature",
+      "url": "https://github.com/cortezaproject/corteza/pull/2233",
+      "author": "KinyaElGrande",
+      "draft": false,
+      "labels": [
+        "no-pr-activity"
+      ],
+      "assignees": [],
+      "createdAt": "2025-10-28T17:12:30Z",
+      "updatedAt": "2026-09-29T10:07:35Z"
+    },
+    {
+      "number": 2297,
+      "title": "Migrated global blocks change to fresh branch",
+      "url": "https://github.com/cortezaproject/corteza/pull/2297",
+      "author": "Toocky",
+      "draft": false,
+      "labels": [
+        "no-pr-activity"
+      ],
+      "assignees": [],
+      "createdAt": "2026-03-05T02:02:36Z",
+      "updatedAt": "2026-09-29T10:07:35Z"
+    },
+    {
+      "number": 2303,
+      "title": "Created Global fields",
+      "url": "https://github.com/cortezaproject/corteza/pull/2303",
+      "author": "Toocky",
+      "draft": false,
+      "labels": [
+        "no-pr-activity"
+      ],
+      "assignees": [],
+      "createdAt": "2026-03-17T00:22:06Z",
+      "updatedAt": "2026-09-29T10:07:35Z"
+    },
+    {
+      "number": 2305,
+      "title": "Created Universal Link Input Field type",
+      "url": "https://github.com/cortezaproject/corteza/pull/2305",
+      "author": "Toocky",
+      "draft": false,
+      "labels": [
+        "no-pr-activity"
+      ],
+      "assignees": [],
+      "createdAt": "2026-03-17T18:04:36Z",
+      "updatedAt": "2026-09-29T10:07:35Z"
+    },
+    {
+      "number": 2309,
+      "title": "Created collapsible record and collapsible record list",
+      "url": "https://github.com/cortezaproject/corteza/pull/2309",
+      "author": "Toocky",
+      "draft": false,
+      "labels": [
+        "no-pr-activity"
+      ],
+      "assignees": [],
+      "createdAt": "2026-03-21T23:47:23Z",
+      "updatedAt": "2026-09-29T10:07:35Z"
+    },
+    {
+      "number": 2315,
+      "title": "Feature - File Uniqueness Checks",
+      "url": "https://github.com/cortezaproject/corteza/pull/2315",
+      "author": "Toocky",
+      "draft": false,
+      "labels": [
+        "no-pr-activity"
+      ],
+      "assignees": [],
+      "createdAt": "2026-04-09T02:46:00Z",
+      "updatedAt": "2026-09-29T10:07:35Z"
+    },
+    {
+      "number": 2316,
+      "title": "2024.9.x feature group blocks",
+      "url": "https://github.com/cortezaproject/corteza/pull/2316",
+      "author": "Toocky",
+      "draft": false,
+      "labels": [
+        "no-pr-activity"
+      ],
+      "assignees": [],
+      "createdAt": "2026-04-09T20:43:41Z",
+      "updatedAt": "2026-09-29T10:07:35Z"
+    },
+    {
+      "number": 2367,
+      "title": "Localize configuration labels in the web apps",
+      "url": "https://github.com/cortezaproject/corteza/pull/2367",
+      "author": "00exia00",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-08T01:31:56Z",
+      "updatedAt": "2026-12-08T01:33:06Z"
+    },
+    {
+      "number": 2369,
+      "title": "Return the calendar quarter (1 to 4) from gvalfnc.Quarter",
+      "url": "https://github.com/cortezaproject/corteza/pull/2369",
+      "author": "JeetuSK0808",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-11T23:12:19Z",
+      "updatedAt": "2026-12-11T23:12:19Z"
+    },
+    {
+      "number": 2371,
+      "title": "Resume password reset after MFA is completed",
+      "url": "https://github.com/cortezaproject/corteza/pull/2371",
+      "author": "davidkornel",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-21T08:13:37Z",
+      "updatedAt": "2026-12-21T08:13:37Z"
+    }
+  ],
+  "assignedCoders": [
+    {
+      "login": "Fajfa",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/15791641?v=4",
+      "profileUrl": "https://github.com/Fajfa"
+    }
+  ],
+  "contributors": [
+    {
+      "login": "darh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1500447?v=4",
+      "profileUrl": "https://github.com/darh",
+      "contributions": 2228
+    },
+    {
+      "login": "Fajfa",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/15791641?v=4",
+      "profileUrl": "https://github.com/Fajfa",
+      "contributions": 1466
+    },
+    {
+      "login": "tjerman",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/12545711?v=4",
+      "profileUrl": "https://github.com/tjerman",
+      "contributions": 1114
+    },
+    {
+      "login": "titpetric",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/233360?v=4",
+      "profileUrl": "https://github.com/titpetric",
+      "contributions": 565
+    },
+    {
+      "login": "petergrlica",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4668490?v=4",
+      "profileUrl": "https://github.com/petergrlica",
+      "contributions": 240
+    },
+    {
+      "login": "vicpatel",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6803329?v=4",
+      "profileUrl": "https://github.com/vicpatel",
+      "contributions": 171
+    },
+    {
+      "login": "kelanik8",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/23015247?v=4",
+      "profileUrl": "https://github.com/kelanik8",
+      "contributions": 115
+    },
+    {
+      "login": "KinyaElGrande",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/32476094?v=4",
+      "profileUrl": "https://github.com/KinyaElGrande",
+      "contributions": 86
+    },
+    {
+      "login": "mitjaziv",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/10356476?v=4",
+      "profileUrl": "https://github.com/mitjaziv",
+      "contributions": 61
+    },
+    {
+      "login": "EmmyMay",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31524469?v=4",
+      "profileUrl": "https://github.com/EmmyMay",
+      "contributions": 54
+    },
+    {
+      "login": "dependabot[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/29110?v=4",
+      "profileUrl": "https://github.com/apps/dependabot",
+      "contributions": 30
+    },
+    {
+      "login": "UrbyK",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/58492831?v=4",
+      "profileUrl": "https://github.com/UrbyK",
+      "contributions": 18
+    },
+    {
+      "login": "zmija",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8327569?v=4",
+      "profileUrl": "https://github.com/zmija",
+      "contributions": 16
+    },
+    {
+      "login": "Mahjabin08",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/78349997?v=4",
+      "profileUrl": "https://github.com/Mahjabin08",
+      "contributions": 8
+    },
+    {
+      "login": "lenny-horstink",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/44468809?v=4",
+      "profileUrl": "https://github.com/lenny-horstink",
+      "contributions": 7
+    }
+  ]
+}

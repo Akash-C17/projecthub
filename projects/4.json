@@ -1,0 +1,17 @@
+{
+  "id": 4,
+  "slug": "portfolio-builder",
+  "difficulty": "Beginner",
+  "name": "Portfolio Builder",
+  "repo": "cobidev/gatsby-simplefolio",
+  "url": "https://github.com/cobidev/gatsby-simplefolio",
+  "githubRepo": "cobidev/gatsby-simplefolio",
+  "status": "not_found",
+  "error": "GitHub API 404: Not Found",
+  "syncedAt": "2026-12-27T19:00:34.356Z",
+  "stats": null,
+  "issues": [],
+  "pullRequests": [],
+  "assignedCoders": [],
+  "contributors": []
+}

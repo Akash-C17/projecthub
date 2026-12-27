@@ -1,0 +1,549 @@
+{
+  "id": 98,
+  "slug": "delivery-route-optimizer",
+  "difficulty": "Advanced",
+  "name": "Delivery Route Optimizer",
+  "repo": "VROOM-Project/vroom",
+  "url": "https://github.com/VROOM-Project/vroom",
+  "githubRepo": "VROOM-Project/vroom",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:42.823Z",
+  "stats": {
+    "description": "Vehicle Routing Open-source Optimization Machine",
+    "language": "C++",
+    "stars": 1964,
+    "forks": 471,
+    "openIssuesAndPrs": 47,
+    "openIssuesSampled": 20,
+    "openPrsSampled": 10,
+    "assignedCodersCount": 3,
+    "contributorsCount": 15,
+    "license": "BSD-2-Clause",
+    "defaultBranch": "master",
+    "archived": false,
+    "pushedAt": "2026-12-23T09:06:26Z",
+    "updatedAt": "2026-12-27T01:16:49Z"
+  },
+  "issues": [
+    {
+      "number": 1276,
+      "title": "Reproducibility problem",
+      "url": "https://github.com/VROOM-Project/vroom/issues/1276",
+      "author": "jcoupey",
+      "labels": [
+        "bug"
+      ],
+      "assignees": [],
+      "comments": 3,
+      "createdAt": "2025-07-01T15:28:52Z",
+      "updatedAt": "2026-12-23T21:04:00Z"
+    },
+    {
+      "number": 1329,
+      "title": "Too script compatibility check with setup time",
+      "url": "https://github.com/VROOM-Project/vroom/issues/1329",
+      "author": "jcoupey",
+      "labels": [
+        "bug"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-02-03T08:31:25Z",
+      "updatedAt": "2026-12-23T09:16:13Z"
+    },
+    {
+      "number": 1345,
+      "title": "Break not scheduled after a constrained delivery - shipment dropped as unassigned",
+      "url": "https://github.com/VROOM-Project/vroom/issues/1345",
+      "author": "jlannoy",
+      "labels": [
+        "bug"
+      ],
+      "assignees": [],
+      "comments": 4,
+      "createdAt": "2026-06-09T08:27:31Z",
+      "updatedAt": "2026-12-21T17:09:31Z"
+    },
+    {
+      "number": 1378,
+      "title": "Refactoring the code dealing with routing engines",
+      "url": "https://github.com/VROOM-Project/vroom/issues/1378",
+      "author": "lleuthar",
+      "labels": [
+        "enhancement",
+        "OSRM",
+        "refactor",
+        "routing",
+        "ORS",
+        "Valhalla"
+      ],
+      "assignees": [
+        {
+          "login": "lleuthar",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/155300000?v=4",
+          "profileUrl": "https://github.com/lleuthar"
+        }
+      ],
+      "comments": 0,
+      "createdAt": "2026-12-10T15:04:31Z",
+      "updatedAt": "2026-12-10T15:50:14Z"
+    },
+    {
+      "number": 1268,
+      "title": "SwapStar speedup",
+      "url": "https://github.com/VROOM-Project/vroom/issues/1268",
+      "author": "jcoupey",
+      "labels": [
+        "enhancement",
+        "Local search"
+      ],
+      "assignees": [
+        {
+          "login": "jcoupey",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6639205?v=4",
+          "profileUrl": "https://github.com/jcoupey"
+        }
+      ],
+      "comments": 0,
+      "createdAt": "2025-06-16T15:39:41Z",
+      "updatedAt": "2026-12-09T16:42:03Z"
+    },
+    {
+      "number": 1368,
+      "title": "Exploration Pruning",
+      "url": "https://github.com/VROOM-Project/vroom/issues/1368",
+      "author": "drogers0",
+      "labels": [
+        "discussion"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-11-10T20:59:54Z",
+      "updatedAt": "2026-11-17T10:06:59Z"
+    },
+    {
+      "number": 1344,
+      "title": "How are vehicle costs (fixed, per_km) actually used in route assignment and route cost calculation?",
+      "url": "https://github.com/VROOM-Project/vroom/issues/1344",
+      "author": "akira-ito",
+      "labels": [
+        "question"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-06-03T09:13:34Z",
+      "updatedAt": "2026-11-16T11:30:14Z"
+    },
+    {
+      "number": 1361,
+      "title": "Feature proposal: Soft skills with configurable matching and cost/distance deviation thresholds",
+      "url": "https://github.com/VROOM-Project/vroom/issues/1361",
+      "author": "deu-dev",
+      "labels": [],
+      "assignees": [],
+      "comments": 4,
+      "createdAt": "2026-10-30T11:57:07Z",
+      "updatedAt": "2026-11-16T09:35:39Z"
+    },
+    {
+      "number": 1070,
+      "title": "Max route time for vehicle which factors in Job service time",
+      "url": "https://github.com/VROOM-Project/vroom/issues/1070",
+      "author": "answerquest",
+      "labels": [
+        "feature request"
+      ],
+      "assignees": [],
+      "comments": 13,
+      "createdAt": "2024-02-14T10:22:56Z",
+      "updatedAt": "2026-10-21T08:01:32Z"
+    },
+    {
+      "number": 1251,
+      "title": "\"Infeasible route for vehicle\" error for route from previous response",
+      "url": "https://github.com/VROOM-Project/vroom/issues/1251",
+      "author": "joaemel",
+      "labels": [
+        "bug"
+      ],
+      "assignees": [],
+      "comments": 9,
+      "createdAt": "2025-04-28T14:34:18Z",
+      "updatedAt": "2026-08-18T16:03:45Z"
+    },
+    {
+      "number": 903,
+      "title": "Dynamic costing_options in request to Valhalla",
+      "url": "https://github.com/VROOM-Project/vroom/issues/903",
+      "author": "DaanAug",
+      "labels": [
+        "feature request"
+      ],
+      "assignees": [],
+      "comments": 11,
+      "createdAt": "2023-03-17T07:42:08Z",
+      "updatedAt": "2026-08-17T21:44:43Z"
+    },
+    {
+      "number": 1342,
+      "title": "Feature Request: Minimum Vehicle Utilization / Minimum Assigned Jobs per Route",
+      "url": "https://github.com/VROOM-Project/vroom/issues/1342",
+      "author": "AymanElarian",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-05-07T13:21:11Z",
+      "updatedAt": "2026-05-11T14:04:41Z"
+    },
+    {
+      "number": 1330,
+      "title": "Soft Requested-Time Targeting and Ride-Time Slack Collapse",
+      "url": "https://github.com/VROOM-Project/vroom/issues/1330",
+      "author": "drogers0",
+      "labels": [
+        "discussion"
+      ],
+      "assignees": [],
+      "comments": 12,
+      "createdAt": "2026-02-13T00:39:33Z",
+      "updatedAt": "2026-05-07T08:12:49Z"
+    },
+    {
+      "number": 1339,
+      "title": "RideGroups and max onboardtime",
+      "url": "https://github.com/VROOM-Project/vroom/issues/1339",
+      "author": "OneGoogus",
+      "labels": [
+        "question"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-04-20T12:52:28Z",
+      "updatedAt": "2026-04-27T21:37:47Z"
+    },
+    {
+      "number": 1338,
+      "title": "Fixed afternoon time task preventing any earlier that day",
+      "url": "https://github.com/VROOM-Project/vroom/issues/1338",
+      "author": "VincentVanclef",
+      "labels": [
+        "question"
+      ],
+      "assignees": [],
+      "comments": 4,
+      "createdAt": "2026-04-16T12:51:23Z",
+      "updatedAt": "2026-04-23T10:02:16Z"
+    },
+    {
+      "number": 1335,
+      "title": "Route puts next door houses as drops 5 and 10 in a loop",
+      "url": "https://github.com/VROOM-Project/vroom/issues/1335",
+      "author": "jendrage",
+      "labels": [],
+      "assignees": [],
+      "comments": 7,
+      "createdAt": "2026-04-02T11:51:43Z",
+      "updatedAt": "2026-04-08T08:19:04Z"
+    },
+    {
+      "number": 1322,
+      "title": "Replace representative tracking in Kruskal with Union‑Find (path compression + union by rank)",
+      "url": "https://github.com/VROOM-Project/vroom/issues/1322",
+      "author": "khalidDaoud",
+      "labels": [
+        "enhancement",
+        "TSP",
+        "core"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-01-08T08:41:48Z",
+      "updatedAt": "2026-01-09T08:39:13Z"
+    },
+    {
+      "number": 1229,
+      "title": "Upgrade ORS routing from HTTP 1.0",
+      "url": "https://github.com/VROOM-Project/vroom/issues/1229",
+      "author": "robck",
+      "labels": [
+        "enhancement"
+      ],
+      "assignees": [],
+      "comments": 5,
+      "createdAt": "2025-03-09T20:11:25Z",
+      "updatedAt": "2025-10-16T13:06:53Z"
+    },
+    {
+      "number": 1082,
+      "title": "Use address and UB sanitizers",
+      "url": "https://github.com/VROOM-Project/vroom/issues/1082",
+      "author": "jcoupey",
+      "labels": [
+        "compilation"
+      ],
+      "assignees": [],
+      "comments": 3,
+      "createdAt": "2024-04-08T12:25:22Z",
+      "updatedAt": "2025-04-10T13:20:20Z"
+    },
+    {
+      "number": 1090,
+      "title": "Refactor functions to accept a range instead of a pair of iterators",
+      "url": "https://github.com/VROOM-Project/vroom/issues/1090",
+      "author": "kkarbowiak",
+      "labels": [
+        "refactor"
+      ],
+      "assignees": [
+        {
+          "login": "kkarbowiak",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/17130511?v=4",
+          "profileUrl": "https://github.com/kkarbowiak"
+        }
+      ],
+      "comments": 2,
+      "createdAt": "2024-04-17T09:32:55Z",
+      "updatedAt": "2025-04-10T13:19:45Z"
+    }
+  ],
+  "pullRequests": [
+    {
+      "number": 1129,
+      "title": "Use Boost Json",
+      "url": "https://github.com/VROOM-Project/vroom/pull/1129",
+      "author": "SebMilardo",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2024-06-17T14:30:15Z",
+      "updatedAt": "2026-11-17T16:03:00Z"
+    },
+    {
+      "number": 1331,
+      "title": "feat: enable routing options for Valhalla",
+      "url": "https://github.com/VROOM-Project/vroom/pull/1331",
+      "author": "davidszakacs",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-02-13T11:01:31Z",
+      "updatedAt": "2026-11-17T16:03:00Z"
+    },
+    {
+      "number": 1352,
+      "title": "Add max_transit_time for shipments",
+      "url": "https://github.com/VROOM-Project/vroom/pull/1352",
+      "author": "drogers0",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-08-24T16:50:24Z",
+      "updatedAt": "2026-11-17T16:03:00Z"
+    },
+    {
+      "number": 1360,
+      "title": "Add max_work_time vehicle constraint",
+      "url": "https://github.com/VROOM-Project/vroom/pull/1360",
+      "author": "simonpalmqvist",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-10-21T08:11:58Z",
+      "updatedAt": "2026-11-17T16:03:00Z"
+    },
+    {
+      "number": 1371,
+      "title": "Bounded cli input",
+      "url": "https://github.com/VROOM-Project/vroom/pull/1371",
+      "author": "Hhhkarimi",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-11-13T20:47:34Z",
+      "updatedAt": "2026-11-17T16:03:00Z"
+    },
+    {
+      "number": 799,
+      "title": "Add RouteShift operator",
+      "url": "https://github.com/VROOM-Project/vroom/pull/799",
+      "author": "jcoupey",
+      "draft": false,
+      "labels": [
+        "enhancement",
+        "Local search"
+      ],
+      "assignees": [],
+      "createdAt": "2022-10-07T15:00:30Z",
+      "updatedAt": "2026-11-17T16:03:01Z"
+    },
+    {
+      "number": 873,
+      "title": "feat: adding independent geometry for each step",
+      "url": "https://github.com/VROOM-Project/vroom/pull/873",
+      "author": "DhiegoHenriqueA",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2023-01-18T11:06:55Z",
+      "updatedAt": "2026-11-17T16:03:01Z"
+    },
+    {
+      "number": 1377,
+      "title": "Reduce Swap* precomputations",
+      "url": "https://github.com/VROOM-Project/vroom/pull/1377",
+      "author": "jcoupey",
+      "draft": false,
+      "labels": [
+        "enhancement",
+        "Local search"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-09T16:42:01Z",
+      "updatedAt": "2026-12-09T16:42:32Z"
+    },
+    {
+      "number": 1379,
+      "title": "Routers refactoring",
+      "url": "https://github.com/VROOM-Project/vroom/pull/1379",
+      "author": "lleuthar",
+      "draft": false,
+      "labels": [
+        "OSRM",
+        "refactor",
+        "routing",
+        "ORS",
+        "Valhalla"
+      ],
+      "assignees": [
+        {
+          "login": "lleuthar",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/155300000?v=4",
+          "profileUrl": "https://github.com/lleuthar"
+        }
+      ],
+      "createdAt": "2026-12-10T15:14:46Z",
+      "updatedAt": "2026-12-18T14:14:30Z"
+    },
+    {
+      "number": 1380,
+      "title": "Fix #1345: Break not scheduled after a constrained delivery - shipment dropped as unassigned",
+      "url": "https://github.com/VROOM-Project/vroom/pull/1380",
+      "author": "valdanylchuk",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-21T16:58:17Z",
+      "updatedAt": "2026-12-21T17:04:29Z"
+    }
+  ],
+  "assignedCoders": [
+    {
+      "login": "lleuthar",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/155300000?v=4",
+      "profileUrl": "https://github.com/lleuthar"
+    },
+    {
+      "login": "jcoupey",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6639205?v=4",
+      "profileUrl": "https://github.com/jcoupey"
+    },
+    {
+      "login": "kkarbowiak",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17130511?v=4",
+      "profileUrl": "https://github.com/kkarbowiak"
+    }
+  ],
+  "contributors": [
+    {
+      "login": "jcoupey",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6639205?v=4",
+      "profileUrl": "https://github.com/jcoupey",
+      "contributions": 2801
+    },
+    {
+      "login": "kkarbowiak",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17130511?v=4",
+      "profileUrl": "https://github.com/kkarbowiak",
+      "contributions": 91
+    },
+    {
+      "login": "krypt-n",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1621822?v=4",
+      "profileUrl": "https://github.com/krypt-n",
+      "contributions": 87
+    },
+    {
+      "login": "PattyDePuh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/12828382?v=4",
+      "profileUrl": "https://github.com/PattyDePuh",
+      "contributions": 28
+    },
+    {
+      "login": "jonathf",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1167317?v=4",
+      "profileUrl": "https://github.com/jonathf",
+      "contributions": 20
+    },
+    {
+      "login": "Orthae",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/43386385?v=4",
+      "profileUrl": "https://github.com/Orthae",
+      "contributions": 15
+    },
+    {
+      "login": "sfendrich",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1540472?v=4",
+      "profileUrl": "https://github.com/sfendrich",
+      "contributions": 12
+    },
+    {
+      "login": "krashish8",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/39548570?v=4",
+      "profileUrl": "https://github.com/krashish8",
+      "contributions": 9
+    },
+    {
+      "login": "aardvarkk",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1251092?v=4",
+      "profileUrl": "https://github.com/aardvarkk",
+      "contributions": 8
+    },
+    {
+      "login": "michael-struwe-mischok",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/97299239?v=4",
+      "profileUrl": "https://github.com/michael-struwe-mischok",
+      "contributions": 7
+    },
+    {
+      "login": "sashakh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1083532?v=4",
+      "profileUrl": "https://github.com/sashakh",
+      "contributions": 7
+    },
+    {
+      "login": "torinori",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/55572846?v=4",
+      "profileUrl": "https://github.com/torinori",
+      "contributions": 7
+    },
+    {
+      "login": "frodrigo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1785486?v=4",
+      "profileUrl": "https://github.com/frodrigo",
+      "contributions": 5
+    },
+    {
+      "login": "SebMilardo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4387466?v=4",
+      "profileUrl": "https://github.com/SebMilardo",
+      "contributions": 5
+    },
+    {
+      "login": "erdemuysal",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5514125?v=4",
+      "profileUrl": "https://github.com/erdemuysal",
+      "contributions": 3
+    }
+  ]
+}

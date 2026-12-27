@@ -1,0 +1,17 @@
+{
+  "id": 85,
+  "slug": "telemedicine-platform",
+  "difficulty": "Advanced",
+  "name": "Telemedicine Platform",
+  "repo": "simple-online-healthcare/telemedicine-platform",
+  "url": "https://github.com/simple-online-healthcare/telemedicine-platform",
+  "githubRepo": "simple-online-healthcare/telemedicine-platform",
+  "status": "not_found",
+  "error": "GitHub API 404: Not Found",
+  "syncedAt": "2026-12-27T19:00:41.322Z",
+  "stats": null,
+  "issues": [],
+  "pullRequests": [],
+  "assignedCoders": [],
+  "contributors": []
+}

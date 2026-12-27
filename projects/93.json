@@ -1,0 +1,727 @@
+{
+  "id": 93,
+  "slug": "business-intelligence-tool",
+  "difficulty": "Advanced",
+  "name": "Business Intelligence Tool",
+  "repo": "metabase/metabase",
+  "url": "https://github.com/metabase/metabase",
+  "githubRepo": "metabase/metabase",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:42.062Z",
+  "stats": {
+    "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
+    "language": "Clojure",
+    "stars": 51148,
+    "forks": 7180,
+    "openIssuesAndPrs": 4779,
+    "openIssuesSampled": 3,
+    "openPrsSampled": 30,
+    "assignedCodersCount": 9,
+    "contributorsCount": 15,
+    "license": "NOASSERTION",
+    "defaultBranch": "master",
+    "archived": false,
+    "pushedAt": "2026-12-27T18:58:53Z",
+    "updatedAt": "2026-12-27T18:48:31Z"
+  },
+  "issues": [
+    {
+      "number": 90891,
+      "title": "\"Stack - 100%\" bar charts are wrong when a stack has both positive and negative values",
+      "url": "https://github.com/metabase/metabase/issues/90891",
+      "author": "kevinkelleher12",
+      "labels": [
+        "Type:Bug",
+        "Priority:P2",
+        ".Needs Triage"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-12-21T20:06:14Z",
+      "updatedAt": "2026-12-27T14:05:25Z"
+    },
+    {
+      "number": 83981,
+      "title": "SQL editor autocomplete shows nothing when other text follows the cursor on the same line",
+      "url": "https://github.com/metabase/metabase/issues/83981",
+      "author": "annatomka",
+      "labels": [
+        "Type:Bug",
+        "Priority:P3",
+        ".Needs Triage",
+        ".Team/UXWest"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-10-08T18:53:01Z",
+      "updatedAt": "2026-12-26T20:03:52Z"
+    },
+    {
+      "number": 13693,
+      "title": "SQL editor autocompletion is painful for case-sensitive Postgresql identifiers",
+      "url": "https://github.com/metabase/metabase/issues/13693",
+      "author": "Caerbannog",
+      "labels": [
+        "Priority:P3",
+        "Type:New Feature",
+        "Querying/Native"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2020-11-05T15:49:53Z",
+      "updatedAt": "2026-12-26T20:03:51Z"
+    }
+  ],
+  "pullRequests": [
+    {
+      "number": 82694,
+      "title": "[Prototype] - Consumption vs creation nav split",
+      "url": "https://github.com/metabase/metabase/pull/82694",
+      "author": "kdoh",
+      "draft": true,
+      "labels": [
+        "PR-Env",
+        "PR-Env-Stats-Dump"
+      ],
+      "assignees": [
+        {
+          "login": "kdoh",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/5248953?v=4",
+          "profileUrl": "https://github.com/kdoh"
+        }
+      ],
+      "createdAt": "2026-09-17T19:22:51Z",
+      "updatedAt": "2026-09-28T19:51:18Z"
+    },
+    {
+      "number": 83199,
+      "title": "Update translations 2026-09-29",
+      "url": "https://github.com/metabase/metabase/pull/83199",
+      "author": "github-automation-metabase",
+      "draft": false,
+      "labels": [
+        "Customization/i18n",
+        "no-backport"
+      ],
+      "assignees": [
+        {
+          "login": "github-automation-metabase",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/166700802?v=4",
+          "profileUrl": "https://github.com/github-automation-metabase"
+        }
+      ],
+      "createdAt": "2026-09-29T05:51:46Z",
+      "updatedAt": "2026-09-29T05:52:20Z"
+    },
+    {
+      "number": 83167,
+      "title": "Test that bookmarking a dashboard refetches the bookmark list",
+      "url": "https://github.com/metabase/metabase/pull/83167",
+      "author": "fraserdrops",
+      "draft": true,
+      "labels": [
+        ".Team/DevEx"
+      ],
+      "assignees": [
+        {
+          "login": "fraserdrops",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/18131282?v=4",
+          "profileUrl": "https://github.com/fraserdrops"
+        }
+      ],
+      "createdAt": "2026-09-29T01:01:54Z",
+      "updatedAt": "2026-09-29T09:47:22Z"
+    },
+    {
+      "number": 83227,
+      "title": "Test that mutations invalidate every query caching what they change",
+      "url": "https://github.com/metabase/metabase/pull/83227",
+      "author": "fraserdrops",
+      "draft": true,
+      "labels": [
+        ".Team/DevEx"
+      ],
+      "assignees": [
+        {
+          "login": "fraserdrops",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/18131282?v=4",
+          "profileUrl": "https://github.com/fraserdrops"
+        }
+      ],
+      "createdAt": "2026-09-29T09:46:48Z",
+      "updatedAt": "2026-09-29T09:47:22Z"
+    },
+    {
+      "number": 83238,
+      "title": "Refetch the collection tree after creating a card",
+      "url": "https://github.com/metabase/metabase/pull/83238",
+      "author": "fraserdrops",
+      "draft": true,
+      "labels": [
+        ".Team/DevEx"
+      ],
+      "assignees": [
+        {
+          "login": "fraserdrops",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/18131282?v=4",
+          "profileUrl": "https://github.com/fraserdrops"
+        }
+      ],
+      "createdAt": "2026-09-29T10:02:33Z",
+      "updatedAt": "2026-09-29T10:03:13Z"
+    },
+    {
+      "number": 83239,
+      "title": "Refetch cards and the collection tree after copying a dashboard",
+      "url": "https://github.com/metabase/metabase/pull/83239",
+      "author": "fraserdrops",
+      "draft": true,
+      "labels": [
+        ".Team/DevEx"
+      ],
+      "assignees": [
+        {
+          "login": "fraserdrops",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/18131282?v=4",
+          "profileUrl": "https://github.com/fraserdrops"
+        }
+      ],
+      "createdAt": "2026-09-29T10:04:53Z",
+      "updatedAt": "2026-09-29T10:05:19Z"
+    },
+    {
+      "number": 83243,
+      "title": "Make the e2e stress workflow's throttling input take effect",
+      "url": "https://github.com/metabase/metabase/pull/83243",
+      "author": "fraserdrops",
+      "draft": true,
+      "labels": [
+        ".Team/DevEx"
+      ],
+      "assignees": [
+        {
+          "login": "fraserdrops",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/18131282?v=4",
+          "profileUrl": "https://github.com/fraserdrops"
+        }
+      ],
+      "createdAt": "2026-09-29T10:26:37Z",
+      "updatedAt": "2026-09-29T10:27:04Z"
+    },
+    {
+      "number": 83054,
+      "title": "Add the regression corpus under e2e/regression-corpus",
+      "url": "https://github.com/metabase/metabase/pull/83054",
+      "author": "fraserdrops",
+      "draft": true,
+      "labels": [
+        ".Team/DevEx"
+      ],
+      "assignees": [
+        {
+          "login": "fraserdrops",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/18131282?v=4",
+          "profileUrl": "https://github.com/fraserdrops"
+        }
+      ],
+      "createdAt": "2026-09-26T19:26:37Z",
+      "updatedAt": "2026-09-29T11:05:52Z"
+    },
+    {
+      "number": 83255,
+      "title": "Render absolute-datetime filter values as dates in display names",
+      "url": "https://github.com/metabase/metabase/pull/83255",
+      "author": "mysticaltech",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-09-29T15:00:46Z",
+      "updatedAt": "2026-09-29T15:00:50Z"
+    },
+    {
+      "number": 82611,
+      "title": "Bind the values metabase-enterprise.remote-sync.db passes to the app DB",
+      "url": "https://github.com/metabase/metabase/pull/82611",
+      "author": "escherize",
+      "draft": true,
+      "labels": [
+        ".Team/Graphy"
+      ],
+      "assignees": [
+        {
+          "login": "escherize",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/343288?v=4",
+          "profileUrl": "https://github.com/escherize"
+        }
+      ],
+      "createdAt": "2026-09-16T21:58:23Z",
+      "updatedAt": "2026-09-29T16:18:30Z"
+    },
+    {
+      "number": 82612,
+      "title": "Bind the values metabase.sync.db passes to the app DB",
+      "url": "https://github.com/metabase/metabase/pull/82612",
+      "author": "escherize",
+      "draft": true,
+      "labels": [
+        ".Team/Graphy"
+      ],
+      "assignees": [
+        {
+          "login": "escherize",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/343288?v=4",
+          "profileUrl": "https://github.com/escherize"
+        }
+      ],
+      "createdAt": "2026-09-16T21:58:41Z",
+      "updatedAt": "2026-09-29T16:19:28Z"
+    },
+    {
+      "number": 82613,
+      "title": "Bind the values metabase-enterprise.dependencies.db passes to the app DB",
+      "url": "https://github.com/metabase/metabase/pull/82613",
+      "author": "escherize",
+      "draft": true,
+      "labels": [
+        ".Team/Graphy"
+      ],
+      "assignees": [
+        {
+          "login": "escherize",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/343288?v=4",
+          "profileUrl": "https://github.com/escherize"
+        }
+      ],
+      "createdAt": "2026-09-16T21:58:55Z",
+      "updatedAt": "2026-09-29T16:25:24Z"
+    },
+    {
+      "number": 82610,
+      "title": "Bind the values metabase.permissions.db passes to the app DB",
+      "url": "https://github.com/metabase/metabase/pull/82610",
+      "author": "escherize",
+      "draft": true,
+      "labels": [
+        ".Team/Graphy"
+      ],
+      "assignees": [
+        {
+          "login": "escherize",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/343288?v=4",
+          "profileUrl": "https://github.com/escherize"
+        }
+      ],
+      "createdAt": "2026-09-16T21:58:13Z",
+      "updatedAt": "2026-09-29T16:25:56Z"
+    },
+    {
+      "number": 82609,
+      "title": "Bind the values metabase.collections.db passes to the app DB",
+      "url": "https://github.com/metabase/metabase/pull/82609",
+      "author": "escherize",
+      "draft": true,
+      "labels": [
+        ".Team/Graphy"
+      ],
+      "assignees": [
+        {
+          "login": "escherize",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/343288?v=4",
+          "profileUrl": "https://github.com/escherize"
+        }
+      ],
+      "createdAt": "2026-09-16T21:58:00Z",
+      "updatedAt": "2026-09-29T16:26:27Z"
+    },
+    {
+      "number": 83304,
+      "title": "Make side panels resizable and remember their widths",
+      "url": "https://github.com/metabase/metabase/pull/83304",
+      "author": "mazameli",
+      "draft": true,
+      "labels": [
+        "PR-Env-Stats-Dump"
+      ],
+      "assignees": [
+        {
+          "login": "mazameli",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/2223916?v=4",
+          "profileUrl": "https://github.com/mazameli"
+        }
+      ],
+      "createdAt": "2026-09-30T00:06:28Z",
+      "updatedAt": "2026-09-30T00:34:15Z"
+    },
+    {
+      "number": 83041,
+      "title": "Add a moon task graph",
+      "url": "https://github.com/metabase/metabase/pull/83041",
+      "author": "romeovs",
+      "draft": true,
+      "labels": [
+        ".Team/DevEx"
+      ],
+      "assignees": [
+        {
+          "login": "romeovs",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/1250185?v=4",
+          "profileUrl": "https://github.com/romeovs"
+        }
+      ],
+      "createdAt": "2026-09-25T22:22:25Z",
+      "updatedAt": "2026-09-30T05:45:17Z"
+    },
+    {
+      "number": 82530,
+      "title": "Move the glossary module's app-db queries into a .sql file (HugSQL)",
+      "url": "https://github.com/metabase/metabase/pull/82530",
+      "author": "escherize",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-09-15T21:06:50Z",
+      "updatedAt": "2026-09-30T17:02:12Z"
+    },
+    {
+      "number": 78684,
+      "title": "Bot 1869 measures segments mining",
+      "url": "https://github.com/metabase/metabase/pull/78684",
+      "author": "retro",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-07-27T13:56:09Z",
+      "updatedAt": "2026-09-30T23:36:48Z"
+    },
+    {
+      "number": 82891,
+      "title": "Hackathon jev",
+      "url": "https://github.com/metabase/metabase/pull/82891",
+      "author": "dpsutton",
+      "draft": true,
+      "labels": [
+        "PR-Env",
+        ".Team/Graphy",
+        "PR-Env-Stats-Dump"
+      ],
+      "assignees": [
+        {
+          "login": "dpsutton",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6377293?v=4",
+          "profileUrl": "https://github.com/dpsutton"
+        }
+      ],
+      "createdAt": "2026-09-23T04:29:53Z",
+      "updatedAt": "2026-10-01T12:51:52Z"
+    },
+    {
+      "number": 82762,
+      "title": "Add a JVM deadlock watchdog that logs and restarts the process",
+      "url": "https://github.com/metabase/metabase/pull/82762",
+      "author": "johnswanson",
+      "draft": false,
+      "labels": [
+        ".Team/UXWest"
+      ],
+      "assignees": [
+        {
+          "login": "johnswanson",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/2152134?v=4",
+          "profileUrl": "https://github.com/johnswanson"
+        }
+      ],
+      "createdAt": "2026-09-18T17:45:51Z",
+      "updatedAt": "2026-10-01T13:11:30Z"
+    },
+    {
+      "number": 83166,
+      "title": "Capabilities poc",
+      "url": "https://github.com/metabase/metabase/pull/83166",
+      "author": "johnswanson",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-09-28T23:33:17Z",
+      "updatedAt": "2026-10-01T16:10:47Z"
+    },
+    {
+      "number": 83554,
+      "title": "Add border to AuthButton for better visibility in dark theme",
+      "url": "https://github.com/metabase/metabase/pull/83554",
+      "author": "ghoti143",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-10-02T15:08:11Z",
+      "updatedAt": "2026-10-02T15:08:34Z"
+    },
+    {
+      "number": 78933,
+      "title": "Clean up metabot logic for reference propagation",
+      "url": "https://github.com/metabase/metabase/pull/78933",
+      "author": "lbrdnk",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-07-29T15:04:20Z",
+      "updatedAt": "2026-10-03T01:15:51Z"
+    },
+    {
+      "number": 77046,
+      "title": "feat: show nulls last when ordering temporal fields",
+      "url": "https://github.com/metabase/metabase/pull/77046",
+      "author": "arishgithub",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-07-04T12:27:36Z",
+      "updatedAt": "2026-10-04T02:06:20Z"
+    },
+    {
+      "number": 83631,
+      "title": "Fix missing left padding in visualizer datasets list",
+      "url": "https://github.com/metabase/metabase/pull/83631",
+      "author": "Ramshankar-Chellappa",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-10-04T13:32:33Z",
+      "updatedAt": "2026-10-04T13:44:57Z"
+    },
+    {
+      "number": 83636,
+      "title": "Bump ch.qos.logback/logback-classic from 1.5.20 to 1.6.5",
+      "url": "https://github.com/metabase/metabase/pull/83636",
+      "author": "github-automation-metabase",
+      "draft": false,
+      "labels": [
+        "no-backport"
+      ],
+      "assignees": [
+        {
+          "login": "github-automation-metabase",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/166700802?v=4",
+          "profileUrl": "https://github.com/github-automation-metabase"
+        }
+      ],
+      "createdAt": "2026-10-05T00:59:35Z",
+      "updatedAt": "2026-10-05T01:00:03Z"
+    },
+    {
+      "number": 83637,
+      "title": "Bump cider/cider-nrepl from 0.58.0 to 0.63.1",
+      "url": "https://github.com/metabase/metabase/pull/83637",
+      "author": "github-automation-metabase",
+      "draft": false,
+      "labels": [
+        "no-backport"
+      ],
+      "assignees": [
+        {
+          "login": "github-automation-metabase",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/166700802?v=4",
+          "profileUrl": "https://github.com/github-automation-metabase"
+        }
+      ],
+      "createdAt": "2026-10-05T00:59:56Z",
+      "updatedAt": "2026-10-05T01:00:22Z"
+    },
+    {
+      "number": 82054,
+      "title": "Use native oxfmt import ordering",
+      "url": "https://github.com/metabase/metabase/pull/82054",
+      "author": "fraserdrops",
+      "draft": true,
+      "labels": [
+        ".Team/DevEx"
+      ],
+      "assignees": [
+        {
+          "login": "fraserdrops",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/18131282?v=4",
+          "profileUrl": "https://github.com/fraserdrops"
+        }
+      ],
+      "createdAt": "2026-09-08T04:53:13Z",
+      "updatedAt": "2026-10-05T09:41:36Z"
+    },
+    {
+      "number": 83653,
+      "title": "Always end the Metabase session in POST /auth/sso/logout",
+      "url": "https://github.com/metabase/metabase/pull/83653",
+      "author": "johnswanson",
+      "draft": true,
+      "labels": [
+        ".Team/UXWest"
+      ],
+      "assignees": [
+        {
+          "login": "johnswanson",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/2152134?v=4",
+          "profileUrl": "https://github.com/johnswanson"
+        }
+      ],
+      "createdAt": "2026-10-05T15:25:14Z",
+      "updatedAt": "2026-10-05T15:27:12Z"
+    },
+    {
+      "number": 83696,
+      "title": "Improve database save logic",
+      "url": "https://github.com/metabase/metabase/pull/83696",
+      "author": "nvoxland",
+      "draft": true,
+      "labels": [
+        ".Team/UXWest"
+      ],
+      "assignees": [
+        {
+          "login": "nvoxland",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/438312?v=4",
+          "profileUrl": "https://github.com/nvoxland"
+        }
+      ],
+      "createdAt": "2026-10-05T21:18:10Z",
+      "updatedAt": "2026-10-05T21:27:52Z"
+    }
+  ],
+  "assignedCoders": [
+    {
+      "login": "kdoh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5248953?v=4",
+      "profileUrl": "https://github.com/kdoh"
+    },
+    {
+      "login": "github-automation-metabase",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/166700802?v=4",
+      "profileUrl": "https://github.com/github-automation-metabase"
+    },
+    {
+      "login": "fraserdrops",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/18131282?v=4",
+      "profileUrl": "https://github.com/fraserdrops"
+    },
+    {
+      "login": "escherize",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/343288?v=4",
+      "profileUrl": "https://github.com/escherize"
+    },
+    {
+      "login": "mazameli",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2223916?v=4",
+      "profileUrl": "https://github.com/mazameli"
+    },
+    {
+      "login": "romeovs",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1250185?v=4",
+      "profileUrl": "https://github.com/romeovs"
+    },
+    {
+      "login": "dpsutton",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6377293?v=4",
+      "profileUrl": "https://github.com/dpsutton"
+    },
+    {
+      "login": "johnswanson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2152134?v=4",
+      "profileUrl": "https://github.com/johnswanson"
+    },
+    {
+      "login": "nvoxland",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/438312?v=4",
+      "profileUrl": "https://github.com/nvoxland"
+    }
+  ],
+  "contributors": [
+    {
+      "login": "camsaul",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1455846?v=4",
+      "profileUrl": "https://github.com/camsaul",
+      "contributions": 4794
+    },
+    {
+      "login": "tlrobinson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/18193?v=4",
+      "profileUrl": "https://github.com/tlrobinson",
+      "contributions": 4145
+    },
+    {
+      "login": "agilliland",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1987787?v=4",
+      "profileUrl": "https://github.com/agilliland",
+      "contributions": 2886
+    },
+    {
+      "login": "nemanjaglumac",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31325167?v=4",
+      "profileUrl": "https://github.com/nemanjaglumac",
+      "contributions": 2253
+    },
+    {
+      "login": "ranquild",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8542534?v=4",
+      "profileUrl": "https://github.com/ranquild",
+      "contributions": 1797
+    },
+    {
+      "login": "kdoh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5248953?v=4",
+      "profileUrl": "https://github.com/kdoh",
+      "contributions": 1540
+    },
+    {
+      "login": "iethree",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/30528226?v=4",
+      "profileUrl": "https://github.com/iethree",
+      "contributions": 1271
+    },
+    {
+      "login": "sbelak",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/178038?v=4",
+      "profileUrl": "https://github.com/sbelak",
+      "contributions": 1072
+    },
+    {
+      "login": "salsakran",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/107439?v=4",
+      "profileUrl": "https://github.com/salsakran",
+      "contributions": 1035
+    },
+    {
+      "login": "jeff-bruemmer",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17343328?v=4",
+      "profileUrl": "https://github.com/jeff-bruemmer",
+      "contributions": 1000
+    },
+    {
+      "login": "attekei",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6034928?v=4",
+      "profileUrl": "https://github.com/attekei",
+      "contributions": 893
+    },
+    {
+      "login": "crisptrutski",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/881351?v=4",
+      "profileUrl": "https://github.com/crisptrutski",
+      "contributions": 827
+    },
+    {
+      "login": "github-automation-metabase",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/166700802?v=4",
+      "profileUrl": "https://github.com/github-automation-metabase",
+      "contributions": 814
+    },
+    {
+      "login": "alxnddr",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/14301985?v=4",
+      "profileUrl": "https://github.com/alxnddr",
+      "contributions": 801
+    },
+    {
+      "login": "kulyk",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17258145?v=4",
+      "profileUrl": "https://github.com/kulyk",
+      "contributions": 763
+    }
+  ]
+}

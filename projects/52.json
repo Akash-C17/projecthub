@@ -1,0 +1,17 @@
+{
+  "id": 52,
+  "slug": "point-of-sale-pos-system",
+  "difficulty": "Intermediate",
+  "name": "Point of Sale (POS) System",
+  "repo": "loystar/POS-System",
+  "url": "https://github.com/loystar/POS-System",
+  "githubRepo": "loystar/POS-System",
+  "status": "not_found",
+  "error": "GitHub API 404: Not Found",
+  "syncedAt": "2026-12-27T19:00:38.503Z",
+  "stats": null,
+  "issues": [],
+  "pullRequests": [],
+  "assignedCoders": [],
+  "contributors": []
+}

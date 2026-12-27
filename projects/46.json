@@ -1,0 +1,371 @@
+{
+  "id": 46,
+  "slug": "travel-planner-app",
+  "difficulty": "Intermediate",
+  "name": "Travel Planner App",
+  "repo": "adrianhajdin/project_travel_advisor",
+  "url": "https://github.com/adrianhajdin/project_travel_advisor",
+  "githubRepo": "adrianhajdin/project_travel_advisor",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:37.775Z",
+  "stats": {
+    "description": "Tutorial created in collaboration with Enyel Sequeira, taught by JavaScript Mastery.",
+    "language": "JavaScript",
+    "stars": 2081,
+    "forks": 452,
+    "openIssuesAndPrs": 57,
+    "openIssuesSampled": 28,
+    "openPrsSampled": 2,
+    "assignedCodersCount": 0,
+    "contributorsCount": 1,
+    "license": "MIT",
+    "defaultBranch": "master",
+    "archived": false,
+    "pushedAt": "2023-10-15T13:12:23Z",
+    "updatedAt": "2026-12-22T15:28:11Z"
+  },
+  "issues": [
+    {
+      "number": 202,
+      "title": "How to cancel Norton subscription (USA~Support)",
+      "url": "https://github.com/adrianhajdin/project_travel_advisor/issues/202",
+      "author": "rheashaa57-crypto",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-12T12:16:00Z",
+      "updatedAt": "2026-12-12T12:16:00Z"
+    },
+    {
+      "number": 201,
+      "title": "[Quick~Guide] How Do I Cancel My Norton Subscription",
+      "url": "https://github.com/adrianhajdin/project_travel_advisor/issues/201",
+      "author": "rheashaa57-crypto",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-12T12:14:01Z",
+      "updatedAt": "2026-12-12T12:14:01Z"
+    },
+    {
+      "number": 97,
+      "title": "{An Extended™ Guide} How do cancel Norton subscription on android ?",
+      "url": "https://github.com/adrianhajdin/project_travel_advisor/issues/97",
+      "author": "lemarkdeveloper-dotcom",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-08-17T08:03:24Z",
+      "updatedAt": "2026-08-17T08:03:24Z"
+    },
+    {
+      "number": 91,
+      "title": "(877) 370-5518) How to add a child to my Contour reservation?",
+      "url": "https://github.com/adrianhajdin/project_travel_advisor/issues/91",
+      "author": "flakohler",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-06-09T12:08:08Z",
+      "updatedAt": "2026-06-09T12:08:08Z"
+    },
+    {
+      "number": 89,
+      "title": "(877) 370-5518) How to add a child to my Hawaiian reservation?",
+      "url": "https://github.com/adrianhajdin/project_travel_advisor/issues/89",
+      "author": "jonolsd",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-05-29T01:41:44Z",
+      "updatedAt": "2026-05-29T01:41:44Z"
+    },
+    {
+      "number": 78,
+      "title": "{An Extended™ Guide} How do cancel Norton subscription on android ?",
+      "url": "https://github.com/adrianhajdin/project_travel_advisor/issues/78",
+      "author": "Luckeyvicer01",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2025-12-08T05:03:37Z",
+      "updatedAt": "2025-12-08T05:03:37Z"
+    },
+    {
+      "number": 77,
+      "title": "{A Step-by-Step Guide®} How do cancel a Norton subscription ?",
+      "url": "https://github.com/adrianhajdin/project_travel_advisor/issues/77",
+      "author": "Luckeyvicer01",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2025-12-08T04:57:59Z",
+      "updatedAt": "2025-12-08T04:57:59Z"
+    },
+    {
+      "number": 76,
+      "title": "{\"24/7 Helpline\"} How do I cancel my Norton subscription ?",
+      "url": "https://github.com/adrianhajdin/project_travel_advisor/issues/76",
+      "author": "Luckeyvicer01",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2025-12-08T04:47:31Z",
+      "updatedAt": "2025-12-08T04:47:31Z"
+    },
+    {
+      "number": 75,
+      "title": "[Representative] How do cancel Norton subscription ?",
+      "url": "https://github.com/adrianhajdin/project_travel_advisor/issues/75",
+      "author": "Luckeyvicer01",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2025-12-08T04:44:17Z",
+      "updatedAt": "2025-12-08T04:44:17Z"
+    },
+    {
+      "number": 74,
+      "title": "{{simplesteps^^}} How do cancel Norton 360 subscription ?",
+      "url": "https://github.com/adrianhajdin/project_travel_advisor/issues/74",
+      "author": "Luckeyvicer01",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2025-12-08T04:41:05Z",
+      "updatedAt": "2025-12-08T04:41:05Z"
+    },
+    {
+      "number": 65,
+      "title": "¿Cómo llamar a Ryanair desde Madrid?",
+      "url": "https://github.com/adrianhajdin/project_travel_advisor/issues/65",
+      "author": "boletodeavion",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2025-11-12T07:01:32Z",
+      "updatedAt": "2025-11-12T07:01:32Z"
+    },
+    {
+      "number": 63,
+      "title": "1 (866-284-3022) How to add someone to my flight after booking Aeromexico?",
+      "url": "https://github.com/adrianhajdin/project_travel_advisor/issues/63",
+      "author": "brownnose35",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2025-03-03T12:42:28Z",
+      "updatedAt": "2025-03-03T12:42:28Z"
+    },
+    {
+      "number": 62,
+      "title": "1⁎866⁎284⁎3022 How do I add an infant to my already booked flight in Aeromexico Airline?",
+      "url": "https://github.com/adrianhajdin/project_travel_advisor/issues/62",
+      "author": "brownnose35",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2025-03-03T12:40:37Z",
+      "updatedAt": "2025-03-03T12:40:37Z"
+    },
+    {
+      "number": 61,
+      "title": "(866-284-3022) How to add a child to my Aeromexico reservation?",
+      "url": "https://github.com/adrianhajdin/project_travel_advisor/issues/61",
+      "author": "brownnose35",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2025-03-03T12:38:26Z",
+      "updatedAt": "2025-03-03T12:38:26Z"
+    },
+    {
+      "number": 60,
+      "title": "(866-284-3022) How to add a child to my Aeromexico reservation?",
+      "url": "https://github.com/adrianhajdin/project_travel_advisor/issues/60",
+      "author": "brownnose35",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2025-03-03T12:37:19Z",
+      "updatedAt": "2025-03-03T12:37:19Z"
+    },
+    {
+      "number": 6,
+      "title": "[Violation] Only request geolocation information in response to a user gesture.",
+      "url": "https://github.com/adrianhajdin/project_travel_advisor/issues/6",
+      "author": "xchiron",
+      "labels": [],
+      "assignees": [],
+      "comments": 4,
+      "createdAt": "2022-01-22T12:07:40Z",
+      "updatedAt": "2024-12-26T09:37:54Z"
+    },
+    {
+      "number": 57,
+      "title": "Buildinga interactive travel advisor project",
+      "url": "https://github.com/adrianhajdin/project_travel_advisor/issues/57",
+      "author": "StephC28",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2024-06-16T02:37:24Z",
+      "updatedAt": "2024-06-16T02:38:12Z"
+    },
+    {
+      "number": 56,
+      "title": "Error in fetch Place API For Searching Places",
+      "url": "https://github.com/adrianhajdin/project_travel_advisor/issues/56",
+      "author": "mazhark1902",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2024-04-30T05:48:45Z",
+      "updatedAt": "2024-04-30T05:48:45Z"
+    },
+    {
+      "number": 55,
+      "title": "error:0308010C:digital envelope routines::unsupported",
+      "url": "https://github.com/adrianhajdin/project_travel_advisor/issues/55",
+      "author": "kushwaha-suraj",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2024-04-16T18:34:12Z",
+      "updatedAt": "2024-04-16T20:48:41Z"
+    },
+    {
+      "number": 53,
+      "title": "Unhandled Rejection (TypeError): Cannot read properties of undefined (reading 'filter')",
+      "url": "https://github.com/adrianhajdin/project_travel_advisor/issues/53",
+      "author": "Omsoni06",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2023-08-15T12:41:05Z",
+      "updatedAt": "2023-12-19T12:18:32Z"
+    },
+    {
+      "number": 54,
+      "title": "i just want to check  how issue works",
+      "url": "https://github.com/adrianhajdin/project_travel_advisor/issues/54",
+      "author": "chiragbatheja7",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2023-11-10T06:56:57Z",
+      "updatedAt": "2023-11-10T06:56:57Z"
+    },
+    {
+      "number": 52,
+      "title": "places.map is not a function in List.jsx",
+      "url": "https://github.com/adrianhajdin/project_travel_advisor/issues/52",
+      "author": "mahsanr44",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2023-07-27T21:38:03Z",
+      "updatedAt": "2023-07-27T21:43:36Z"
+    },
+    {
+      "number": 51,
+      "title": "markers change location when i drag the map",
+      "url": "https://github.com/adrianhajdin/project_travel_advisor/issues/51",
+      "author": "dorakadri",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2023-07-14T13:03:42Z",
+      "updatedAt": "2023-07-14T13:03:42Z"
+    },
+    {
+      "number": 50,
+      "title": "depracated",
+      "url": "https://github.com/adrianhajdin/project_travel_advisor/issues/50",
+      "author": "dorakadri",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2023-07-11T10:58:52Z",
+      "updatedAt": "2023-07-11T10:58:52Z"
+    },
+    {
+      "number": 47,
+      "title": "error showing undefined filter",
+      "url": "https://github.com/adrianhajdin/project_travel_advisor/issues/47",
+      "author": "RISHABH2407",
+      "labels": [],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2023-06-04T20:36:32Z",
+      "updatedAt": "2023-07-05T06:19:24Z"
+    },
+    {
+      "number": 4,
+      "title": "map.jsx",
+      "url": "https://github.com/adrianhajdin/project_travel_advisor/issues/4",
+      "author": "kaseyswokowski",
+      "labels": [],
+      "assignees": [],
+      "comments": 3,
+      "createdAt": "2021-09-25T18:59:30Z",
+      "updatedAt": "2023-06-04T20:22:58Z"
+    },
+    {
+      "number": 35,
+      "title": " Sorry! Something went wrong. This page didn't load Google Maps correctly",
+      "url": "https://github.com/adrianhajdin/project_travel_advisor/issues/35",
+      "author": "Vipul-0722",
+      "labels": [],
+      "assignees": [],
+      "comments": 8,
+      "createdAt": "2022-07-03T11:18:15Z",
+      "updatedAt": "2023-05-13T12:33:51Z"
+    },
+    {
+      "number": 38,
+      "title": "TypeError: autocomplete.getPlace().geometry is undefined",
+      "url": "https://github.com/adrianhajdin/project_travel_advisor/issues/38",
+      "author": "Paul-Okello",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2022-07-24T16:58:33Z",
+      "updatedAt": "2023-05-07T12:22:27Z"
+    }
+  ],
+  "pullRequests": [
+    {
+      "number": 1,
+      "title": "travs",
+      "url": "https://github.com/adrianhajdin/project_travel_advisor/pull/1",
+      "author": "Joebless",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2021-08-08T23:11:28Z",
+      "updatedAt": "2024-07-21T13:12:24Z"
+    },
+    {
+      "number": 59,
+      "title": "Updated latest weather API & Async Gmaps",
+      "url": "https://github.com/adrianhajdin/project_travel_advisor/pull/59",
+      "author": "samrathreddy",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2025-02-05T09:22:06Z",
+      "updatedAt": "2025-02-05T09:22:06Z"
+    }
+  ],
+  "assignedCoders": [],
+  "contributors": [
+    {
+      "login": "adrianhajdin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/24898559?v=4",
+      "profileUrl": "https://github.com/adrianhajdin",
+      "contributions": 12
+    }
+  ]
+}

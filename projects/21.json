@@ -1,0 +1,591 @@
+{
+  "id": 21,
+  "slug": "documentation-platform",
+  "difficulty": "Beginner",
+  "name": "Documentation Platform",
+  "repo": "facebook/docusaurus",
+  "url": "https://github.com/facebook/docusaurus",
+  "githubRepo": "facebook/docusaurus",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:35.542Z",
+  "stats": {
+    "description": "Easy to maintain open source documentation websites.",
+    "language": "TypeScript",
+    "stars": 67010,
+    "forks": 10161,
+    "openIssuesAndPrs": 486,
+    "openIssuesSampled": 4,
+    "openPrsSampled": 30,
+    "assignedCodersCount": 0,
+    "contributorsCount": 15,
+    "license": "MIT",
+    "defaultBranch": "main",
+    "archived": false,
+    "pushedAt": "2026-12-25T20:38:11Z",
+    "updatedAt": "2026-12-27T18:59:38Z"
+  },
+  "issues": [
+    {
+      "number": 13326,
+      "title": "DocSearch v5: known problems and limitations",
+      "url": "https://github.com/meta/docusaurus/issues/13326",
+      "author": "slorber",
+      "labels": [
+        "meta",
+        "domain: search"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-17T18:09:22Z",
+      "updatedAt": "2026-12-24T17:33:13Z"
+    },
+    {
+      "number": 13231,
+      "title": "Update notifier: suggest updates to canary users, add unit tests",
+      "url": "https://github.com/meta/docusaurus/issues/13231",
+      "author": "slorber",
+      "labels": [
+        "proposal"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-04T12:01:30Z",
+      "updatedAt": "2026-12-20T13:26:53Z"
+    },
+    {
+      "number": 13271,
+      "title": "Canary versions: use a pattern that sorts correctly past 10000 commits",
+      "url": "https://github.com/meta/docusaurus/issues/13271",
+      "author": "slorber",
+      "labels": [
+        "proposal"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-10T18:56:35Z",
+      "updatedAt": "2026-12-20T13:26:24Z"
+    },
+    {
+      "number": 13334,
+      "title": "[DocSearch v5] Simplify the Ask AI + contextual search setup ",
+      "url": "https://github.com/meta/docusaurus/issues/13334",
+      "author": "slorber",
+      "labels": [
+        "proposal",
+        "domain: search"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-18T18:28:18Z",
+      "updatedAt": "2026-12-18T18:43:16Z"
+    }
+  ],
+  "pullRequests": [
+    {
+      "number": 6199,
+      "title": "test(content-blog): add cypress tests for docusaurus-plugin-content-blog",
+      "url": "https://github.com/meta/docusaurus/pull/6199",
+      "author": "BogdanDor",
+      "draft": false,
+      "labels": [
+        "CLA Signed",
+        "pr: maintenance"
+      ],
+      "assignees": [],
+      "createdAt": "2021-12-26T15:44:32Z",
+      "updatedAt": "2022-01-19T07:48:00Z"
+    },
+    {
+      "number": 6976,
+      "title": "refactor: move color mode toggle in navbar on mobiles",
+      "url": "https://github.com/meta/docusaurus/pull/6976",
+      "author": "lex111",
+      "draft": true,
+      "labels": [
+        "CLA Signed",
+        "pr: polish"
+      ],
+      "assignees": [],
+      "createdAt": "2022-03-23T19:59:57Z",
+      "updatedAt": "2022-03-25T10:07:39Z"
+    },
+    {
+      "number": 6666,
+      "title": "feat(theme-classic): reintroduce autoscrolling TOC",
+      "url": "https://github.com/meta/docusaurus/pull/6666",
+      "author": "mjvbz",
+      "draft": true,
+      "labels": [
+        "CLA Signed",
+        "pr: new feature"
+      ],
+      "assignees": [],
+      "createdAt": "2022-02-13T06:34:36Z",
+      "updatedAt": "2022-04-09T02:55:29Z"
+    },
+    {
+      "number": 7382,
+      "title": "docs: add theme-common to API docs",
+      "url": "https://github.com/meta/docusaurus/pull/7382",
+      "author": "Josh-Cena",
+      "draft": false,
+      "labels": [
+        "CLA Signed",
+        "pr: documentation"
+      ],
+      "assignees": [],
+      "createdAt": "2022-05-09T15:32:52Z",
+      "updatedAt": "2022-05-09T15:43:08Z"
+    },
+    {
+      "number": 7373,
+      "title": "refactor: mitigate FOUC when applying Prism theme",
+      "url": "https://github.com/meta/docusaurus/pull/7373",
+      "author": "lex111",
+      "draft": false,
+      "labels": [
+        "CLA Signed",
+        "pr: polish"
+      ],
+      "assignees": [],
+      "createdAt": "2022-05-08T11:08:16Z",
+      "updatedAt": "2022-05-14T15:59:40Z"
+    },
+    {
+      "number": 5612,
+      "title": "feat(utils-build): new utility to build plugins",
+      "url": "https://github.com/meta/docusaurus/pull/5612",
+      "author": "Josh-Cena",
+      "draft": true,
+      "labels": [
+        "CLA Signed",
+        "pr: new feature"
+      ],
+      "assignees": [],
+      "createdAt": "2021-09-25T06:45:08Z",
+      "updatedAt": "2022-05-18T17:41:31Z"
+    },
+    {
+      "number": 7409,
+      "title": "feat(theme-classic): show current locale in mobile language selector",
+      "url": "https://github.com/meta/docusaurus/pull/7409",
+      "author": "massoudmaboudi",
+      "draft": false,
+      "labels": [
+        "CLA Signed",
+        "pr: polish"
+      ],
+      "assignees": [],
+      "createdAt": "2022-05-13T03:08:40Z",
+      "updatedAt": "2022-06-03T10:02:11Z"
+    },
+    {
+      "number": 7601,
+      "title": "feat: report orphan pages",
+      "url": "https://github.com/meta/docusaurus/pull/7601",
+      "author": "Josh-Cena",
+      "draft": true,
+      "labels": [
+        "CLA Signed",
+        "pr: new feature"
+      ],
+      "assignees": [],
+      "createdAt": "2022-06-11T09:36:52Z",
+      "updatedAt": "2022-06-11T10:21:10Z"
+    },
+    {
+      "number": 7539,
+      "title": "fix(create-docusaurus): add missing dependencies to templates",
+      "url": "https://github.com/meta/docusaurus/pull/7539",
+      "author": "merceyz",
+      "draft": false,
+      "labels": [
+        "CLA Signed",
+        "pr: polish"
+      ],
+      "assignees": [],
+      "createdAt": "2022-05-31T17:25:11Z",
+      "updatedAt": "2022-06-17T11:29:06Z"
+    },
+    {
+      "number": 7680,
+      "title": "docs: add DoorDash Developer to showcase",
+      "url": "https://github.com/meta/docusaurus/pull/7680",
+      "author": "infin8x-dd",
+      "draft": true,
+      "labels": [
+        "pr: showcase"
+      ],
+      "assignees": [],
+      "createdAt": "2022-06-24T22:31:13Z",
+      "updatedAt": "2022-07-01T08:04:03Z"
+    },
+    {
+      "number": 7714,
+      "title": "test: add docusaurus deploy CI tests",
+      "url": "https://github.com/meta/docusaurus/pull/7714",
+      "author": "slorber",
+      "draft": true,
+      "labels": [
+        "CLA Signed",
+        "pr: ignore"
+      ],
+      "assignees": [],
+      "createdAt": "2022-07-01T13:27:03Z",
+      "updatedAt": "2022-07-01T15:09:10Z"
+    },
+    {
+      "number": 3237,
+      "title": "feat: defer mode",
+      "url": "https://github.com/meta/docusaurus/pull/3237",
+      "author": "slorber",
+      "draft": true,
+      "labels": [
+        "CLA Signed",
+        "pr: new feature",
+        "pr: performance"
+      ],
+      "assignees": [],
+      "createdAt": "2020-08-07T11:11:56Z",
+      "updatedAt": "2022-07-18T19:08:29Z"
+    },
+    {
+      "number": 6945,
+      "title": "feat: allow searching and filtering doc sidebar items",
+      "url": "https://github.com/meta/docusaurus/pull/6945",
+      "author": "lex111",
+      "draft": true,
+      "labels": [
+        "CLA Signed",
+        "pr: new feature"
+      ],
+      "assignees": [],
+      "createdAt": "2022-03-20T10:33:51Z",
+      "updatedAt": "2022-08-03T18:53:45Z"
+    },
+    {
+      "number": 6510,
+      "title": "fix: sanitize some slugs that are React router dynamic routes",
+      "url": "https://github.com/meta/docusaurus/pull/6510",
+      "author": "Josh-Cena",
+      "draft": true,
+      "labels": [
+        "CLA Signed",
+        "pr: bug fix"
+      ],
+      "assignees": [],
+      "createdAt": "2022-01-30T04:46:24Z",
+      "updatedAt": "2022-08-06T14:25:30Z"
+    },
+    {
+      "number": 7867,
+      "title": "Fix FOUC of Prism Theme",
+      "url": "https://github.com/meta/docusaurus/pull/7867",
+      "author": "narinluangrath",
+      "draft": true,
+      "labels": [
+        "CLA Signed"
+      ],
+      "assignees": [],
+      "createdAt": "2022-08-01T06:38:45Z",
+      "updatedAt": "2022-08-10T11:04:27Z"
+    },
+    {
+      "number": 7588,
+      "title": "feat(content-docs): new \"created\" metadata",
+      "url": "https://github.com/meta/docusaurus/pull/7588",
+      "author": "dpang314",
+      "draft": false,
+      "labels": [
+        "CLA Signed",
+        "pr: new feature"
+      ],
+      "assignees": [],
+      "createdAt": "2022-06-09T14:44:10Z",
+      "updatedAt": "2022-08-16T16:05:42Z"
+    },
+    {
+      "number": 7836,
+      "title": "feat: social cards",
+      "url": "https://github.com/meta/docusaurus/pull/7836",
+      "author": "dpang314",
+      "draft": false,
+      "labels": [
+        "CLA Signed"
+      ],
+      "assignees": [],
+      "createdAt": "2022-07-27T02:57:17Z",
+      "updatedAt": "2022-08-30T03:59:59Z"
+    },
+    {
+      "number": 8079,
+      "title": "feat: allow activeBaseRegex for DocNavbarItem",
+      "url": "https://github.com/meta/docusaurus/pull/8079",
+      "author": "juliusmarminge",
+      "draft": false,
+      "labels": [
+        "CLA Signed"
+      ],
+      "assignees": [],
+      "createdAt": "2022-09-10T20:36:30Z",
+      "updatedAt": "2022-09-13T09:19:17Z"
+    },
+    {
+      "number": 8052,
+      "title": "fix(content-docs): use category index convention to infer document title",
+      "url": "https://github.com/meta/docusaurus/pull/8052",
+      "author": "MarkShawn2020",
+      "draft": true,
+      "labels": [
+        "CLA Signed",
+        "pr: bug fix"
+      ],
+      "assignees": [],
+      "createdAt": "2022-09-06T12:17:12Z",
+      "updatedAt": "2022-09-30T16:54:27Z"
+    },
+    {
+      "number": 8256,
+      "title": "CustomProps for doc items",
+      "url": "https://github.com/meta/docusaurus/pull/8256",
+      "author": "OdedItkinOW",
+      "draft": false,
+      "labels": [
+        "CLA Signed"
+      ],
+      "assignees": [],
+      "createdAt": "2022-10-27T11:29:55Z",
+      "updatedAt": "2022-10-27T11:35:18Z"
+    },
+    {
+      "number": 8326,
+      "title": "proposed feature: blog pagination active",
+      "url": "https://github.com/meta/docusaurus/pull/8326",
+      "author": "johnnyreilly",
+      "draft": true,
+      "labels": [
+        "CLA Signed"
+      ],
+      "assignees": [],
+      "createdAt": "2022-11-12T06:53:08Z",
+      "updatedAt": "2022-11-17T15:46:54Z"
+    },
+    {
+      "number": 8076,
+      "title": "feat(content-docs): versionedDocsPath config for docs plugin",
+      "url": "https://github.com/meta/docusaurus/pull/8076",
+      "author": "maxhr",
+      "draft": true,
+      "labels": [
+        "CLA Signed",
+        "pr: new feature"
+      ],
+      "assignees": [],
+      "createdAt": "2022-09-09T14:57:46Z",
+      "updatedAt": "2023-03-02T22:27:28Z"
+    },
+    {
+      "number": 8679,
+      "title": "docs(core): explaining the difference between \"hydration completion\" versus \"actually being in the browser environment\" in `useIsBrowser` hook",
+      "url": "https://github.com/meta/docusaurus/pull/8679",
+      "author": "nynevi",
+      "draft": false,
+      "labels": [
+        "CLA Signed"
+      ],
+      "assignees": [],
+      "createdAt": "2023-02-17T20:27:35Z",
+      "updatedAt": "2023-04-20T07:42:01Z"
+    },
+    {
+      "number": 8717,
+      "title": "feat(theme-classic): syntax-highlighting for inline code",
+      "url": "https://github.com/meta/docusaurus/pull/8717",
+      "author": "zepatrik",
+      "draft": false,
+      "labels": [
+        "CLA Signed"
+      ],
+      "assignees": [],
+      "createdAt": "2023-02-27T15:43:22Z",
+      "updatedAt": "2023-05-03T16:25:23Z"
+    },
+    {
+      "number": 8686,
+      "title": "Add essential support for WebP/AVIF in `@docusaurus/lqip-loader` and `@docusaurus/plugin-ideal-image`",
+      "url": "https://github.com/meta/docusaurus/pull/8686",
+      "author": "tats-u",
+      "draft": true,
+      "labels": [
+        "CLA Signed"
+      ],
+      "assignees": [],
+      "createdAt": "2023-02-19T14:37:30Z",
+      "updatedAt": "2023-08-13T07:38:23Z"
+    },
+    {
+      "number": 9439,
+      "title": "A11Y improvements for DropdownNavbarItemDesktop",
+      "url": "https://github.com/meta/docusaurus/pull/9439",
+      "author": "srapilly",
+      "draft": true,
+      "labels": [
+        "CLA Signed"
+      ],
+      "assignees": [],
+      "createdAt": "2023-10-23T20:06:35Z",
+      "updatedAt": "2023-10-31T08:34:50Z"
+    },
+    {
+      "number": 8356,
+      "title": "feat(blog): slug/pathname aliases for blog posts",
+      "url": "https://github.com/meta/docusaurus/pull/8356",
+      "author": "johnnyreilly",
+      "draft": false,
+      "labels": [
+        "CLA Signed",
+        "pr: new feature"
+      ],
+      "assignees": [],
+      "createdAt": "2022-11-20T17:01:52Z",
+      "updatedAt": "2023-12-21T16:24:23Z"
+    },
+    {
+      "number": 9700,
+      "title": "feat(i18n): support translating through locale extensions `myDoc.fr.md`",
+      "url": "https://github.com/meta/docusaurus/pull/9700",
+      "author": "slorber",
+      "draft": true,
+      "labels": [
+        "CLA Signed",
+        "pr: new feature",
+        "domain: i18n"
+      ],
+      "assignees": [],
+      "createdAt": "2024-01-04T17:26:27Z",
+      "updatedAt": "2024-01-14T17:08:26Z"
+    },
+    {
+      "number": 9967,
+      "title": "feat: showcase",
+      "url": "https://github.com/meta/docusaurus/pull/9967",
+      "author": "OzakIOne",
+      "draft": true,
+      "labels": [
+        "CLA Signed"
+      ],
+      "assignees": [],
+      "createdAt": "2024-03-20T15:40:28Z",
+      "updatedAt": "2024-05-16T11:18:27Z"
+    },
+    {
+      "number": 10432,
+      "title": "feat: poc generated image",
+      "url": "https://github.com/meta/docusaurus/pull/10432",
+      "author": "OzakIOne",
+      "draft": true,
+      "labels": [
+        "CLA Signed",
+        "pr: new feature",
+        "Argos"
+      ],
+      "assignees": [],
+      "createdAt": "2024-08-20T19:24:55Z",
+      "updatedAt": "2024-08-27T14:08:23Z"
+    }
+  ],
+  "assignedCoders": [],
+  "contributors": [
+    {
+      "login": "slorber",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/749374?v=4",
+      "profileUrl": "https://github.com/slorber",
+      "contributions": 1651
+    },
+    {
+      "login": "lex111",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4408379?v=4",
+      "profileUrl": "https://github.com/lex111",
+      "contributions": 644
+    },
+    {
+      "login": "endiliey",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17883920?v=4",
+      "profileUrl": "https://github.com/endiliey",
+      "contributions": 628
+    },
+    {
+      "login": "Josh-Cena",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/55398995?v=4",
+      "profileUrl": "https://github.com/Josh-Cena",
+      "contributions": 615
+    },
+    {
+      "login": "dependabot[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/29110?v=4",
+      "profileUrl": "https://github.com/apps/dependabot",
+      "contributions": 420
+    },
+    {
+      "login": "yangshun",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1315101?v=4",
+      "profileUrl": "https://github.com/yangshun",
+      "contributions": 361
+    },
+    {
+      "login": "JoelMarcey",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3757713?v=4",
+      "profileUrl": "https://github.com/JoelMarcey",
+      "contributions": 293
+    },
+    {
+      "login": "deltice",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/15843721?v=4",
+      "profileUrl": "https://github.com/deltice",
+      "contributions": 139
+    },
+    {
+      "login": "ericnakagawa",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/23874?v=4",
+      "profileUrl": "https://github.com/ericnakagawa",
+      "contributions": 66
+    },
+    {
+      "login": "SamChou19815",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4290500?v=4",
+      "profileUrl": "https://github.com/SamChou19815",
+      "contributions": 55
+    },
+    {
+      "login": "Simek",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/719641?v=4",
+      "profileUrl": "https://github.com/Simek",
+      "contributions": 50
+    },
+    {
+      "login": "hramos",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/165856?v=4",
+      "profileUrl": "https://github.com/hramos",
+      "contributions": 48
+    },
+    {
+      "login": "OzakIOne",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/29860391?v=4",
+      "profileUrl": "https://github.com/OzakIOne",
+      "contributions": 35
+    },
+    {
+      "login": "fanny",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/14113480?v=4",
+      "profileUrl": "https://github.com/fanny",
+      "contributions": 31
+    },
+    {
+      "login": "rickyvetter",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4370652?v=4",
+      "profileUrl": "https://github.com/rickyvetter",
+      "contributions": 30
+    }
+  ]
+}

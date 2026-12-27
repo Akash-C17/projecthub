@@ -1,0 +1,474 @@
+{
+  "id": 24,
+  "slug": "quiz-game-multiplayer",
+  "difficulty": "Beginner",
+  "name": "Quiz Game Multiplayer",
+  "repo": "adrianhajdin/project_corona_tracker",
+  "url": "https://github.com/adrianhajdin/project_corona_tracker",
+  "githubRepo": "adrianhajdin/project_corona_tracker",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:35.938Z",
+  "stats": {
+    "description": "This is a code repository for the corresponding YouTube video. In this tutorial, we are going to build and deploy a corona tracker application. Covered topics: React.js, Chart.js, Material UI, and much more.",
+    "language": "JavaScript",
+    "stars": 1463,
+    "forks": 512,
+    "openIssuesAndPrs": 47,
+    "openIssuesSampled": 7,
+    "openPrsSampled": 30,
+    "assignedCodersCount": 0,
+    "contributorsCount": 1,
+    "license": null,
+    "defaultBranch": "master",
+    "archived": false,
+    "pushedAt": "2024-07-22T14:16:21Z",
+    "updatedAt": "2026-12-21T20:17:06Z"
+  },
+  "issues": [
+    {
+      "number": 57,
+      "title": "Website is breaking.",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/issues/57",
+      "author": "munnokd",
+      "labels": [],
+      "assignees": [],
+      "comments": 4,
+      "createdAt": "2023-04-29T12:47:13Z",
+      "updatedAt": "2025-09-09T14:33:49Z"
+    },
+    {
+      "number": 59,
+      "title": "Deployment cannot be found is showing",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/issues/59",
+      "author": "Darshan2923",
+      "labels": [],
+      "assignees": [],
+      "comments": 4,
+      "createdAt": "2023-07-28T12:40:05Z",
+      "updatedAt": "2025-09-09T14:32:44Z"
+    },
+    {
+      "number": 54,
+      "title": "api not working",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/issues/54",
+      "author": "manavsiddharthgupta",
+      "labels": [],
+      "assignees": [],
+      "comments": 4,
+      "createdAt": "2022-12-22T11:48:55Z",
+      "updatedAt": "2024-03-31T10:00:15Z"
+    },
+    {
+      "number": 47,
+      "title": "data not showing",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/issues/47",
+      "author": "raj-ji",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2022-06-02T11:20:57Z",
+      "updatedAt": "2024-02-15T11:47:46Z"
+    },
+    {
+      "number": 27,
+      "title": "size of chart is too small",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/issues/27",
+      "author": "tduraes",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2020-12-15T17:24:45Z",
+      "updatedAt": "2023-08-05T04:53:07Z"
+    },
+    {
+      "number": 41,
+      "title": "Live site's date display is inverted",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/issues/41",
+      "author": "doriandevtech",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2022-02-28T09:37:21Z",
+      "updatedAt": "2022-02-28T09:37:21Z"
+    },
+    {
+      "number": 37,
+      "title": "A Solution if you encountered problems with Chart.js file",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/issues/37",
+      "author": "fjerbi",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2022-01-06T13:23:08Z",
+      "updatedAt": "2022-01-06T13:23:52Z"
+    }
+  ],
+  "pullRequests": [
+    {
+      "number": 13,
+      "title": "Update Cards.jsx",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/pull/13",
+      "author": "NamaRajeshwer",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2020-06-19T07:44:38Z",
+      "updatedAt": "2020-06-19T07:44:38Z"
+    },
+    {
+      "number": 9,
+      "title": "refactor to hooks in App component",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/pull/9",
+      "author": "rakeshcheekatimala",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2020-05-10T04:50:59Z",
+      "updatedAt": "2020-06-29T08:39:45Z"
+    },
+    {
+      "number": 18,
+      "title": "Update Chart.jsx",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/pull/18",
+      "author": "sreesairaghava",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2020-07-26T12:54:22Z",
+      "updatedAt": "2020-07-26T12:55:34Z"
+    },
+    {
+      "number": 19,
+      "title": "Render a spinner in cards component while fetching data",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/pull/19",
+      "author": "ysherqawi",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2020-09-09T21:25:36Z",
+      "updatedAt": "2020-09-09T22:02:08Z"
+    },
+    {
+      "number": 22,
+      "title": "first open source",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/pull/22",
+      "author": "Shivani-oss",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2020-10-01T14:52:47Z",
+      "updatedAt": "2020-10-01T14:52:47Z"
+    },
+    {
+      "number": 29,
+      "title": "Reverse the data fetch for US Daily Data.",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/pull/29",
+      "author": "mrhappyasthma",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2020-12-31T23:56:55Z",
+      "updatedAt": "2020-12-31T23:56:55Z"
+    },
+    {
+      "number": 30,
+      "title": "Bump axios from 0.19.2 to 0.21.1",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/pull/30",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2021-01-05T23:05:31Z",
+      "updatedAt": "2021-01-05T23:05:34Z"
+    },
+    {
+      "number": 32,
+      "title": "Update data fetching function",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/pull/32",
+      "author": "ghost",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2021-01-23T18:01:21Z",
+      "updatedAt": "2021-01-23T18:01:21Z"
+    },
+    {
+      "number": 33,
+      "title": "Update README.md",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/pull/33",
+      "author": "itsafo",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2021-04-24T19:03:16Z",
+      "updatedAt": "2021-04-24T19:03:40Z"
+    },
+    {
+      "number": 35,
+      "title": "init",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/pull/35",
+      "author": "squid41",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2021-06-27T11:04:18Z",
+      "updatedAt": "2021-06-27T11:04:18Z"
+    },
+    {
+      "number": 38,
+      "title": "Bump ajv from 6.12.0 to 6.12.6",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/pull/38",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-02-14T01:09:30Z",
+      "updatedAt": "2022-02-14T01:09:31Z"
+    },
+    {
+      "number": 40,
+      "title": "Bump url-parse from 1.4.7 to 1.5.10",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/pull/40",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-02-27T19:25:29Z",
+      "updatedAt": "2022-02-27T19:25:30Z"
+    },
+    {
+      "number": 44,
+      "title": "Bump async from 2.6.3 to 2.6.4",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/pull/44",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-04-29T16:32:30Z",
+      "updatedAt": "2022-04-29T16:32:31Z"
+    },
+    {
+      "number": 45,
+      "title": "Add Dockerfile",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/pull/45",
+      "author": "manjularajamani",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2022-06-01T11:58:58Z",
+      "updatedAt": "2022-06-01T11:58:58Z"
+    },
+    {
+      "number": 46,
+      "title": "Bump eventsource from 1.0.7 to 1.1.1",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/pull/46",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-06-01T21:48:58Z",
+      "updatedAt": "2022-06-01T21:48:59Z"
+    },
+    {
+      "number": 48,
+      "title": "Bump moment from 2.24.0 to 2.29.4",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/pull/48",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-07-08T10:03:45Z",
+      "updatedAt": "2022-07-08T10:03:47Z"
+    },
+    {
+      "number": 49,
+      "title": "Bump terser from 4.6.7 to 4.8.1",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/pull/49",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-07-21T16:37:57Z",
+      "updatedAt": "2022-07-21T16:37:58Z"
+    },
+    {
+      "number": 50,
+      "title": "Bump loader-utils and react-scripts",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/pull/50",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-11-14T07:42:16Z",
+      "updatedAt": "2022-11-14T07:42:17Z"
+    },
+    {
+      "number": 51,
+      "title": "Bump decode-uri-component from 0.2.0 to 0.2.2",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/pull/51",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-12-07T21:53:58Z",
+      "updatedAt": "2022-12-07T21:54:00Z"
+    },
+    {
+      "number": 52,
+      "title": "Bump qs from 6.5.2 to 6.5.3",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/pull/52",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-12-12T11:00:18Z",
+      "updatedAt": "2022-12-12T11:00:19Z"
+    },
+    {
+      "number": 53,
+      "title": "Bump express from 4.17.1 to 4.18.2",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/pull/53",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-12-14T12:21:17Z",
+      "updatedAt": "2022-12-14T12:21:18Z"
+    },
+    {
+      "number": 55,
+      "title": "Bump json5 from 1.0.1 to 1.0.2",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/pull/55",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2023-01-06T00:43:13Z",
+      "updatedAt": "2023-01-06T00:43:14Z"
+    },
+    {
+      "number": 56,
+      "title": "Bump minimist from 1.2.5 to 1.2.8",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/pull/56",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2023-03-06T13:22:45Z",
+      "updatedAt": "2023-03-06T13:22:46Z"
+    },
+    {
+      "number": 58,
+      "title": "Update CountryPicker.jsx",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/pull/58",
+      "author": "umair-sfy004",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2023-06-04T17:54:20Z",
+      "updatedAt": "2023-06-04T17:54:52Z"
+    },
+    {
+      "number": 61,
+      "title": "fixed the errors",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/pull/61",
+      "author": "SaayanBiswas98",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2023-10-03T10:02:05Z",
+      "updatedAt": "2023-10-03T10:02:05Z"
+    },
+    {
+      "number": 62,
+      "title": "Second Commit",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/pull/62",
+      "author": "Saikiran121",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2024-01-24T09:20:38Z",
+      "updatedAt": "2024-01-24T09:20:38Z"
+    },
+    {
+      "number": 63,
+      "title": "made ci cd pipelines",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/pull/63",
+      "author": "Pragati0510",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2024-02-02T16:48:32Z",
+      "updatedAt": "2024-02-03T15:33:14Z"
+    },
+    {
+      "number": 64,
+      "title": "Create Dockerfile",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/pull/64",
+      "author": "keerthik24",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2024-04-30T06:22:19Z",
+      "updatedAt": "2024-04-30T06:22:19Z"
+    },
+    {
+      "number": 66,
+      "title": "Update App.js",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/pull/66",
+      "author": "cghaywat",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2024-10-21T10:37:51Z",
+      "updatedAt": "2024-10-21T10:37:51Z"
+    },
+    {
+      "number": 67,
+      "title": " adding new file for learnig github",
+      "url": "https://github.com/adrianhajdin/project_corona_tracker/pull/67",
+      "author": "priyadarshi0811",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2024-12-11T17:50:59Z",
+      "updatedAt": "2024-12-11T17:57:18Z"
+    }
+  ],
+  "assignedCoders": [],
+  "contributors": [
+    {
+      "login": "adrianhajdin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/24898559?v=4",
+      "profileUrl": "https://github.com/adrianhajdin",
+      "contributions": 24
+    }
+  ]
+}

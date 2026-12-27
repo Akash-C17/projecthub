@@ -1,0 +1,135 @@
+{
+  "id": 20,
+  "slug": "wiki-system",
+  "difficulty": "Beginner",
+  "name": "Wiki System",
+  "repo": "Requarks/wiki",
+  "url": "https://github.com/Requarks/wiki",
+  "githubRepo": "Requarks/wiki",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:35.422Z",
+  "stats": {
+    "description": "Wiki.js | Next Generation Open Source Wiki",
+    "language": "TypeScript",
+    "stars": 29544,
+    "forks": 3385,
+    "openIssuesAndPrs": 1,
+    "openIssuesSampled": 1,
+    "openPrsSampled": 0,
+    "assignedCodersCount": 0,
+    "contributorsCount": 15,
+    "license": "AGPL-3.0",
+    "defaultBranch": "scarlett",
+    "archived": false,
+    "pushedAt": "2026-12-27T10:11:57Z",
+    "updatedAt": "2026-12-27T11:44:29Z"
+  },
+  "issues": [
+    {
+      "number": 8292,
+      "title": "READ ME FIRST / IMPORTANT",
+      "url": "https://github.com/requarks/wiki/issues/8292",
+      "author": "NGPixel",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-11-17T06:42:43Z",
+      "updatedAt": "2026-11-17T06:42:54Z"
+    }
+  ],
+  "pullRequests": [],
+  "assignedCoders": [],
+  "contributors": [
+    {
+      "login": "NGPixel",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/15522395?v=4",
+      "profileUrl": "https://github.com/NGPixel",
+      "contributions": 2545
+    },
+    {
+      "login": "regevbr",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5775519?v=4",
+      "profileUrl": "https://github.com/regevbr",
+      "contributions": 14
+    },
+    {
+      "login": "takumi9942",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/18533151?v=4",
+      "profileUrl": "https://github.com/takumi9942",
+      "contributions": 8
+    },
+    {
+      "login": "myml",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/13045857?v=4",
+      "profileUrl": "https://github.com/myml",
+      "contributions": 7
+    },
+    {
+      "login": "Bamieh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6191849?v=4",
+      "profileUrl": "https://github.com/Bamieh",
+      "contributions": 6
+    },
+    {
+      "login": "sbonaime",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/750709?v=4",
+      "profileUrl": "https://github.com/sbonaime",
+      "contributions": 5
+    },
+    {
+      "login": "alancnet",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2042102?v=4",
+      "profileUrl": "https://github.com/alancnet",
+      "contributions": 5
+    },
+    {
+      "login": "broxen",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/10159505?v=4",
+      "profileUrl": "https://github.com/broxen",
+      "contributions": 5
+    },
+    {
+      "login": "hieptuanle",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3164648?v=4",
+      "profileUrl": "https://github.com/hieptuanle",
+      "contributions": 4
+    },
+    {
+      "login": "sesajad",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4471030?v=4",
+      "profileUrl": "https://github.com/sesajad",
+      "contributions": 4
+    },
+    {
+      "login": "scienceasdf",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/20025874?v=4",
+      "profileUrl": "https://github.com/scienceasdf",
+      "contributions": 4
+    },
+    {
+      "login": "EricFromCanada",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3324775?v=4",
+      "profileUrl": "https://github.com/EricFromCanada",
+      "contributions": 3
+    },
+    {
+      "login": "Wani4ka",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31739611?v=4",
+      "profileUrl": "https://github.com/Wani4ka",
+      "contributions": 3
+    },
+    {
+      "login": "mskrip",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17459600?v=4",
+      "profileUrl": "https://github.com/mskrip",
+      "contributions": 3
+    },
+    {
+      "login": "lkho",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7780243?v=4",
+      "profileUrl": "https://github.com/lkho",
+      "contributions": 3
+    }
+  ]
+}

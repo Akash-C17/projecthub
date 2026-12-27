@@ -1,0 +1,17 @@
+{
+  "id": 88,
+  "slug": "property-management-system",
+  "difficulty": "Advanced",
+  "name": "Property Management System",
+  "repo": "property-management-system/pms",
+  "url": "https://github.com/property-management-system/pms",
+  "githubRepo": "property-management-system/pms",
+  "status": "not_found",
+  "error": "GitHub API 404: Not Found",
+  "syncedAt": "2026-12-27T19:00:41.499Z",
+  "stats": null,
+  "issues": [],
+  "pullRequests": [],
+  "assignedCoders": [],
+  "contributors": []
+}

@@ -1,0 +1,17 @@
+{
+  "id": 87,
+  "slug": "ride-sharing-app",
+  "difficulty": "Advanced",
+  "name": "Ride Sharing App",
+  "repo": "alex996/uber-clone",
+  "url": "https://github.com/alex996/uber-clone",
+  "githubRepo": "alex996/uber-clone",
+  "status": "not_found",
+  "error": "GitHub API 404: Not Found",
+  "syncedAt": "2026-12-27T19:00:41.459Z",
+  "stats": null,
+  "issues": [],
+  "pullRequests": [],
+  "assignedCoders": [],
+  "contributors": []
+}

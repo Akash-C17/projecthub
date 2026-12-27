@@ -1,0 +1,138 @@
+{
+  "id": 12,
+  "slug": "authentication-system-oauth",
+  "difficulty": "Beginner",
+  "name": "Authentication System (OAuth)",
+  "repo": "sahat/hackathon-starter",
+  "url": "https://github.com/sahat/hackathon-starter",
+  "githubRepo": "sahat/hackathon-starter",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:34.683Z",
+  "stats": {
+    "description": "A boilerplate for Node.js web applications",
+    "language": "JavaScript",
+    "stars": 35263,
+    "forks": 8083,
+    "openIssuesAndPrs": 1,
+    "openIssuesSampled": 1,
+    "openPrsSampled": 0,
+    "assignedCodersCount": 0,
+    "contributorsCount": 15,
+    "license": "MIT",
+    "defaultBranch": "master",
+    "archived": false,
+    "pushedAt": "2026-12-25T20:30:00Z",
+    "updatedAt": "2026-12-27T06:55:36Z"
+  },
+  "issues": [
+    {
+      "number": 1357,
+      "title": "Integration: Microsoft Login / MS Graph API",
+      "url": "https://github.com/sahat/hackathon-starter/issues/1357",
+      "author": "YasharF",
+      "labels": [
+        "feature",
+        "help wanted"
+      ],
+      "assignees": [],
+      "comments": 3,
+      "createdAt": "2025-05-08T23:44:59Z",
+      "updatedAt": "2026-12-23T12:14:56Z"
+    }
+  ],
+  "pullRequests": [],
+  "assignedCoders": [],
+  "contributors": [
+    {
+      "login": "sahat",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/544954?v=4",
+      "profileUrl": "https://github.com/sahat",
+      "contributions": 1866
+    },
+    {
+      "login": "YasharF",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6448697?v=4",
+      "profileUrl": "https://github.com/YasharF",
+      "contributions": 602
+    },
+    {
+      "login": "dependabot[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/29110?v=4",
+      "profileUrl": "https://github.com/apps/dependabot",
+      "contributions": 276
+    },
+    {
+      "login": "greenkeeperio-bot",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/14790466?v=4",
+      "profileUrl": "https://github.com/greenkeeperio-bot",
+      "contributions": 33
+    },
+    {
+      "login": "nacimgoura",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/9990521?v=4",
+      "profileUrl": "https://github.com/nacimgoura",
+      "contributions": 29
+    },
+    {
+      "login": "GeneralZero",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/963773?v=4",
+      "profileUrl": "https://github.com/GeneralZero",
+      "contributions": 18
+    },
+    {
+      "login": "FX-Wood",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/40310772?v=4",
+      "profileUrl": "https://github.com/FX-Wood",
+      "contributions": 10
+    },
+    {
+      "login": "vanshady",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/13060349?v=4",
+      "profileUrl": "https://github.com/vanshady",
+      "contributions": 8
+    },
+    {
+      "login": "westonplatter",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/492603?v=4",
+      "profileUrl": "https://github.com/westonplatter",
+      "contributions": 8
+    },
+    {
+      "login": "elarb",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/18485279?v=4",
+      "profileUrl": "https://github.com/elarb",
+      "contributions": 7
+    },
+    {
+      "login": "peterblazejewicz",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/14539?v=4",
+      "profileUrl": "https://github.com/peterblazejewicz",
+      "contributions": 6
+    },
+    {
+      "login": "ammit",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2105944?v=4",
+      "profileUrl": "https://github.com/ammit",
+      "contributions": 6
+    },
+    {
+      "login": "hisener",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7688949?v=4",
+      "profileUrl": "https://github.com/hisener",
+      "contributions": 6
+    },
+    {
+      "login": "hemanthsavasere",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/11555217?v=4",
+      "profileUrl": "https://github.com/hemanthsavasere",
+      "contributions": 5
+    },
+    {
+      "login": "sixFingers",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1168472?v=4",
+      "profileUrl": "https://github.com/sixFingers",
+      "contributions": 5
+    }
+  ]
+}

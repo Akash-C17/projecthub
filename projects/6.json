@@ -1,0 +1,17 @@
+{
+  "id": 6,
+  "slug": "recipe-sharing-platform",
+  "difficulty": "Beginner",
+  "name": "Recipe Sharing Platform",
+  "repo": "machadop1407/recipe-site",
+  "url": "https://github.com/machadop1407/recipe-site",
+  "githubRepo": "machadop1407/recipe-site",
+  "status": "not_found",
+  "error": "GitHub API 404: Not Found",
+  "syncedAt": "2026-12-27T19:00:34.500Z",
+  "stats": null,
+  "issues": [],
+  "pullRequests": [],
+  "assignedCoders": [],
+  "contributors": []
+}

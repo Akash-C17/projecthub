@@ -1,0 +1,480 @@
+{
+  "id": 94,
+  "slug": "password-manager",
+  "difficulty": "Advanced",
+  "name": "Password Manager",
+  "repo": "bitwarden/server",
+  "url": "https://github.com/bitwarden/server",
+  "githubRepo": "bitwarden/server",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:42.178Z",
+  "stats": {
+    "description": "Bitwarden infrastructure/backend (API, database, Docker, etc).",
+    "language": "C#",
+    "stars": 20921,
+    "forks": 1896,
+    "openIssuesAndPrs": 359,
+    "openIssuesSampled": 0,
+    "openPrsSampled": 30,
+    "assignedCodersCount": 0,
+    "contributorsCount": 15,
+    "license": "NOASSERTION",
+    "defaultBranch": "main",
+    "archived": false,
+    "pushedAt": "2026-12-27T18:54:13Z",
+    "updatedAt": "2026-12-27T18:50:21Z"
+  },
+  "issues": [],
+  "pullRequests": [
+    {
+      "number": 1775,
+      "title": "Remove icon service dependency on core",
+      "url": "https://github.com/bitwarden/server/pull/1775",
+      "author": "Hinton",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2021-12-17T16:19:36Z",
+      "updatedAt": "2023-12-12T20:07:06Z"
+    },
+    {
+      "number": 1862,
+      "title": "Add Collections to public/groups API endpoint",
+      "url": "https://github.com/bitwarden/server/pull/1862",
+      "author": "Manolachi",
+      "draft": false,
+      "labels": [
+        "community-pr"
+      ],
+      "assignees": [],
+      "createdAt": "2022-02-11T08:51:06Z",
+      "updatedAt": "2023-12-12T20:07:06Z"
+    },
+    {
+      "number": 2705,
+      "title": "Update config.yml",
+      "url": "https://github.com/bitwarden/server/pull/2705",
+      "author": "acostarj",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2023-02-15T20:31:59Z",
+      "updatedAt": "2023-12-12T20:07:07Z"
+    },
+    {
+      "number": 2933,
+      "title": "Added workflow to apply needs-qa label on creation of PRs to master",
+      "url": "https://github.com/bitwarden/server/pull/2933",
+      "author": "trmartin4",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2023-05-12T15:26:52Z",
+      "updatedAt": "2023-12-12T20:07:07Z"
+    },
+    {
+      "number": 2952,
+      "title": "Pm 2023 fido2 authentication",
+      "url": "https://github.com/bitwarden/server/pull/2952",
+      "author": "coroiu",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2023-05-22T15:12:05Z",
+      "updatedAt": "2023-12-12T20:07:07Z"
+    },
+    {
+      "number": 3017,
+      "title": "[AC-1449] Secrets Manager subscription Stripe Integration",
+      "url": "https://github.com/bitwarden/server/pull/3017",
+      "author": "cyprain-okeke",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2023-06-14T11:37:02Z",
+      "updatedAt": "2023-12-12T20:07:07Z"
+    },
+    {
+      "number": 3391,
+      "title": "Pm 2032 troubleshoot actions",
+      "url": "https://github.com/bitwarden/server/pull/3391",
+      "author": "coroiu",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2023-10-31T07:53:16Z",
+      "updatedAt": "2023-12-12T20:07:10Z"
+    },
+    {
+      "number": 3777,
+      "title": "[PM-6170] Explore making responses required and nullable",
+      "url": "https://github.com/bitwarden/server/pull/3777",
+      "author": "Hinton",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2024-02-09T11:46:49Z",
+      "updatedAt": "2024-02-09T13:32:05Z"
+    },
+    {
+      "number": 3140,
+      "title": "[PM-3240] Shrink the database transaction logs after backup",
+      "url": "https://github.com/bitwarden/server/pull/3140",
+      "author": "zadjadr",
+      "draft": false,
+      "labels": [
+        "community-pr"
+      ],
+      "assignees": [],
+      "createdAt": "2023-07-28T11:16:19Z",
+      "updatedAt": "2024-06-19T08:35:12Z"
+    },
+    {
+      "number": 4209,
+      "title": "[PM-8895] Moving the groups controller business logic to a service",
+      "url": "https://github.com/bitwarden/server/pull/4209",
+      "author": "ttalty",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2024-06-20T17:18:52Z",
+      "updatedAt": "2024-06-21T18:29:54Z"
+    },
+    {
+      "number": 5040,
+      "title": "Blazor proof of concept",
+      "url": "https://github.com/bitwarden/server/pull/5040",
+      "author": "jonashendrickx",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2024-11-15T11:31:32Z",
+      "updatedAt": "2025-04-06T09:59:02Z"
+    },
+    {
+      "number": 5641,
+      "title": "[PM-20142] Split GlobalSettings in file in the same namespace",
+      "url": "https://github.com/bitwarden/server/pull/5641",
+      "author": "yurisantosmelo",
+      "draft": false,
+      "labels": [
+        "community-pr",
+        "needs-qa"
+      ],
+      "assignees": [],
+      "createdAt": "2025-04-11T12:01:26Z",
+      "updatedAt": "2025-04-11T12:25:46Z"
+    },
+    {
+      "number": 1720,
+      "title": "Improvements to backup-db.sh/sql to add 4 more features. Allow: Diff dir and suffix. Copy and ln of latest backup",
+      "url": "https://github.com/bitwarden/server/pull/1720",
+      "author": "haneef95",
+      "draft": false,
+      "labels": [
+        "enhancement",
+        "community-pr"
+      ],
+      "assignees": [],
+      "createdAt": "2021-11-17T20:49:02Z",
+      "updatedAt": "2025-06-11T21:28:50Z"
+    },
+    {
+      "number": 6218,
+      "title": "Remove obsolete version attribute from docker compose file.",
+      "url": "https://github.com/bitwarden/server/pull/6218",
+      "author": "heymb",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2025-08-19T03:33:14Z",
+      "updatedAt": "2025-08-21T20:47:06Z"
+    },
+    {
+      "number": 2356,
+      "title": "[PS-1748] Setup should be aware of the Let's Encrypt no random sleep flag",
+      "url": "https://github.com/bitwarden/server/pull/2356",
+      "author": "dlundgren",
+      "draft": false,
+      "labels": [
+        "community-pr"
+      ],
+      "assignees": [],
+      "createdAt": "2022-10-21T13:55:12Z",
+      "updatedAt": "2025-08-26T19:54:33Z"
+    },
+    {
+      "number": 6462,
+      "title": "Clean up Autofill flags in Constants.cs",
+      "url": "https://github.com/bitwarden/server/pull/6462",
+      "author": "differsthecat",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2025-10-17T15:26:56Z",
+      "updatedAt": "2025-10-17T15:39:02Z"
+    },
+    {
+      "number": 6079,
+      "title": "[PM-23702] Feature/billing controller tests",
+      "url": "https://github.com/bitwarden/server/pull/6079",
+      "author": "Alexander-Infante",
+      "draft": false,
+      "labels": [
+        "community-pr"
+      ],
+      "assignees": [],
+      "createdAt": "2025-07-11T00:30:44Z",
+      "updatedAt": "2025-11-28T16:36:04Z"
+    },
+    {
+      "number": 6794,
+      "title": "[BEEEP] Strongly typed OrganizationUser objects",
+      "url": "https://github.com/bitwarden/server/pull/6794",
+      "author": "eliykat",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-01-03T05:25:35Z",
+      "updatedAt": "2026-01-14T00:05:22Z"
+    },
+    {
+      "number": 6947,
+      "title": "[BEEEP] Automate installation using script",
+      "url": "https://github.com/bitwarden/server/pull/6947",
+      "author": "Hinton",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-02-04T11:02:37Z",
+      "updatedAt": "2026-02-09T10:36:45Z"
+    },
+    {
+      "number": 4036,
+      "title": "[PM-7842] Fix validation of IDN emails",
+      "url": "https://github.com/bitwarden/server/pull/4036",
+      "author": "NicolaiSoeborg",
+      "draft": false,
+      "labels": [
+        "community-pr"
+      ],
+      "assignees": [],
+      "createdAt": "2024-04-30T22:31:43Z",
+      "updatedAt": "2026-02-23T14:09:58Z"
+    },
+    {
+      "number": 7082,
+      "title": "[BW Email Template Training] MJML Template Migration",
+      "url": "https://github.com/bitwarden/server/pull/7082",
+      "author": "sbrown-livefront",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-02-25T20:23:17Z",
+      "updatedAt": "2026-02-25T21:11:27Z"
+    },
+    {
+      "number": 7349,
+      "title": "Auth/poc/master password service example",
+      "url": "https://github.com/bitwarden/server/pull/7349",
+      "author": "Patrick-Pimentel-Bitwarden",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-03-30T13:30:33Z",
+      "updatedAt": "2026-04-15T18:33:06Z"
+    },
+    {
+      "number": 5861,
+      "title": "[PM-21941] Single process unified",
+      "url": "https://github.com/bitwarden/server/pull/5861",
+      "author": "justindbaur",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2025-05-23T16:54:00Z",
+      "updatedAt": "2026-04-18T01:41:47Z"
+    },
+    {
+      "number": 7531,
+      "title": "[PM 33923]Add support for multiple organization discounts to organization subscription page",
+      "url": "https://github.com/bitwarden/server/pull/7531",
+      "author": "cyprain-okeke",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-04-22T21:14:29Z",
+      "updatedAt": "2026-04-28T11:32:25Z"
+    },
+    {
+      "number": 7540,
+      "title": "[PM-35830] Proof of Concept Email Change for Users without passwords",
+      "url": "https://github.com/bitwarden/server/pull/7540",
+      "author": "Patrick-Pimentel-Bitwarden",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-04-24T21:52:23Z",
+      "updatedAt": "2026-05-13T20:23:54Z"
+    },
+    {
+      "number": 7567,
+      "title": "Fix EF UserRepository batched UpdateUserData transactional behavior",
+      "url": "https://github.com/bitwarden/server/pull/7567",
+      "author": "carladams1299-lab",
+      "draft": false,
+      "labels": [
+        "community-pr"
+      ],
+      "assignees": [],
+      "createdAt": "2026-04-30T13:22:21Z",
+      "updatedAt": "2026-05-14T17:20:08Z"
+    },
+    {
+      "number": 7653,
+      "title": "[PM-37649] Fix admin panel web vault version fetch error handling",
+      "url": "https://github.com/bitwarden/server/pull/7653",
+      "author": "singhvishalkr",
+      "draft": false,
+      "labels": [
+        "community-pr",
+        "needs-qa"
+      ],
+      "assignees": [],
+      "createdAt": "2026-05-16T07:01:05Z",
+      "updatedAt": "2026-05-16T08:35:45Z"
+    },
+    {
+      "number": 7638,
+      "title": "[SRE-4661] Move push services to explicit additions",
+      "url": "https://github.com/bitwarden/server/pull/7638",
+      "author": "MGibson1",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-05-14T18:23:08Z",
+      "updatedAt": "2026-05-21T15:04:48Z"
+    },
+    {
+      "number": 5150,
+      "title": "[PM-15990] fix(identity): preserve port in IdentityServer Origin URL",
+      "url": "https://github.com/bitwarden/server/pull/5150",
+      "author": "xinghejd",
+      "draft": false,
+      "labels": [
+        "community-pr"
+      ],
+      "assignees": [],
+      "createdAt": "2024-12-13T07:46:54Z",
+      "updatedAt": "2026-05-29T14:45:40Z"
+    },
+    {
+      "number": 7754,
+      "title": "[PM-38452] Refactor Yubico OTP validation and add unit tests",
+      "url": "https://github.com/bitwarden/server/pull/7754",
+      "author": "oyogi",
+      "draft": false,
+      "labels": [
+        "community-pr",
+        "needs-qa"
+      ],
+      "assignees": [],
+      "createdAt": "2026-06-02T14:11:07Z",
+      "updatedAt": "2026-06-06T17:42:28Z"
+    }
+  ],
+  "assignedCoders": [],
+  "contributors": [
+    {
+      "login": "kspearrin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1190944?v=4",
+      "profileUrl": "https://github.com/kspearrin",
+      "contributions": 2576
+    },
+    {
+      "login": "renovate[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/2740?v=4",
+      "profileUrl": "https://github.com/apps/renovate",
+      "contributions": 438
+    },
+    {
+      "login": "eliykat",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31796059?v=4",
+      "profileUrl": "https://github.com/eliykat",
+      "contributions": 324
+    },
+    {
+      "login": "amorask-bitwarden",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/144709477?v=4",
+      "profileUrl": "https://github.com/amorask-bitwarden",
+      "contributions": 275
+    },
+    {
+      "login": "Hinton",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/137855?v=4",
+      "profileUrl": "https://github.com/Hinton",
+      "contributions": 250
+    },
+    {
+      "login": "r-tome",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/108268980?v=4",
+      "profileUrl": "https://github.com/r-tome",
+      "contributions": 235
+    },
+    {
+      "login": "justindbaur",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/19896123?v=4",
+      "profileUrl": "https://github.com/justindbaur",
+      "contributions": 222
+    },
+    {
+      "login": "cyprain-okeke",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/108260115?v=4",
+      "profileUrl": "https://github.com/cyprain-okeke",
+      "contributions": 160
+    },
+    {
+      "login": "cscharf",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3904944?v=4",
+      "profileUrl": "https://github.com/cscharf",
+      "contributions": 148
+    },
+    {
+      "login": "withinfocus",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1046132?v=4",
+      "profileUrl": "https://github.com/withinfocus",
+      "contributions": 143
+    },
+    {
+      "login": "MGibson1",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/18214891?v=4",
+      "profileUrl": "https://github.com/MGibson1",
+      "contributions": 140
+    },
+    {
+      "login": "trmartin4",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/106564991?v=4",
+      "profileUrl": "https://github.com/trmartin4",
+      "contributions": 140
+    },
+    {
+      "login": "vgrassia",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/593223?v=4",
+      "profileUrl": "https://github.com/vgrassia",
+      "contributions": 138
+    },
+    {
+      "login": "jrmccannon",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7258973?v=4",
+      "profileUrl": "https://github.com/jrmccannon",
+      "contributions": 137
+    },
+    {
+      "login": "connerbw",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/133619638?v=4",
+      "profileUrl": "https://github.com/connerbw",
+      "contributions": 123
+    }
+  ]
+}

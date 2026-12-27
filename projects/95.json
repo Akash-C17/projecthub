@@ -1,0 +1,535 @@
+{
+  "id": 95,
+  "slug": "two-factor-authentication-system",
+  "difficulty": "Advanced",
+  "name": "Two-Factor Authentication System",
+  "repo": "google/google-authenticator",
+  "url": "https://github.com/google/google-authenticator",
+  "githubRepo": "google/google-authenticator",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:42.330Z",
+  "stats": {
+    "description": "Open source version of Google Authenticator (except the Android app)",
+    "language": "Java",
+    "stars": 5352,
+    "forks": 1001,
+    "openIssuesAndPrs": 165,
+    "openIssuesSampled": 29,
+    "openPrsSampled": 1,
+    "assignedCodersCount": 1,
+    "contributorsCount": 15,
+    "license": "Apache-2.0",
+    "defaultBranch": "master",
+    "archived": true,
+    "pushedAt": "2020-09-28T13:57:17Z",
+    "updatedAt": "2026-12-22T19:27:28Z"
+  },
+  "issues": [
+    {
+      "number": 721,
+      "title": " Invalid barcode on IOS iphone",
+      "url": "https://github.com/google/google-authenticator/issues/721",
+      "author": "Ilardar",
+      "labels": [
+        "iphone"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2021-03-17T09:36:56Z",
+      "updatedAt": "2021-03-17T14:52:54Z"
+    },
+    {
+      "number": 389,
+      "title": "Cannot rename entries in iOS authenticator app",
+      "url": "https://github.com/google/google-authenticator/issues/389",
+      "author": "ThomasHabets",
+      "labels": [
+        "enhancement",
+        "iphone"
+      ],
+      "assignees": [],
+      "comments": 36,
+      "createdAt": "2014-10-10T08:07:27Z",
+      "updatedAt": "2021-02-10T14:28:43Z"
+    },
+    {
+      "number": 236,
+      "title": "Password protect Google Authenticator App",
+      "url": "https://github.com/google/google-authenticator/issues/236",
+      "author": "ThomasHabets",
+      "labels": [
+        "enhancement"
+      ],
+      "assignees": [],
+      "comments": 15,
+      "createdAt": "2014-10-10T08:06:57Z",
+      "updatedAt": "2020-12-10T18:34:04Z"
+    },
+    {
+      "number": 717,
+      "title": "Colors on codes",
+      "url": "https://github.com/google/google-authenticator/issues/717",
+      "author": "celiorod",
+      "labels": [
+        "enhancement"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2020-12-09T14:08:32Z",
+      "updatedAt": "2020-12-09T14:56:46Z"
+    },
+    {
+      "number": 715,
+      "title": "Invalid barcode during account transfer from android to iphone",
+      "url": "https://github.com/google/google-authenticator/issues/715",
+      "author": "AnshulMalik",
+      "labels": [
+        "bug"
+      ],
+      "assignees": [],
+      "comments": 11,
+      "createdAt": "2020-10-21T15:31:56Z",
+      "updatedAt": "2020-11-29T13:01:47Z"
+    },
+    {
+      "number": 713,
+      "title": "iOS App Crashes Instantly on 14.2",
+      "url": "https://github.com/google/google-authenticator/issues/713",
+      "author": "bencalegari",
+      "labels": [],
+      "assignees": [],
+      "comments": 7,
+      "createdAt": "2020-10-08T21:13:30Z",
+      "updatedAt": "2020-11-22T05:46:32Z"
+    },
+    {
+      "number": 691,
+      "title": "Crashes at startup on iphone 7",
+      "url": "https://github.com/google/google-authenticator/issues/691",
+      "author": "romanbashinsky",
+      "labels": [],
+      "assignees": [],
+      "comments": 9,
+      "createdAt": "2020-02-09T11:08:55Z",
+      "updatedAt": "2020-11-13T07:59:07Z"
+    },
+    {
+      "number": 555,
+      "title": "Search function please !",
+      "url": "https://github.com/google/google-authenticator/issues/555",
+      "author": "udf2457",
+      "labels": [
+        "enhancement",
+        "blackberry",
+        "iphone",
+        "WindowsPhone"
+      ],
+      "assignees": [],
+      "comments": 17,
+      "createdAt": "2016-05-22T11:37:14Z",
+      "updatedAt": "2020-11-05T12:47:19Z"
+    },
+    {
+      "number": 684,
+      "title": "Google authenticator ios app giving invalid code",
+      "url": "https://github.com/google/google-authenticator/issues/684",
+      "author": "umr55766",
+      "labels": [
+        "bug",
+        "iphone"
+      ],
+      "assignees": [],
+      "comments": 6,
+      "createdAt": "2019-09-28T12:03:27Z",
+      "updatedAt": "2020-11-04T01:21:04Z"
+    },
+    {
+      "number": 455,
+      "title": "Folders to organize entries",
+      "url": "https://github.com/google/google-authenticator/issues/455",
+      "author": "ThomasHabets",
+      "labels": [
+        "enhancement",
+        "blackberry",
+        "iphone"
+      ],
+      "assignees": [],
+      "comments": 12,
+      "createdAt": "2014-10-10T08:07:40Z",
+      "updatedAt": "2020-10-30T17:05:12Z"
+    },
+    {
+      "number": 712,
+      "title": "Cannot transfer account without a name to a new device",
+      "url": "https://github.com/google/google-authenticator/issues/712",
+      "author": "paulmdavies",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2020-10-08T14:25:05Z",
+      "updatedAt": "2020-10-08T14:25:39Z"
+    },
+    {
+      "number": 476,
+      "title": "Widget support for iOS",
+      "url": "https://github.com/google/google-authenticator/issues/476",
+      "author": "markfalk",
+      "labels": [
+        "enhancement",
+        "iphone"
+      ],
+      "assignees": [],
+      "comments": 12,
+      "createdAt": "2015-01-26T18:13:51Z",
+      "updatedAt": "2020-10-05T14:41:55Z"
+    },
+    {
+      "number": 680,
+      "title": "ios project miss google-toolbox-for-mac and zxing  floder",
+      "url": "https://github.com/google/google-authenticator/issues/680",
+      "author": "iphoneten",
+      "labels": [],
+      "assignees": [],
+      "comments": 7,
+      "createdAt": "2019-08-21T09:12:20Z",
+      "updatedAt": "2020-09-28T04:15:10Z"
+    },
+    {
+      "number": 685,
+      "title": "Add support for token image via URI",
+      "url": "https://github.com/google/google-authenticator/issues/685",
+      "author": "pkishan1990",
+      "labels": [
+        "enhancement"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2019-10-08T19:26:27Z",
+      "updatedAt": "2020-09-14T08:05:20Z"
+    },
+    {
+      "number": 521,
+      "title": "Respect period parameter in otpauth URI.",
+      "url": "https://github.com/google/google-authenticator/issues/521",
+      "author": "thomasdarimont",
+      "labels": [
+        "enhancement",
+        "libpam",
+        "blackberry",
+        "iphone"
+      ],
+      "assignees": [],
+      "comments": 6,
+      "createdAt": "2015-10-05T08:26:28Z",
+      "updatedAt": "2020-09-08T10:16:14Z"
+    },
+    {
+      "number": 703,
+      "title": "I Need to set QR code by base64",
+      "url": "https://github.com/google/google-authenticator/issues/703",
+      "author": "drinkmuffin",
+      "labels": [
+        "question"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2020-07-13T04:04:02Z",
+      "updatedAt": "2020-07-13T08:56:38Z"
+    },
+    {
+      "number": 673,
+      "title": "iPhone restore lost",
+      "url": "https://github.com/google/google-authenticator/issues/673",
+      "author": "mbettan",
+      "labels": [
+        "question",
+        "iCloudAccount"
+      ],
+      "assignees": [],
+      "comments": 3,
+      "createdAt": "2019-04-11T04:01:47Z",
+      "updatedAt": "2020-06-17T17:22:38Z"
+    },
+    {
+      "number": 458,
+      "title": "Authenticator different codes on my 2 Iphone",
+      "url": "https://github.com/google/google-authenticator/issues/458",
+      "author": "ThomasHabets",
+      "labels": [
+        "bug",
+        "Type-Defect",
+        "Priority-Medium",
+        "iphone"
+      ],
+      "assignees": [],
+      "comments": 7,
+      "createdAt": "2014-10-10T08:07:41Z",
+      "updatedAt": "2020-05-19T10:21:11Z"
+    },
+    {
+      "number": 663,
+      "title": "Code dont refresh until scroll",
+      "url": "https://github.com/google/google-authenticator/issues/663",
+      "author": "strangegt",
+      "labels": [
+        "iphone"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2018-12-29T19:57:31Z",
+      "updatedAt": "2020-05-13T07:47:51Z"
+    },
+    {
+      "number": 559,
+      "title": "iOS Only - Inconsistent handling of spaces in QR codes. ",
+      "url": "https://github.com/google/google-authenticator/issues/559",
+      "author": "CassMidnight",
+      "labels": [
+        "bug",
+        "iphone"
+      ],
+      "assignees": [],
+      "comments": 10,
+      "createdAt": "2016-06-28T00:20:13Z",
+      "updatedAt": "2020-05-05T09:56:24Z"
+    },
+    {
+      "number": 695,
+      "title": "A problem with hotmail.com Google Accounts \"user@hotmail.com like Google Account\" do not have the code email to verify",
+      "url": "https://github.com/google/google-authenticator/issues/695",
+      "author": "Neustradamus",
+      "labels": [
+        "invalid"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2020-04-14T04:12:45Z",
+      "updatedAt": "2020-04-14T08:23:23Z"
+    },
+    {
+      "number": 693,
+      "title": "API exposed to Scan the QRcode instead of Google Autheticator Mobile App",
+      "url": "https://github.com/google/google-authenticator/issues/693",
+      "author": "knowxyz",
+      "labels": [
+        "enhancement"
+      ],
+      "assignees": [],
+      "comments": 4,
+      "createdAt": "2020-04-07T14:30:34Z",
+      "updatedAt": "2020-04-07T17:41:42Z"
+    },
+    {
+      "number": 604,
+      "title": "Can the default of google authenticator produce totp changed into 10 minutes?",
+      "url": "https://github.com/google/google-authenticator/issues/604",
+      "author": "bagasprstyadi",
+      "labels": [
+        "enhancement"
+      ],
+      "assignees": [],
+      "comments": 3,
+      "createdAt": "2017-07-17T10:08:58Z",
+      "updatedAt": "2020-04-07T15:52:45Z"
+    },
+    {
+      "number": 679,
+      "title": "Suggestion: Can you please add a search funtion to Google Authenticator",
+      "url": "https://github.com/google/google-authenticator/issues/679",
+      "author": "cryptosurance",
+      "labels": [],
+      "assignees": [],
+      "comments": 5,
+      "createdAt": "2019-08-01T20:17:01Z",
+      "updatedAt": "2020-04-03T19:27:48Z"
+    },
+    {
+      "number": 621,
+      "title": "enhancement: add apple watch app",
+      "url": "https://github.com/google/google-authenticator/issues/621",
+      "author": "brxxn",
+      "labels": [
+        "enhancement",
+        "iphone"
+      ],
+      "assignees": [],
+      "comments": 23,
+      "createdAt": "2017-12-28T03:53:59Z",
+      "updatedAt": "2020-03-31T14:14:14Z"
+    },
+    {
+      "number": 674,
+      "title": "URI issue with IOS",
+      "url": "https://github.com/google/google-authenticator/issues/674",
+      "author": "jacksnipe24",
+      "labels": [
+        "iphone"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2019-04-19T13:56:22Z",
+      "updatedAt": "2020-03-17T19:45:34Z"
+    },
+    {
+      "number": 401,
+      "title": "Security Problem: Screenshot Function",
+      "url": "https://github.com/google/google-authenticator/issues/401",
+      "author": "ThomasHabets",
+      "labels": [
+        "bug",
+        "blackberry",
+        "iphone"
+      ],
+      "assignees": [
+        {
+          "login": "ThomasHabets",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6056?v=4",
+          "profileUrl": "https://github.com/ThomasHabets"
+        }
+      ],
+      "comments": 13,
+      "createdAt": "2014-10-10T08:07:30Z",
+      "updatedAt": "2020-03-09T10:23:08Z"
+    },
+    {
+      "number": 690,
+      "title": "App refuses some valid secrets",
+      "url": "https://github.com/google/google-authenticator/issues/690",
+      "author": "marcomarsala",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2020-01-28T09:14:01Z",
+      "updatedAt": "2020-01-28T10:35:38Z"
+    },
+    {
+      "number": 609,
+      "title": "can't find file",
+      "url": "https://github.com/google/google-authenticator/issues/609",
+      "author": "AlexYang1949",
+      "labels": [
+        "question",
+        "iphone"
+      ],
+      "assignees": [],
+      "comments": 3,
+      "createdAt": "2017-08-18T05:51:28Z",
+      "updatedAt": "2019-10-22T06:52:15Z"
+    }
+  ],
+  "pullRequests": [
+    {
+      "number": 707,
+      "title": "#652 Support padding for Base32 encoded secrets on iOS",
+      "url": "https://github.com/google/google-authenticator/pull/707",
+      "author": "tlamp",
+      "draft": false,
+      "labels": [
+        "cla: no"
+      ],
+      "assignees": [],
+      "createdAt": "2020-09-01T08:32:54Z",
+      "updatedAt": "2020-09-01T08:32:59Z"
+    }
+  ],
+  "assignedCoders": [
+    {
+      "login": "ThomasHabets",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6056?v=4",
+      "profileUrl": "https://github.com/ThomasHabets"
+    }
+  ],
+  "contributors": [
+    {
+      "login": "ThomasHabets",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6056?v=4",
+      "profileUrl": "https://github.com/ThomasHabets",
+      "contributions": 37
+    },
+    {
+      "login": "dmolik",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1488837?v=4",
+      "profileUrl": "https://github.com/dmolik",
+      "contributions": 8
+    },
+    {
+      "login": "reedloden",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/352251?v=4",
+      "profileUrl": "https://github.com/reedloden",
+      "contributions": 6
+    },
+    {
+      "login": "hawicz",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/763777?v=4",
+      "profileUrl": "https://github.com/hawicz",
+      "contributions": 3
+    },
+    {
+      "login": "jasonbking",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1008008?v=4",
+      "profileUrl": "https://github.com/jasonbking",
+      "contributions": 2
+    },
+    {
+      "login": "vapier",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/176950?v=4",
+      "profileUrl": "https://github.com/vapier",
+      "contributions": 2
+    },
+    {
+      "login": "lxv",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1509898?v=4",
+      "profileUrl": "https://github.com/lxv",
+      "contributions": 2
+    },
+    {
+      "login": "tg123",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/170430?v=4",
+      "profileUrl": "https://github.com/tg123",
+      "contributions": 1
+    },
+    {
+      "login": "saivert",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/63738?v=4",
+      "profileUrl": "https://github.com/saivert",
+      "contributions": 1
+    },
+    {
+      "login": "ngie-eign",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1574099?v=4",
+      "profileUrl": "https://github.com/ngie-eign",
+      "contributions": 1
+    },
+    {
+      "login": "minternl",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/11640550?v=4",
+      "profileUrl": "https://github.com/minternl",
+      "contributions": 1
+    },
+    {
+      "login": "wernight",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/145667?v=4",
+      "profileUrl": "https://github.com/wernight",
+      "contributions": 1
+    },
+    {
+      "login": "timothybasanov",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/991036?v=4",
+      "profileUrl": "https://github.com/timothybasanov",
+      "contributions": 1
+    },
+    {
+      "login": "shelt",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8432031?v=4",
+      "profileUrl": "https://github.com/shelt",
+      "contributions": 1
+    },
+    {
+      "login": "pfumagalli",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/366777?v=4",
+      "profileUrl": "https://github.com/pfumagalli",
+      "contributions": 1
+    }
+  ]
+}

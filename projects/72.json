@@ -1,0 +1,17 @@
+{
+  "id": 72,
+  "slug": "slack-clone",
+  "difficulty": "Advanced",
+  "name": "Slack Clone",
+  "repo": "pusher/slack-clone-client",
+  "url": "https://github.com/pusher/slack-clone-client",
+  "githubRepo": "pusher/slack-clone-client",
+  "status": "not_found",
+  "error": "GitHub API 404: Not Found",
+  "syncedAt": "2026-12-27T19:00:40.303Z",
+  "stats": null,
+  "issues": [],
+  "pullRequests": [],
+  "assignedCoders": [],
+  "contributors": []
+}

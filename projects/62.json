@@ -1,0 +1,653 @@
+{
+  "id": 62,
+  "slug": "cms-platform-wordpress-alternative",
+  "difficulty": "Intermediate",
+  "name": "CMS Platform (WordPress Alternative)",
+  "repo": "strapi/strapi",
+  "url": "https://github.com/strapi/strapi",
+  "githubRepo": "strapi/strapi",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:39.478Z",
+  "stats": {
+    "description": "🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
+    "language": "TypeScript",
+    "stars": 73666,
+    "forks": 9982,
+    "openIssuesAndPrs": 521,
+    "openIssuesSampled": 6,
+    "openPrsSampled": 30,
+    "assignedCodersCount": 2,
+    "contributorsCount": 15,
+    "license": "NOASSERTION",
+    "defaultBranch": "develop",
+    "archived": false,
+    "pushedAt": "2026-12-26T22:08:55Z",
+    "updatedAt": "2026-12-27T18:48:10Z"
+  },
+  "issues": [
+    {
+      "number": 25861,
+      "title": "fix: typescript v7 will not allow `moduleResolution` `node`",
+      "url": "https://github.com/strapi/strapi/issues/25861",
+      "author": "dargmuesli",
+      "labels": [
+        "issue: bug",
+        "source: typescript",
+        "version: 5"
+      ],
+      "assignees": [
+        {
+          "login": "nclsndr",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/5462986?v=4",
+          "profileUrl": "https://github.com/nclsndr"
+        }
+      ],
+      "comments": 7,
+      "createdAt": "2026-03-30T23:21:50Z",
+      "updatedAt": "2026-12-27T09:02:16Z"
+    },
+    {
+      "number": 28770,
+      "title": "[Bug]: HTTPS requests through server.proxy fail the TLS handshake since 5.41.0 (global-agent 4.1.3)",
+      "url": "https://github.com/strapi/strapi/issues/28770",
+      "author": "kasonde",
+      "labels": [
+        "issue: bug",
+        "severity: high",
+        "status: confirmed",
+        "source: core:strapi",
+        "flag: EE",
+        "version: 5",
+        "source: core:core",
+        "support-power-up"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-11-23T14:04:50Z",
+      "updatedAt": "2026-12-27T00:51:49Z"
+    },
+    {
+      "number": 27433,
+      "title": "MCP create and update replies report every to-many relation as an empty array",
+      "url": "https://github.com/strapi/strapi/issues/27433",
+      "author": "truecourse-agent",
+      "labels": [
+        "issue: bug",
+        "severity: high",
+        "source: core:content-manager",
+        "version: 5"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-08-20T23:32:32Z",
+      "updatedAt": "2026-12-26T01:27:13Z"
+    },
+    {
+      "number": 27432,
+      "title": "Relation write with set: null returns success and clears nothing",
+      "url": "https://github.com/strapi/strapi/issues/27432",
+      "author": "truecourse-agent",
+      "labels": [
+        "issue: bug",
+        "severity: high",
+        "source: core:database",
+        "status: pending reproduction",
+        "version: 5",
+        "scope:relations"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-08-20T23:30:43Z",
+      "updatedAt": "2026-12-26T01:27:10Z"
+    },
+    {
+      "number": 28038,
+      "title": "Content Manager: no field-level error shown for an invalid link in a Blocks (Rich Text) field",
+      "url": "https://github.com/strapi/strapi/issues/28038",
+      "author": "benz-zyres",
+      "labels": [
+        "issue: bug",
+        "severity: medium",
+        "source: core:content-manager",
+        "status: pending reproduction",
+        "version: 5"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-10-13T14:41:34Z",
+      "updatedAt": "2026-12-25T10:33:04Z"
+    },
+    {
+      "number": 27247,
+      "title": "Landing on a locale-restricted single/collection type with no locale specified still crashes with a generic Forbidden/Whoops error",
+      "url": "https://github.com/strapi/strapi/issues/27247",
+      "author": "MarionLemaire",
+      "labels": [
+        "issue: bug",
+        "severity: medium",
+        "status: pending reproduction",
+        "source: plugin:i18n",
+        "version: 5"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-08-04T15:41:24Z",
+      "updatedAt": "2026-12-25T10:32:46Z"
+    }
+  ],
+  "pullRequests": [
+    {
+      "number": 26764,
+      "title": "chore(*): you probably dont need lodash eslint driven refactor",
+      "url": "https://github.com/strapi/strapi/pull/26764",
+      "author": "nclsndr",
+      "draft": true,
+      "labels": [
+        "AI Review"
+      ],
+      "assignees": [
+        {
+          "login": "nclsndr",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/5462986?v=4",
+          "profileUrl": "https://github.com/nclsndr"
+        }
+      ],
+      "createdAt": "2026-06-24T00:42:57Z",
+      "updatedAt": "2026-09-01T12:27:32Z"
+    },
+    {
+      "number": 27697,
+      "title": "chore(lint): run oxlint on staged files",
+      "url": "https://github.com/strapi/strapi/pull/27697",
+      "author": "nclsndr",
+      "draft": true,
+      "labels": [
+        "source: tooling",
+        "pr: chore"
+      ],
+      "assignees": [
+        {
+          "login": "nclsndr",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/5462986?v=4",
+          "profileUrl": "https://github.com/nclsndr"
+        }
+      ],
+      "createdAt": "2026-09-17T10:49:30Z",
+      "updatedAt": "2026-09-17T15:36:59Z"
+    },
+    {
+      "number": 28145,
+      "title": "chore(upgrade): codemod to drop deprecated moduleResolution from app tsconfig",
+      "url": "https://github.com/strapi/strapi/pull/28145",
+      "author": "nclsndr",
+      "draft": true,
+      "labels": [],
+      "assignees": [
+        {
+          "login": "nclsndr",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/5462986?v=4",
+          "profileUrl": "https://github.com/nclsndr"
+        }
+      ],
+      "createdAt": "2026-10-20T15:35:17Z",
+      "updatedAt": "2026-11-05T16:44:07Z"
+    },
+    {
+      "number": 28924,
+      "title": "chore(deps): update Browserslist db",
+      "url": "https://github.com/strapi/strapi/pull/28924",
+      "author": "github-actions[bot]",
+      "draft": false,
+      "labels": [
+        "source: dependencies",
+        "pr: chore"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-01T02:06:54Z",
+      "updatedAt": "2026-12-15T02:06:19Z"
+    },
+    {
+      "number": 29192,
+      "title": "chore(content-manager): clean up the mcp write schemas after review",
+      "url": "https://github.com/strapi/strapi/pull/29192",
+      "author": "giu1io",
+      "draft": true,
+      "labels": [
+        "source: core:content-manager",
+        "pr: chore"
+      ],
+      "assignees": [
+        {
+          "login": "giu1io",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6680957?v=4",
+          "profileUrl": "https://github.com/giu1io"
+        }
+      ],
+      "createdAt": "2026-12-16T11:51:32Z",
+      "updatedAt": "2026-12-17T10:08:37Z"
+    },
+    {
+      "number": 29253,
+      "title": "enhancement(i18n): migrate validation from Yup to Zod and remove yup dependency",
+      "url": "https://github.com/strapi/strapi/pull/29253",
+      "author": "ben-is-my-name",
+      "draft": true,
+      "labels": [
+        "source: plugin:i18n",
+        "pr: enhancement"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-18T15:04:44Z",
+      "updatedAt": "2026-12-21T16:08:49Z"
+    },
+    {
+      "number": 28484,
+      "title": "fix(data-transfer): fail the export when the archive file cannot be written",
+      "url": "https://github.com/strapi/strapi/pull/28484",
+      "author": "ben-is-my-name",
+      "draft": false,
+      "labels": [
+        "pr: fix",
+        "source: core:data-transfer"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-06T10:57:47Z",
+      "updatedAt": "2026-12-21T16:09:00Z"
+    },
+    {
+      "number": 29255,
+      "title": "fix(core)!: replace config arrays instead of merging them by index",
+      "url": "https://github.com/strapi/strapi/pull/29255",
+      "author": "ben-is-my-name",
+      "draft": false,
+      "labels": [
+        "flag: 💥 breaking change",
+        "flag: migration guide",
+        "pr: fix",
+        "source: core:core",
+        "needs-qa",
+        "flag: release note",
+        "v6"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-18T15:36:59Z",
+      "updatedAt": "2026-12-21T16:09:10Z"
+    },
+    {
+      "number": 27192,
+      "title": "feat(graphql): surface componentKey on GraphQL and OpenAPI",
+      "url": "https://github.com/strapi/strapi/pull/27192",
+      "author": "ben-is-my-name",
+      "draft": true,
+      "labels": [
+        "source: plugin:graphql",
+        "pr: feature"
+      ],
+      "assignees": [],
+      "createdAt": "2026-07-31T17:15:30Z",
+      "updatedAt": "2026-12-21T16:11:29Z"
+    },
+    {
+      "number": 27206,
+      "title": "feat(database): twin componentKey across draft/published pairs",
+      "url": "https://github.com/strapi/strapi/pull/27206",
+      "author": "ben-is-my-name",
+      "draft": true,
+      "labels": [
+        "source: core:database",
+        "pr: feature"
+      ],
+      "assignees": [],
+      "createdAt": "2026-08-03T08:04:19Z",
+      "updatedAt": "2026-12-21T16:11:57Z"
+    },
+    {
+      "number": 29166,
+      "title": "feat(v6): add Providers.GraphQL contract and createGraphQLProvider factory",
+      "url": "https://github.com/strapi/strapi/pull/29166",
+      "author": "ben-is-my-name",
+      "draft": true,
+      "labels": [
+        "pr: feature",
+        "source: core:core",
+        "qa-skipped",
+        "v6"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-15T07:47:45Z",
+      "updatedAt": "2026-12-21T16:22:42Z"
+    },
+    {
+      "number": 29197,
+      "title": "feat(database): add explicit migrations and schemaSync modes",
+      "url": "https://github.com/strapi/strapi/pull/29197",
+      "author": "ben-is-my-name",
+      "draft": true,
+      "labels": [
+        "source: core:database",
+        "pr: feature",
+        "needs-qa",
+        "v6"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-16T15:13:09Z",
+      "updatedAt": "2026-12-21T16:23:02Z"
+    },
+    {
+      "number": 29198,
+      "title": "ci: add v6/develop to workflow branch triggers",
+      "url": "https://github.com/strapi/strapi/pull/29198",
+      "author": "ben-is-my-name",
+      "draft": false,
+      "labels": [
+        "source: tooling",
+        "pr: chore"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-16T15:18:01Z",
+      "updatedAt": "2026-12-21T20:10:41Z"
+    },
+    {
+      "number": 29273,
+      "title": "feat(deployer): add strapi dep provision to set up an ubuntu server",
+      "url": "https://github.com/strapi/strapi/pull/29273",
+      "author": "cache-your-dreams",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-19T20:04:24Z",
+      "updatedAt": "2026-12-22T08:10:31Z"
+    },
+    {
+      "number": 29274,
+      "title": "docs(deployer): add a health check example and fix the backup example",
+      "url": "https://github.com/strapi/strapi/pull/29274",
+      "author": "cache-your-dreams",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-19T21:46:50Z",
+      "updatedAt": "2026-12-22T08:10:35Z"
+    },
+    {
+      "number": 29156,
+      "title": "fix(dependencies): declare typescript as an optional peer dependency",
+      "url": "https://github.com/strapi/strapi/pull/29156",
+      "author": "08Uzair",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-14T08:20:27Z",
+      "updatedAt": "2026-12-22T09:47:55Z"
+    },
+    {
+      "number": 29161,
+      "title": "fix(database): report a failed connection initialize to the pool",
+      "url": "https://github.com/strapi/strapi/pull/29161",
+      "author": "lumpen-mya",
+      "draft": false,
+      "labels": [
+        "community"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-14T17:17:32Z",
+      "updatedAt": "2026-12-22T09:47:55Z"
+    },
+    {
+      "number": 29181,
+      "title": "fix(admin): bulk permission edits skip nested fields named conditions",
+      "url": "https://github.com/strapi/strapi/pull/29181",
+      "author": "damianfarina",
+      "draft": false,
+      "labels": [
+        "community"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-15T20:45:50Z",
+      "updatedAt": "2026-12-22T09:47:55Z"
+    },
+    {
+      "number": 29186,
+      "title": "fix(users-permissions): handle missing registration request body",
+      "url": "https://github.com/strapi/strapi/pull/29186",
+      "author": "Anupam441",
+      "draft": false,
+      "labels": [
+        "community"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-16T06:57:47Z",
+      "updatedAt": "2026-12-22T09:47:55Z"
+    },
+    {
+      "number": 29187,
+      "title": "fix(admin): onboarding stalls when the analytics request is blocked",
+      "url": "https://github.com/strapi/strapi/pull/29187",
+      "author": "akash-dabhi-qed",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-16T07:15:56Z",
+      "updatedAt": "2026-12-22T09:47:55Z"
+    },
+    {
+      "number": 29190,
+      "title": "fix(content-manager): relation links open a no permissions page when the target can't be read",
+      "url": "https://github.com/strapi/strapi/pull/29190",
+      "author": "jasleenkaur-qed42",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-16T10:36:22Z",
+      "updatedAt": "2026-12-22T09:47:55Z"
+    },
+    {
+      "number": 29195,
+      "title": "fix(admin): unsupported admin locales are dropped without a warning",
+      "url": "https://github.com/strapi/strapi/pull/29195",
+      "author": "akash-dabhi-qed",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-16T12:50:02Z",
+      "updatedAt": "2026-12-22T09:47:55Z"
+    },
+    {
+      "number": 29202,
+      "title": "fix(content-type-builder): field lists have a heavier shadow and a second one when empty",
+      "url": "https://github.com/strapi/strapi/pull/29202",
+      "author": "MiloAgudelo",
+      "draft": false,
+      "labels": [
+        "community"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-16T17:58:26Z",
+      "updatedAt": "2026-12-22T09:47:55Z"
+    },
+    {
+      "number": 29203,
+      "title": "fix(i18n): skip ai-localization-jobs requests when they cannot return a job",
+      "url": "https://github.com/strapi/strapi/pull/29203",
+      "author": "SalahAdDin",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-16T18:40:07Z",
+      "updatedAt": "2026-12-22T09:47:55Z"
+    },
+    {
+      "number": 29207,
+      "title": "enhancement(strapi): keep the TS program across develop restarts",
+      "url": "https://github.com/strapi/strapi/pull/29207",
+      "author": "hood",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-16T18:59:26Z",
+      "updatedAt": "2026-12-22T09:47:55Z"
+    },
+    {
+      "number": 29208,
+      "title": "fix(content-manager): keep the populate of single type lookups",
+      "url": "https://github.com/strapi/strapi/pull/29208",
+      "author": "hood",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-16T18:59:29Z",
+      "updatedAt": "2026-12-22T09:47:55Z"
+    },
+    {
+      "number": 29209,
+      "title": "enhancement(strapi): load cloud commands only when they can run",
+      "url": "https://github.com/strapi/strapi/pull/29209",
+      "author": "hood",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-16T18:59:31Z",
+      "updatedAt": "2026-12-22T09:47:55Z"
+    },
+    {
+      "number": 29210,
+      "title": "chore(core): remove unused package-path helper and stop inlining the whole package.json",
+      "url": "https://github.com/strapi/strapi/pull/29210",
+      "author": "unrevised6419",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-16T20:14:06Z",
+      "updatedAt": "2026-12-22T09:47:55Z"
+    },
+    {
+      "number": 29213,
+      "title": "fix(content-manager): count draft relations for non-DP list views",
+      "url": "https://github.com/strapi/strapi/pull/29213",
+      "author": "08Uzair",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-17T02:20:48Z",
+      "updatedAt": "2026-12-22T09:47:55Z"
+    },
+    {
+      "number": 29214,
+      "title": "fix(content-manager): list view ignores draft relations of types without draft and publish",
+      "url": "https://github.com/strapi/strapi/pull/29214",
+      "author": "arnavsharma93",
+      "draft": false,
+      "labels": [
+        "community"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-17T02:36:49Z",
+      "updatedAt": "2026-12-22T09:47:55Z"
+    }
+  ],
+  "assignedCoders": [
+    {
+      "login": "nclsndr",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5462986?v=4",
+      "profileUrl": "https://github.com/nclsndr"
+    },
+    {
+      "login": "giu1io",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6680957?v=4",
+      "profileUrl": "https://github.com/giu1io"
+    }
+  ],
+  "contributors": [
+    {
+      "login": "soupette",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/13311463?v=4",
+      "profileUrl": "https://github.com/soupette",
+      "contributions": 4561
+    },
+    {
+      "login": "alexandrebodin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6065744?v=4",
+      "profileUrl": "https://github.com/alexandrebodin",
+      "contributions": 4425
+    },
+    {
+      "login": "lauriejim",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5716596?v=4",
+      "profileUrl": "https://github.com/lauriejim",
+      "contributions": 3138
+    },
+    {
+      "login": "Convly",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/25851739?v=4",
+      "profileUrl": "https://github.com/Convly",
+      "contributions": 1784
+    },
+    {
+      "login": "Aurelsicoko",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4144726?v=4",
+      "profileUrl": "https://github.com/Aurelsicoko",
+      "contributions": 1307
+    },
+    {
+      "login": "Marc-Roig",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/20578351?v=4",
+      "profileUrl": "https://github.com/Marc-Roig",
+      "contributions": 1275
+    },
+    {
+      "login": "ronronscelestes",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/71838159?v=4",
+      "profileUrl": "https://github.com/ronronscelestes",
+      "contributions": 1056
+    },
+    {
+      "login": "joshuaellis",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/37798644?v=4",
+      "profileUrl": "https://github.com/joshuaellis",
+      "contributions": 902
+    },
+    {
+      "login": "simotae14",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2589748?v=4",
+      "profileUrl": "https://github.com/simotae14",
+      "contributions": 841
+    },
+    {
+      "login": "petersg83",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/11708220?v=4",
+      "profileUrl": "https://github.com/petersg83",
+      "contributions": 818
+    },
+    {
+      "login": "virginieky",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3142866?v=4",
+      "profileUrl": "https://github.com/virginieky",
+      "contributions": 810
+    },
+    {
+      "login": "dependabot[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/29110?v=4",
+      "profileUrl": "https://github.com/apps/dependabot",
+      "contributions": 783
+    },
+    {
+      "login": "remidej",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8087692?v=4",
+      "profileUrl": "https://github.com/remidej",
+      "contributions": 777
+    },
+    {
+      "login": "Bassel17",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/37274596?v=4",
+      "profileUrl": "https://github.com/Bassel17",
+      "contributions": 686
+    },
+    {
+      "login": "HichamELBSI",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7756284?v=4",
+      "profileUrl": "https://github.com/HichamELBSI",
+      "contributions": 636
+    }
+  ]
+}

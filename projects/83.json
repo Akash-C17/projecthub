@@ -1,0 +1,128 @@
+{
+  "id": 83,
+  "slug": "jira-clone",
+  "difficulty": "Advanced",
+  "name": "Jira Clone",
+  "repo": "oldboyxx/jira_clone",
+  "url": "https://github.com/oldboyxx/jira_clone",
+  "githubRepo": "oldboyxx/jira_clone",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:40.926Z",
+  "stats": {
+    "description": "A simplified Jira clone built with React/Babel (Client), and Node/TypeScript (API). Auto formatted with Prettier, tested with Cypress.",
+    "language": "JavaScript",
+    "stars": 11050,
+    "forks": 2129,
+    "openIssuesAndPrs": 10,
+    "openIssuesSampled": 0,
+    "openPrsSampled": 8,
+    "assignedCodersCount": 0,
+    "contributorsCount": 1,
+    "license": "MIT",
+    "defaultBranch": "master",
+    "archived": false,
+    "pushedAt": "2024-06-20T03:45:15Z",
+    "updatedAt": "2026-12-27T03:28:22Z"
+  },
+  "issues": [],
+  "pullRequests": [
+    {
+      "number": 33,
+      "title": "update the docs",
+      "url": "https://github.com/oldboyxx/jira_clone/pull/33",
+      "author": "Farkadi06",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2021-07-22T11:05:27Z",
+      "updatedAt": "2022-08-04T08:16:16Z"
+    },
+    {
+      "number": 36,
+      "title": "Upgrade to Webpack 5",
+      "url": "https://github.com/oldboyxx/jira_clone/pull/36",
+      "author": "mlshv",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2022-02-17T17:28:59Z",
+      "updatedAt": "2022-09-08T06:01:18Z"
+    },
+    {
+      "number": 42,
+      "title": "Add `editor.rulers` VSCode rule to match with prettier `printWidth` in `.prettierrc` config file.",
+      "url": "https://github.com/oldboyxx/jira_clone/pull/42",
+      "author": "AliBayatMokhtari",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2022-09-08T17:32:28Z",
+      "updatedAt": "2022-09-09T14:02:33Z"
+    },
+    {
+      "number": 41,
+      "title": "Some updates to your readme. ",
+      "url": "https://github.com/oldboyxx/jira_clone/pull/41",
+      "author": "NuclearMachine",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2022-09-08T08:00:56Z",
+      "updatedAt": "2022-09-12T06:03:57Z"
+    },
+    {
+      "number": 47,
+      "title": "Latest typeorm syntax added",
+      "url": "https://github.com/oldboyxx/jira_clone/pull/47",
+      "author": "impolska742",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2023-04-09T12:19:59Z",
+      "updatedAt": "2024-06-05T07:12:05Z"
+    },
+    {
+      "number": 48,
+      "title": "Fixed the event of Button to be passed to the onClick function",
+      "url": "https://github.com/oldboyxx/jira_clone/pull/48",
+      "author": "patternhelloworld",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2024-06-20T03:45:15Z",
+      "updatedAt": "2024-06-20T03:45:15Z"
+    },
+    {
+      "number": 40,
+      "title": "Update typeorm",
+      "url": "https://github.com/oldboyxx/jira_clone/pull/40",
+      "author": "websashka",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2022-07-12T00:47:03Z",
+      "updatedAt": "2025-04-25T06:44:39Z"
+    },
+    {
+      "number": 55,
+      "title": "webpack 4가 Node.js v17+의 OpenSSL 3.0과 호환되지 않는 문제를 --openssl-legacy-pr…",
+      "url": "https://github.com/oldboyxx/jira_clone/pull/55",
+      "author": "wonderminah",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-02-17T12:26:29Z",
+      "updatedAt": "2026-02-17T12:27:42Z"
+    }
+  ],
+  "assignedCoders": [],
+  "contributors": [
+    {
+      "login": "oldboyxx",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2402362?v=4",
+      "profileUrl": "https://github.com/oldboyxx",
+      "contributions": 40
+    }
+  ]
+}

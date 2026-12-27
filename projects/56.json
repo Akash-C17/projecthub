@@ -1,0 +1,606 @@
+{
+  "id": 56,
+  "slug": "chatbot-platform",
+  "difficulty": "Intermediate",
+  "name": "Chatbot Platform",
+  "repo": "botpress/botpress",
+  "url": "https://github.com/botpress/botpress",
+  "githubRepo": "botpress/botpress",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:38.620Z",
+  "stats": {
+    "description": "Botpress is the AI agent platform for customer support. This repo holds the integrations, SDK, CLI and plugins.",
+    "language": "TypeScript",
+    "stars": 15035,
+    "forks": 2286,
+    "openIssuesAndPrs": 43,
+    "openIssuesSampled": 17,
+    "openPrsSampled": 23,
+    "assignedCodersCount": 1,
+    "contributorsCount": 15,
+    "license": "MIT",
+    "defaultBranch": "master",
+    "archived": false,
+    "pushedAt": "2026-12-23T22:13:40Z",
+    "updatedAt": "2026-12-27T16:29:47Z"
+  },
+  "issues": [
+    {
+      "number": 15579,
+      "title": "llmz build bundles a lodash-es copy covered by published advisories",
+      "url": "https://github.com/botpress/botpress/issues/15579",
+      "author": "taxor03",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-14T12:24:12Z",
+      "updatedAt": "2026-12-14T12:24:12Z"
+    },
+    {
+      "number": 15572,
+      "title": "llmz (QuickJS driver): a tool still running when execution is aborted rejects unhandled and ends the process",
+      "url": "https://github.com/botpress/botpress/issues/15572",
+      "author": "bbastidas",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-11-28T20:58:29Z",
+      "updatedAt": "2026-11-28T21:02:28Z"
+    },
+    {
+      "number": 15571,
+      "title": "Anthropic and Google AI integrations default to models being retired (claude-sonnet-4-5-20250929, gemini-2.5-flash)",
+      "url": "https://github.com/botpress/botpress/issues/15571",
+      "author": "EslamOsama00",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-11-26T11:14:25Z",
+      "updatedAt": "2026-11-26T11:14:25Z"
+    },
+    {
+      "number": 15566,
+      "title": "OpenAI integration: generateImage only offers DALL·E models, which OpenAI shut down",
+      "url": "https://github.com/botpress/botpress/issues/15566",
+      "author": "AyhamJo7",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-11-22T22:19:45Z",
+      "updatedAt": "2026-11-22T22:19:45Z"
+    },
+    {
+      "number": 15552,
+      "title": "ci: lock workflow dependencies with GitHub's actions.lock",
+      "url": "https://github.com/botpress/botpress/issues/15552",
+      "author": "coconux3",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-11-13T04:59:48Z",
+      "updatedAt": "2026-11-13T04:59:48Z"
+    },
+    {
+      "number": 15535,
+      "title": "Mistral AI integration lists models that Mistral has retired",
+      "url": "https://github.com/botpress/botpress/issues/15535",
+      "author": "pcbeingused33",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-10-31T07:03:23Z",
+      "updatedAt": "2026-10-31T07:03:23Z"
+    },
+    {
+      "number": 15529,
+      "title": "Viber Preview HTTP Request tool returns “Tool execution did not complete” with no matching outbound request",
+      "url": "https://github.com/botpress/botpress/issues/15529",
+      "author": "STA-CBS",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-10-29T00:26:41Z",
+      "updatedAt": "2026-10-29T00:26:41Z"
+    },
+    {
+      "number": 15527,
+      "title": "LinkedIn Marketing API shuts down 202511 on November 16, 2026 (base-api.ts)",
+      "url": "https://github.com/botpress/botpress/issues/15527",
+      "author": "jameskomo",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-10-28T09:43:33Z",
+      "updatedAt": "2026-10-28T09:43:33Z"
+    },
+    {
+      "number": 15386,
+      "title": "Calendly integration: Zoom-conference bookings fail webhook parsing (Invalid webhook payload structure)",
+      "url": "https://github.com/botpress/botpress/issues/15386",
+      "author": "Peolunics",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-07-27T10:37:26Z",
+      "updatedAt": "2026-10-04T16:02:34Z"
+    },
+    {
+      "number": 15502,
+      "title": "LLM provider integration: DemonRoute as a supported LLM option?",
+      "url": "https://github.com/botpress/botpress/issues/15502",
+      "author": "haterfactory",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-09-30T16:45:29Z",
+      "updatedAt": "2026-09-30T16:45:29Z"
+    },
+    {
+      "number": 15494,
+      "title": "Feature request: a Pay-Per-Call (x402) integration — answer HTTP 402 in a bot'\\''s HTTP tool, settle per call in Nano (XNO)",
+      "url": "https://github.com/botpress/botpress/issues/15494",
+      "author": "dhyabi2",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-09-23T22:03:16Z",
+      "updatedAt": "2026-09-24T08:26:09Z"
+    },
+    {
+      "number": 15481,
+      "title": "TIMEOUT & TRANSITION on Capture Cards",
+      "url": "https://github.com/botpress/botpress/issues/15481",
+      "author": "Yassine2052",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-09-17T20:00:34Z",
+      "updatedAt": "2026-09-17T20:00:34Z"
+    },
+    {
+      "number": 15475,
+      "title": "[Cloud Runtime P0] Stale conversationIdle120000/300000 metadata causes every message_created event to fail",
+      "url": "https://github.com/botpress/botpress/issues/15475",
+      "author": "q0965500506",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-09-12T06:42:31Z",
+      "updatedAt": "2026-09-16T18:29:23Z"
+    },
+    {
+      "number": 15474,
+      "title": "whatsapp: messageReadBehavior 'none' still marks incoming messages as read (breaks coexistence)",
+      "url": "https://github.com/botpress/botpress/issues/15474",
+      "author": "todoplastic",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-09-11T01:00:03Z",
+      "updatedAt": "2026-09-11T01:01:27Z"
+    },
+    {
+      "number": 15446,
+      "title": "Improvement uninstall leaves read-only LLMz hooks active and causes “Error Occurred”",
+      "url": "https://github.com/botpress/botpress/issues/15446",
+      "author": "tmekczyz6-design",
+      "labels": [],
+      "assignees": [],
+      "comments": 3,
+      "createdAt": "2026-08-21T21:00:14Z",
+      "updatedAt": "2026-09-08T10:04:16Z"
+    },
+    {
+      "number": 15439,
+      "title": "WhatsApp integration never triggers any event — all message types affected, not just orders",
+      "url": "https://github.com/botpress/botpress/issues/15439",
+      "author": "assegurancesluisf",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-08-20T06:38:09Z",
+      "updatedAt": "2026-08-20T06:38:09Z"
+    },
+    {
+      "number": 14180,
+      "title": "[Integrations/WhatsApp] Interactive list options should not have required description",
+      "url": "https://github.com/botpress/botpress/issues/14180",
+      "author": "Rudigus",
+      "labels": [
+        "investigating"
+      ],
+      "assignees": [
+        {
+          "login": "AugustDG",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/33916325?v=4",
+          "profileUrl": "https://github.com/AugustDG"
+        }
+      ],
+      "comments": 3,
+      "createdAt": "2025-09-02T12:35:11Z",
+      "updatedAt": "2026-07-03T19:33:38Z"
+    }
+  ],
+  "pullRequests": [
+    {
+      "number": 14113,
+      "title": "feat(integrations/teams): Implement action for adding multiple reactions to a single message",
+      "url": "https://github.com/botpress/botpress/pull/14113",
+      "author": "JustinBordage",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2025-08-05T14:05:28Z",
+      "updatedAt": "2025-09-16T14:06:32Z"
+    },
+    {
+      "number": 14882,
+      "title": "feat: implement \"--checkNested\" flag for the bp linter",
+      "url": "https://github.com/botpress/botpress/pull/14882",
+      "author": "JustinBordage",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-01-26T23:51:13Z",
+      "updatedAt": "2026-02-11T15:28:26Z"
+    },
+    {
+      "number": 15127,
+      "title": "feat(browser): add configuration for Crawler Header Value and update …",
+      "url": "https://github.com/botpress/botpress/pull/15127",
+      "author": "erichugy",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-04-15T22:12:05Z",
+      "updatedAt": "2026-04-23T12:31:16Z"
+    },
+    {
+      "number": 14377,
+      "title": "feat(integrations/teams)!: update \"getAdapter\" utility function to use \"CloudAdapter\" instead of \"BotFrameworkAdapter\"",
+      "url": "https://github.com/botpress/botpress/pull/14377",
+      "author": "JustinBordage",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2025-10-23T20:10:50Z",
+      "updatedAt": "2026-05-01T21:10:19Z"
+    },
+    {
+      "number": 14811,
+      "title": "fix(integrations/whatsapp): fail OAuth when account is rate limited",
+      "url": "https://github.com/botpress/botpress/pull/14811",
+      "author": "quu-ack",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-01-15T21:45:14Z",
+      "updatedAt": "2026-05-01T21:16:28Z"
+    },
+    {
+      "number": 14834,
+      "title": "feat(integrations/slack): improve proactive conversation Slack",
+      "url": "https://github.com/botpress/botpress/pull/14834",
+      "author": "quu-ack",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-01-21T14:37:36Z",
+      "updatedAt": "2026-05-01T21:17:18Z"
+    },
+    {
+      "number": 14916,
+      "title": "feat(package/cli): expand scope of _simplifyPath function in the baseLinter",
+      "url": "https://github.com/botpress/botpress/pull/14916",
+      "author": "JustinBordage",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-02-05T02:11:41Z",
+      "updatedAt": "2026-05-01T21:19:39Z"
+    },
+    {
+      "number": 14973,
+      "title": "fix(integrations,interfaces): bp linter issues",
+      "url": "https://github.com/botpress/botpress/pull/14973",
+      "author": "JustinBordage",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-02-24T23:04:22Z",
+      "updatedAt": "2026-05-01T21:28:12Z"
+    },
+    {
+      "number": 15183,
+      "title": "fix(oauth): Add refresh token retry logic",
+      "url": "https://github.com/botpress/botpress/pull/15183",
+      "author": "FelixGCliche",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-05-11T17:18:34Z",
+      "updatedAt": "2026-05-11T17:46:04Z"
+    },
+    {
+      "number": 15199,
+      "title": "feat(integrations/freshdesk): add hitl support",
+      "url": "https://github.com/botpress/botpress/pull/15199",
+      "author": "janelletam",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-05-15T21:12:14Z",
+      "updatedAt": "2026-05-22T13:31:21Z"
+    },
+    {
+      "number": 15154,
+      "title": "fix(email): add error handling for SMTP transport and sendMail",
+      "url": "https://github.com/botpress/botpress/pull/15154",
+      "author": "calebcgates",
+      "draft": false,
+      "labels": [],
+      "assignees": [
+        {
+          "login": "AugustDG",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/33916325?v=4",
+          "profileUrl": "https://github.com/AugustDG"
+        }
+      ],
+      "createdAt": "2026-05-01T16:11:29Z",
+      "updatedAt": "2026-07-10T20:58:29Z"
+    },
+    {
+      "number": 15337,
+      "title": "feat(interfaces): add conversationStarted interface",
+      "url": "https://github.com/botpress/botpress/pull/15337",
+      "author": "vinishamanek",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-07-16T20:46:37Z",
+      "updatedAt": "2026-07-17T14:09:37Z"
+    },
+    {
+      "number": 15338,
+      "title": "feat(zui) : fully handle zui recursive schemas",
+      "url": "https://github.com/botpress/botpress/pull/15338",
+      "author": "DubeSebastien90",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-07-16T20:58:45Z",
+      "updatedAt": "2026-07-23T18:26:54Z"
+    },
+    {
+      "number": 15373,
+      "title": "chore(deps): bump @opentelemetry/core from 1.30.0 to 2.8.0",
+      "url": "https://github.com/botpress/botpress/pull/15373",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2026-07-23T20:50:10Z",
+      "updatedAt": "2026-08-28T17:52:21Z"
+    },
+    {
+      "number": 15401,
+      "title": "chore(deps): bump uuid from 9.0.0 to 14.0.0",
+      "url": "https://github.com/botpress/botpress/pull/15401",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2026-07-28T19:55:06Z",
+      "updatedAt": "2026-08-28T17:52:31Z"
+    },
+    {
+      "number": 15508,
+      "title": "feat(zai): Allow option to skip cache for Zai context",
+      "url": "https://github.com/botpress/botpress/pull/15508",
+      "author": "vivalareda",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-10-06T13:38:29Z",
+      "updatedAt": "2026-10-06T14:45:29Z"
+    },
+    {
+      "number": 15465,
+      "title": "chore(deps-dev): bump vitest from 2.1.4 to 4.1.11",
+      "url": "https://github.com/botpress/botpress/pull/15465",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2026-09-09T05:48:04Z",
+      "updatedAt": "2026-10-13T14:45:51Z"
+    },
+    {
+      "number": 15562,
+      "title": "feat(slack): save incoming images to the Files API",
+      "url": "https://github.com/botpress/botpress/pull/15562",
+      "author": "liquean",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-11-20T21:59:03Z",
+      "updatedAt": "2026-11-20T22:01:23Z"
+    },
+    {
+      "number": 15503,
+      "title": "chore(deps): bump nodemailer from 6.9.3 to 10.0.9",
+      "url": "https://github.com/botpress/botpress/pull/15503",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2026-10-02T16:52:25Z",
+      "updatedAt": "2026-12-16T16:50:37Z"
+    },
+    {
+      "number": 15602,
+      "title": "chore(deps): bump ajv from 8.12.0 to 8.20.0",
+      "url": "https://github.com/botpress/botpress/pull/15602",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-17T20:53:18Z",
+      "updatedAt": "2026-12-17T20:53:22Z"
+    },
+    {
+      "number": 15603,
+      "title": "chore(deps): bump jsonpath-plus from 6.0.1 to 11.3.0",
+      "url": "https://github.com/botpress/botpress/pull/15603",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-17T20:54:02Z",
+      "updatedAt": "2026-12-17T20:54:07Z"
+    },
+    {
+      "number": 15598,
+      "title": "chore(deploy): deploy DAB-configured integrations from the production integrations deploy",
+      "url": "https://github.com/botpress/botpress/pull/15598",
+      "author": "Math-Fauch",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-17T13:24:08Z",
+      "updatedAt": "2026-12-22T14:16:52Z"
+    },
+    {
+      "number": 15606,
+      "title": "chore(deps): bump hono from 4.13.24 to 4.13.27",
+      "url": "https://github.com/botpress/botpress/pull/15606",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-23T07:34:25Z",
+      "updatedAt": "2026-12-23T07:34:29Z"
+    }
+  ],
+  "assignedCoders": [
+    {
+      "login": "AugustDG",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/33916325?v=4",
+      "profileUrl": "https://github.com/AugustDG"
+    }
+  ],
+  "contributors": [
+    {
+      "login": "franklevasseur",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/25970722?v=4",
+      "profileUrl": "https://github.com/franklevasseur",
+      "contributions": 630
+    },
+    {
+      "login": "pascal-botpress",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/179493770?v=4",
+      "profileUrl": "https://github.com/pascal-botpress",
+      "contributions": 236
+    },
+    {
+      "login": "AbrahamLopez10",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/10536776?v=4",
+      "profileUrl": "https://github.com/AbrahamLopez10",
+      "contributions": 149
+    },
+    {
+      "login": "Math-Fauch",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/99497774?v=4",
+      "profileUrl": "https://github.com/Math-Fauch",
+      "contributions": 124
+    },
+    {
+      "login": "slvnperron",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1315508?v=4",
+      "profileUrl": "https://github.com/slvnperron",
+      "contributions": 104
+    },
+    {
+      "login": "SebastienPoitras",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/45240326?v=4",
+      "profileUrl": "https://github.com/SebastienPoitras",
+      "contributions": 103
+    },
+    {
+      "login": "allardy",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/42552874?v=4",
+      "profileUrl": "https://github.com/allardy",
+      "contributions": 91
+    },
+    {
+      "login": "michaelmass",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/10071388?v=4",
+      "profileUrl": "https://github.com/michaelmass",
+      "contributions": 73
+    },
+    {
+      "login": "JustinBordage",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/38659460?v=4",
+      "profileUrl": "https://github.com/JustinBordage",
+      "contributions": 72
+    },
+    {
+      "login": "mikee-b",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/112516913?v=4",
+      "profileUrl": "https://github.com/mikee-b",
+      "contributions": 61
+    },
+    {
+      "login": "Nathaniel-Girard",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/72364963?v=4",
+      "profileUrl": "https://github.com/Nathaniel-Girard",
+      "contributions": 61
+    },
+    {
+      "login": "davidvitora",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/13484138?v=4",
+      "profileUrl": "https://github.com/davidvitora",
+      "contributions": 49
+    },
+    {
+      "login": "Horisofine",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/94550978?v=4",
+      "profileUrl": "https://github.com/Horisofine",
+      "contributions": 35
+    },
+    {
+      "login": "sergeikofman444",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/52934469?v=4",
+      "profileUrl": "https://github.com/sergeikofman444",
+      "contributions": 35
+    },
+    {
+      "login": "quu-ack",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/219736543?v=4",
+      "profileUrl": "https://github.com/quu-ack",
+      "contributions": 35
+    }
+  ]
+}

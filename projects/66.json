@@ -1,0 +1,382 @@
+{
+  "id": 66,
+  "slug": "full-e-commerce-platform-amazon-clone",
+  "difficulty": "Advanced",
+  "name": "Full E-Commerce Platform (Amazon Clone)",
+  "repo": "basir/amazona",
+  "url": "https://github.com/basir/amazona",
+  "githubRepo": "basir/amazona",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:39.684Z",
+  "stats": {
+    "description": "Build Ecommerce Like Amazon By MERN Stack",
+    "language": "JavaScript",
+    "stars": 659,
+    "forks": 506,
+    "openIssuesAndPrs": 42,
+    "openIssuesSampled": 25,
+    "openPrsSampled": 6,
+    "assignedCodersCount": 0,
+    "contributorsCount": 1,
+    "license": null,
+    "defaultBranch": "master",
+    "archived": false,
+    "pushedAt": "2022-09-13T18:52:35Z",
+    "updatedAt": "2026-12-21T08:31:57Z"
+  },
+  "issues": [
+    {
+      "number": 118,
+      "title": "Full stack development ",
+      "url": "https://github.com/basir/amazona/issues/118",
+      "author": "devanshunandane07",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2025-10-31T17:17:53Z",
+      "updatedAt": "2025-10-31T17:17:53Z"
+    },
+    {
+      "number": 117,
+      "title": "mern stack",
+      "url": "https://github.com/basir/amazona/issues/117",
+      "author": "salimooooo",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2024-06-16T16:41:31Z",
+      "updatedAt": "2024-06-16T16:41:31Z"
+    },
+    {
+      "number": 79,
+      "title": "State of cart does not change when sign out",
+      "url": "https://github.com/basir/amazona/issues/79",
+      "author": "ishraat",
+      "labels": [],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2021-04-05T13:28:52Z",
+      "updatedAt": "2024-04-14T08:18:39Z"
+    },
+    {
+      "number": 109,
+      "title": "Uncaught TypeError: cartItems.map is not a function",
+      "url": "https://github.com/basir/amazona/issues/109",
+      "author": "ghost",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2022-01-22T10:01:15Z",
+      "updatedAt": "2023-08-01T15:02:14Z"
+    },
+    {
+      "number": 114,
+      "title": "Heroku Error",
+      "url": "https://github.com/basir/amazona/issues/114",
+      "author": "Martinkkyalo10",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2022-07-01T19:07:27Z",
+      "updatedAt": "2023-08-01T15:00:44Z"
+    },
+    {
+      "number": 116,
+      "title": "Signout error ",
+      "url": "https://github.com/basir/amazona/issues/116",
+      "author": "aelhor",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2022-11-25T16:21:46Z",
+      "updatedAt": "2022-11-25T16:21:46Z"
+    },
+    {
+      "number": 112,
+      "title": "Errortype: can not read property of undefined (reading substring)",
+      "url": "https://github.com/basir/amazona/issues/112",
+      "author": "sohaibbsit276",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2022-06-20T04:36:22Z",
+      "updatedAt": "2022-06-20T04:39:52Z"
+    },
+    {
+      "number": 113,
+      "title": "Errortype: can not read property of undefined (reading substring)",
+      "url": "https://github.com/basir/amazona/issues/113",
+      "author": "sohaibbsit276",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2022-06-20T04:38:55Z",
+      "updatedAt": "2022-06-20T04:38:55Z"
+    },
+    {
+      "number": 106,
+      "title": "Google Map is not showing instead infinite Loading",
+      "url": "https://github.com/basir/amazona/issues/106",
+      "author": "rohitghosal",
+      "labels": [],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2021-11-15T05:33:18Z",
+      "updatedAt": "2022-04-17T09:44:08Z"
+    },
+    {
+      "number": 107,
+      "title": "ProductEditScreen isnt working ",
+      "url": "https://github.com/basir/amazona/issues/107",
+      "author": "Spirit2000125",
+      "labels": [],
+      "assignees": [],
+      "comments": 4,
+      "createdAt": "2021-12-11T23:42:01Z",
+      "updatedAt": "2022-03-14T08:13:49Z"
+    },
+    {
+      "number": 110,
+      "title": "Can you provide the code to implement size of tshirts?",
+      "url": "https://github.com/basir/amazona/issues/110",
+      "author": "DeepankRx",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2022-02-05T18:46:49Z",
+      "updatedAt": "2022-02-05T18:46:49Z"
+    },
+    {
+      "number": 82,
+      "title": "amazona/frontend/src/components/Product.js  Error in the line no28 seller name",
+      "url": "https://github.com/basir/amazona/issues/82",
+      "author": "battleplayer02",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2021-04-25T08:37:47Z",
+      "updatedAt": "2021-10-09T13:54:00Z"
+    },
+    {
+      "number": 105,
+      "title": "Create SECURITY.md",
+      "url": "https://github.com/basir/amazona/issues/105",
+      "author": "zidingz",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2021-10-06T12:29:06Z",
+      "updatedAt": "2021-10-06T12:29:06Z"
+    },
+    {
+      "number": 103,
+      "title": "MongoDB error Products.count() buttering timeout 10000ms",
+      "url": "https://github.com/basir/amazona/issues/103",
+      "author": "TausifM",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2021-09-30T14:57:43Z",
+      "updatedAt": "2021-09-30T14:57:43Z"
+    },
+    {
+      "number": 70,
+      "title": "TypeError: Cannot read property 'map' of undefined",
+      "url": "https://github.com/basir/amazona/issues/70",
+      "author": "arvindkale1234",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2021-01-11T00:27:32Z",
+      "updatedAt": "2021-09-12T07:14:38Z"
+    },
+    {
+      "number": 91,
+      "title": "TypeError: Cannot read property 'image' of undefined",
+      "url": "https://github.com/basir/amazona/issues/91",
+      "author": "prateekjaizz",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2021-05-19T09:24:38Z",
+      "updatedAt": "2021-08-26T06:23:24Z"
+    },
+    {
+      "number": 87,
+      "title": "Continue Button On Payment Method Screen Not Working",
+      "url": "https://github.com/basir/amazona/issues/87",
+      "author": "ghost",
+      "labels": [],
+      "assignees": [],
+      "comments": 14,
+      "createdAt": "2021-05-05T14:01:09Z",
+      "updatedAt": "2021-08-15T11:59:47Z"
+    },
+    {
+      "number": 98,
+      "title": "After deploy to heroku product not showing error",
+      "url": "https://github.com/basir/amazona/issues/98",
+      "author": "GarvitSharma870",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2021-08-14T18:14:03Z",
+      "updatedAt": "2021-08-14T18:14:37Z"
+    },
+    {
+      "number": 78,
+      "title": "Request failed with status code 404",
+      "url": "https://github.com/basir/amazona/issues/78",
+      "author": "walkerenock",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2021-03-23T07:49:48Z",
+      "updatedAt": "2021-08-12T14:58:29Z"
+    },
+    {
+      "number": 71,
+      "title": "Cannot read 'name' property of undefined",
+      "url": "https://github.com/basir/amazona/issues/71",
+      "author": "huzaifabhutta",
+      "labels": [],
+      "assignees": [],
+      "comments": 4,
+      "createdAt": "2021-01-17T09:38:10Z",
+      "updatedAt": "2021-08-10T17:51:02Z"
+    },
+    {
+      "number": 97,
+      "title": "Adding redux to Homescreen",
+      "url": "https://github.com/basir/amazona/issues/97",
+      "author": "TafadzwaTaks",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2021-08-03T13:09:36Z",
+      "updatedAt": "2021-08-03T13:13:06Z"
+    },
+    {
+      "number": 96,
+      "title": "Iam getting  Order validation failed error in backend terminal when I click on place order button. can anyone help me to fix this issue with line of code as i",
+      "url": "https://github.com/basir/amazona/issues/96",
+      "author": "madhut09",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2021-07-24T07:46:58Z",
+      "updatedAt": "2021-07-24T07:46:58Z"
+    },
+    {
+      "number": 95,
+      "title": "I'm getting a : TypeError: Cannot read property 'category' of undefined",
+      "url": "https://github.com/basir/amazona/issues/95",
+      "author": "luxi101",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2021-07-23T04:49:40Z",
+      "updatedAt": "2021-07-23T04:49:40Z"
+    },
+    {
+      "number": 88,
+      "title": "TypeError: products.map is not a function",
+      "url": "https://github.com/basir/amazona/issues/88",
+      "author": "GAGANSWAMI789",
+      "labels": [],
+      "assignees": [],
+      "comments": 3,
+      "createdAt": "2021-05-09T11:19:03Z",
+      "updatedAt": "2021-06-25T11:05:17Z"
+    },
+    {
+      "number": 69,
+      "title": "TypeError: products.map is not a function",
+      "url": "https://github.com/basir/amazona/issues/69",
+      "author": "gitwithsarthak",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2021-01-08T07:58:53Z",
+      "updatedAt": "2021-05-24T16:54:21Z"
+    }
+  ],
+  "pullRequests": [
+    {
+      "number": 62,
+      "title": "Change to bicycles shop and add list users function.",
+      "url": "https://github.com/basir/amazona/pull/62",
+      "author": "lucas-utd",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2020-12-04T15:29:16Z",
+      "updatedAt": "2020-12-16T04:58:43Z"
+    },
+    {
+      "number": 99,
+      "title": "Video 62 implement live chat",
+      "url": "https://github.com/basir/amazona/pull/99",
+      "author": "sandygadade",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2021-08-18T08:46:15Z",
+      "updatedAt": "2021-08-18T08:46:15Z"
+    },
+    {
+      "number": 104,
+      "title": "New Update README.md",
+      "url": "https://github.com/basir/amazona/pull/104",
+      "author": "Deepak27004",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2021-10-02T14:44:46Z",
+      "updatedAt": "2021-10-02T14:44:46Z"
+    },
+    {
+      "number": 100,
+      "title": "address saving functionality",
+      "url": "https://github.com/basir/amazona/pull/100",
+      "author": "apoorva3010",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2021-08-31T11:24:15Z",
+      "updatedAt": "2021-10-28T17:56:45Z"
+    },
+    {
+      "number": 111,
+      "title": "Update App.js",
+      "url": "https://github.com/basir/amazona/pull/111",
+      "author": "Chris29218",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2022-05-30T14:49:16Z",
+      "updatedAt": "2022-05-30T14:49:16Z"
+    },
+    {
+      "number": 115,
+      "title": "newfile",
+      "url": "https://github.com/basir/amazona/pull/115",
+      "author": "Justina049",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2022-09-13T18:52:35Z",
+      "updatedAt": "2022-09-13T18:52:35Z"
+    }
+  ],
+  "assignedCoders": [],
+  "contributors": [
+    {
+      "login": "basir",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2572995?v=4",
+      "profileUrl": "https://github.com/basir",
+      "contributions": 132
+    }
+  ]
+}

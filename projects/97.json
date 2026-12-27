@@ -1,0 +1,534 @@
+{
+  "id": 97,
+  "slug": "recommendation-system",
+  "difficulty": "Advanced",
+  "name": "Recommendation System",
+  "repo": "NicolasHug/Surprise",
+  "url": "https://github.com/NicolasHug/Surprise",
+  "githubRepo": "NicolasHug/Surprise",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:42.768Z",
+  "stats": {
+    "description": "A Python scikit for building and analyzing recommender systems",
+    "language": "Python",
+    "stars": 6824,
+    "forks": 1053,
+    "openIssuesAndPrs": 84,
+    "openIssuesSampled": 24,
+    "openPrsSampled": 13,
+    "assignedCodersCount": 0,
+    "contributorsCount": 15,
+    "license": "BSD-3-Clause",
+    "defaultBranch": "master",
+    "archived": false,
+    "pushedAt": "2026-05-30T17:11:41Z",
+    "updatedAt": "2026-12-27T05:21:05Z"
+  },
+  "issues": [
+    {
+      "number": 508,
+      "title": "arbitrary code execution when loading a dump via surprise.dump.load (CWE-502)",
+      "url": "https://github.com/NicolasHug/Surprise/issues/508",
+      "author": "r3vpwnx",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-11-19T15:32:38Z",
+      "updatedAt": "2026-11-19T15:32:38Z"
+    },
+    {
+      "number": 495,
+      "title": "Cosine similarity ZeroDivisionError",
+      "url": "https://github.com/NicolasHug/Surprise/issues/495",
+      "author": "Gabriel-Kissin",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2025-12-02T13:37:38Z",
+      "updatedAt": "2025-12-02T13:37:38Z"
+    },
+    {
+      "number": 483,
+      "title": "Cosine similarity between two particular users is 1.0 whereas they have different ratings for a common item",
+      "url": "https://github.com/NicolasHug/Surprise/issues/483",
+      "author": "deil87",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2024-08-20T17:13:27Z",
+      "updatedAt": "2024-08-22T08:42:40Z"
+    },
+    {
+      "number": 472,
+      "title": "Unexpected RMSE Differences in SVD Models with almost the same Training Data",
+      "url": "https://github.com/NicolasHug/Surprise/issues/472",
+      "author": "Gsj49",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2023-12-22T14:45:01Z",
+      "updatedAt": "2023-12-22T14:49:56Z"
+    },
+    {
+      "number": 379,
+      "title": "GridSearchCV with NMF not use all cores",
+      "url": "https://github.com/NicolasHug/Surprise/issues/379",
+      "author": "DiegoCorrea",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2020-12-22T15:39:52Z",
+      "updatedAt": "2023-10-16T16:58:24Z"
+    },
+    {
+      "number": 451,
+      "title": "build_anti_testset() takes along time and at the end it doesnot work",
+      "url": "https://github.com/NicolasHug/Surprise/issues/451",
+      "author": "AbdElrahmanMostafaRifaat1432",
+      "labels": [],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2022-12-05T14:13:11Z",
+      "updatedAt": "2023-08-13T10:38:39Z"
+    },
+    {
+      "number": 368,
+      "title": "Own prediction problem: Extreme memory use, any solution?",
+      "url": "https://github.com/NicolasHug/Surprise/issues/368",
+      "author": "rodrigoi96",
+      "labels": [],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2020-09-03T20:17:34Z",
+      "updatedAt": "2023-07-08T00:40:15Z"
+    },
+    {
+      "number": 465,
+      "title": "Wrong mapping of the raw IDs to the internal IDs",
+      "url": "https://github.com/NicolasHug/Surprise/issues/465",
+      "author": "benhaf",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2023-03-27T06:53:57Z",
+      "updatedAt": "2023-03-28T01:41:56Z"
+    },
+    {
+      "number": 464,
+      "title": "GridSearchCV always recommends the first parameter combination as best",
+      "url": "https://github.com/NicolasHug/Surprise/issues/464",
+      "author": "n-srinidhi",
+      "labels": [],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2023-02-27T11:04:56Z",
+      "updatedAt": "2023-02-27T11:39:00Z"
+    },
+    {
+      "number": 463,
+      "title": "Possible memory leakage in SVDpp",
+      "url": "https://github.com/NicolasHug/Surprise/issues/463",
+      "author": "amohar2",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2023-02-24T23:45:23Z",
+      "updatedAt": "2023-02-27T11:15:23Z"
+    },
+    {
+      "number": 458,
+      "title": "Issues with running Suprise on M1 mac",
+      "url": "https://github.com/NicolasHug/Surprise/issues/458",
+      "author": "kauuu",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2023-01-13T13:23:50Z",
+      "updatedAt": "2023-02-20T10:37:08Z"
+    },
+    {
+      "number": 462,
+      "title": "Cross-validation kNN wrong results on custom dataset",
+      "url": "https://github.com/NicolasHug/Surprise/issues/462",
+      "author": "julx134",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2023-02-15T18:37:58Z",
+      "updatedAt": "2023-02-15T18:37:58Z"
+    },
+    {
+      "number": 411,
+      "title": "Algorithms don't return more than a certain number of recommendations per user",
+      "url": "https://github.com/NicolasHug/Surprise/issues/411",
+      "author": "abdollahpouri",
+      "labels": [],
+      "assignees": [],
+      "comments": 3,
+      "createdAt": "2022-05-06T11:50:09Z",
+      "updatedAt": "2023-02-07T01:14:55Z"
+    },
+    {
+      "number": 460,
+      "title": "trainset do not recommend new products",
+      "url": "https://github.com/NicolasHug/Surprise/issues/460",
+      "author": "BabulalS",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2023-01-17T14:24:37Z",
+      "updatedAt": "2023-01-17T14:24:37Z"
+    },
+    {
+      "number": 393,
+      "title": "pip installation with Scikit-surprise in AWS sam Error",
+      "url": "https://github.com/NicolasHug/Surprise/issues/393",
+      "author": "thabied",
+      "labels": [],
+      "assignees": [],
+      "comments": 3,
+      "createdAt": "2021-06-14T12:30:13Z",
+      "updatedAt": "2023-01-13T09:20:01Z"
+    },
+    {
+      "number": 457,
+      "title": "Error: Sample larger than population or is negative?",
+      "url": "https://github.com/NicolasHug/Surprise/issues/457",
+      "author": "oanaale95",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2023-01-10T07:05:49Z",
+      "updatedAt": "2023-01-10T09:41:21Z"
+    },
+    {
+      "number": 454,
+      "title": "What to do if the dataset I want to read has more than three parameters",
+      "url": "https://github.com/NicolasHug/Surprise/issues/454",
+      "author": "GustaMatos0",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2022-12-29T23:49:07Z",
+      "updatedAt": "2023-01-09T11:31:13Z"
+    },
+    {
+      "number": 208,
+      "title": "Allow partial fitting",
+      "url": "https://github.com/NicolasHug/Surprise/issues/208",
+      "author": "nickgreenquist",
+      "labels": [
+        "enhancement"
+      ],
+      "assignees": [],
+      "comments": 12,
+      "createdAt": "2018-09-22T23:16:13Z",
+      "updatedAt": "2023-01-05T06:13:21Z"
+    },
+    {
+      "number": 456,
+      "title": "How do I apply ALS minimization in SVD?",
+      "url": "https://github.com/NicolasHug/Surprise/issues/456",
+      "author": "Shariar076",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2023-01-04T15:17:00Z",
+      "updatedAt": "2023-01-04T16:37:32Z"
+    },
+    {
+      "number": 453,
+      "title": "Can Surprise work with PySpark?",
+      "url": "https://github.com/NicolasHug/Surprise/issues/453",
+      "author": "KurmangazyKarabekov",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2022-12-06T10:17:00Z",
+      "updatedAt": "2022-12-06T10:17:00Z"
+    },
+    {
+      "number": 450,
+      "title": "Using Cross Validate with a Pandas Dataframe, running into datatype error",
+      "url": "https://github.com/NicolasHug/Surprise/issues/450",
+      "author": "JackRaines",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2022-11-30T18:22:17Z",
+      "updatedAt": "2022-11-30T18:22:17Z"
+    },
+    {
+      "number": 449,
+      "title": "How can i install in apple silicon",
+      "url": "https://github.com/NicolasHug/Surprise/issues/449",
+      "author": "zhenglaizhang",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2022-11-23T15:22:23Z",
+      "updatedAt": "2022-11-23T15:22:23Z"
+    },
+    {
+      "number": 406,
+      "title": "path should be string, bytes, os.PathLike or integer, not NoneType",
+      "url": "https://github.com/NicolasHug/Surprise/issues/406",
+      "author": "esysss",
+      "labels": [],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2022-03-11T19:15:41Z",
+      "updatedAt": "2022-11-05T07:11:11Z"
+    },
+    {
+      "number": 446,
+      "title": "how can svd in surprise predict ratings for new user or new item that svd does not even know them in the training set",
+      "url": "https://github.com/NicolasHug/Surprise/issues/446",
+      "author": "AbdElrahmanMostafaRifaat1432",
+      "labels": [],
+      "assignees": [],
+      "comments": 4,
+      "createdAt": "2022-11-02T02:08:29Z",
+      "updatedAt": "2022-11-02T11:27:31Z"
+    }
+  ],
+  "pullRequests": [
+    {
+      "number": 156,
+      "title": "Added asym_rmse and asym_mae accuracy measures",
+      "url": "https://github.com/NicolasHug/Surprise/pull/156",
+      "author": "martincousi",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2018-03-26T21:01:24Z",
+      "updatedAt": "2018-04-05T17:16:54Z"
+    },
+    {
+      "number": 168,
+      "title": "Added Spearman Correlation for similarities module.",
+      "url": "https://github.com/NicolasHug/Surprise/pull/168",
+      "author": "gautamramk",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2018-04-07T10:04:35Z",
+      "updatedAt": "2018-06-27T06:40:22Z"
+    },
+    {
+      "number": 210,
+      "title": "Add/dockerfile",
+      "url": "https://github.com/NicolasHug/Surprise/pull/210",
+      "author": "ghost",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2018-10-03T21:22:43Z",
+      "updatedAt": "2018-10-09T20:33:01Z"
+    },
+    {
+      "number": 227,
+      "title": "Improve and add Spearman",
+      "url": "https://github.com/NicolasHug/Surprise/pull/227",
+      "author": "ghost",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2018-11-15T18:34:38Z",
+      "updatedAt": "2018-12-17T16:49:08Z"
+    },
+    {
+      "number": 172,
+      "title": "Factorization machines",
+      "url": "https://github.com/NicolasHug/Surprise/pull/172",
+      "author": "martincousi",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2018-04-24T18:14:09Z",
+      "updatedAt": "2019-06-03T17:19:48Z"
+    },
+    {
+      "number": 159,
+      "title": "Option to add user and/or item features",
+      "url": "https://github.com/NicolasHug/Surprise/pull/159",
+      "author": "martincousi",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2018-03-30T01:20:02Z",
+      "updatedAt": "2019-07-31T14:22:04Z"
+    },
+    {
+      "number": 444,
+      "title": "Fix move package version to main script",
+      "url": "https://github.com/NicolasHug/Surprise/pull/444",
+      "author": "SaschaAtOmina",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2022-10-24T13:21:06Z",
+      "updatedAt": "2022-10-24T13:21:06Z"
+    },
+    {
+      "number": 459,
+      "title": "create dataset folder only when needed",
+      "url": "https://github.com/NicolasHug/Surprise/pull/459",
+      "author": "sbrnaderi",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2023-01-16T10:01:22Z",
+      "updatedAt": "2023-01-20T15:30:38Z"
+    },
+    {
+      "number": 467,
+      "title": "Update predict_ratings.py",
+      "url": "https://github.com/NicolasHug/Surprise/pull/467",
+      "author": "moomoofarm1",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2023-05-10T14:56:54Z",
+      "updatedAt": "2023-05-10T14:56:54Z"
+    },
+    {
+      "number": 505,
+      "title": "Fix cosine similarity for zero ratings",
+      "url": "https://github.com/NicolasHug/Surprise/pull/505",
+      "author": "sahiil444",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-10-17T12:52:48Z",
+      "updatedAt": "2026-10-17T12:52:48Z"
+    },
+    {
+      "number": 506,
+      "title": "Fix KNNWithZScore normalization for constant ratings",
+      "url": "https://github.com/NicolasHug/Surprise/pull/506",
+      "author": "AryanRG",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-10-24T19:53:12Z",
+      "updatedAt": "2026-10-24T19:53:12Z"
+    },
+    {
+      "number": 507,
+      "title": "Fix typo in README regarding feature maintenance",
+      "url": "https://github.com/NicolasHug/Surprise/pull/507",
+      "author": "carlapalmes",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-10-31T12:55:03Z",
+      "updatedAt": "2026-10-31T12:55:03Z"
+    },
+    {
+      "number": 510,
+      "title": "Respect random_state when RandomizedSearchCV samples from lists",
+      "url": "https://github.com/NicolasHug/Surprise/pull/510",
+      "author": "fool05",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-18T08:20:41Z",
+      "updatedAt": "2026-12-18T08:20:41Z"
+    }
+  ],
+  "assignedCoders": [],
+  "contributors": [
+    {
+      "login": "NicolasHug",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1190450?v=4",
+      "profileUrl": "https://github.com/NicolasHug",
+      "contributions": 600
+    },
+    {
+      "login": "PFGimenez",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/11853513?v=4",
+      "profileUrl": "https://github.com/PFGimenez",
+      "contributions": 4
+    },
+    {
+      "login": "kuy-er",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/244512711?v=4",
+      "profileUrl": "https://github.com/kuy-er",
+      "contributions": 3
+    },
+    {
+      "login": "janniks",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6362150?v=4",
+      "profileUrl": "https://github.com/janniks",
+      "contributions": 2
+    },
+    {
+      "login": "kman0",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5264745?v=4",
+      "profileUrl": "https://github.com/kman0",
+      "contributions": 2
+    },
+    {
+      "login": "naturale0",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/22269411?v=4",
+      "profileUrl": "https://github.com/naturale0",
+      "contributions": 2
+    },
+    {
+      "login": "TomatenMarc",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/28104459?v=4",
+      "profileUrl": "https://github.com/TomatenMarc",
+      "contributions": 2
+    },
+    {
+      "login": "mahermalaeb",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6735175?v=4",
+      "profileUrl": "https://github.com/mahermalaeb",
+      "contributions": 2
+    },
+    {
+      "login": "abhi8893",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/35069768?v=4",
+      "profileUrl": "https://github.com/abhi8893",
+      "contributions": 1
+    },
+    {
+      "login": "ravimakhijapi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/87270246?v=4",
+      "profileUrl": "https://github.com/ravimakhijapi",
+      "contributions": 1
+    },
+    {
+      "login": "raviraju",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1003517?v=4",
+      "profileUrl": "https://github.com/raviraju",
+      "contributions": 1
+    },
+    {
+      "login": "TrWestdoor",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31820463?v=4",
+      "profileUrl": "https://github.com/TrWestdoor",
+      "contributions": 1
+    },
+    {
+      "login": "VesnaT",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/11465003?v=4",
+      "profileUrl": "https://github.com/VesnaT",
+      "contributions": 1
+    },
+    {
+      "login": "victoongo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5666587?v=4",
+      "profileUrl": "https://github.com/victoongo",
+      "contributions": 1
+    },
+    {
+      "login": "yzhang1918",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/12315942?v=4",
+      "profileUrl": "https://github.com/yzhang1918",
+      "contributions": 1
+    }
+  ]
+}

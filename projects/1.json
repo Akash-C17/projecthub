@@ -1,0 +1,17 @@
+{
+  "id": 1,
+  "slug": "online-bookstore",
+  "difficulty": "Beginner",
+  "name": "Online Bookstore",
+  "repo": "DarkSoul26/bookstore-mern",
+  "url": "https://github.com/DarkSoul26/bookstore-mern",
+  "githubRepo": "DarkSoul26/bookstore-mern",
+  "status": "not_found",
+  "error": "GitHub API 404: Not Found",
+  "syncedAt": "2026-12-27T19:00:34.271Z",
+  "stats": null,
+  "issues": [],
+  "pullRequests": [],
+  "assignedCoders": [],
+  "contributors": []
+}

@@ -1,0 +1,17 @@
+{
+  "id": 40,
+  "slug": "grocery-delivery-app",
+  "difficulty": "Intermediate",
+  "name": "Grocery Delivery App",
+  "repo": "shakyShane/grocery-app",
+  "url": "https://github.com/shakyShane/grocery-app",
+  "githubRepo": "shakyShane/grocery-app",
+  "status": "not_found",
+  "error": "GitHub API 404: Not Found",
+  "syncedAt": "2026-12-27T19:00:37.348Z",
+  "stats": null,
+  "issues": [],
+  "pullRequests": [],
+  "assignedCoders": [],
+  "contributors": []
+}

@@ -1,0 +1,605 @@
+{
+  "id": 90,
+  "slug": "chess-game-online",
+  "difficulty": "Advanced",
+  "name": "Chess Game Online",
+  "repo": "lichess-org/lila",
+  "url": "https://github.com/lichess-org/lila",
+  "githubRepo": "lichess-org/lila",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:41.573Z",
+  "stats": {
+    "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
+    "language": "Scala",
+    "stars": 19210,
+    "forks": 2884,
+    "openIssuesAndPrs": 1331,
+    "openIssuesSampled": 12,
+    "openPrsSampled": 30,
+    "assignedCodersCount": 0,
+    "contributorsCount": 15,
+    "license": "AGPL-3.0",
+    "defaultBranch": "master",
+    "archived": false,
+    "pushedAt": "2026-12-27T13:57:45Z",
+    "updatedAt": "2026-12-27T18:00:05Z"
+  },
+  "issues": [
+    {
+      "number": 22939,
+      "title": "How is this possible—a user making 20 moves in 1 second? Is this cheating, or are these bugs in your system?",
+      "url": "https://github.com/lichess-org/lila/issues/22939",
+      "author": "aleksandro-del-piero",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-27T17:58:14Z",
+      "updatedAt": "2026-12-27T17:58:14Z"
+    },
+    {
+      "number": 22937,
+      "title": "Marathon trophy icon too small on arena page",
+      "url": "https://github.com/lichess-org/lila/issues/22937",
+      "author": "AAArmstark",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-27T14:19:25Z",
+      "updatedAt": "2026-12-27T14:19:25Z"
+    },
+    {
+      "number": 22935,
+      "title": "Spelling mistake",
+      "url": "https://github.com/lichess-org/lila/issues/22935",
+      "author": "SpeedTrain124",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-27T12:50:34Z",
+      "updatedAt": "2026-12-27T12:50:34Z"
+    },
+    {
+      "number": 22702,
+      "title": "User reported: when playing in Zen mode, there is no way to realize the other player left",
+      "url": "https://github.com/lichess-org/lila/issues/22702",
+      "author": "Siderite",
+      "labels": [],
+      "assignees": [],
+      "comments": 5,
+      "createdAt": "2026-11-30T01:25:10Z",
+      "updatedAt": "2026-12-26T21:48:11Z"
+    },
+    {
+      "number": 22922,
+      "title": "Feature: add health-worker (doctor / medical) emojis to the flair list",
+      "url": "https://github.com/lichess-org/lila/issues/22922",
+      "author": "Hspu1",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-25T20:44:21Z",
+      "updatedAt": "2026-12-25T20:44:21Z"
+    },
+    {
+      "number": 22919,
+      "title": "Puzzle Storm results not saving on web-desktop",
+      "url": "https://github.com/lichess-org/lila/issues/22919",
+      "author": "AgnimaGocran",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-25T12:24:57Z",
+      "updatedAt": "2026-12-25T12:24:57Z"
+    },
+    {
+      "number": 22913,
+      "title": "Stockfish stops working when translating study pages",
+      "url": "https://github.com/lichess-org/lila/issues/22913",
+      "author": "XasevY",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-24T19:01:25Z",
+      "updatedAt": "2026-12-24T19:01:25Z"
+    },
+    {
+      "number": 22911,
+      "title": "Allow comments on individual moves directly on the analysis board",
+      "url": "https://github.com/lichess-org/lila/issues/22911",
+      "author": "dnusegi",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-24T17:01:14Z",
+      "updatedAt": "2026-12-24T17:01:14Z"
+    },
+    {
+      "number": 22854,
+      "title": "Best move arrow persists in Studies across sessions even after analysis is turned off and all annotations is cleared",
+      "url": "https://github.com/lichess-org/lila/issues/22854",
+      "author": "mboedigh",
+      "labels": [],
+      "assignees": [],
+      "comments": 3,
+      "createdAt": "2026-12-17T21:22:43Z",
+      "updatedAt": "2026-12-23T19:35:14Z"
+    },
+    {
+      "number": 22904,
+      "title": "Recalculate Arena tournament scores when cheaters are banned after the tournament ends",
+      "url": "https://github.com/lichess-org/lila/issues/22904",
+      "author": "DincerTasdogen",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-23T14:07:09Z",
+      "updatedAt": "2026-12-23T14:07:09Z"
+    },
+    {
+      "number": 22863,
+      "title": "Wrong \"En passant\" (not really)",
+      "url": "https://github.com/lichess-org/lila/issues/22863",
+      "author": "5H4y-gon",
+      "labels": [],
+      "assignees": [],
+      "comments": 3,
+      "createdAt": "2026-12-18T19:27:20Z",
+      "updatedAt": "2026-12-22T18:28:09Z"
+    },
+    {
+      "number": 22884,
+      "title": "Would it be possible for broadcasts to auto-label any of these endgame scenarios",
+      "url": "https://github.com/lichess-org/lila/issues/22884",
+      "author": "ijm8710",
+      "labels": [],
+      "assignees": [],
+      "comments": 4,
+      "createdAt": "2026-12-20T17:54:26Z",
+      "updatedAt": "2026-12-22T12:53:25Z"
+    }
+  ],
+  "pullRequests": [
+    {
+      "number": 19028,
+      "title": "Add a non-breaking space between count & seconds in opponentLeftCounter to prevent line breaks (notably on mobile)",
+      "url": "https://github.com/lichess-org/lila/pull/19028",
+      "author": "DejoeNithin",
+      "draft": false,
+      "labels": [
+        "i18n"
+      ],
+      "assignees": [],
+      "createdAt": "2026-01-03T10:59:12Z",
+      "updatedAt": "2026-06-25T16:46:16Z"
+    },
+    {
+      "number": 20449,
+      "title": "School mode",
+      "url": "https://github.com/lichess-org/lila/pull/20449",
+      "author": "ornicar",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-05-12T10:47:00Z",
+      "updatedAt": "2026-07-02T08:33:35Z"
+    },
+    {
+      "number": 20150,
+      "title": "fix PGN export for force variations",
+      "url": "https://github.com/lichess-org/lila/pull/20150",
+      "author": "Mephimeow",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-03-31T19:11:57Z",
+      "updatedAt": "2026-07-14T08:58:43Z"
+    },
+    {
+      "number": 21199,
+      "title": "Offload redis messages processing from IO threads",
+      "url": "https://github.com/lichess-org/lila/pull/21199",
+      "author": "lenguyenthanh",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-08-06T06:56:39Z",
+      "updatedAt": "2026-08-19T07:55:00Z"
+    },
+    {
+      "number": 21647,
+      "title": "Show fifty-move rule in analysis UI",
+      "url": "https://github.com/lichess-org/lila/pull/21647",
+      "author": "TVSuchty",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-09-12T13:59:57Z",
+      "updatedAt": "2026-09-17T10:13:19Z"
+    },
+    {
+      "number": 21808,
+      "title": "sitemap POC for #21807",
+      "url": "https://github.com/lichess-org/lila/pull/21808",
+      "author": "ornicar",
+      "draft": true,
+      "labels": [
+        "SEO"
+      ],
+      "assignees": [],
+      "createdAt": "2026-09-25T09:33:07Z",
+      "updatedAt": "2026-09-28T10:00:40Z"
+    },
+    {
+      "number": 21790,
+      "title": "Fix #21694: Add cloud eval toggle and fix external engine behavior",
+      "url": "https://github.com/lichess-org/lila/pull/21790",
+      "author": "jpgodfan",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-09-24T03:36:35Z",
+      "updatedAt": "2026-09-28T21:56:04Z"
+    },
+    {
+      "number": 22048,
+      "title": "ui(analyse): use static top and bottom board bars",
+      "url": "https://github.com/lichess-org/lila/pull/22048",
+      "author": "Simek",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-10-11T08:38:09Z",
+      "updatedAt": "2026-10-11T08:57:50Z"
+    },
+    {
+      "number": 21295,
+      "title": "12866 - add crazyhouse click drops",
+      "url": "https://github.com/lichess-org/lila/pull/21295",
+      "author": "NaderFarhat",
+      "draft": false,
+      "labels": [
+        "AI"
+      ],
+      "assignees": [],
+      "createdAt": "2026-08-15T17:14:20Z",
+      "updatedAt": "2026-10-30T19:22:55Z"
+    },
+    {
+      "number": 22365,
+      "title": "ui(multiboard): experimental tweaks to improve game result readability",
+      "url": "https://github.com/lichess-org/lila/pull/22365",
+      "author": "Simek",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-11-01T09:12:28Z",
+      "updatedAt": "2026-11-01T10:52:16Z"
+    },
+    {
+      "number": 22034,
+      "title": "delete site.xml translation keys that were moved to report.xml",
+      "url": "https://github.com/lichess-org/lila/pull/22034",
+      "author": "ornicar",
+      "draft": true,
+      "labels": [
+        "i18n"
+      ],
+      "assignees": [],
+      "createdAt": "2026-10-10T06:58:26Z",
+      "updatedAt": "2026-11-02T02:38:50Z"
+    },
+    {
+      "number": 22036,
+      "title": "Disable some features on lichobile",
+      "url": "https://github.com/lichess-org/lila/pull/22036",
+      "author": "veloce",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-10-10T08:56:59Z",
+      "updatedAt": "2026-11-02T08:44:42Z"
+    },
+    {
+      "number": 22218,
+      "title": "Update trophies",
+      "url": "https://github.com/lichess-org/lila/pull/22218",
+      "author": "dav1312",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-10-22T09:46:11Z",
+      "updatedAt": "2026-11-02T13:21:39Z"
+    },
+    {
+      "number": 22386,
+      "title": "[experiment] ui: subthemes based on hue",
+      "url": "https://github.com/lichess-org/lila/pull/22386",
+      "author": "Simek",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-11-03T11:13:42Z",
+      "updatedAt": "2026-11-03T11:15:27Z"
+    },
+    {
+      "number": 22449,
+      "title": "Detect ragesit considering promotion threat",
+      "url": "https://github.com/lichess-org/lila/pull/22449",
+      "author": "ddugovic",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-11-08T12:29:42Z",
+      "updatedAt": "2026-11-08T12:29:42Z"
+    },
+    {
+      "number": 22387,
+      "title": "Get rid of the orange (aka accent) color",
+      "url": "https://github.com/lichess-org/lila/pull/22387",
+      "author": "ornicar",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-11-03T11:26:27Z",
+      "updatedAt": "2026-11-11T08:50:51Z"
+    },
+    {
+      "number": 22505,
+      "title": "ui(forum): tweak last post author spacing",
+      "url": "https://github.com/lichess-org/lila/pull/22505",
+      "author": "Simek",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-11-14T12:42:00Z",
+      "updatedAt": "2026-11-17T09:37:25Z"
+    },
+    {
+      "number": 22473,
+      "title": "Make simul form options translatable",
+      "url": "https://github.com/lichess-org/lila/pull/22473",
+      "author": "slick-daddy",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-11-11T10:55:05Z",
+      "updatedAt": "2026-11-24T04:19:09Z"
+    },
+    {
+      "number": 22661,
+      "title": "Maximize ratings predictive accuracy (fix #22650)",
+      "url": "https://github.com/lichess-org/lila/pull/22661",
+      "author": "ddugovic",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-11-26T14:13:40Z",
+      "updatedAt": "2026-11-30T23:57:35Z"
+    },
+    {
+      "number": 22687,
+      "title": "Add WDL (Win/Draw/Loss) probability ",
+      "url": "https://github.com/lichess-org/lila/pull/22687",
+      "author": "SergioGlorias",
+      "draft": false,
+      "labels": [
+        "AI"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-28T22:39:39Z",
+      "updatedAt": "2026-12-02T08:03:36Z"
+    },
+    {
+      "number": 22746,
+      "title": "Add team invitation foundation",
+      "url": "https://github.com/lichess-org/lila/pull/22746",
+      "author": "barannikovandrei",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-04T20:05:55Z",
+      "updatedAt": "2026-12-05T09:02:30Z"
+    },
+    {
+      "number": 22718,
+      "title": "Declare independence\" to broadcasts and move logs to monitor",
+      "url": "https://github.com/lichess-org/lila/pull/22718",
+      "author": "SergioGlorias",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-01T14:52:29Z",
+      "updatedAt": "2026-12-05T11:15:18Z"
+    },
+    {
+      "number": 22727,
+      "title": "Real 3D",
+      "url": "https://github.com/lichess-org/lila/pull/22727",
+      "author": "ornicar",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-02T10:02:22Z",
+      "updatedAt": "2026-12-06T09:27:29Z"
+    },
+    {
+      "number": 20227,
+      "title": "feature: highlight moves on movetime chart",
+      "url": "https://github.com/lichess-org/lila/pull/20227",
+      "author": "ChaseNelson",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-04-11T03:30:56Z",
+      "updatedAt": "2026-12-06T09:29:38Z"
+    },
+    {
+      "number": 22765,
+      "title": "Blind mode puzzle translations",
+      "url": "https://github.com/lichess-org/lila/pull/22765",
+      "author": "danielvirin",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-07T10:32:42Z",
+      "updatedAt": "2026-12-07T10:32:42Z"
+    },
+    {
+      "number": 19778,
+      "title": "ui: add shadow to chessground dragged pieces",
+      "url": "https://github.com/lichess-org/lila/pull/19778",
+      "author": "Simek",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-03-10T13:38:49Z",
+      "updatedAt": "2026-12-07T13:45:03Z"
+    },
+    {
+      "number": 22807,
+      "title": "Add voice mode to studies: speak the current step's text",
+      "url": "https://github.com/lichess-org/lila/pull/22807",
+      "author": "siying",
+      "draft": false,
+      "labels": [
+        "AI"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-12T03:18:56Z",
+      "updatedAt": "2026-12-12T07:20:47Z"
+    },
+    {
+      "number": 22818,
+      "title": "Crazyhouse tap to drop",
+      "url": "https://github.com/lichess-org/lila/pull/22818",
+      "author": "ConKirby",
+      "draft": false,
+      "labels": [
+        "AI"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-13T16:05:59Z",
+      "updatedAt": "2026-12-14T07:52:08Z"
+    },
+    {
+      "number": 22816,
+      "title": "Include the entire end date in game search",
+      "url": "https://github.com/lichess-org/lila/pull/22816",
+      "author": "zackmsa777-a11y",
+      "draft": false,
+      "labels": [
+        "AI"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-13T12:51:25Z",
+      "updatedAt": "2026-12-14T07:52:44Z"
+    },
+    {
+      "number": 22819,
+      "title": "Fix study topic suggestions hidden behind the Manage topics dialog",
+      "url": "https://github.com/lichess-org/lila/pull/22819",
+      "author": "JuanMCanchala",
+      "draft": false,
+      "labels": [
+        "AI"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-13T16:41:47Z",
+      "updatedAt": "2026-12-14T07:53:12Z"
+    }
+  ],
+  "assignedCoders": [],
+  "contributors": [
+    {
+      "login": "ornicar",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/140370?v=4",
+      "profileUrl": "https://github.com/ornicar",
+      "contributions": 62219
+    },
+    {
+      "login": "niklasf",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/402777?v=4",
+      "profileUrl": "https://github.com/niklasf",
+      "contributions": 3147
+    },
+    {
+      "login": "jonbgamble",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/101470903?v=4",
+      "profileUrl": "https://github.com/jonbgamble",
+      "contributions": 3072
+    },
+    {
+      "login": "lenguyenthanh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/437967?v=4",
+      "profileUrl": "https://github.com/lenguyenthanh",
+      "contributions": 989
+    },
+    {
+      "login": "fitztrev",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/271432?v=4",
+      "profileUrl": "https://github.com/fitztrev",
+      "contributions": 971
+    },
+    {
+      "login": "benediktwerner",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/19309705?v=4",
+      "profileUrl": "https://github.com/benediktwerner",
+      "contributions": 944
+    },
+    {
+      "login": "Simek",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/719641?v=4",
+      "profileUrl": "https://github.com/Simek",
+      "contributions": 875
+    },
+    {
+      "login": "kraktus",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/56031107?v=4",
+      "profileUrl": "https://github.com/kraktus",
+      "contributions": 805
+    },
+    {
+      "login": "johndoknjas",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/32089502?v=4",
+      "profileUrl": "https://github.com/johndoknjas",
+      "contributions": 675
+    },
+    {
+      "login": "scala-steward",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/43047562?v=4",
+      "profileUrl": "https://github.com/scala-steward",
+      "contributions": 657
+    },
+    {
+      "login": "isaacl",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1027886?v=4",
+      "profileUrl": "https://github.com/isaacl",
+      "contributions": 647
+    },
+    {
+      "login": "allanjoseph98",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/53343585?v=4",
+      "profileUrl": "https://github.com/allanjoseph98",
+      "contributions": 632
+    },
+    {
+      "login": "yafred",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/12477220?v=4",
+      "profileUrl": "https://github.com/yafred",
+      "contributions": 544
+    },
+    {
+      "login": "SergioGlorias",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/9739913?v=4",
+      "profileUrl": "https://github.com/SergioGlorias",
+      "contributions": 517
+    },
+    {
+      "login": "brollin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/12655228?v=4",
+      "profileUrl": "https://github.com/brollin",
+      "contributions": 434
+    }
+  ]
+}

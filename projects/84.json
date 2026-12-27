@@ -1,0 +1,720 @@
+{
+  "id": 84,
+  "slug": "kanban-board",
+  "difficulty": "Advanced",
+  "name": "Kanban Board",
+  "repo": "rcdexta/react-trello",
+  "url": "https://github.com/rcdexta/react-trello",
+  "githubRepo": "rcdexta/react-trello",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:41.004Z",
+  "stats": {
+    "description": "Pluggable components to add a kanban board to your application",
+    "language": "JavaScript",
+    "stars": 2265,
+    "forks": 490,
+    "openIssuesAndPrs": 156,
+    "openIssuesSampled": 23,
+    "openPrsSampled": 28,
+    "assignedCodersCount": 1,
+    "contributorsCount": 15,
+    "license": "MIT",
+    "defaultBranch": "master",
+    "archived": false,
+    "pushedAt": "2024-08-06T22:00:08Z",
+    "updatedAt": "2026-12-16T22:05:15Z"
+  },
+  "issues": [
+    {
+      "number": 544,
+      "title": "Support for React 19",
+      "url": "https://github.com/rcdexta/react-trello/issues/544",
+      "author": "sarat9",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2024-12-12T12:18:40Z",
+      "updatedAt": "2026-02-25T16:57:11Z"
+    },
+    {
+      "number": 510,
+      "title": "Cannot read properties of null (reading 'trySubscribe') cause he above error occurred in the <Connect(BoardContainer)> component ",
+      "url": "https://github.com/rcdexta/react-trello/issues/510",
+      "author": "bkaganyildiz",
+      "labels": [],
+      "assignees": [],
+      "comments": 7,
+      "createdAt": "2022-09-05T20:16:55Z",
+      "updatedAt": "2025-03-10T06:52:56Z"
+    },
+    {
+      "number": 535,
+      "title": "Getting console warnings and errors with using the latest react-trello in my react app",
+      "url": "https://github.com/rcdexta/react-trello/issues/535",
+      "author": "hasham7861",
+      "labels": [],
+      "assignees": [],
+      "comments": 5,
+      "createdAt": "2023-11-20T20:40:30Z",
+      "updatedAt": "2024-12-31T00:41:41Z"
+    },
+    {
+      "number": 402,
+      "title": "Disable Lane dragging option for PARTICULAR LANE based on Id not the entire lane",
+      "url": "https://github.com/rcdexta/react-trello/issues/402",
+      "author": "SandraSasi",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2020-09-25T13:34:45Z",
+      "updatedAt": "2024-11-25T23:47:24Z"
+    },
+    {
+      "number": 493,
+      "title": "Drag and drop bug",
+      "url": "https://github.com/rcdexta/react-trello/issues/493",
+      "author": "Antonov2504",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2022-02-10T19:17:11Z",
+      "updatedAt": "2024-09-16T04:50:07Z"
+    },
+    {
+      "number": 532,
+      "title": "Unable to try react-trello in a NextJS project",
+      "url": "https://github.com/rcdexta/react-trello/issues/532",
+      "author": "augiwan",
+      "labels": [],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2023-09-30T17:16:42Z",
+      "updatedAt": "2024-07-18T07:47:59Z"
+    },
+    {
+      "number": 398,
+      "title": "Issue with Lane Menu on lane drag > NotFoundError: Failed to execute 'removeChild' on 'Node' > Deletes entire lane on drop",
+      "url": "https://github.com/rcdexta/react-trello/issues/398",
+      "author": "imgnx",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2020-08-20T05:17:21Z",
+      "updatedAt": "2024-07-07T15:55:01Z"
+    },
+    {
+      "number": 541,
+      "title": "Dependency warning when using React 17",
+      "url": "https://github.com/rcdexta/react-trello/issues/541",
+      "author": "allgood",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2024-04-26T12:46:13Z",
+      "updatedAt": "2024-04-26T12:46:13Z"
+    },
+    {
+      "number": 540,
+      "title": "Warning when Card description is a JSX element",
+      "url": "https://github.com/rcdexta/react-trello/issues/540",
+      "author": "allgood",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2024-04-26T12:09:06Z",
+      "updatedAt": "2024-04-26T12:09:06Z"
+    },
+    {
+      "number": 479,
+      "title": "[question][help] Process not defined",
+      "url": "https://github.com/rcdexta/react-trello/issues/479",
+      "author": "mein-beer-hu",
+      "labels": [],
+      "assignees": [],
+      "comments": 9,
+      "createdAt": "2021-10-13T06:17:29Z",
+      "updatedAt": "2024-03-30T08:01:44Z"
+    },
+    {
+      "number": 539,
+      "title": "index.js:1 Uncaught DOMException: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.",
+      "url": "https://github.com/rcdexta/react-trello/issues/539",
+      "author": "shahed-swe",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2024-03-15T06:44:21Z",
+      "updatedAt": "2024-03-15T06:46:43Z"
+    },
+    {
+      "number": 115,
+      "title": "Adding typescript types",
+      "url": "https://github.com/rcdexta/react-trello/issues/115",
+      "author": "veeral-patel",
+      "labels": [],
+      "assignees": [],
+      "comments": 14,
+      "createdAt": "2018-09-26T19:31:27Z",
+      "updatedAt": "2024-03-08T12:58:46Z"
+    },
+    {
+      "number": 499,
+      "title": "How do add types ?",
+      "url": "https://github.com/rcdexta/react-trello/issues/499",
+      "author": "matheuscamarques",
+      "labels": [],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2022-03-25T11:11:31Z",
+      "updatedAt": "2024-03-08T12:57:29Z"
+    },
+    {
+      "number": 538,
+      "title": "Plans for a headless version?",
+      "url": "https://github.com/rcdexta/react-trello/issues/538",
+      "author": "sakgoyal",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2024-02-27T07:39:05Z",
+      "updatedAt": "2024-02-27T07:39:05Z"
+    },
+    {
+      "number": 426,
+      "title": "Question: How to use onBeforeCardDelete?",
+      "url": "https://github.com/rcdexta/react-trello/issues/426",
+      "author": "spchaplin",
+      "labels": [],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2021-01-16T01:20:40Z",
+      "updatedAt": "2024-02-18T06:13:28Z"
+    },
+    {
+      "number": 483,
+      "title": "Hide tooltip from the lane/card",
+      "url": "https://github.com/rcdexta/react-trello/issues/483",
+      "author": "garimahans15",
+      "labels": [],
+      "assignees": [],
+      "comments": 4,
+      "createdAt": "2021-11-17T16:59:12Z",
+      "updatedAt": "2024-01-17T09:13:29Z"
+    },
+    {
+      "number": 537,
+      "title": "Pass all \"PickedProps\" to all lane related Custom Components other than LaneHeader",
+      "url": "https://github.com/rcdexta/react-trello/issues/537",
+      "author": "gmontejo",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2023-11-28T14:31:54Z",
+      "updatedAt": "2023-11-28T14:38:18Z"
+    },
+    {
+      "number": 533,
+      "title": "Drag-n-drop does not work correct in Firefox 119.0.1 (64-bit) Ubuntu",
+      "url": "https://github.com/rcdexta/react-trello/issues/533",
+      "author": "masicek",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2023-11-15T09:13:22Z",
+      "updatedAt": "2023-11-15T09:13:22Z"
+    },
+    {
+      "number": 444,
+      "title": "Lane Footer",
+      "url": "https://github.com/rcdexta/react-trello/issues/444",
+      "author": "Sam-kroutchi",
+      "labels": [],
+      "assignees": [],
+      "comments": 5,
+      "createdAt": "2021-04-09T13:41:14Z",
+      "updatedAt": "2023-11-09T10:00:39Z"
+    },
+    {
+      "number": 154,
+      "title": "dnd-container overflows parent container if height is set in \"style\" prop",
+      "url": "https://github.com/rcdexta/react-trello/issues/154",
+      "author": "mandudeboy",
+      "labels": [
+        "bug"
+      ],
+      "assignees": [
+        {
+          "login": "dapi",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/31139?v=4",
+          "profileUrl": "https://github.com/dapi"
+        }
+      ],
+      "comments": 2,
+      "createdAt": "2018-12-07T10:35:41Z",
+      "updatedAt": "2023-11-03T19:42:11Z"
+    },
+    {
+      "number": 453,
+      "title": "Invalid Hook Call",
+      "url": "https://github.com/rcdexta/react-trello/issues/453",
+      "author": "rehanumar",
+      "labels": [],
+      "assignees": [],
+      "comments": 6,
+      "createdAt": "2021-06-24T07:13:38Z",
+      "updatedAt": "2023-09-02T00:06:56Z"
+    },
+    {
+      "number": 425,
+      "title": "How to fix console error based on Board ?",
+      "url": "https://github.com/rcdexta/react-trello/issues/425",
+      "author": "binduj3",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2021-01-15T17:56:49Z",
+      "updatedAt": "2023-07-23T13:02:33Z"
+    },
+    {
+      "number": 529,
+      "title": "Bug react hook useState, useEffect?",
+      "url": "https://github.com/rcdexta/react-trello/issues/529",
+      "author": "trongnhan34vn",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2023-07-22T17:27:16Z",
+      "updatedAt": "2023-07-22T17:27:16Z"
+    }
+  ],
+  "pullRequests": [
+    {
+      "number": 395,
+      "title": "Fix/sort functionality v2",
+      "url": "https://github.com/rcdexta/react-trello/pull/395",
+      "author": "LucasBadico",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2020-07-28T08:23:46Z",
+      "updatedAt": "2020-12-23T06:45:58Z"
+    },
+    {
+      "number": 417,
+      "title": "extend event bus capabilities",
+      "url": "https://github.com/rcdexta/react-trello/pull/417",
+      "author": "LucasBadico",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2020-11-26T01:50:20Z",
+      "updatedAt": "2021-02-10T10:55:28Z"
+    },
+    {
+      "number": 458,
+      "title": "Bug |  onLaneScroll has to be called on scroll down at all zoom levels",
+      "url": "https://github.com/rcdexta/react-trello/pull/458",
+      "author": "satya-imaginea",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2021-06-25T04:38:43Z",
+      "updatedAt": "2021-06-25T04:57:02Z"
+    },
+    {
+      "number": 463,
+      "title": "Control infinite scrolling",
+      "url": "https://github.com/rcdexta/react-trello/pull/463",
+      "author": "satya-imaginea",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2021-07-08T03:55:33Z",
+      "updatedAt": "2021-07-08T04:03:46Z"
+    },
+    {
+      "number": 469,
+      "title": "Bump tar from 4.4.8 to 4.4.19",
+      "url": "https://github.com/rcdexta/react-trello/pull/469",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2021-08-31T07:48:41Z",
+      "updatedAt": "2021-08-31T07:48:42Z"
+    },
+    {
+      "number": 478,
+      "title": "added laneId property for sections component",
+      "url": "https://github.com/rcdexta/react-trello/pull/478",
+      "author": "Diamis",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2021-10-08T08:13:49Z",
+      "updatedAt": "2021-10-08T09:18:31Z"
+    },
+    {
+      "number": 480,
+      "title": "Feature/st 64",
+      "url": "https://github.com/rcdexta/react-trello/pull/480",
+      "author": "mbradley36",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2021-10-18T19:54:26Z",
+      "updatedAt": "2021-10-18T21:31:07Z"
+    },
+    {
+      "number": 393,
+      "title": "Removed title param/prop from Section and Header lane HTLM tags.",
+      "url": "https://github.com/rcdexta/react-trello/pull/393",
+      "author": "dargonar",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2020-07-24T16:10:22Z",
+      "updatedAt": "2021-11-11T08:52:32Z"
+    },
+    {
+      "number": 495,
+      "title": "Bump handlebars from 4.1.2 to 4.7.7",
+      "url": "https://github.com/rcdexta/react-trello/pull/495",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-02-11T15:04:25Z",
+      "updatedAt": "2022-02-11T15:04:27Z"
+    },
+    {
+      "number": 502,
+      "title": "Typo: Description for `onBeforeCardDelete` entry",
+      "url": "https://github.com/rcdexta/react-trello/pull/502",
+      "author": "brando209",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2022-05-03T22:23:17Z",
+      "updatedAt": "2022-05-03T22:23:17Z"
+    },
+    {
+      "number": 503,
+      "title": "Bump lodash from 4.17.20 to 4.17.21",
+      "url": "https://github.com/rcdexta/react-trello/pull/503",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-05-16T17:32:18Z",
+      "updatedAt": "2022-05-16T17:32:19Z"
+    },
+    {
+      "number": 504,
+      "title": "Bump postcss from 7.0.17 to 7.0.39",
+      "url": "https://github.com/rcdexta/react-trello/pull/504",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-05-16T17:32:34Z",
+      "updatedAt": "2022-05-16T17:32:35Z"
+    },
+    {
+      "number": 505,
+      "title": "Bump trim-off-newlines from 1.0.1 to 1.0.3",
+      "url": "https://github.com/rcdexta/react-trello/pull/505",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-05-16T17:32:50Z",
+      "updatedAt": "2022-05-16T17:32:51Z"
+    },
+    {
+      "number": 508,
+      "title": "Bump semantic-release from 17.2.3 to 19.0.3",
+      "url": "https://github.com/rcdexta/react-trello/pull/508",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-06-10T00:57:32Z",
+      "updatedAt": "2022-06-10T00:57:33Z"
+    },
+    {
+      "number": 486,
+      "title": "Pass cards prop to LaneFooter",
+      "url": "https://github.com/rcdexta/react-trello/pull/486",
+      "author": "Ahineya",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2021-11-20T17:43:57Z",
+      "updatedAt": "2022-08-19T13:08:54Z"
+    },
+    {
+      "number": 515,
+      "title": "Bump css-what from 2.1.2 to 2.1.3",
+      "url": "https://github.com/rcdexta/react-trello/pull/515",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-10-06T05:33:11Z",
+      "updatedAt": "2022-10-06T05:33:12Z"
+    },
+    {
+      "number": 520,
+      "title": "Bump decode-uri-component from 0.2.0 to 0.2.2",
+      "url": "https://github.com/rcdexta/react-trello/pull/520",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-12-07T19:17:57Z",
+      "updatedAt": "2022-12-07T19:17:58Z"
+    },
+    {
+      "number": 521,
+      "title": "Bump express from 4.16.4 to 4.18.2",
+      "url": "https://github.com/rcdexta/react-trello/pull/521",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2022-12-10T14:00:51Z",
+      "updatedAt": "2022-12-10T14:00:52Z"
+    },
+    {
+      "number": 473,
+      "title": "Add default and translate to PT-BR",
+      "url": "https://github.com/rcdexta/react-trello/pull/473",
+      "author": "mateusbays",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2021-09-21T18:35:28Z",
+      "updatedAt": "2022-12-15T09:18:52Z"
+    },
+    {
+      "number": 523,
+      "title": "Bump ua-parser-js from 0.7.19 to 0.7.33",
+      "url": "https://github.com/rcdexta/react-trello/pull/523",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "createdAt": "2023-01-26T10:25:56Z",
+      "updatedAt": "2023-01-26T10:25:57Z"
+    },
+    {
+      "number": 526,
+      "title": "Do not handle onLaneScroll after the last page was loaded",
+      "url": "https://github.com/rcdexta/react-trello/pull/526",
+      "author": "masicek",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2023-05-25T09:34:54Z",
+      "updatedAt": "2023-07-12T07:54:14Z"
+    },
+    {
+      "number": 534,
+      "title": "Fix infinite scrolling",
+      "url": "https://github.com/rcdexta/react-trello/pull/534",
+      "author": "masicek",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2023-11-16T14:58:56Z",
+      "updatedAt": "2023-11-16T14:58:57Z"
+    },
+    {
+      "number": 536,
+      "title": "fix issues #527 | #519 - by adding horizontally scrolling feature",
+      "url": "https://github.com/rcdexta/react-trello/pull/536",
+      "author": "Lodennn",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2023-11-27T14:56:52Z",
+      "updatedAt": "2023-11-27T20:21:46Z"
+    },
+    {
+      "number": 543,
+      "title": "feat: added scroll board function with mouse",
+      "url": "https://github.com/rcdexta/react-trello/pull/543",
+      "author": "onicolasz",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2024-09-12T18:04:51Z",
+      "updatedAt": "2025-01-16T01:36:41Z"
+    },
+    {
+      "number": 545,
+      "title": "fix: better prop management to not trigger runtime warnings",
+      "url": "https://github.com/rcdexta/react-trello/pull/545",
+      "author": "GersonDias",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2024-12-31T00:11:34Z",
+      "updatedAt": "2025-01-24T18:03:57Z"
+    },
+    {
+      "number": 546,
+      "title": "feat: migrate to React 19",
+      "url": "https://github.com/rcdexta/react-trello/pull/546",
+      "author": "Kirill19837",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-02-25T17:07:20Z",
+      "updatedAt": "2026-02-25T17:07:21Z"
+    },
+    {
+      "number": 547,
+      "title": ".397395619494580:1dc07b52d03592b4a46edca4b32fff30_69e0d9a5fac8151dc4953e82.69e0e73147ca93f26a6022b0.69e0e73194d8064ab5e653b5:Trae CN.T(2026/4/16 21:42:09)",
+      "url": "https://github.com/rcdexta/react-trello/pull/547",
+      "author": "yangou-hash",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-04-16T13:54:04Z",
+      "updatedAt": "2026-04-16T13:54:17Z"
+    },
+    {
+      "number": 548,
+      "title": ".397395619494580:80ba9807d8ed254a4cf52a54e7ad8ee1_69e0d9a5fac8151dc4953e82.69e0ea2447ca93f26a602302.69e0ea2494d8064ab5e653b6:Trae CN.T(2026/4/16 21:54:44)",
+      "url": "https://github.com/rcdexta/react-trello/pull/548",
+      "author": "yangou-hash",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-04-16T14:00:31Z",
+      "updatedAt": "2026-04-16T14:00:31Z"
+    }
+  ],
+  "assignedCoders": [
+    {
+      "login": "dapi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31139?v=4",
+      "profileUrl": "https://github.com/dapi"
+    }
+  ],
+  "contributors": [
+    {
+      "login": "rcdexta",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/900028?v=4",
+      "profileUrl": "https://github.com/rcdexta",
+      "contributions": 280
+    },
+    {
+      "login": "dapi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/31139?v=4",
+      "profileUrl": "https://github.com/dapi",
+      "contributions": 142
+    },
+    {
+      "login": "dependabot-preview[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/2141?v=4",
+      "profileUrl": "https://github.com/apps/dependabot-preview",
+      "contributions": 10
+    },
+    {
+      "login": "lowsky",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/217931?v=4",
+      "profileUrl": "https://github.com/lowsky",
+      "contributions": 9
+    },
+    {
+      "login": "G-Rath",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3151613?v=4",
+      "profileUrl": "https://github.com/G-Rath",
+      "contributions": 7
+    },
+    {
+      "login": "ahmetcetin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5046786?v=4",
+      "profileUrl": "https://github.com/ahmetcetin",
+      "contributions": 6
+    },
+    {
+      "login": "prakashbalaji",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/148182?v=4",
+      "profileUrl": "https://github.com/prakashbalaji",
+      "contributions": 5
+    },
+    {
+      "login": "ifours",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2682868?v=4",
+      "profileUrl": "https://github.com/ifours",
+      "contributions": 4
+    },
+    {
+      "login": "dependabot[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/29110?v=4",
+      "profileUrl": "https://github.com/apps/dependabot",
+      "contributions": 4
+    },
+    {
+      "login": "PaulCombal",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5382590?v=4",
+      "profileUrl": "https://github.com/PaulCombal",
+      "contributions": 4
+    },
+    {
+      "login": "thorjarhun",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/11615829?v=4",
+      "profileUrl": "https://github.com/thorjarhun",
+      "contributions": 4
+    },
+    {
+      "login": "edudavid",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/750600?v=4",
+      "profileUrl": "https://github.com/edudavid",
+      "contributions": 4
+    },
+    {
+      "login": "tatosjb",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7603203?v=4",
+      "profileUrl": "https://github.com/tatosjb",
+      "contributions": 3
+    },
+    {
+      "login": "miguelwhite",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5091452?v=4",
+      "profileUrl": "https://github.com/miguelwhite",
+      "contributions": 2
+    },
+    {
+      "login": "rubensflinco",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6248317?v=4",
+      "profileUrl": "https://github.com/rubensflinco",
+      "contributions": 2
+    }
+  ]
+}

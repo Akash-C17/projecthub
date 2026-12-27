@@ -1,0 +1,658 @@
+{
+  "id": 19,
+  "slug": "newsletter-platform",
+  "difficulty": "Beginner",
+  "name": "Newsletter Platform",
+  "repo": "TryGhost/Ghost",
+  "url": "https://github.com/TryGhost/Ghost",
+  "githubRepo": "TryGhost/Ghost",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:35.416Z",
+  "stats": {
+    "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
+    "language": "TypeScript",
+    "stars": 56106,
+    "forks": 12098,
+    "openIssuesAndPrs": 392,
+    "openIssuesSampled": 13,
+    "openPrsSampled": 30,
+    "assignedCodersCount": 2,
+    "contributorsCount": 15,
+    "license": "MIT",
+    "defaultBranch": "main",
+    "archived": false,
+    "pushedAt": "2026-12-27T18:20:24Z",
+    "updatedAt": "2026-12-27T18:48:24Z"
+  },
+  "issues": [
+    {
+      "number": 28155,
+      "title": "Dependency Dashboard",
+      "url": "https://github.com/TryGhost/Ghost/issues/28155",
+      "author": "tryghost-renovate[bot]",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-05-26T19:16:48Z",
+      "updatedAt": "2026-12-27T18:20:22Z"
+    },
+    {
+      "number": 34395,
+      "title": "Portal shows \"14 days free\" to paid members who change plan",
+      "url": "https://github.com/TryGhost/Ghost/issues/34395",
+      "author": "liywjl",
+      "labels": [
+        "needs:triage"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-12-26T11:29:15Z",
+      "updatedAt": "2026-12-27T12:06:02Z"
+    },
+    {
+      "number": 34397,
+      "title": "Complimentary subscription picked to end on 31 December shows 1 January",
+      "url": "https://github.com/TryGhost/Ghost/issues/34397",
+      "author": "liywjl",
+      "labels": [
+        "needs:triage"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-26T15:44:13Z",
+      "updatedAt": "2026-12-27T00:47:28Z"
+    },
+    {
+      "number": 34394,
+      "title": "A gift email that the mail server turns away once is never sent, and the buyer is not told",
+      "url": "https://github.com/TryGhost/Ghost/issues/34394",
+      "author": "liywjl",
+      "labels": [
+        "needs:triage"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-26T11:29:09Z",
+      "updatedAt": "2026-12-26T11:29:19Z"
+    },
+    {
+      "number": 34393,
+      "title": "Gift members lose their remaining gift time if they subscribe without the Continue button or change plan",
+      "url": "https://github.com/TryGhost/Ghost/issues/34393",
+      "author": "liywjl",
+      "labels": [
+        "needs:triage"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-26T11:29:03Z",
+      "updatedAt": "2026-12-26T11:29:13Z"
+    },
+    {
+      "number": 34392,
+      "title": "Importing an exported member list removes the end date of complimentary subscriptions",
+      "url": "https://github.com/TryGhost/Ghost/issues/34392",
+      "author": "liywjl",
+      "labels": [
+        "needs:triage"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-26T11:28:57Z",
+      "updatedAt": "2026-12-26T11:29:06Z"
+    },
+    {
+      "number": 34373,
+      "title": "Concurrent requests for a new PNG size can return HTTP 200 with incomplete bodies",
+      "url": "https://github.com/TryGhost/Ghost/issues/34373",
+      "author": "Tazoranov",
+      "labels": [
+        "needs:triage"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-25T19:07:01Z",
+      "updatedAt": "2026-12-25T19:07:14Z"
+    },
+    {
+      "number": 34372,
+      "title": "Problem with CLI update",
+      "url": "https://github.com/TryGhost/Ghost/issues/34372",
+      "author": "KarelWintersky",
+      "labels": [
+        "needs:triage"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-25T12:43:18Z",
+      "updatedAt": "2026-12-25T12:43:28Z"
+    },
+    {
+      "number": 34371,
+      "title": "Make Ghost able to use private/local CAs (updated case)",
+      "url": "https://github.com/TryGhost/Ghost/issues/34371",
+      "author": "washeristio",
+      "labels": [
+        "needs:triage"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-25T05:49:58Z",
+      "updatedAt": "2026-12-25T05:50:12Z"
+    },
+    {
+      "number": 34358,
+      "title": "Members CSV export drops labels after about 41 on MySQL",
+      "url": "https://github.com/TryGhost/Ghost/issues/34358",
+      "author": "praveenbabuspb",
+      "labels": [
+        "needs:triage"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-23T08:38:57Z",
+      "updatedAt": "2026-12-23T08:39:25Z"
+    },
+    {
+      "number": 34357,
+      "title": "Members CSV import silently drops members after a stray quote",
+      "url": "https://github.com/TryGhost/Ghost/issues/34357",
+      "author": "praveenbabuspb",
+      "labels": [
+        "needs:triage"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-23T08:38:37Z",
+      "updatedAt": "2026-12-23T08:38:57Z"
+    },
+    {
+      "number": 34335,
+      "title": "Verbose Error Message Leaks SQL Query",
+      "url": "https://github.com/TryGhost/Ghost/issues/34335",
+      "author": "l4rm4nd",
+      "labels": [
+        "needs:triage"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-21T14:15:41Z",
+      "updatedAt": "2026-12-21T14:17:02Z"
+    },
+    {
+      "number": 34326,
+      "title": "HTML import drops an image that is wrapped in a link inside a paragraph",
+      "url": "https://github.com/TryGhost/Ghost/issues/34326",
+      "author": "arnavsharma93",
+      "labels": [
+        "needs:triage"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-20T20:19:19Z",
+      "updatedAt": "2026-12-20T20:19:27Z"
+    }
+  ],
+  "pullRequests": [
+    {
+      "number": 29668,
+      "title": "🐛 Fixed background images changing header card layout",
+      "url": "https://github.com/TryGhost/Ghost/pull/29668",
+      "author": "Nameless-Monster-Nerd",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-07-29T16:43:42Z",
+      "updatedAt": "2026-09-09T06:23:57Z"
+    },
+    {
+      "number": 29925,
+      "title": "Added a dev-only Labs flag switcher to Ghost Admin",
+      "url": "https://github.com/TryGhost/Ghost/pull/29925",
+      "author": "renatoworks",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-08-12T18:05:31Z",
+      "updatedAt": "2026-09-09T06:23:57Z"
+    },
+    {
+      "number": 30277,
+      "title": "🐛 Fixed Portal modal elastic scroll reveal",
+      "url": "https://github.com/TryGhost/Ghost/pull/30277",
+      "author": "kevinansfield",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-08-25T13:31:37Z",
+      "updatedAt": "2026-09-09T06:23:57Z"
+    },
+    {
+      "number": 30315,
+      "title": "Added event loop lag based load shedding",
+      "url": "https://github.com/TryGhost/Ghost/pull/30315",
+      "author": "acburdine",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-08-26T12:15:30Z",
+      "updatedAt": "2026-09-09T06:23:57Z"
+    },
+    {
+      "number": 22853,
+      "title": "Add option to select newsletters in embeddable signup form",
+      "url": "https://github.com/TryGhost/Ghost/pull/22853",
+      "author": "andreascreten",
+      "draft": true,
+      "labels": [
+        "community"
+      ],
+      "assignees": [],
+      "createdAt": "2025-04-10T10:25:06Z",
+      "updatedAt": "2026-09-09T06:23:58Z"
+    },
+    {
+      "number": 24896,
+      "title": "Experimented Zustand frontend store",
+      "url": "https://github.com/TryGhost/Ghost/pull/24896",
+      "author": "minimaluminium",
+      "draft": true,
+      "labels": [
+        "core team"
+      ],
+      "assignees": [],
+      "createdAt": "2025-09-12T05:57:44Z",
+      "updatedAt": "2026-09-09T06:23:58Z"
+    },
+    {
+      "number": 26414,
+      "title": "Added data migration to strip PII from existing member geolocation",
+      "url": "https://github.com/TryGhost/Ghost/pull/26414",
+      "author": "betschki",
+      "draft": false,
+      "labels": [
+        "migration"
+      ],
+      "assignees": [],
+      "createdAt": "2026-02-16T13:46:38Z",
+      "updatedAt": "2026-09-09T06:23:58Z"
+    },
+    {
+      "number": 27373,
+      "title": "Prevent resizing of animated GIFs to preserve animation",
+      "url": "https://github.com/TryGhost/Ghost/pull/27373",
+      "author": "bobvaneck",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-04-13T13:13:44Z",
+      "updatedAt": "2026-09-09T06:23:58Z"
+    },
+    {
+      "number": 27856,
+      "title": "Media library",
+      "url": "https://github.com/TryGhost/Ghost/pull/27856",
+      "author": "JohnONolan",
+      "draft": true,
+      "labels": [
+        "migration"
+      ],
+      "assignees": [
+        {
+          "login": "ErisDS",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/101513?v=4",
+          "profileUrl": "https://github.com/ErisDS"
+        }
+      ],
+      "createdAt": "2026-05-12T20:59:01Z",
+      "updatedAt": "2026-09-09T06:23:58Z"
+    },
+    {
+      "number": 28015,
+      "title": "🐛 Fixed Mastodon settings input overwriting",
+      "url": "https://github.com/TryGhost/Ghost/pull/28015",
+      "author": "AsishKumarDalal",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-05-21T05:39:09Z",
+      "updatedAt": "2026-09-09T06:23:58Z"
+    },
+    {
+      "number": 28047,
+      "title": ".github/workflows: Migrate workflows to Blacksmith runners",
+      "url": "https://github.com/TryGhost/Ghost/pull/28047",
+      "author": "blacksmith-sh[bot]",
+      "draft": false,
+      "labels": [],
+      "assignees": [
+        {
+          "login": "9larsons",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/21961100?v=4",
+          "profileUrl": "https://github.com/9larsons"
+        }
+      ],
+      "createdAt": "2026-05-21T16:29:15Z",
+      "updatedAt": "2026-09-09T06:23:58Z"
+    },
+    {
+      "number": 29160,
+      "title": "🚧 Prototype: customizable paywalls (shaping)",
+      "url": "https://github.com/TryGhost/Ghost/pull/29160",
+      "author": "luissazevedo",
+      "draft": true,
+      "labels": [
+        "migration"
+      ],
+      "assignees": [],
+      "createdAt": "2026-07-07T18:22:29Z",
+      "updatedAt": "2026-09-09T06:23:58Z"
+    },
+    {
+      "number": 23553,
+      "title": "🎨 Added a configuration option for the paging parameter name",
+      "url": "https://github.com/TryGhost/Ghost/pull/23553",
+      "author": "SebastianSchroeder",
+      "draft": false,
+      "labels": [
+        "community",
+        "needs:review"
+      ],
+      "assignees": [],
+      "createdAt": "2025-05-27T18:41:12Z",
+      "updatedAt": "2026-09-09T06:23:59Z"
+    },
+    {
+      "number": 25455,
+      "title": "✨ Added edit button to post publish confirmation modal",
+      "url": "https://github.com/TryGhost/Ghost/pull/25455",
+      "author": "bobvaneck",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2025-11-14T13:53:53Z",
+      "updatedAt": "2026-09-09T06:23:59Z"
+    },
+    {
+      "number": 30693,
+      "title": "Fixed free members subscribing to paid-only newsletters",
+      "url": "https://github.com/TryGhost/Ghost/pull/30693",
+      "author": "acburdine",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-09-10T18:38:09Z",
+      "updatedAt": "2026-09-10T19:17:08Z"
+    },
+    {
+      "number": 30728,
+      "title": "Fixed recipient personalization in fake Mailgun headers",
+      "url": "https://github.com/TryGhost/Ghost/pull/30728",
+      "author": "kevinansfield",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-09-14T10:17:15Z",
+      "updatedAt": "2026-09-15T08:43:27Z"
+    },
+    {
+      "number": 30841,
+      "title": "Document email analytics initialization, scheduling, and execution",
+      "url": "https://github.com/TryGhost/Ghost/pull/30841",
+      "author": "coderabbitai[bot]",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-09-17T09:07:48Z",
+      "updatedAt": "2026-09-17T09:20:12Z"
+    },
+    {
+      "number": 30813,
+      "title": "Simplified in-memory check for scheduler idempodency check",
+      "url": "https://github.com/TryGhost/Ghost/pull/30813",
+      "author": "sam-lord",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-09-16T11:43:55Z",
+      "updatedAt": "2026-09-17T14:27:07Z"
+    },
+    {
+      "number": 30794,
+      "title": "🐛 Fixed template view render bug with `.` filenames",
+      "url": "https://github.com/TryGhost/Ghost/pull/30794",
+      "author": "acburdine",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-09-15T19:43:07Z",
+      "updatedAt": "2026-09-17T19:38:16Z"
+    },
+    {
+      "number": 30882,
+      "title": "Added opt-in database query accounting",
+      "url": "https://github.com/TryGhost/Ghost/pull/30882",
+      "author": "acburdine",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-09-17T21:44:31Z",
+      "updatedAt": "2026-09-18T09:37:59Z"
+    },
+    {
+      "number": 30898,
+      "title": "Narrowed the member a session cookie resolves to",
+      "url": "https://github.com/TryGhost/Ghost/pull/30898",
+      "author": "acburdine",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-09-18T09:12:25Z",
+      "updatedAt": "2026-09-18T09:38:28Z"
+    },
+    {
+      "number": 30928,
+      "title": "Fixed image format detection for URLs with fragments and queries",
+      "url": "https://github.com/TryGhost/Ghost/pull/30928",
+      "author": "mfurkanakinci",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-09-22T05:36:15Z",
+      "updatedAt": "2026-09-22T05:36:21Z"
+    },
+    {
+      "number": 30929,
+      "title": "Fixed image lookups in subdirectories with regex characters",
+      "url": "https://github.com/TryGhost/Ghost/pull/30929",
+      "author": "mfurkanakinci",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-09-22T05:36:17Z",
+      "updatedAt": "2026-09-22T05:36:23Z"
+    },
+    {
+      "number": 30930,
+      "title": "Fixed single-quoted links in newsletter content",
+      "url": "https://github.com/TryGhost/Ghost/pull/30930",
+      "author": "mfurkanakinci",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-09-22T05:36:19Z",
+      "updatedAt": "2026-09-22T05:36:25Z"
+    },
+    {
+      "number": 30931,
+      "title": "Fixed function conditions using the wrong context in match helpers",
+      "url": "https://github.com/TryGhost/Ghost/pull/30931",
+      "author": "mfurkanakinci",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-09-22T05:36:21Z",
+      "updatedAt": "2026-09-22T05:36:27Z"
+    },
+    {
+      "number": 30932,
+      "title": "Fixed search initialization after partial API failures",
+      "url": "https://github.com/TryGhost/Ghost/pull/30932",
+      "author": "mfurkanakinci",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-09-22T05:36:23Z",
+      "updatedAt": "2026-09-22T05:36:28Z"
+    },
+    {
+      "number": 30933,
+      "title": "Fixed stale save callbacks closing forms after new edits",
+      "url": "https://github.com/TryGhost/Ghost/pull/30933",
+      "author": "mfurkanakinci",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-09-22T05:36:25Z",
+      "updatedAt": "2026-09-22T05:36:31Z"
+    },
+    {
+      "number": 31068,
+      "title": "Fixed queued email analytics updates after processing failures",
+      "url": "https://github.com/TryGhost/Ghost/pull/31068",
+      "author": "kevinansfield",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-09-29T08:53:42Z",
+      "updatedAt": "2026-09-29T12:43:22Z"
+    },
+    {
+      "number": 31092,
+      "title": "🐛 Fixed escaping of links in the comment reply email",
+      "url": "https://github.com/TryGhost/Ghost/pull/31092",
+      "author": "acburdine",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-09-29T14:50:40Z",
+      "updatedAt": "2026-09-29T15:32:37Z"
+    },
+    {
+      "number": 31151,
+      "title": "Fixed list boundary selections throwing Lexical errors",
+      "url": "https://github.com/TryGhost/Ghost/pull/31151",
+      "author": "kevinansfield",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-09-30T17:03:45Z",
+      "updatedAt": "2026-09-30T17:18:24Z"
+    }
+  ],
+  "assignedCoders": [
+    {
+      "login": "ErisDS",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/101513?v=4",
+      "profileUrl": "https://github.com/ErisDS"
+    },
+    {
+      "login": "9larsons",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/21961100?v=4",
+      "profileUrl": "https://github.com/9larsons"
+    }
+  ],
+  "contributors": [
+    {
+      "login": "kevinansfield",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/415?v=4",
+      "profileUrl": "https://github.com/kevinansfield",
+      "contributions": 6544
+    },
+    {
+      "login": "ErisDS",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/101513?v=4",
+      "profileUrl": "https://github.com/ErisDS",
+      "contributions": 5725
+    },
+    {
+      "login": "renovate[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/2740?v=4",
+      "profileUrl": "https://github.com/apps/renovate",
+      "contributions": 4466
+    },
+    {
+      "login": "allouis",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3218915?v=4",
+      "profileUrl": "https://github.com/allouis",
+      "contributions": 2891
+    },
+    {
+      "login": "renovate-bot",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/25180681?v=4",
+      "profileUrl": "https://github.com/renovate-bot",
+      "contributions": 2870
+    },
+    {
+      "login": "daniellockyer",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/964245?v=4",
+      "profileUrl": "https://github.com/daniellockyer",
+      "contributions": 2867
+    },
+    {
+      "login": "rshbhgrg",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3461456?v=4",
+      "profileUrl": "https://github.com/rshbhgrg",
+      "contributions": 2645
+    },
+    {
+      "login": "naz",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/675397?v=4",
+      "profileUrl": "https://github.com/naz",
+      "contributions": 2625
+    },
+    {
+      "login": "9larsons",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/21961100?v=4",
+      "profileUrl": "https://github.com/9larsons",
+      "contributions": 2306
+    },
+    {
+      "login": "peterzimon",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/353959?v=4",
+      "profileUrl": "https://github.com/peterzimon",
+      "contributions": 2130
+    },
+    {
+      "login": "kirrg001",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1160712?v=4",
+      "profileUrl": "https://github.com/kirrg001",
+      "contributions": 1260
+    },
+    {
+      "login": "sanne-san",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/65487235?v=4",
+      "profileUrl": "https://github.com/sanne-san",
+      "contributions": 1213
+    },
+    {
+      "login": "acburdine",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5167581?v=4",
+      "profileUrl": "https://github.com/acburdine",
+      "contributions": 986
+    },
+    {
+      "login": "EvanHahn",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/777712?v=4",
+      "profileUrl": "https://github.com/EvanHahn",
+      "contributions": 903
+    },
+    {
+      "login": "JohnONolan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/120485?v=4",
+      "profileUrl": "https://github.com/JohnONolan",
+      "contributions": 895
+    }
+  ]
+}

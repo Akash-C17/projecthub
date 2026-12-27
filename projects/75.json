@@ -1,0 +1,95 @@
+{
+  "id": 75,
+  "slug": "spotify-clone",
+  "difficulty": "Advanced",
+  "name": "Spotify Clone",
+  "repo": "JL978/spotify-clone-client",
+  "url": "https://github.com/JL978/spotify-clone-client",
+  "githubRepo": "JL978/spotify-clone-client",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:40.333Z",
+  "stats": {
+    "description": "A ReactJS clone application of the popular Spotify music streaming service. This application utilizes the Spotify API and the Spotify Web Playback SDK",
+    "language": "JavaScript",
+    "stars": 439,
+    "forks": 117,
+    "openIssuesAndPrs": 5,
+    "openIssuesSampled": 5,
+    "openPrsSampled": 0,
+    "assignedCodersCount": 0,
+    "contributorsCount": 1,
+    "license": "MIT",
+    "defaultBranch": "master",
+    "archived": false,
+    "pushedAt": "2022-10-01T13:15:03Z",
+    "updatedAt": "2026-12-19T20:11:35Z"
+  },
+  "issues": [
+    {
+      "number": 7,
+      "title": "[bug] Error: error:0308010C:digital envelope routines::unsupported",
+      "url": "https://github.com/JL978/spotify-clone-client/issues/7",
+      "author": "typoworx-de",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2024-09-26T11:54:00Z",
+      "updatedAt": "2025-01-12T09:39:16Z"
+    },
+    {
+      "number": 8,
+      "title": "[bug]",
+      "url": "https://github.com/JL978/spotify-clone-client/issues/8",
+      "author": "Oliverlebaigue",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2025-01-11T17:33:02Z",
+      "updatedAt": "2025-01-11T17:33:02Z"
+    },
+    {
+      "number": 5,
+      "title": "music is not playing",
+      "url": "https://github.com/JL978/spotify-clone-client/issues/5",
+      "author": "vkhub1908",
+      "labels": [],
+      "assignees": [],
+      "comments": 5,
+      "createdAt": "2022-05-20T06:05:51Z",
+      "updatedAt": "2022-09-29T10:33:51Z"
+    },
+    {
+      "number": 4,
+      "title": "Search malfuntioning 😟 ",
+      "url": "https://github.com/JL978/spotify-clone-client/issues/4",
+      "author": "AEGON247",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2021-08-16T03:29:28Z",
+      "updatedAt": "2021-08-16T03:29:28Z"
+    },
+    {
+      "number": 3,
+      "title": "Page fully refresh when clicking on certain links so the webplayer must be restart",
+      "url": "https://github.com/JL978/spotify-clone-client/issues/3",
+      "author": "JL978",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2020-10-19T15:36:36Z",
+      "updatedAt": "2020-10-19T15:36:36Z"
+    }
+  ],
+  "pullRequests": [],
+  "assignedCoders": [],
+  "contributors": [
+    {
+      "login": "JL978",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/60377574?v=4",
+      "profileUrl": "https://github.com/JL978",
+      "contributions": 23
+    }
+  ]
+}

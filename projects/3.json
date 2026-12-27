@@ -1,0 +1,17 @@
+{
+  "id": 3,
+  "slug": "student-portal-system",
+  "difficulty": "Beginner",
+  "name": "Student Portal System",
+  "repo": "mkkhedawat/student-management-system",
+  "url": "https://github.com/mkkhedawat/student-management-system",
+  "githubRepo": "mkkhedawat/student-management-system",
+  "status": "not_found",
+  "error": "GitHub API 404: Not Found",
+  "syncedAt": "2026-12-27T19:00:34.356Z",
+  "stats": null,
+  "issues": [],
+  "pullRequests": [],
+  "assignedCoders": [],
+  "contributors": []
+}

@@ -1,0 +1,17 @@
+{
+  "id": 27,
+  "slug": "online-course-platform",
+  "difficulty": "Beginner",
+  "name": "Online Course Platform",
+  "repo": "PacktPublishing/MERN-Stack-Course",
+  "url": "https://github.com/PacktPublishing/MERN-Stack-Course",
+  "githubRepo": "PacktPublishing/MERN-Stack-Course",
+  "status": "not_found",
+  "error": "GitHub API 404: Not Found",
+  "syncedAt": "2026-12-27T19:00:36.181Z",
+  "stats": null,
+  "issues": [],
+  "pullRequests": [],
+  "assignedCoders": [],
+  "contributors": []
+}

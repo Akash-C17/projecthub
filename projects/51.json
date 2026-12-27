@@ -1,0 +1,17 @@
+{
+  "id": 51,
+  "slug": "warehouse-management-system",
+  "difficulty": "Intermediate",
+  "name": "Warehouse Management System",
+  "repo": "warehouse-management-system/wms",
+  "url": "https://github.com/warehouse-management-system/wms",
+  "githubRepo": "warehouse-management-system/wms",
+  "status": "not_found",
+  "error": "GitHub API 404: Not Found",
+  "syncedAt": "2026-12-27T19:00:38.488Z",
+  "stats": null,
+  "issues": [],
+  "pullRequests": [],
+  "assignedCoders": [],
+  "contributors": []
+}

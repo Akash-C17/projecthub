@@ -1,0 +1,63 @@
+{
+  "id": 15,
+  "slug": "code-snippet-manager",
+  "difficulty": "Beginner",
+  "name": "Code Snippet Manager",
+  "repo": "antonreshetov/massCode",
+  "url": "https://github.com/antonreshetov/massCode",
+  "githubRepo": "antonreshetov/massCode",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:34.848Z",
+  "stats": {
+    "description": "This repository is outdated and no longer maintained. A new version of massCode is available! https://github.com/massCodeIO/massCode. A free and open source code snippets manager for developers.",
+    "language": "Vue",
+    "stars": 2012,
+    "forks": 140,
+    "openIssuesAndPrs": 68,
+    "openIssuesSampled": 0,
+    "openPrsSampled": 1,
+    "assignedCodersCount": 0,
+    "contributorsCount": 3,
+    "license": "AGPL-3.0",
+    "defaultBranch": "master",
+    "archived": false,
+    "pushedAt": "2022-05-04T09:06:30Z",
+    "updatedAt": "2026-12-21T20:17:13Z"
+  },
+  "issues": [],
+  "pullRequests": [
+    {
+      "number": 138,
+      "title": "v2",
+      "url": "https://github.com/antonreshetov/massCode/pull/138",
+      "author": "antonreshetov",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2021-02-04T12:47:38Z",
+      "updatedAt": "2021-03-19T11:52:31Z"
+    }
+  ],
+  "assignedCoders": [],
+  "contributors": [
+    {
+      "login": "antonreshetov",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17480987?v=4",
+      "profileUrl": "https://github.com/antonreshetov",
+      "contributions": 265
+    },
+    {
+      "login": "standingdreams",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/942959?v=4",
+      "profileUrl": "https://github.com/standingdreams",
+      "contributions": 1
+    },
+    {
+      "login": "joakimunge",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/24225542?v=4",
+      "profileUrl": "https://github.com/joakimunge",
+      "contributions": 1
+    }
+  ]
+}

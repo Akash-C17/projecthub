@@ -1,0 +1,32 @@
+{
+  "id": 18,
+  "slug": "budget-planning-app",
+  "difficulty": "Beginner",
+  "name": "Budget Planning App",
+  "repo": "enaqx/awesome-react#expense-tracker",
+  "url": "https://github.com/enaqx/awesome-react",
+  "githubRepo": "enaqx/awesome-react#expense-tracker",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:35.353Z",
+  "stats": {
+    "description": "A collection of awesome things regarding React ecosystem",
+    "language": null,
+    "stars": 75702,
+    "forks": 7711,
+    "openIssuesAndPrs": 59,
+    "openIssuesSampled": 0,
+    "openPrsSampled": 0,
+    "assignedCodersCount": 0,
+    "contributorsCount": 0,
+    "license": null,
+    "defaultBranch": "master",
+    "archived": false,
+    "pushedAt": "2026-09-04T01:13:20Z",
+    "updatedAt": "2026-12-27T18:58:28Z"
+  },
+  "issues": [],
+  "pullRequests": [],
+  "assignedCoders": [],
+  "contributors": []
+}

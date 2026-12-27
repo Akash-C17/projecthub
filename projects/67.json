@@ -1,0 +1,17 @@
+{
+  "id": 67,
+  "slug": "multi-vendor-marketplace",
+  "difficulty": "Advanced",
+  "name": "Multi-Vendor Marketplace",
+  "repo": "6pm-tech/multi-vendor-ecommerce",
+  "url": "https://github.com/6pm-tech/multi-vendor-ecommerce",
+  "githubRepo": "6pm-tech/multi-vendor-ecommerce",
+  "status": "not_found",
+  "error": "GitHub API 404: Not Found",
+  "syncedAt": "2026-12-27T19:00:39.856Z",
+  "stats": null,
+  "issues": [],
+  "pullRequests": [],
+  "assignedCoders": [],
+  "contributors": []
+}

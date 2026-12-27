@@ -1,0 +1,821 @@
+{
+  "id": 99,
+  "slug": "devops-dashboard",
+  "difficulty": "Advanced",
+  "name": "DevOps Dashboard",
+  "repo": "grafana/grafana",
+  "url": "https://github.com/grafana/grafana",
+  "githubRepo": "grafana/grafana",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:42.946Z",
+  "stats": {
+    "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
+    "language": "Go",
+    "stars": 78608,
+    "forks": 15131,
+    "openIssuesAndPrs": 3151,
+    "openIssuesSampled": 11,
+    "openPrsSampled": 30,
+    "assignedCodersCount": 5,
+    "contributorsCount": 15,
+    "license": "AGPL-3.0",
+    "defaultBranch": "main",
+    "archived": false,
+    "pushedAt": "2026-12-27T14:43:25Z",
+    "updatedAt": "2026-12-27T18:40:46Z"
+  },
+  "issues": [
+    {
+      "number": 140113,
+      "title": "Dashboards: a crash right after creating a dashboard leaves it without default permissions (Viewers and Editors get 403, retry gets 409)",
+      "url": "https://github.com/grafana/grafana/issues/140113",
+      "author": "nasserwahbeh",
+      "labels": [
+        "type/bug",
+        "area/backend/db",
+        "automated-triage",
+        "area/permissions"
+      ],
+      "assignees": [],
+      "comments": 3,
+      "createdAt": "2026-12-10T07:36:36Z",
+      "updatedAt": "2026-12-27T18:21:04Z"
+    },
+    {
+      "number": 130469,
+      "title": "Tooltip: unguarded floating-ui setDomReference causes Maximum update depth exceeded (React error #185) on mouse-driven ref re-attach",
+      "url": "https://github.com/grafana/grafana/issues/130469",
+      "author": "tsouza",
+      "labels": [
+        "type/bug",
+        "area/tooltip",
+        "automated-triage"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-08-11T08:48:11Z",
+      "updatedAt": "2026-12-27T17:23:57Z"
+    },
+    {
+      "number": 112165,
+      "title": "Dependency Dashboard",
+      "url": "https://github.com/grafana/grafana/issues/112165",
+      "author": "renovate-sh-app[bot]",
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2025-10-08T12:06:10Z",
+      "updatedAt": "2026-12-27T14:43:21Z"
+    },
+    {
+      "number": 114946,
+      "title": "Bar chart panel: x axis rotation leaves whitespace unused",
+      "url": "https://github.com/grafana/grafana/issues/114946",
+      "author": "sibebleuze",
+      "labels": [
+        "type/bug",
+        "area/panel/barchart",
+        "type/regression",
+        "automated-triage"
+      ],
+      "assignees": [],
+      "comments": 4,
+      "createdAt": "2025-12-07T02:24:58Z",
+      "updatedAt": "2026-12-27T12:57:52Z"
+    },
+    {
+      "number": 133745,
+      "title": "Text panel v2: HTML mode autocomplete suggests `on*` event handler attributes",
+      "url": "https://github.com/grafana/grafana/issues/133745",
+      "author": "adela-almasan",
+      "labels": [
+        "type/bug",
+        "area/panel/text",
+        "internal"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-09-28T18:37:37Z",
+      "updatedAt": "2026-12-27T09:28:23Z"
+    },
+    {
+      "number": 140670,
+      "title": "On session timeout, pass login_hint to azuread login",
+      "url": "https://github.com/grafana/grafana/issues/140670",
+      "author": "ikonst",
+      "labels": [
+        "type/feature-request",
+        "area/auth/oauth",
+        "automated-triage"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-16T15:40:45Z",
+      "updatedAt": "2026-12-27T05:46:46Z"
+    },
+    {
+      "number": 141138,
+      "title": "Git Sync: allow excluding files that are not Grafana resources",
+      "url": "https://github.com/grafana/grafana/issues/141138",
+      "author": "tiennm99",
+      "labels": [
+        "type/feature-request",
+        "automated-triage",
+        "area/gitsync"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-24T12:51:53Z",
+      "updatedAt": "2026-12-27T05:40:17Z"
+    },
+    {
+      "number": 37617,
+      "title": "Content of text panel is difficult to edit due to forced no-wrap",
+      "url": "https://github.com/grafana/grafana/issues/37617",
+      "author": "Krinkle",
+      "labels": [
+        "area/frontend"
+      ],
+      "assignees": [],
+      "comments": 7,
+      "createdAt": "2021-08-05T21:49:22Z",
+      "updatedAt": "2026-12-27T05:32:16Z"
+    },
+    {
+      "number": 141187,
+      "title": "Authentication: Entra ID OAuth Integration \"User Last\" Active reported wrongly",
+      "url": "https://github.com/grafana/grafana/issues/141187",
+      "author": "Prashanthan1987",
+      "labels": [
+        "type/bug",
+        "area/admin/user",
+        "area/auth/oauth",
+        "automated-triage"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-27T04:17:48Z",
+      "updatedAt": "2026-12-27T04:22:03Z"
+    },
+    {
+      "number": 105290,
+      "title": "Variable interpolation not working for link targets if field name contains colon symbol",
+      "url": "https://github.com/grafana/grafana/issues/105290",
+      "author": "taleena",
+      "labels": [
+        "type/bug",
+        "area/dashboard",
+        "team/grafana-dashboards"
+      ],
+      "assignees": [],
+      "comments": 9,
+      "createdAt": "2025-05-12T16:05:53Z",
+      "updatedAt": "2026-12-27T02:35:00Z"
+    },
+    {
+      "number": 79547,
+      "title": "time series with multiple units",
+      "url": "https://github.com/grafana/grafana/issues/79547",
+      "author": "calestyo",
+      "labels": [
+        "type/feature-request",
+        "effort/large",
+        "stale",
+        "area/panel/timeseries"
+      ],
+      "assignees": [],
+      "comments": 17,
+      "createdAt": "2023-12-14T23:07:26Z",
+      "updatedAt": "2026-12-27T02:03:52Z"
+    }
+  ],
+  "pullRequests": [
+    {
+      "number": 98505,
+      "title": "[PoC] Alternative code editor based on CodeMirror",
+      "url": "https://github.com/grafana/grafana/pull/98505",
+      "author": "leeoniya",
+      "draft": true,
+      "labels": [
+        "type/performance",
+        "area/frontend",
+        "no stalebot"
+      ],
+      "assignees": [
+        {
+          "login": "leeoniya",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/43234?v=4",
+          "profileUrl": "https://github.com/leeoniya"
+        }
+      ],
+      "createdAt": "2025-01-06T01:54:44Z",
+      "updatedAt": "2025-02-07T02:08:30Z"
+    },
+    {
+      "number": 93567,
+      "title": "Prometheus: WIP add limit to metric names calls and use regex filtering in the monaco code editor",
+      "url": "https://github.com/grafana/grafana/pull/93567",
+      "author": "bohandley",
+      "draft": true,
+      "labels": [
+        "area/frontend",
+        "no stalebot"
+      ],
+      "assignees": [],
+      "createdAt": "2024-09-23T03:28:41Z",
+      "updatedAt": "2025-02-21T16:06:47Z"
+    },
+    {
+      "number": 90178,
+      "title": "Settings: Allow setting feature toggles via GF_FEATURE_TOGGLES_<feature_name> env vars",
+      "url": "https://github.com/grafana/grafana/pull/90178",
+      "author": "xnyo",
+      "draft": true,
+      "labels": [
+        "area/backend/config",
+        "area/backend",
+        "add to changelog",
+        "no stalebot",
+        "no-backport"
+      ],
+      "assignees": [
+        {
+          "login": "xnyo",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/16373015?v=4",
+          "profileUrl": "https://github.com/xnyo"
+        }
+      ],
+      "createdAt": "2024-07-08T11:12:11Z",
+      "updatedAt": "2025-09-03T12:48:52Z"
+    },
+    {
+      "number": 118460,
+      "title": "PostgreSQL data source major documentation improvements",
+      "url": "https://github.com/grafana/grafana/pull/118460",
+      "author": "usmangt",
+      "draft": true,
+      "labels": [
+        "type/docs",
+        "area/plugins",
+        "datasource/Postgres",
+        "no stalebot",
+        "no-changelog",
+        "backport v12.2.x",
+        "area/docs",
+        "backport v12.3.x",
+        "backport v12.4.x"
+      ],
+      "assignees": [],
+      "createdAt": "2026-02-19T10:50:51Z",
+      "updatedAt": "2026-03-23T09:56:52Z"
+    },
+    {
+      "number": 129831,
+      "title": "New cmdk",
+      "url": "https://github.com/grafana/grafana/pull/129831",
+      "author": "aocenas",
+      "draft": true,
+      "labels": [
+        "area/backend",
+        "area/frontend",
+        "no stalebot"
+      ],
+      "assignees": [],
+      "createdAt": "2026-07-31T10:18:12Z",
+      "updatedAt": "2026-09-14T11:53:58Z"
+    },
+    {
+      "number": 107416,
+      "title": "State Timeline: Add state duration percentages to the legend",
+      "url": "https://github.com/grafana/grafana/pull/107416",
+      "author": "m88deng",
+      "draft": false,
+      "labels": [
+        "area/frontend",
+        "add to changelog",
+        "no stalebot",
+        "area/panel/state-timeline",
+        "no-backport"
+      ],
+      "assignees": [],
+      "createdAt": "2025-06-30T18:45:49Z",
+      "updatedAt": "2026-09-16T16:30:29Z"
+    },
+    {
+      "number": 127647,
+      "title": "Heatmap: Render native histogram zero and negative buckets on a symlog y-axis",
+      "url": "https://github.com/grafana/grafana/pull/127647",
+      "author": "madaraszg-tulip",
+      "draft": false,
+      "labels": [
+        "area/panel/heatmap",
+        "area/backend",
+        "area/frontend",
+        "no stalebot"
+      ],
+      "assignees": [],
+      "createdAt": "2026-07-01T12:53:04Z",
+      "updatedAt": "2026-10-13T14:29:09Z"
+    },
+    {
+      "number": 106743,
+      "title": "FieldNameMappingTransformers: Add new transformers: Field Name Mapping",
+      "url": "https://github.com/grafana/grafana/pull/106743",
+      "author": "tinou98",
+      "draft": false,
+      "labels": [
+        "type/docs",
+        "area/frontend",
+        "add to changelog",
+        "no stalebot"
+      ],
+      "assignees": [],
+      "createdAt": "2025-06-14T17:56:21Z",
+      "updatedAt": "2026-10-28T20:47:31Z"
+    },
+    {
+      "number": 107660,
+      "title": "Transformations: Add RegexReplace to FormatString",
+      "url": "https://github.com/grafana/grafana/pull/107660",
+      "author": "jablonsk19",
+      "draft": false,
+      "labels": [
+        "area/frontend",
+        "no stalebot"
+      ],
+      "assignees": [],
+      "createdAt": "2025-07-05T01:02:51Z",
+      "updatedAt": "2026-11-05T07:11:22Z"
+    },
+    {
+      "number": 109968,
+      "title": "Plugins: Plugin install directory should inherit ownership from parent",
+      "url": "https://github.com/grafana/grafana/pull/109968",
+      "author": "anglerfishlyy",
+      "draft": false,
+      "labels": [
+        "type/bug",
+        "area/plugins",
+        "area/grafana-cli",
+        "area/backend",
+        "add to changelog",
+        "no stalebot",
+        "no-backport"
+      ],
+      "assignees": [
+        {
+          "login": "tolzhabayev",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/580672?v=4",
+          "profileUrl": "https://github.com/tolzhabayev"
+        },
+        {
+          "login": "wbrowne",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/1173299?v=4",
+          "profileUrl": "https://github.com/wbrowne"
+        }
+      ],
+      "createdAt": "2025-08-21T13:18:33Z",
+      "updatedAt": "2026-11-05T07:12:06Z"
+    },
+    {
+      "number": 102259,
+      "title": "Geomap: Group by field option in routes layer",
+      "url": "https://github.com/grafana/grafana/pull/102259",
+      "author": "MilanRiccardo03",
+      "draft": false,
+      "labels": [
+        "type/docs",
+        "area/alerting",
+        "area/frontend",
+        "add to changelog",
+        "pr/external",
+        "no stalebot",
+        "area/panel/geomap",
+        "no-backport"
+      ],
+      "assignees": [],
+      "createdAt": "2025-03-16T12:13:40Z",
+      "updatedAt": "2026-11-05T07:14:02Z"
+    },
+    {
+      "number": 125831,
+      "title": "Split offsite hackathon: Dashboards: Add \"Create from existing\" flow to clone a dashboard into a new draft",
+      "url": "https://github.com/grafana/grafana/pull/125831",
+      "author": "Sergej-Vlasov",
+      "draft": true,
+      "labels": [
+        "type/docs",
+        "area/frontend",
+        "no stalebot"
+      ],
+      "assignees": [],
+      "createdAt": "2026-06-03T11:58:09Z",
+      "updatedAt": "2026-11-05T07:14:28Z"
+    },
+    {
+      "number": 51687,
+      "title": "QueryOptions: Add resolution option / factor that multiplies with MaxDataPoints",
+      "url": "https://github.com/grafana/grafana/pull/51687",
+      "author": "torkelo",
+      "draft": true,
+      "labels": [
+        "area/frontend",
+        "no stalebot",
+        "enterprise-failed",
+        "team/grafana-dashboards"
+      ],
+      "assignees": [],
+      "createdAt": "2022-07-04T07:24:19Z",
+      "updatedAt": "2026-11-05T07:15:16Z"
+    },
+    {
+      "number": 97014,
+      "title": "[WIP] GraphNG refactoring stuff",
+      "url": "https://github.com/grafana/grafana/pull/97014",
+      "author": "leeoniya",
+      "draft": true,
+      "labels": [
+        "area/frontend",
+        "no stalebot",
+        "area/panel/timeseries",
+        "area/panel/barchart",
+        "area/panel/xychart",
+        "area/panel/histogram",
+        "area/panel/candlestick",
+        "area/panel/trend"
+      ],
+      "assignees": [],
+      "createdAt": "2024-11-26T00:39:32Z",
+      "updatedAt": "2026-11-05T13:58:26Z"
+    },
+    {
+      "number": 94583,
+      "title": "[WIP] Heatmap: Handle bounds <= 0 with sparse/native histograms",
+      "url": "https://github.com/grafana/grafana/pull/94583",
+      "author": "leeoniya",
+      "draft": true,
+      "labels": [
+        "type/bug",
+        "area/panel/heatmap",
+        "area/frontend",
+        "no stalebot"
+      ],
+      "assignees": [
+        {
+          "login": "leeoniya",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/43234?v=4",
+          "profileUrl": "https://github.com/leeoniya"
+        }
+      ],
+      "createdAt": "2024-10-11T07:30:50Z",
+      "updatedAt": "2026-11-05T13:58:28Z"
+    },
+    {
+      "number": 65753,
+      "title": "backend: Feature - enable kerberos with forked go-mysql-driver",
+      "url": "https://github.com/grafana/grafana/pull/65753",
+      "author": "briangann",
+      "draft": false,
+      "labels": [
+        "type/docs",
+        "area/auth",
+        "type/build-packaging",
+        "area/backend",
+        "area/backend/db/mysql",
+        "no stalebot",
+        "backport",
+        "add to what's new"
+      ],
+      "assignees": [],
+      "createdAt": "2023-04-01T03:01:23Z",
+      "updatedAt": "2026-11-05T13:58:42Z"
+    },
+    {
+      "number": 60522,
+      "title": "Errors: Use errata to generate errors from HCL files",
+      "url": "https://github.com/grafana/grafana/pull/60522",
+      "author": "sakjur",
+      "draft": true,
+      "labels": [
+        "area/backend",
+        "no stalebot",
+        "enterprise-ok"
+      ],
+      "assignees": [],
+      "createdAt": "2022-12-19T13:31:23Z",
+      "updatedAt": "2026-11-05T13:58:44Z"
+    },
+    {
+      "number": 136706,
+      "title": "Util: Handle 256-byte alphabets in GetRandomString",
+      "url": "https://github.com/grafana/grafana/pull/136706",
+      "author": "fallintoplace",
+      "draft": true,
+      "labels": [
+        "area/backend",
+        "pr/external"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-01T15:42:39Z",
+      "updatedAt": "2026-11-13T12:08:10Z"
+    },
+    {
+      "number": 139103,
+      "title": "Command palette: Add extension search feature flag",
+      "url": "https://github.com/grafana/grafana/pull/139103",
+      "author": "cedricziel",
+      "draft": true,
+      "labels": [
+        "area/backend",
+        "area/frontend"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-27T10:12:17Z",
+      "updatedAt": "2026-11-27T10:12:42Z"
+    },
+    {
+      "number": 138218,
+      "title": "Provisioning: Add Git Sync support for library panels",
+      "url": "https://github.com/grafana/grafana/pull/138218",
+      "author": "ferruvich",
+      "draft": true,
+      "labels": [
+        "area/frontend"
+      ],
+      "assignees": [
+        {
+          "login": "ferruvich",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6943389?v=4",
+          "profileUrl": "https://github.com/ferruvich"
+        }
+      ],
+      "createdAt": "2026-11-18T15:27:52Z",
+      "updatedAt": "2026-11-27T10:30:11Z"
+    },
+    {
+      "number": 139116,
+      "title": "Command palette: Add a runner for plugin search providers",
+      "url": "https://github.com/grafana/grafana/pull/139116",
+      "author": "cedricziel",
+      "draft": true,
+      "labels": [
+        "area/frontend"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-27T12:08:36Z",
+      "updatedAt": "2026-11-27T12:08:50Z"
+    },
+    {
+      "number": 139117,
+      "title": "Command palette: Keep the active result when results change",
+      "url": "https://github.com/grafana/grafana/pull/139117",
+      "author": "cedricziel",
+      "draft": true,
+      "labels": [
+        "area/frontend"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-27T12:08:39Z",
+      "updatedAt": "2026-11-27T12:08:51Z"
+    },
+    {
+      "number": 139118,
+      "title": "Command palette: Keep plugin search results in view",
+      "url": "https://github.com/grafana/grafana/pull/139118",
+      "author": "cedricziel",
+      "draft": true,
+      "labels": [
+        "area/frontend"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-27T12:08:42Z",
+      "updatedAt": "2026-11-27T12:08:55Z"
+    },
+    {
+      "number": 139104,
+      "title": "Command palette: Let plugins contribute search results",
+      "url": "https://github.com/grafana/grafana/pull/139104",
+      "author": "cedricziel",
+      "draft": true,
+      "labels": [
+        "area/frontend"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-27T10:12:20Z",
+      "updatedAt": "2026-11-27T12:09:20Z"
+    },
+    {
+      "number": 138464,
+      "title": "Datasources: Log legacy and API proxy request outcomes",
+      "url": "https://github.com/grafana/grafana/pull/138464",
+      "author": "Multimo",
+      "draft": true,
+      "labels": [
+        "area/alerting",
+        "area/backend"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-20T13:08:21Z",
+      "updatedAt": "2026-11-27T13:21:39Z"
+    },
+    {
+      "number": 138054,
+      "title": "Datasources: Expose a completion hook for proxy request metrics",
+      "url": "https://github.com/grafana/grafana/pull/138054",
+      "author": "Multimo",
+      "draft": true,
+      "labels": [
+        "area/alerting",
+        "area/backend"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-17T13:05:52Z",
+      "updatedAt": "2026-11-27T13:21:51Z"
+    },
+    {
+      "number": 139130,
+      "title": "[POC] Kinds: Add the kinds app plugins declare in plugin.json at startup",
+      "url": "https://github.com/grafana/grafana/pull/139130",
+      "author": "Clarity-89",
+      "draft": true,
+      "labels": [
+        "type/poc",
+        "area/frontend",
+        "no-changelog"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-27T14:42:48Z",
+      "updatedAt": "2026-11-27T14:46:49Z"
+    },
+    {
+      "number": 139171,
+      "title": "Chore: Fix maxDepth handling for sibling branches in flatten utility",
+      "url": "https://github.com/grafana/grafana/pull/139171",
+      "author": "lingyicute",
+      "draft": false,
+      "labels": [
+        "type/bug",
+        "area/frontend",
+        "pr/external",
+        "pr/auto-triaged",
+        "size/small"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-29T16:39:12Z",
+      "updatedAt": "2026-11-29T16:41:26Z"
+    },
+    {
+      "number": 139095,
+      "title": "Docs: Fix dead GitLab groups and Jaeger env var links",
+      "url": "https://github.com/grafana/grafana/pull/139095",
+      "author": "farisbasha",
+      "draft": false,
+      "labels": [
+        "type/docs",
+        "pr/external"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-27T09:27:06Z",
+      "updatedAt": "2026-11-29T19:08:02Z"
+    },
+    {
+      "number": 139018,
+      "title": "[POC] Plugins: Let app plugins declare their kinds in plugin.json",
+      "url": "https://github.com/grafana/grafana/pull/139018",
+      "author": "Clarity-89",
+      "draft": true,
+      "labels": [
+        "type/docs",
+        "area/backend",
+        "type/poc",
+        "area/frontend",
+        "no-changelog"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-26T12:42:38Z",
+      "updatedAt": "2026-11-30T01:37:20Z"
+    }
+  ],
+  "assignedCoders": [
+    {
+      "login": "leeoniya",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/43234?v=4",
+      "profileUrl": "https://github.com/leeoniya"
+    },
+    {
+      "login": "xnyo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/16373015?v=4",
+      "profileUrl": "https://github.com/xnyo"
+    },
+    {
+      "login": "tolzhabayev",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/580672?v=4",
+      "profileUrl": "https://github.com/tolzhabayev"
+    },
+    {
+      "login": "wbrowne",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1173299?v=4",
+      "profileUrl": "https://github.com/wbrowne"
+    },
+    {
+      "login": "ferruvich",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6943389?v=4",
+      "profileUrl": "https://github.com/ferruvich"
+    }
+  ],
+  "contributors": [
+    {
+      "login": "torkelo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/10999?v=4",
+      "profileUrl": "https://github.com/torkelo",
+      "contributions": 10381
+    },
+    {
+      "login": "bergquist",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/618863?v=4",
+      "profileUrl": "https://github.com/bergquist",
+      "contributions": 3115
+    },
+    {
+      "login": "renovate[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/2740?v=4",
+      "profileUrl": "https://github.com/apps/renovate",
+      "contributions": 2390
+    },
+    {
+      "login": "ryantxu",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/705951?v=4",
+      "profileUrl": "https://github.com/ryantxu",
+      "contributions": 2286
+    },
+    {
+      "login": "marefr",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1668778?v=4",
+      "profileUrl": "https://github.com/marefr",
+      "contributions": 1722
+    },
+    {
+      "login": "ashharrison90",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/20999846?v=4",
+      "profileUrl": "https://github.com/ashharrison90",
+      "contributions": 1600
+    },
+    {
+      "login": "dprokop",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2376619?v=4",
+      "profileUrl": "https://github.com/dprokop",
+      "contributions": 941
+    },
+    {
+      "login": "hugohaggmark",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/562238?v=4",
+      "profileUrl": "https://github.com/hugohaggmark",
+      "contributions": 933
+    },
+    {
+      "login": "daniellee",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/434655?v=4",
+      "profileUrl": "https://github.com/daniellee",
+      "contributions": 897
+    },
+    {
+      "login": "joshhunt",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/46142?v=4",
+      "profileUrl": "https://github.com/joshhunt",
+      "contributions": 865
+    },
+    {
+      "login": "Clarity-89",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8878045?v=4",
+      "profileUrl": "https://github.com/Clarity-89",
+      "contributions": 775
+    },
+    {
+      "login": "ivanahuckova",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/30407135?v=4",
+      "profileUrl": "https://github.com/ivanahuckova",
+      "contributions": 768
+    },
+    {
+      "login": "sunker",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2388950?v=4",
+      "profileUrl": "https://github.com/sunker",
+      "contributions": 722
+    },
+    {
+      "login": "alexanderzobnin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/4932851?v=4",
+      "profileUrl": "https://github.com/alexanderzobnin",
+      "contributions": 696
+    },
+    {
+      "login": "yuri-tceretian",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/25988953?v=4",
+      "profileUrl": "https://github.com/yuri-tceretian",
+      "contributions": 612
+    }
+  ]
+}

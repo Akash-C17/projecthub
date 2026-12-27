@@ -1,0 +1,125 @@
+{
+  "id": 91,
+  "slug": "sms-marketing-platform",
+  "difficulty": "Advanced",
+  "name": "SMS Marketing Platform",
+  "repo": "plivo/plivo-examples-node",
+  "url": "https://github.com/plivo/plivo-examples-node",
+  "githubRepo": "plivo/plivo-examples-node",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:41.644Z",
+  "stats": {
+    "description": "Plivo node.js examples",
+    "language": "JavaScript",
+    "stars": 31,
+    "forks": 22,
+    "openIssuesAndPrs": 6,
+    "openIssuesSampled": 5,
+    "openPrsSampled": 1,
+    "assignedCodersCount": 0,
+    "contributorsCount": 4,
+    "license": null,
+    "defaultBranch": "master",
+    "archived": false,
+    "pushedAt": "2021-04-26T07:02:10Z",
+    "updatedAt": "2026-11-26T23:18:22Z"
+  },
+  "issues": [
+    {
+      "number": 20,
+      "title": ".conferences.list() does not return when there are no conferences",
+      "url": "https://github.com/plivo/plivo-examples-node/issues/20",
+      "author": "kmuenze",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2020-04-23T20:36:30Z",
+      "updatedAt": "2020-04-23T20:37:13Z"
+    },
+    {
+      "number": 18,
+      "title": "inbound sms not received by plivo number",
+      "url": "https://github.com/plivo/plivo-examples-node/issues/18",
+      "author": "manishsrivastav",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2019-10-23T05:51:27Z",
+      "updatedAt": "2019-10-23T05:51:27Z"
+    },
+    {
+      "number": 17,
+      "title": "call_transfer.js wrong request param",
+      "url": "https://github.com/plivo/plivo-examples-node/issues/17",
+      "author": "roninhack",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2018-08-19T19:39:13Z",
+      "updatedAt": "2018-08-19T19:39:13Z"
+    },
+    {
+      "number": 16,
+      "title": "Variable error",
+      "url": "https://github.com/plivo/plivo-examples-node/issues/16",
+      "author": "roninhack",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2018-08-15T06:03:47Z",
+      "updatedAt": "2018-08-15T06:03:47Z"
+    },
+    {
+      "number": 8,
+      "title": "Remove unnecessary variable 'p'",
+      "url": "https://github.com/plivo/plivo-examples-node/issues/8",
+      "author": "esco",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2013-12-05T05:38:34Z",
+      "updatedAt": "2013-12-05T05:38:34Z"
+    }
+  ],
+  "pullRequests": [
+    {
+      "number": 15,
+      "title": "Update parameter name in get_details.js",
+      "url": "https://github.com/plivo/plivo-examples-node/pull/15",
+      "author": "austvoll",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2018-01-08T11:20:17Z",
+      "updatedAt": "2018-01-08T11:20:17Z"
+    }
+  ],
+  "assignedCoders": [],
+  "contributors": [
+    {
+      "login": "Ramya-Raghu",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/9428616?v=4",
+      "profileUrl": "https://github.com/Ramya-Raghu",
+      "contributions": 3
+    },
+    {
+      "login": "nixonsam",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/37671608?v=4",
+      "profileUrl": "https://github.com/nixonsam",
+      "contributions": 2
+    },
+    {
+      "login": "huzaif-plivo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/43034298?v=4",
+      "profileUrl": "https://github.com/huzaif-plivo",
+      "contributions": 2
+    },
+    {
+      "login": "theevilhead",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/12823517?v=4",
+      "profileUrl": "https://github.com/theevilhead",
+      "contributions": 1
+    }
+  ]
+}

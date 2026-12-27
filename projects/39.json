@@ -1,0 +1,733 @@
+{
+  "id": 39,
+  "slug": "calendar-scheduling-app",
+  "difficulty": "Intermediate",
+  "name": "Calendar Scheduling App",
+  "repo": "calendso/calendso",
+  "url": "https://github.com/calendso/calendso",
+  "githubRepo": "calendso/calendso",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:37.281Z",
+  "stats": {
+    "description": "Scheduling infrastructure for absolutely everyone.",
+    "language": "TypeScript",
+    "stars": 51141,
+    "forks": 16031,
+    "openIssuesAndPrs": 1787,
+    "openIssuesSampled": 4,
+    "openPrsSampled": 30,
+    "assignedCodersCount": 3,
+    "contributorsCount": 15,
+    "license": "MIT",
+    "defaultBranch": "main",
+    "archived": false,
+    "pushedAt": "2026-12-25T12:21:41Z",
+    "updatedAt": "2026-12-27T18:53:27Z"
+  },
+  "issues": [
+    {
+      "number": 30805,
+      "title": "MCP OAuth metadata at mcp.cal.com omits scopes_supported (OAUTH-003)",
+      "url": "https://github.com/calcom/cal.diy/issues/30805",
+      "author": "epistemedeus",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-24T10:11:22Z",
+      "updatedAt": "2026-12-27T18:13:29Z"
+    },
+    {
+      "number": 24817,
+      "title": "overrides UI for removing time slots is limited",
+      "url": "https://github.com/calcom/cal.diy/issues/24817",
+      "author": "nadworks",
+      "labels": [
+        "✨ feature",
+        "🎨 needs design"
+      ],
+      "assignees": [],
+      "comments": 7,
+      "createdAt": "2025-10-31T10:30:40Z",
+      "updatedAt": "2026-12-27T00:31:29Z"
+    },
+    {
+      "number": 30821,
+      "title": "[bug] Booking limits stop working for days after the clocks go back",
+      "url": "https://github.com/calcom/cal.diy/issues/30821",
+      "author": "liywjl",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-26T16:50:23Z",
+      "updatedAt": "2026-12-26T16:50:23Z"
+    },
+    {
+      "number": 30819,
+      "title": "Add comprehensive API security guidelines and AI agent instructions",
+      "url": "https://github.com/calcom/cal.diy/issues/30819",
+      "author": "pradeep99909",
+      "labels": [
+        "✨ feature",
+        "🚨 needs approval"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-26T14:02:26Z",
+      "updatedAt": "2026-12-26T15:21:00Z"
+    }
+  ],
+  "pullRequests": [
+    {
+      "number": 26630,
+      "title": "feat(booker): change tablet view from 3 columns to 2+1 grid layout",
+      "url": "https://github.com/calcom/cal.diy/pull/26630",
+      "author": "PeerRich",
+      "draft": true,
+      "labels": [
+        "core",
+        "ready-for-e2e",
+        "size/L",
+        "devin-conflict-resolution"
+      ],
+      "assignees": [],
+      "createdAt": "2026-01-09T17:36:14Z",
+      "updatedAt": "2026-03-02T23:42:37Z"
+    },
+    {
+      "number": 27205,
+      "title": "feat(companion): add Daily.co video deep linking support",
+      "url": "https://github.com/calcom/cal.diy/pull/27205",
+      "author": "PeerRich",
+      "draft": false,
+      "labels": [
+        "core",
+        "size/XL"
+      ],
+      "assignees": [],
+      "createdAt": "2026-01-24T09:05:35Z",
+      "updatedAt": "2026-03-02T23:42:37Z"
+    },
+    {
+      "number": 27322,
+      "title": "feat: add pagination to v1 GET attendees, booking-references, memberships",
+      "url": "https://github.com/calcom/cal.diy/pull/27322",
+      "author": "Ryukemeister",
+      "draft": false,
+      "labels": [
+        "core",
+        "consumer",
+        "size/L"
+      ],
+      "assignees": [],
+      "createdAt": "2026-01-28T07:19:04Z",
+      "updatedAt": "2026-03-02T23:42:37Z"
+    },
+    {
+      "number": 25687,
+      "title": "chore(app-store): Update generated apps list",
+      "url": "https://github.com/calcom/cal.diy/pull/25687",
+      "author": "tennisleng",
+      "draft": true,
+      "labels": [
+        "Low priority",
+        "community",
+        "size/XL"
+      ],
+      "assignees": [],
+      "createdAt": "2025-12-08T00:38:00Z",
+      "updatedAt": "2026-03-02T23:42:38Z"
+    },
+    {
+      "number": 25790,
+      "title": "fix: update calendar connection button states and notification timing",
+      "url": "https://github.com/calcom/cal.diy/pull/25790",
+      "author": "devin-ai-integration[bot]",
+      "draft": true,
+      "labels": [
+        "core",
+        "size/M"
+      ],
+      "assignees": [],
+      "createdAt": "2025-12-11T10:19:47Z",
+      "updatedAt": "2026-03-02T23:42:38Z"
+    },
+    {
+      "number": 26011,
+      "title": "fix: Save button turns black(clickable) when opening advance settings",
+      "url": "https://github.com/calcom/cal.diy/pull/26011",
+      "author": "Anshumancanrock",
+      "draft": false,
+      "labels": [
+        "🐛 bug",
+        "Low priority",
+        "community",
+        "size/M"
+      ],
+      "assignees": [],
+      "createdAt": "2025-12-18T08:02:37Z",
+      "updatedAt": "2026-03-02T23:42:38Z"
+    },
+    {
+      "number": 26013,
+      "title": "feat: Implement no-show handling for HubSpot meetings",
+      "url": "https://github.com/calcom/cal.diy/pull/26013",
+      "author": "pallava-joshi",
+      "draft": false,
+      "labels": [
+        "Medium priority",
+        "community",
+        "ready-for-e2e",
+        "size/M"
+      ],
+      "assignees": [],
+      "createdAt": "2025-12-18T09:08:42Z",
+      "updatedAt": "2026-03-02T23:42:38Z"
+    },
+    {
+      "number": 26154,
+      "title": "fix: sanitize response data in availability API",
+      "url": "https://github.com/calcom/cal.diy/pull/26154",
+      "author": "pedroccastro",
+      "draft": true,
+      "labels": [
+        "core",
+        "foundation",
+        "ready-for-e2e",
+        "size/XL"
+      ],
+      "assignees": [],
+      "createdAt": "2025-12-23T15:27:26Z",
+      "updatedAt": "2026-03-02T23:42:38Z"
+    },
+    {
+      "number": 26227,
+      "title": "fix(column-visibility): keep “Show All Columns” visible during search",
+      "url": "https://github.com/calcom/cal.diy/pull/26227",
+      "author": "eeshm",
+      "draft": false,
+      "labels": [
+        "🐛 bug",
+        "Low priority",
+        "community",
+        "size/XL",
+        "devin-conflict-resolution"
+      ],
+      "assignees": [],
+      "createdAt": "2025-12-27T19:01:39Z",
+      "updatedAt": "2026-03-02T23:42:38Z"
+    },
+    {
+      "number": 26369,
+      "title": "test: Add signup tests",
+      "url": "https://github.com/calcom/cal.diy/pull/26369",
+      "author": "Manas-Kenge",
+      "draft": false,
+      "labels": [
+        "Medium priority",
+        "automated-tests",
+        "community",
+        "foundation",
+        "size/L"
+      ],
+      "assignees": [],
+      "createdAt": "2026-01-01T18:07:26Z",
+      "updatedAt": "2026-03-02T23:42:38Z"
+    },
+    {
+      "number": 26436,
+      "title": "feat: Add internal rejection notes for \"Requires Confirmation\"",
+      "url": "https://github.com/calcom/cal.diy/pull/26436",
+      "author": "Manas-Kenge",
+      "draft": false,
+      "labels": [
+        "✨ feature",
+        "❗️ migrations",
+        "Low priority",
+        "community",
+        "size/XL"
+      ],
+      "assignees": [],
+      "createdAt": "2026-01-04T19:17:14Z",
+      "updatedAt": "2026-03-02T23:42:38Z"
+    },
+    {
+      "number": 26493,
+      "title": "feat: Ignore minimum notice for host",
+      "url": "https://github.com/calcom/cal.diy/pull/26493",
+      "author": "Manas-Kenge",
+      "draft": false,
+      "labels": [
+        "✨ feature",
+        "Medium priority",
+        "community",
+        "ready-for-e2e",
+        "size/XXL",
+        "run-ci"
+      ],
+      "assignees": [],
+      "createdAt": "2026-01-06T07:07:41Z",
+      "updatedAt": "2026-03-02T23:42:38Z"
+    },
+    {
+      "number": 24587,
+      "title": "fix(email): allow custom Reply-To when organizer email is hidden",
+      "url": "https://github.com/calcom/cal.diy/pull/24587",
+      "author": "JigyasuRajput",
+      "draft": true,
+      "labels": [
+        "🐛 bug",
+        "Medium priority",
+        "emails",
+        "community",
+        "size/M"
+      ],
+      "assignees": [],
+      "createdAt": "2025-10-21T08:34:07Z",
+      "updatedAt": "2026-03-02T23:42:39Z"
+    },
+    {
+      "number": 24614,
+      "title": "fix: added team/org integration for zoom",
+      "url": "https://github.com/calcom/cal.diy/pull/24614",
+      "author": "pallava-joshi",
+      "draft": false,
+      "labels": [
+        "✨ feature",
+        "Medium priority",
+        "teams",
+        "organizations",
+        "community",
+        "ready-for-e2e",
+        "community-interns",
+        "size/M"
+      ],
+      "assignees": [],
+      "createdAt": "2025-10-22T03:29:23Z",
+      "updatedAt": "2026-03-02T23:42:39Z"
+    },
+    {
+      "number": 24684,
+      "title": "feat: implement guest invite confirmation",
+      "url": "https://github.com/calcom/cal.diy/pull/24684",
+      "author": "husniabad",
+      "draft": false,
+      "labels": [
+        "✨ feature",
+        "❗️ migrations",
+        "🧹 Improvements",
+        "Medium priority",
+        "api",
+        "emails",
+        "community",
+        "consumer",
+        "size/XL",
+        "devin-conflict-resolution"
+      ],
+      "assignees": [],
+      "createdAt": "2025-10-25T07:04:59Z",
+      "updatedAt": "2026-03-02T23:42:39Z"
+    },
+    {
+      "number": 24848,
+      "title": "fix: include attendeePhoneNumber in booking success redirect URLs",
+      "url": "https://github.com/calcom/cal.diy/pull/24848",
+      "author": "aadityasingh9601",
+      "draft": false,
+      "labels": [
+        "🐛 bug",
+        "Low priority",
+        "community",
+        "ready-for-e2e",
+        "size/S",
+        "run-ci"
+      ],
+      "assignees": [],
+      "createdAt": "2025-11-02T11:22:00Z",
+      "updatedAt": "2026-03-02T23:42:39Z"
+    },
+    {
+      "number": 24860,
+      "title": "feat: add Infomaniak kMeet video conferencing integration",
+      "url": "https://github.com/calcom/cal.diy/pull/24860",
+      "author": "gfaivre",
+      "draft": false,
+      "labels": [
+        "Medium priority",
+        "community",
+        "size/L"
+      ],
+      "assignees": [],
+      "createdAt": "2025-11-03T10:11:00Z",
+      "updatedAt": "2026-03-02T23:42:39Z"
+    },
+    {
+      "number": 24929,
+      "title": "feat: Add overlap detection and rollback for Google Calendar events",
+      "url": "https://github.com/calcom/cal.diy/pull/24929",
+      "author": "emrysal",
+      "draft": true,
+      "labels": [
+        "Stale",
+        "core",
+        "foundation",
+        "size/M"
+      ],
+      "assignees": [],
+      "createdAt": "2025-11-05T00:25:41Z",
+      "updatedAt": "2026-03-02T23:42:39Z"
+    },
+    {
+      "number": 24972,
+      "title": "fix: validate content-type for refresh token requests",
+      "url": "https://github.com/calcom/cal.diy/pull/24972",
+      "author": "zhyd1997",
+      "draft": false,
+      "labels": [
+        "🐛 bug",
+        "Medium priority",
+        "community",
+        "size/M",
+        "devin-conflict-resolution"
+      ],
+      "assignees": [],
+      "createdAt": "2025-11-06T13:18:39Z",
+      "updatedAt": "2026-03-02T23:42:39Z"
+    },
+    {
+      "number": 25347,
+      "title": "fix(booking-pages): booking page owner's locale takes precedence over…",
+      "url": "https://github.com/calcom/cal.diy/pull/25347",
+      "author": "priyanshusaini105",
+      "draft": false,
+      "labels": [
+        "🐛 bug",
+        "Medium priority",
+        "community",
+        "size/XL"
+      ],
+      "assignees": [],
+      "createdAt": "2025-11-22T12:01:41Z",
+      "updatedAt": "2026-03-02T23:42:39Z"
+    },
+    {
+      "number": 25487,
+      "title": "fix: extra 30 min buffer added to 60 min slots on api/v2",
+      "url": "https://github.com/calcom/cal.diy/pull/25487",
+      "author": "anikdhabal",
+      "draft": false,
+      "labels": [
+        "core",
+        "size/L"
+      ],
+      "assignees": [],
+      "createdAt": "2025-12-01T10:07:26Z",
+      "updatedAt": "2026-03-02T23:42:39Z"
+    },
+    {
+      "number": 25611,
+      "title": "feat: Add uuid to 409 Conflict response body when creating a webhook via /v2/webhooks",
+      "url": "https://github.com/calcom/cal.diy/pull/25611",
+      "author": "Anshumancanrock",
+      "draft": false,
+      "labels": [
+        "🧹 Improvements",
+        "Low priority",
+        "community",
+        "size/M"
+      ],
+      "assignees": [],
+      "createdAt": "2025-12-04T12:21:06Z",
+      "updatedAt": "2026-03-02T23:42:39Z"
+    },
+    {
+      "number": 25641,
+      "title": "feat: implement global booking limits for users",
+      "url": "https://github.com/calcom/cal.diy/pull/25641",
+      "author": "Armadillidiid",
+      "draft": false,
+      "labels": [
+        "✨ feature",
+        "❗️ migrations",
+        "Medium priority",
+        "event-types",
+        "community",
+        "size/XXL",
+        "devin-conflict-resolution"
+      ],
+      "assignees": [],
+      "createdAt": "2025-12-05T13:41:49Z",
+      "updatedAt": "2026-03-02T23:42:39Z"
+    },
+    {
+      "number": 25668,
+      "title": "feat: add custom calendar event description #25486",
+      "url": "https://github.com/calcom/cal.diy/pull/25668",
+      "author": "harshjdhv",
+      "draft": false,
+      "labels": [
+        "✨ feature",
+        "❗️ migrations",
+        "Low priority",
+        "community",
+        "size/XL",
+        "devin-conflict-resolution"
+      ],
+      "assignees": [],
+      "createdAt": "2025-12-06T15:31:03Z",
+      "updatedAt": "2026-03-02T23:42:39Z"
+    },
+    {
+      "number": 25686,
+      "title": "perf(kbar): Lazy load app store data logic",
+      "url": "https://github.com/calcom/cal.diy/pull/25686",
+      "author": "tennisleng",
+      "draft": true,
+      "labels": [
+        "Low priority",
+        "community",
+        "size/L"
+      ],
+      "assignees": [],
+      "createdAt": "2025-12-08T00:37:57Z",
+      "updatedAt": "2026-03-02T23:42:39Z"
+    },
+    {
+      "number": 21244,
+      "title": "fix: remove booking confirmation actions for booker",
+      "url": "https://github.com/calcom/cal.diy/pull/21244",
+      "author": "kart1ka",
+      "draft": true,
+      "labels": [
+        "🐛 bug",
+        "Medium priority",
+        "teams",
+        "bookings",
+        "booking-page",
+        "community",
+        "community-interns",
+        "size/L",
+        "run-ci"
+      ],
+      "assignees": [
+        {
+          "login": "ThyMinimalDev",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/33722304?v=4",
+          "profileUrl": "https://github.com/ThyMinimalDev"
+        },
+        {
+          "login": "romitg2",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/85230081?v=4",
+          "profileUrl": "https://github.com/romitg2"
+        }
+      ],
+      "createdAt": "2025-05-12T07:52:44Z",
+      "updatedAt": "2026-03-02T23:42:40Z"
+    },
+    {
+      "number": 21443,
+      "title": "fix: onlyShowFirstAvailableSlot is enabled, but could still bookable via API or by changing the params",
+      "url": "https://github.com/calcom/cal.diy/pull/21443",
+      "author": "RajdeepDs",
+      "draft": false,
+      "labels": [
+        "🐛 bug",
+        "Medium priority",
+        "bookings",
+        "booking-page",
+        "community",
+        "size/L",
+        "devin-conflict-resolution"
+      ],
+      "assignees": [
+        {
+          "login": "romitg2",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/85230081?v=4",
+          "profileUrl": "https://github.com/romitg2"
+        }
+      ],
+      "createdAt": "2025-05-21T17:11:57Z",
+      "updatedAt": "2026-03-02T23:42:40Z"
+    },
+    {
+      "number": 22660,
+      "title": "feat: Handle missing original bookingReference or invalid reference during reschedule - Create booking anyway",
+      "url": "https://github.com/calcom/cal.diy/pull/22660",
+      "author": "Devanshusharma2005",
+      "draft": false,
+      "labels": [
+        "✨ feature",
+        "🧹 Improvements",
+        "Medium priority",
+        "Stale",
+        "bookings",
+        "calendar-apps",
+        "community",
+        "community-interns",
+        "size/L"
+      ],
+      "assignees": [
+        {
+          "login": "sahitya-chandra",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/167204896?v=4",
+          "profileUrl": "https://github.com/sahitya-chandra"
+        }
+      ],
+      "createdAt": "2025-07-21T09:10:54Z",
+      "updatedAt": "2026-03-02T23:42:40Z"
+    },
+    {
+      "number": 23400,
+      "title": "fix: booking availability based on limit",
+      "url": "https://github.com/calcom/cal.diy/pull/23400",
+      "author": "SinghaAnirban005",
+      "draft": true,
+      "labels": [
+        "🐛 bug",
+        "Low priority",
+        "bookings",
+        "community",
+        "size/L"
+      ],
+      "assignees": [],
+      "createdAt": "2025-08-27T21:26:23Z",
+      "updatedAt": "2026-03-02T23:42:40Z"
+    },
+    {
+      "number": 24407,
+      "title": "feat: Org Owners/Admins unable to access their own \"Edit Member\" menu",
+      "url": "https://github.com/calcom/cal.diy/pull/24407",
+      "author": "Vibgitcode27",
+      "draft": false,
+      "labels": [
+        "🐛 bug",
+        "✨ feature",
+        "Low priority",
+        "Stale",
+        "organizations",
+        "community",
+        "ready-for-e2e",
+        "size/L",
+        "run-ci"
+      ],
+      "assignees": [
+        {
+          "login": "sahitya-chandra",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/167204896?v=4",
+          "profileUrl": "https://github.com/sahitya-chandra"
+        }
+      ],
+      "createdAt": "2025-10-10T13:54:12Z",
+      "updatedAt": "2026-03-02T23:42:40Z"
+    }
+  ],
+  "assignedCoders": [
+    {
+      "login": "ThyMinimalDev",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/33722304?v=4",
+      "profileUrl": "https://github.com/ThyMinimalDev"
+    },
+    {
+      "login": "romitg2",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/85230081?v=4",
+      "profileUrl": "https://github.com/romitg2"
+    },
+    {
+      "login": "sahitya-chandra",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/167204896?v=4",
+      "profileUrl": "https://github.com/sahitya-chandra"
+    }
+  ],
+  "contributors": [
+    {
+      "login": "zomars",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3504472?v=4",
+      "profileUrl": "https://github.com/zomars",
+      "contributions": 1418
+    },
+    {
+      "login": "emrysal",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1046695?v=4",
+      "profileUrl": "https://github.com/emrysal",
+      "contributions": 1085
+    },
+    {
+      "login": "PeerRich",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8019099?v=4",
+      "profileUrl": "https://github.com/PeerRich",
+      "contributions": 932
+    },
+    {
+      "login": "hariombalhara",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1780212?v=4",
+      "profileUrl": "https://github.com/hariombalhara",
+      "contributions": 865
+    },
+    {
+      "login": "crowdin-bot",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/58779643?v=4",
+      "profileUrl": "https://github.com/crowdin-bot",
+      "contributions": 764
+    },
+    {
+      "login": "sean-brydon",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/55134778?v=4",
+      "profileUrl": "https://github.com/sean-brydon",
+      "contributions": 682
+    },
+    {
+      "login": "Udit-takkar",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/53316345?v=4",
+      "profileUrl": "https://github.com/Udit-takkar",
+      "contributions": 570
+    },
+    {
+      "login": "hbjORbj",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/32841130?v=4",
+      "profileUrl": "https://github.com/hbjORbj",
+      "contributions": 563
+    },
+    {
+      "login": "anikdhabal",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/81948346?v=4",
+      "profileUrl": "https://github.com/anikdhabal",
+      "contributions": 525
+    },
+    {
+      "login": "keithwillcode",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2538462?v=4",
+      "profileUrl": "https://github.com/keithwillcode",
+      "contributions": 520
+    },
+    {
+      "login": "joeauyeung",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/65426560?v=4",
+      "profileUrl": "https://github.com/joeauyeung",
+      "contributions": 480
+    },
+    {
+      "login": "ThyMinimalDev",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/33722304?v=4",
+      "profileUrl": "https://github.com/ThyMinimalDev",
+      "contributions": 424
+    },
+    {
+      "login": "CarinaWolli",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/30310907?v=4",
+      "profileUrl": "https://github.com/CarinaWolli",
+      "contributions": 423
+    },
+    {
+      "login": "alishaz-polymath",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/52925846?v=4",
+      "profileUrl": "https://github.com/alishaz-polymath",
+      "contributions": 384
+    },
+    {
+      "login": "supalarry",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/42170848?v=4",
+      "profileUrl": "https://github.com/supalarry",
+      "contributions": 316
+    }
+  ]
+}

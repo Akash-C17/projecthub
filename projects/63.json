@@ -1,0 +1,677 @@
+{
+  "id": 63,
+  "slug": "api-testing-tool-postman-clone",
+  "difficulty": "Intermediate",
+  "name": "API Testing Tool (Postman Clone)",
+  "repo": "hoppscotch/hoppscotch",
+  "url": "https://github.com/hoppscotch/hoppscotch",
+  "githubRepo": "hoppscotch/hoppscotch",
+  "status": "ok",
+  "error": null,
+  "syncedAt": "2026-12-27T19:00:39.514Z",
+  "stats": {
+    "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
+    "language": "TypeScript",
+    "stars": 81226,
+    "forks": 6348,
+    "openIssuesAndPrs": 1025,
+    "openIssuesSampled": 9,
+    "openPrsSampled": 30,
+    "assignedCodersCount": 5,
+    "contributorsCount": 15,
+    "license": "MIT",
+    "defaultBranch": "main",
+    "archived": false,
+    "pushedAt": "2026-12-14T13:53:22Z",
+    "updatedAt": "2026-12-27T18:48:05Z"
+  },
+  "issues": [
+    {
+      "number": 6945,
+      "title": "[bug]: Importing multiple HAR files silently skips every file after the first",
+      "url": "https://github.com/hoppscotch/hoppscotch/issues/6945",
+      "author": "Thanatos9404",
+      "labels": [],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-12-24T11:26:17Z",
+      "updatedAt": "2026-12-27T12:15:14Z"
+    },
+    {
+      "number": 6964,
+      "title": "[feature]: Check translation placeholders in pull requests",
+      "url": "https://github.com/hoppscotch/hoppscotch/issues/6964",
+      "author": "orxanmammadov",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-27T07:58:11Z",
+      "updatedAt": "2026-12-27T07:58:11Z"
+    },
+    {
+      "number": 6961,
+      "title": "[bug]: CLI signs requests without the Parameters tab entries (AWS Signature, Digest, HAWK)",
+      "url": "https://github.com/hoppscotch/hoppscotch/issues/6961",
+      "author": "Aarpit688",
+      "labels": [
+        "bug",
+        "need testing"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-26T12:57:42Z",
+      "updatedAt": "2026-12-26T12:57:42Z"
+    },
+    {
+      "number": 6949,
+      "title": "Team workspace: saving an open tab silently reverts a teammate's newer save",
+      "url": "https://github.com/hoppscotch/hoppscotch/issues/6949",
+      "author": "arnavsharma93",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-24T19:27:41Z",
+      "updatedAt": "2026-12-26T01:33:37Z"
+    },
+    {
+      "number": 6959,
+      "title": "[bug]: HAR import adds HTTP/2 pseudo-headers like :authority as request headers",
+      "url": "https://github.com/hoppscotch/hoppscotch/issues/6959",
+      "author": "CrimsonArrow26",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-25T21:03:56Z",
+      "updatedAt": "2026-12-25T21:19:54Z"
+    },
+    {
+      "number": 6475,
+      "title": "[bug]: updateMockServer fails with 'property input should not exist' in community 2026.5.0",
+      "url": "https://github.com/hoppscotch/hoppscotch/issues/6475",
+      "author": "dncouto",
+      "labels": [
+        "bug"
+      ],
+      "assignees": [
+        {
+          "login": "SandipGyawali",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/66510112?v=4",
+          "profileUrl": "https://github.com/SandipGyawali"
+        }
+      ],
+      "comments": 5,
+      "createdAt": "2026-06-26T18:15:30Z",
+      "updatedAt": "2026-12-25T20:29:58Z"
+    },
+    {
+      "number": 6958,
+      "title": "Improve Indonesian (id) translation — many strings still in English",
+      "url": "https://github.com/hoppscotch/hoppscotch/issues/6958",
+      "author": "wrvnnull",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-25T13:57:53Z",
+      "updatedAt": "2026-12-25T14:14:32Z"
+    },
+    {
+      "number": 6956,
+      "title": "[bug]: predefined variable tooltip shows on every second hover only",
+      "url": "https://github.com/hoppscotch/hoppscotch/issues/6956",
+      "author": "Disentinel",
+      "labels": [
+        "bug",
+        "need testing"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-25T12:53:15Z",
+      "updatedAt": "2026-12-25T12:53:15Z"
+    },
+    {
+      "number": 6954,
+      "title": "[bug]: AWS Signature auth is rejected for binary file bodies (the signature covers the text \"[object File]\")",
+      "url": "https://github.com/hoppscotch/hoppscotch/issues/6954",
+      "author": "mr-Imran",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-25T05:32:09Z",
+      "updatedAt": "2026-12-25T05:32:09Z"
+    }
+  ],
+  "pullRequests": [
+    {
+      "number": 3253,
+      "title": "chore: move collections into service architecture + refactor",
+      "url": "https://github.com/hoppscotch/hoppscotch/pull/3253",
+      "author": "amk-dev",
+      "draft": true,
+      "labels": [
+        "future"
+      ],
+      "assignees": [],
+      "createdAt": "2023-08-10T23:08:33Z",
+      "updatedAt": "2023-08-26T15:36:39Z"
+    },
+    {
+      "number": 3843,
+      "title": "chore: update escaping for special characters in `key:value` string",
+      "url": "https://github.com/hoppscotch/hoppscotch/pull/3843",
+      "author": "anwarulislam",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2024-02-19T06:49:36Z",
+      "updatedAt": "2024-02-23T14:15:50Z"
+    },
+    {
+      "number": 3120,
+      "title": "test: improved backend unit test cases",
+      "url": "https://github.com/hoppscotch/hoppscotch/pull/3120",
+      "author": "mirarifhasan",
+      "draft": true,
+      "labels": [
+        "future",
+        "maintenance"
+      ],
+      "assignees": [
+        {
+          "login": "mirarifhasan",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/30154643?v=4",
+          "profileUrl": "https://github.com/mirarifhasan"
+        }
+      ],
+      "createdAt": "2023-06-07T11:56:59Z",
+      "updatedAt": "2024-04-17T15:56:51Z"
+    },
+    {
+      "number": 3568,
+      "title": "Extend GitHub Oauth2 strategy for use with GitHub Enterprise",
+      "url": "https://github.com/hoppscotch/hoppscotch/pull/3568",
+      "author": "jabellard",
+      "draft": false,
+      "labels": [],
+      "assignees": [
+        {
+          "login": "liyasthomas",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/10395817?v=4",
+          "profileUrl": "https://github.com/liyasthomas"
+        }
+      ],
+      "createdAt": "2023-11-20T02:43:51Z",
+      "updatedAt": "2025-06-24T09:14:48Z"
+    },
+    {
+      "number": 3573,
+      "title": "bug: remove mandatory client secret variable",
+      "url": "https://github.com/hoppscotch/hoppscotch/pull/3573",
+      "author": "Dan6erbond",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2023-11-21T09:03:42Z",
+      "updatedAt": "2025-06-24T09:14:48Z"
+    },
+    {
+      "number": 3906,
+      "title": "[bug]: Setting body type to none sets the content type in the request to application/x-www-form-urlencoded #3685",
+      "url": "https://github.com/hoppscotch/hoppscotch/pull/3906",
+      "author": "ialloyd",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2024-03-18T04:44:33Z",
+      "updatedAt": "2025-06-24T09:14:48Z"
+    },
+    {
+      "number": 4218,
+      "title": "[feature]: workflows for API testing ",
+      "url": "https://github.com/hoppscotch/hoppscotch/pull/4218",
+      "author": "ikp-773",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2024-07-28T14:25:33Z",
+      "updatedAt": "2025-06-24T09:14:48Z"
+    },
+    {
+      "number": 4317,
+      "title": "feat/web-proxy-support",
+      "url": "https://github.com/hoppscotch/hoppscotch/pull/4317",
+      "author": "billy-doyle",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2024-09-01T14:20:30Z",
+      "updatedAt": "2025-06-24T09:14:48Z"
+    },
+    {
+      "number": 4453,
+      "title": "feat: allow configuration of the prompt parameter for microsoft auth",
+      "url": "https://github.com/hoppscotch/hoppscotch/pull/4453",
+      "author": "privatwolke",
+      "draft": false,
+      "labels": [
+        "future"
+      ],
+      "assignees": [],
+      "createdAt": "2024-10-17T14:16:34Z",
+      "updatedAt": "2025-06-24T09:14:48Z"
+    },
+    {
+      "number": 4546,
+      "title": "feat: sync collection, requests to server if data is unsynced",
+      "url": "https://github.com/hoppscotch/hoppscotch/pull/4546",
+      "author": "shipko",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2024-11-18T12:44:04Z",
+      "updatedAt": "2025-06-24T09:14:48Z"
+    },
+    {
+      "number": 4715,
+      "title": "feat(ai-exp): ai diagnosis in inspector",
+      "url": "https://github.com/hoppscotch/hoppscotch/pull/4715",
+      "author": "Govind-S-B",
+      "draft": false,
+      "labels": [
+        "future"
+      ],
+      "assignees": [],
+      "createdAt": "2025-02-01T10:16:55Z",
+      "updatedAt": "2025-06-24T09:14:48Z"
+    },
+    {
+      "number": 5051,
+      "title": "Add Favorite Collections",
+      "url": "https://github.com/hoppscotch/hoppscotch/pull/5051",
+      "author": "html1101",
+      "draft": false,
+      "labels": [
+        "future"
+      ],
+      "assignees": [],
+      "createdAt": "2025-05-05T19:09:04Z",
+      "updatedAt": "2025-06-24T09:14:48Z"
+    },
+    {
+      "number": 5158,
+      "title": "fix: update environment variables immediately after pre-request scrip…",
+      "url": "https://github.com/hoppscotch/hoppscotch/pull/5158",
+      "author": "evanqhuang",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2025-06-17T04:45:28Z",
+      "updatedAt": "2025-06-24T09:14:48Z"
+    },
+    {
+      "number": 4632,
+      "title": "feat: adds a infra-token route to add membership to user",
+      "url": "https://github.com/hoppscotch/hoppscotch/pull/4632",
+      "author": "benoitlecluse",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2024-12-19T00:01:38Z",
+      "updatedAt": "2025-07-08T13:48:07Z"
+    },
+    {
+      "number": 5255,
+      "title": "fix(attachments): persist REST request attachments after reload (#4301)",
+      "url": "https://github.com/hoppscotch/hoppscotch/pull/5255",
+      "author": "SHENIPRASHANTH",
+      "draft": false,
+      "labels": [
+        "future"
+      ],
+      "assignees": [],
+      "createdAt": "2025-07-18T04:40:00Z",
+      "updatedAt": "2025-07-21T08:03:50Z"
+    },
+    {
+      "number": 5438,
+      "title": "Add workflow for manual version bumps (#5379)",
+      "url": "https://github.com/hoppscotch/hoppscotch/pull/5438",
+      "author": "eslteacher902010",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2025-10-03T18:26:48Z",
+      "updatedAt": "2025-10-04T22:14:48Z"
+    },
+    {
+      "number": 5450,
+      "title": "test(cli): stabilize async test assertions with proper await",
+      "url": "https://github.com/hoppscotch/hoppscotch/pull/5450",
+      "author": "Golenspade",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2025-10-05T15:32:21Z",
+      "updatedAt": "2025-10-05T15:32:21Z"
+    },
+    {
+      "number": 5454,
+      "title": "feat: add table view lens for array-based JSON responses with sorting, search, and CSV export",
+      "url": "https://github.com/hoppscotch/hoppscotch/pull/5454",
+      "author": "STAR-173",
+      "draft": false,
+      "labels": [],
+      "assignees": [
+        {
+          "login": "anwarulislam",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/26295990?v=4",
+          "profileUrl": "https://github.com/anwarulislam"
+        }
+      ],
+      "createdAt": "2025-10-06T17:18:14Z",
+      "updatedAt": "2025-10-09T03:23:22Z"
+    },
+    {
+      "number": 5457,
+      "title": "feat: add drag-to-collapse functionality for sidebar",
+      "url": "https://github.com/hoppscotch/hoppscotch/pull/5457",
+      "author": "rishu685",
+      "draft": false,
+      "labels": [],
+      "assignees": [
+        {
+          "login": "nivedin",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/53208152?v=4",
+          "profileUrl": "https://github.com/nivedin"
+        }
+      ],
+      "createdAt": "2025-10-07T10:45:09Z",
+      "updatedAt": "2025-10-13T18:35:36Z"
+    },
+    {
+      "number": 4484,
+      "title": "Change User Accounts Simple Feature",
+      "url": "https://github.com/hoppscotch/hoppscotch/pull/4484",
+      "author": "Olly4k",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2024-10-27T11:05:55Z",
+      "updatedAt": "2025-10-15T13:21:36Z"
+    },
+    {
+      "number": 5267,
+      "title": "fix(curl): improve line continuation parsing in cURL import",
+      "url": "https://github.com/hoppscotch/hoppscotch/pull/5267",
+      "author": "shivas1432",
+      "draft": false,
+      "labels": [],
+      "assignees": [
+        {
+          "login": "nivedin",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/53208152?v=4",
+          "profileUrl": "https://github.com/nivedin"
+        }
+      ],
+      "createdAt": "2025-07-22T10:20:21Z",
+      "updatedAt": "2025-11-01T02:44:44Z"
+    },
+    {
+      "number": 5507,
+      "title": "Clarify translation process and update formatting",
+      "url": "https://github.com/hoppscotch/hoppscotch/pull/5507",
+      "author": "Britojaison",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2025-10-24T06:57:09Z",
+      "updatedAt": "2025-11-06T07:59:47Z"
+    },
+    {
+      "number": 5565,
+      "title": "fix: [5559] handle URL parsing when --compressed flag directly precedes URL",
+      "url": "https://github.com/hoppscotch/hoppscotch/pull/5565",
+      "author": "ankur-2103",
+      "draft": false,
+      "labels": [],
+      "assignees": [
+        {
+          "login": "nivedin",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/53208152?v=4",
+          "profileUrl": "https://github.com/nivedin"
+        }
+      ],
+      "createdAt": "2025-11-07T04:16:05Z",
+      "updatedAt": "2025-11-07T14:56:11Z"
+    },
+    {
+      "number": 5576,
+      "title": "fix: missing Sec-WebSocket-Protocol header in websocket request when App reopened",
+      "url": "https://github.com/hoppscotch/hoppscotch/pull/5576",
+      "author": "Vickyraz",
+      "draft": false,
+      "labels": [],
+      "assignees": [
+        {
+          "login": "anwarulislam",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/26295990?v=4",
+          "profileUrl": "https://github.com/anwarulislam"
+        }
+      ],
+      "createdAt": "2025-11-12T16:43:34Z",
+      "updatedAt": "2025-11-13T10:06:18Z"
+    },
+    {
+      "number": 5581,
+      "title": "fix: preserve request id after curl import",
+      "url": "https://github.com/hoppscotch/hoppscotch/pull/5581",
+      "author": "jaeyonglee-int",
+      "draft": false,
+      "labels": [],
+      "assignees": [
+        {
+          "login": "anwarulislam",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/26295990?v=4",
+          "profileUrl": "https://github.com/anwarulislam"
+        }
+      ],
+      "createdAt": "2025-11-13T15:01:43Z",
+      "updatedAt": "2025-11-13T15:24:45Z"
+    },
+    {
+      "number": 5078,
+      "title": "feauture: Improve naming handling of duplicate OpenAPI spec imports",
+      "url": "https://github.com/hoppscotch/hoppscotch/pull/5078",
+      "author": "Leon-Luu",
+      "draft": false,
+      "labels": [
+        "future"
+      ],
+      "assignees": [],
+      "createdAt": "2025-05-15T08:57:06Z",
+      "updatedAt": "2025-11-18T08:10:09Z"
+    },
+    {
+      "number": 3723,
+      "title": "feat(graphql): Environments",
+      "url": "https://github.com/hoppscotch/hoppscotch/pull/3723",
+      "author": "Timeraa",
+      "draft": false,
+      "labels": [
+        "future"
+      ],
+      "assignees": [],
+      "createdAt": "2024-01-06T01:09:45Z",
+      "updatedAt": "2025-11-23T18:45:16Z"
+    },
+    {
+      "number": 5642,
+      "title": "fix: resolve environment variable resolution in URL path Fixes #5621",
+      "url": "https://github.com/hoppscotch/hoppscotch/pull/5642",
+      "author": "FaisalFaraj",
+      "draft": false,
+      "labels": [],
+      "assignees": [
+        {
+          "login": "nivedin",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/53208152?v=4",
+          "profileUrl": "https://github.com/nivedin"
+        }
+      ],
+      "createdAt": "2025-12-01T13:47:06Z",
+      "updatedAt": "2025-12-02T13:28:03Z"
+    },
+    {
+      "number": 5634,
+      "title": "fix: detect trailing comma and report error at correct position",
+      "url": "https://github.com/hoppscotch/hoppscotch/pull/5634",
+      "author": "tlawjddnjs",
+      "draft": false,
+      "labels": [],
+      "assignees": [
+        {
+          "login": "anwarulislam",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/26295990?v=4",
+          "profileUrl": "https://github.com/anwarulislam"
+        }
+      ],
+      "createdAt": "2025-11-30T10:20:30Z",
+      "updatedAt": "2025-12-04T00:26:54Z"
+    },
+    {
+      "number": 5633,
+      "title": "fix: add team name validation and trimming (fixes #5543)",
+      "url": "https://github.com/hoppscotch/hoppscotch/pull/5633",
+      "author": "seoyiju",
+      "draft": false,
+      "labels": [],
+      "assignees": [
+        {
+          "login": "nivedin",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/53208152?v=4",
+          "profileUrl": "https://github.com/nivedin"
+        }
+      ],
+      "createdAt": "2025-11-29T19:35:26Z",
+      "updatedAt": "2025-12-05T12:34:15Z"
+    }
+  ],
+  "assignedCoders": [
+    {
+      "login": "SandipGyawali",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/66510112?v=4",
+      "profileUrl": "https://github.com/SandipGyawali"
+    },
+    {
+      "login": "mirarifhasan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/30154643?v=4",
+      "profileUrl": "https://github.com/mirarifhasan"
+    },
+    {
+      "login": "liyasthomas",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/10395817?v=4",
+      "profileUrl": "https://github.com/liyasthomas"
+    },
+    {
+      "login": "anwarulislam",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/26295990?v=4",
+      "profileUrl": "https://github.com/anwarulislam"
+    },
+    {
+      "login": "nivedin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/53208152?v=4",
+      "profileUrl": "https://github.com/nivedin"
+    }
+  ],
+  "contributors": [
+    {
+      "login": "liyasthomas",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/10395817?v=4",
+      "profileUrl": "https://github.com/liyasthomas",
+      "contributions": 2473
+    },
+    {
+      "login": "AndrewBastin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/9131943?v=4",
+      "profileUrl": "https://github.com/AndrewBastin",
+      "contributions": 1011
+    },
+    {
+      "login": "jamesgeorge007",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/25279263?v=4",
+      "profileUrl": "https://github.com/jamesgeorge007",
+      "contributions": 391
+    },
+    {
+      "login": "nivedin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/53208152?v=4",
+      "profileUrl": "https://github.com/nivedin",
+      "contributions": 197
+    },
+    {
+      "login": "mirarifhasan",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/30154643?v=4",
+      "profileUrl": "https://github.com/mirarifhasan",
+      "contributions": 176
+    },
+    {
+      "login": "anwarulislam",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/26295990?v=4",
+      "profileUrl": "https://github.com/anwarulislam",
+      "contributions": 157
+    },
+    {
+      "login": "dependabot-preview[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/2141?v=4",
+      "profileUrl": "https://github.com/apps/dependabot-preview",
+      "contributions": 152
+    },
+    {
+      "login": "CuriousCorrelation",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/58817502?v=4",
+      "profileUrl": "https://github.com/CuriousCorrelation",
+      "contributions": 139
+    },
+    {
+      "login": "balub",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/14091627?v=4",
+      "profileUrl": "https://github.com/balub",
+      "contributions": 119
+    },
+    {
+      "login": "amk-dev",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/57758277?v=4",
+      "profileUrl": "https://github.com/amk-dev",
+      "contributions": 114
+    },
+    {
+      "login": "ankitsridhar16",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/36269838?v=4",
+      "profileUrl": "https://github.com/ankitsridhar16",
+      "contributions": 88
+    },
+    {
+      "login": "joeljstephen",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/70131076?v=4",
+      "profileUrl": "https://github.com/joeljstephen",
+      "contributions": 74
+    },
+    {
+      "login": "dihmeetree",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/20114263?v=4",
+      "profileUrl": "https://github.com/dihmeetree",
+      "contributions": 72
+    },
+    {
+      "login": "dependabot[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/29110?v=4",
+      "profileUrl": "https://github.com/apps/dependabot",
+      "contributions": 59
+    },
+    {
+      "login": "allcontributors[bot]",
+      "avatarUrl": "https://avatars.githubusercontent.com/in/23186?v=4",
+      "profileUrl": "https://github.com/apps/allcontributors",
+      "contributions": 38
+    }
+  ]
+}

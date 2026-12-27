@@ -1,0 +1,17 @@
+{
+  "id": 13,
+  "slug": "url-shortener",
+  "difficulty": "Beginner",
+  "name": "URL Shortener",
+  "repo": "thedeus-network/kutt",
+  "url": "https://github.com/thedeus-network/kutt",
+  "githubRepo": "thedeus-network/kutt",
+  "status": "not_found",
+  "error": "GitHub API 404: Not Found",
+  "syncedAt": "2026-12-27T19:00:34.684Z",
+  "stats": null,
+  "issues": [],
+  "pullRequests": [],
+  "assignedCoders": [],
+  "contributors": []
+}

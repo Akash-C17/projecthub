@@ -1,0 +1,17 @@
+{
+  "id": 81,
+  "slug": "trello-clone",
+  "difficulty": "Advanced",
+  "name": "Trello Clone",
+  "repo": "reedbarger/trello-clone",
+  "url": "https://github.com/reedbarger/trello-clone",
+  "githubRepo": "reedbarger/trello-clone",
+  "status": "not_found",
+  "error": "GitHub API 404: Not Found",
+  "syncedAt": "2026-12-27T19:00:40.674Z",
+  "stats": null,
+  "issues": [],
+  "pullRequests": [],
+  "assignedCoders": [],
+  "contributors": []
+}
