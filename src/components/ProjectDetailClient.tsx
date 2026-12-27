@@ -2,6 +2,10 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import {
+  fetchDataProjectById,
+  type DataBranchProjectDetail,
+} from "@/lib/data-branch";
 import { fetchGitHubClient } from "@/lib/github-client";
 import { useStudentHubState } from "@/lib/student-store";
 import type { GitHubHubResponse, ProjectItem, StudentProgressStatus } from "@/types/hub";
@@ -26,6 +30,7 @@ export function ProjectDetailClient({
   const currentStatus = progressMap[project.id] ?? "none";
   const [showFullReadme, setShowFullReadme] = useState(false);
   const [copiedShare, setCopiedShare] = useState(false);
+  const [snapshot, setSnapshot] = useState<DataBranchProjectDetail | null>(null);
   const [githubData, setGithubData] = useState<GitHubHubResponse>({
     mode: "unconfigured",
     stats: null,
@@ -34,11 +39,15 @@ export function ProjectDetailClient({
   const [loading, setLoading] = useState(Boolean(ownerRepo));
 
   useEffect(() => {
-    if (!ownerRepo) return;
     let cancelled = false;
-    fetchGitHubClient(ownerRepo, { includeReadme: true })
-      .then((data) => {
-        if (!cancelled) setGithubData(data);
+    Promise.all([
+      fetchDataProjectById(project.id),
+      ownerRepo ? fetchGitHubClient(ownerRepo, { includeReadme: true }) : Promise.resolve(null),
+    ])
+      .then(([snap, gh]) => {
+        if (cancelled) return;
+        if (snap) setSnapshot(snap);
+        if (gh) setGithubData(gh);
       })
       .finally(() => {
         if (!cancelled) setLoading(false);
@@ -46,14 +55,24 @@ export function ProjectDetailClient({
     return () => {
       cancelled = true;
     };
-  }, [ownerRepo]);
+  }, [project.id, ownerRepo]);
 
+  const snapStats = snapshot?.status === "ok" ? snapshot.stats : null;
   const stats = githubData.stats;
+
+  const stars = snapStats?.stars ?? stats?.stars;
+  const forks = snapStats?.forks ?? stats?.forks;
+  const openIssuesCount = snapStats?.openIssuesSampled ?? stats?.openIssues;
+  const contributorsCount = snapStats?.contributorsCount ?? stats?.contributors;
+  const language = snapStats?.language ?? stats?.language;
+  const license = snapStats?.license ?? stats?.license;
+  const description = snapStats?.description ?? stats?.description;
+
   const newIssueUrl = ownerRepo
     ? `https://github.com/${ownerRepo}/issues/new?title=${encodeURIComponent(
         `[MergeForge] Enhancement for ${project.name}`
       )}&body=${encodeURIComponent(
-        `### Summary\nDescribe the improvement or bug fix you want to contribute.\n\n### Checklist\n- [ ] Tested locally\n- [ ] Ready for PR`
+        `### Summary\nDescribe the improvement or bug fix you want to contribute.\n\n### Checklist\n- [ ] Commented to request assignment\n- [ ] Tested locally`
       )}`
     : project.url;
 
@@ -67,6 +86,22 @@ export function ProjectDetailClient({
       // Clipboard unavailable
     }
   };
+
+  const displayIssues = snapshot?.issues?.length
+    ? snapshot.issues.slice(0, 8).map((i) => ({
+        number: i.number,
+        title: i.title,
+        url: i.url,
+        author: i.author ?? "contributor",
+        assignees: i.assignees.map((a) => a.login),
+      }))
+    : githubData.issues.slice(0, 8).map((i) => ({
+        number: i.number,
+        title: i.title,
+        url: i.htmlUrl,
+        author: i.author.login,
+        assignees: [] as string[],
+      }));
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
@@ -118,14 +153,14 @@ export function ProjectDetailClient({
               <span className="rounded-full bg-zinc-950 px-3 py-0.5 text-xs font-bold text-white dark:bg-zinc-800">
                 {project.difficulty}
               </span>
-              {stats?.language && (
+              {language && (
                 <span className="rounded-full bg-lime-200 px-3 py-0.5 text-xs font-bold text-zinc-950">
-                  {stats.language}
+                  {language}
                 </span>
               )}
-              {stats?.license && (
+              {license && (
                 <span className="rounded-full border border-zinc-200 bg-zinc-50 px-3 py-0.5 text-xs font-semibold text-zinc-600 dark:border-zinc-700 dark:bg-zinc-800 dark:text-zinc-300">
-                  {stats.license}
+                  {license}
                 </span>
               )}
             </div>
@@ -135,9 +170,9 @@ export function ProjectDetailClient({
             </h1>
             <p className="mt-1 font-mono text-xs text-zinc-500 dark:text-zinc-400">{project.repo}</p>
 
-            {stats?.description && (
+            {description && (
               <p className="mt-3 max-w-2xl text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
-                {stats.description}
+                {description}
               </p>
             )}
           </div>
@@ -174,44 +209,82 @@ export function ProjectDetailClient({
         <div className="mt-6 grid grid-cols-2 gap-3 border-t border-zinc-100 pt-5 dark:border-zinc-800 sm:grid-cols-4">
           <div className="rounded-2xl border border-zinc-200 bg-zinc-50 p-3 text-center dark:border-zinc-800 dark:bg-zinc-950">
             <div className="text-xl font-extrabold text-zinc-950 dark:text-white">
-              {loading ? "..." : stats ? stats.stars.toLocaleString() : "—"}
+              {loading && stars === undefined ? "..." : stars !== undefined ? stars.toLocaleString() : "—"}
             </div>
             <div className="text-[11px] font-semibold text-zinc-500">GitHub Stars</div>
           </div>
           <div className="rounded-2xl border border-zinc-200 bg-zinc-50 p-3 text-center dark:border-zinc-800 dark:bg-zinc-950">
             <div className="text-xl font-extrabold text-zinc-950 dark:text-white">
-              {loading ? "..." : stats ? stats.forks.toLocaleString() : "—"}
+              {loading && forks === undefined ? "..." : forks !== undefined ? forks.toLocaleString() : "—"}
             </div>
             <div className="text-[11px] font-semibold text-zinc-500">Forks</div>
           </div>
           <div className="rounded-2xl border border-zinc-200 bg-zinc-50 p-3 text-center dark:border-zinc-800 dark:bg-zinc-950">
             <div className="text-xl font-extrabold text-zinc-950 dark:text-white">
-              {loading ? "..." : stats ? stats.openIssues : "—"}
+              {loading && openIssuesCount === undefined ? "..." : openIssuesCount ?? "—"}
             </div>
             <div className="text-[11px] font-semibold text-zinc-500">Open Issues</div>
           </div>
           <div className="rounded-2xl border border-zinc-200 bg-zinc-50 p-3 text-center dark:border-zinc-800 dark:bg-zinc-950">
             <div className="text-xl font-extrabold text-zinc-950 dark:text-white">
-              {loading ? "..." : stats ? stats.contributors : "—"}
+              {loading && contributorsCount === undefined ? "..." : contributorsCount ?? "—"}
             </div>
             <div className="text-[11px] font-semibold text-zinc-500">Contributors</div>
           </div>
         </div>
 
-        {githubData.notice && (
+        {/* Assigned Coders & Contributors from Data Branch */}
+        {snapshot && (snapshot.assignedCoders.length > 0 || snapshot.contributors.length > 0) && (
+          <div className="mt-5 flex flex-wrap items-center gap-4 border-t border-zinc-100 pt-4 text-xs dark:border-zinc-800">
+            {snapshot.assignedCoders.length > 0 && (
+              <div className="flex flex-wrap items-center gap-1.5">
+                <span className="font-bold text-zinc-500">Assigned Coders:</span>
+                {snapshot.assignedCoders.slice(0, 6).map((c) => (
+                  <a
+                    key={c.login}
+                    href={c.profileUrl ?? `https://github.com/${c.login}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="rounded-full bg-lime-200 px-2.5 py-0.5 text-[11px] font-bold text-zinc-950 hover:bg-lime-300"
+                  >
+                    @{c.login}
+                  </a>
+                ))}
+              </div>
+            )}
+            {snapshot.contributors.length > 0 && (
+              <div className="flex flex-wrap items-center gap-1.5">
+                <span className="font-bold text-zinc-500">Top Contributors:</span>
+                {snapshot.contributors.slice(0, 5).map((c) => (
+                  <a
+                    key={c.login}
+                    href={c.profileUrl ?? `https://github.com/${c.login}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="rounded-full border border-zinc-200 bg-zinc-50 px-2.5 py-0.5 text-[11px] font-semibold text-zinc-700 hover:border-zinc-950 dark:border-zinc-700 dark:bg-zinc-800 dark:text-zinc-200"
+                  >
+                    @{c.login}
+                  </a>
+                ))}
+              </div>
+            )}
+          </div>
+        )}
+
+        {githubData.notice && !snapStats && (
           <div className="mt-4 rounded-xl border border-zinc-300 bg-zinc-100 px-4 py-3 text-xs font-medium text-zinc-800 dark:border-zinc-700 dark:bg-zinc-800 dark:text-zinc-200">
             {githubData.notice}
           </div>
         )}
       </div>
 
-      {/* Two-Column Content: Open Issues + Live README */}
+      {/* Two-Column Content: Open Issues + PRs | Live README */}
       <div className="mt-8 grid gap-6 lg:grid-cols-12">
-        <section className="lg:col-span-5">
+        <section className="space-y-6 lg:col-span-5">
           <div className="rounded-2xl border border-zinc-200 bg-white p-5 dark:border-zinc-800 dark:bg-zinc-900">
             <div className="flex items-center justify-between">
               <h2 className="text-lg font-extrabold text-zinc-950 dark:text-white">
-                Open Issues ({githubData.issues.length})
+                Open Issues ({displayIssues.length})
               </h2>
               {ownerRepo && (
                 <Link
@@ -222,34 +295,41 @@ export function ProjectDetailClient({
                 </Link>
               )}
             </div>
+            <p className="mt-1 text-[11px] text-zinc-500">
+              Comment on an issue on GitHub first to ask for assignment before coding.
+            </p>
 
-            {loading ? (
-              <p className="mt-4 text-xs text-zinc-500">Loading open issues from GitHub...</p>
-            ) : githubData.issues.length === 0 ? (
+            {loading && displayIssues.length === 0 ? (
+              <p className="mt-4 text-xs text-zinc-500">Loading open issues...</p>
+            ) : displayIssues.length === 0 ? (
               <p className="mt-4 rounded-xl border border-dashed border-zinc-200 bg-zinc-50 p-5 text-center text-xs text-zinc-500 dark:border-zinc-700 dark:bg-zinc-950">
-                {githubData.mode === "live"
-                  ? "No open issues found on this repository."
-                  : "Live issues unavailable for this repository."}
+                No open issues available for this repository.
               </p>
             ) : (
               <div className="mt-4 space-y-3">
-                {githubData.issues.slice(0, 8).map((issue) => (
+                {displayIssues.map((issue) => (
                   <div
-                    key={issue.id}
+                    key={issue.number}
                     className="rounded-xl border border-zinc-200 bg-zinc-50 p-3.5 dark:border-zinc-800 dark:bg-zinc-950"
                   >
-                    <div className="flex items-center justify-between gap-2">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
                       <span className="font-mono text-xs font-bold text-zinc-950 dark:text-lime-300">
                         #{issue.number}
                       </span>
-                      <span className="text-[11px] text-zinc-400">
-                        @{issue.author.login}
-                      </span>
+                      {issue.assignees.length > 0 ? (
+                        <span className="rounded-full bg-zinc-200 px-2 py-0.5 text-[10px] font-bold text-zinc-800 dark:bg-zinc-800 dark:text-zinc-200">
+                          Assigned: {issue.assignees.map((a) => `@${a}`).join(", ")}
+                        </span>
+                      ) : (
+                        <span className="rounded-full bg-lime-200 px-2 py-0.5 text-[10px] font-bold text-zinc-950">
+                          Unassigned
+                        </span>
+                      )}
                     </div>
                     <p className="mt-1 text-sm font-bold text-zinc-950 dark:text-white">{issue.title}</p>
                     <div className="mt-2.5 flex gap-3">
                       <a
-                        href={issue.htmlUrl}
+                        href={issue.url}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-xs font-bold text-zinc-950 hover:underline dark:text-zinc-200"
@@ -270,6 +350,36 @@ export function ProjectDetailClient({
               </div>
             )}
           </div>
+
+          {snapshot && snapshot.pullRequests.length > 0 && (
+            <div className="rounded-2xl border border-zinc-200 bg-white p-5 dark:border-zinc-800 dark:bg-zinc-900">
+              <h2 className="text-lg font-extrabold text-zinc-950 dark:text-white">
+                Open Pull Requests ({snapshot.pullRequests.length})
+              </h2>
+              <div className="mt-3 space-y-2.5">
+                {snapshot.pullRequests.slice(0, 6).map((pr) => (
+                  <a
+                    key={pr.number}
+                    href={pr.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="block rounded-xl border border-zinc-200 bg-zinc-50 p-3 hover:border-zinc-950 dark:border-zinc-800 dark:bg-zinc-950 dark:hover:border-lime-300"
+                  >
+                    <div className="flex items-center justify-between gap-2 text-xs">
+                      <span className="font-mono font-bold text-zinc-950 dark:text-lime-300">
+                        PR #{pr.number}
+                      </span>
+                      <span className="rounded-full bg-zinc-200 px-2 py-0.5 text-[10px] font-bold text-zinc-800 dark:bg-zinc-800 dark:text-zinc-200">
+                        {pr.draft ? "Draft" : "Open"}
+                      </span>
+                    </div>
+                    <p className="mt-1 text-xs font-bold text-zinc-950 dark:text-white">{pr.title}</p>
+                    <p className="mt-0.5 text-[11px] text-zinc-500">by @{pr.author ?? "contributor"}</p>
+                  </a>
+                ))}
+              </div>
+            </div>
+          )}
         </section>
 
         <section className="lg:col-span-7">

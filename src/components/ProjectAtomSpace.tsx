@@ -2,6 +2,11 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
+import {
+  fetchDataProjectById,
+  fetchDataSummary,
+  type DataBranchSummary,
+} from "@/lib/data-branch";
 import { fetchGitHubClient } from "@/lib/github-client";
 import type { DifficultyLevel, GitHubHubResponse, ProjectItem } from "@/types/hub";
 
@@ -52,6 +57,18 @@ export function ProjectAtomSpace({ projects, heroMode = false }: ProjectAtomSpac
   const [liveInfo, setLiveInfo] = useState<GitHubHubResponse | null>(null);
   const [loadingLiveInfo, setLoadingLiveInfo] = useState(false);
   const [spinning, setSpinning] = useState(false);
+  const [dataSummary, setDataSummary] = useState<DataBranchSummary | null>(null);
+
+  useEffect(() => {
+    if (!heroMode) return;
+    let cancelled = false;
+    fetchDataSummary().then((summary) => {
+      if (!cancelled && summary) setDataSummary(summary);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [heroMode]);
 
   const rotRef = useRef({ x: 0.28, y: 0.4 });
   const velRef = useRef({ x: 0, y: 0.0032 });
@@ -94,19 +111,39 @@ export function ProjectAtomSpace({ projects, heroMode = false }: ProjectAtomSpac
 
   const fetchLiveProjectInfo = (project: ProjectItem) => {
     const ownerRepo = getOwnerRepo(project.repo);
-    if (!ownerRepo) {
-      setLiveInfo(null);
-      setLoadingLiveInfo(false);
-      return;
-    }
-
     setLoadingLiveInfo(true);
     setLiveInfo(null);
-    fetchGitHubClient(ownerRepo)
-      .then((json) => {
-        if (selectedIdRef.current === project.id) {
-          setLiveInfo(json);
+
+    fetchDataProjectById(project.id)
+      .then((snapshot) => {
+        if (snapshot && snapshot.status === "ok" && snapshot.stats) {
+          if (selectedIdRef.current === project.id) {
+            setLiveInfo({
+              mode: "live",
+              stats: {
+                repo: snapshot.githubRepo ?? project.repo,
+                stars: snapshot.stats.stars,
+                forks: snapshot.stats.forks,
+                openIssues: snapshot.stats.openIssuesSampled,
+                contributors: snapshot.stats.contributorsCount,
+                description: snapshot.stats.description ?? undefined,
+                language: snapshot.stats.language ?? undefined,
+                license: snapshot.stats.license ?? undefined,
+              },
+              issues: [],
+            });
+          }
+          return true;
         }
+        return false;
+      })
+      .then((handled) => {
+        if (handled || !ownerRepo) return;
+        return fetchGitHubClient(ownerRepo).then((json) => {
+          if (selectedIdRef.current === project.id) {
+            setLiveInfo(json);
+          }
+        });
       })
       .catch(() => {
         if (selectedIdRef.current === project.id) {
@@ -631,6 +668,17 @@ export function ProjectAtomSpace({ projects, heroMode = false }: ProjectAtomSpac
               {advancedCount} Advanced repositories, inspect live GitHub issues, and share
               your first pull request with the student community.
             </p>
+
+            {dataSummary && (
+              <div className="mt-4 inline-flex flex-wrap items-center gap-2 rounded-xl border border-zinc-800 bg-zinc-900/80 px-3 py-2 text-[11px] font-semibold text-zinc-300">
+                <span className="h-1.5 w-1.5 rounded-full bg-lime-300" />
+                <span>{dataSummary.totalOpenIssues.toLocaleString()} Open Issues</span>
+                <span>•</span>
+                <span>{dataSummary.totalOpenPrs.toLocaleString()} Open PRs</span>
+                <span>•</span>
+                <span>{dataSummary.uniqueAssignedCoders} Assigned Coders</span>
+              </div>
+            )}
 
             <div className="mt-7 flex flex-wrap items-center gap-3">
               <Link

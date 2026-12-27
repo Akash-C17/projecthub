@@ -15,7 +15,7 @@ async function SubmitContent() {
 
   return (
     <SubmitForm
-      hubRepo={catalog.repo ?? process.env.GITHUB_REPO?.trim() ?? ""}
+      hubRepo={catalog.repo ?? process.env.GITHUB_REPO?.trim() ?? "Akash-C17/projecthub"}
       nextId={nextId}
     />
   );

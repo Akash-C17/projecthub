@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import { fetchDataProjects, type DataBranchProjectDetail } from "@/lib/data-branch";
 import { useStudentHubState } from "@/lib/student-store";
 import type { DifficultyLevel, ProjectItem, StudentProgressStatus } from "@/types/hub";
 
@@ -50,6 +51,22 @@ export function ProjectsExplorer({
   const [query, setQuery] = useState("");
   const [viewMode, setViewMode] = useState<"grid" | "table">("grid");
   const [visibleCount, setVisibleCount] = useState(12);
+  const [syncedMap, setSyncedMap] = useState<Record<number, DataBranchProjectDetail>>({});
+
+  useEffect(() => {
+    let cancelled = false;
+    fetchDataProjects().then((list) => {
+      if (cancelled || !list) return;
+      const map: Record<number, DataBranchProjectDetail> = {};
+      for (const item of list) {
+        map[item.id] = item;
+      }
+      setSyncedMap(map);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   const allProjects = useMemo(
     () => [...customProjects, ...projects],
@@ -285,6 +302,25 @@ export function ProjectsExplorer({
                     <p className="mt-1 truncate font-mono text-xs text-zinc-500 dark:text-zinc-400" title={project.repo}>
                       {project.repo}
                     </p>
+
+                    {syncedMap[project.id]?.status === "ok" && syncedMap[project.id].stats && (
+                      <div className="mt-3 flex flex-wrap gap-1.5 text-[10px] font-bold">
+                        {syncedMap[project.id].stats!.language && (
+                          <span className="rounded-full bg-zinc-100 px-2 py-0.5 text-zinc-800 dark:bg-zinc-800 dark:text-zinc-200">
+                            {syncedMap[project.id].stats!.language}
+                          </span>
+                        )}
+                        <span className="rounded-full bg-lime-200/80 px-2 py-0.5 text-zinc-950">
+                          ★ {syncedMap[project.id].stats!.stars.toLocaleString()}
+                        </span>
+                        <span className="rounded-full bg-zinc-100 px-2 py-0.5 text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300">
+                          {syncedMap[project.id].stats!.openIssuesSampled} issues
+                        </span>
+                        <span className="rounded-full bg-zinc-100 px-2 py-0.5 text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300">
+                          {syncedMap[project.id].stats!.openPrsSampled} PRs
+                        </span>
+                      </div>
+                    )}
                   </div>
 
                   <div className="mt-4 space-y-2.5 border-t border-zinc-100 pt-3.5 dark:border-zinc-800">

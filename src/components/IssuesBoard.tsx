@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useMemo, useState } from "react";
+import { fetchDataProjectById } from "@/lib/data-branch";
 import { fetchGitHubClient } from "@/lib/github-client";
 import type { GitHubHubResponse, ProjectItem } from "@/types/hub";
 
@@ -90,8 +91,40 @@ export function IssuesBoard({ initialData, catalogOptions }: IssuesBoardProps) {
           issues: [],
         });
       } else {
-        const json = await fetchGitHubClient(target);
-        setData(json);
+        const matchedCatalog = catalogOptions.find(
+          (c) => c.ownerRepo.toLowerCase() === target.toLowerCase()
+        );
+        const snap = matchedCatalog ? await fetchDataProjectById(matchedCatalog.id) : null;
+        if (snap && snap.status === "ok" && snap.stats) {
+          setData({
+            mode: "live",
+            stats: {
+              repo: snap.githubRepo ?? target,
+              stars: snap.stats.stars,
+              forks: snap.stats.forks,
+              openIssues: snap.issues.length,
+              contributors: snap.stats.contributorsCount,
+            },
+            issues: snap.issues.map((i, idx) => ({
+              id: i.number * 1000 + idx,
+              number: i.number,
+              title: i.title,
+              body:
+                i.assignees.length > 0
+                  ? `Assigned to: ${i.assignees.map((a) => `@${a.login}`).join(", ")}`
+                  : "Unassigned — comment on GitHub to ask for assignment before coding.",
+              state: "open",
+              htmlUrl: i.url,
+              createdAt: i.createdAt,
+              comments: i.comments,
+              author: { login: i.author ?? "contributor" },
+              labels: i.labels.map((name) => ({ name, color: "2563eb" })),
+            })),
+          });
+        } else {
+          const json = await fetchGitHubClient(target);
+          setData(json);
+        }
       }
     } finally {
       setLoadingRepo(false);
