@@ -173,6 +173,10 @@ async function syncProject(project) {
     }
   }
 
+  const goodFirstIssueCount = issues.filter((item) =>
+    item.labels.some((label) => /good[\s_-]*first[\s_-]*issue/i.test(label)),
+  ).length;
+
   return {
     ...project,
     githubRepo: ownerRepo,
@@ -187,6 +191,7 @@ async function syncProject(project) {
       openIssuesAndPrs: r.open_issues_count ?? 0,
       openIssuesSampled: issues.length,
       openPrsSampled: pullRequests.length,
+      goodFirstIssueCount,
       assignedCodersCount: assignedMap.size,
       contributorsCount: contributors.length,
       license: r.license?.spdx_id ?? null,
@@ -268,6 +273,7 @@ async function main() {
   let failed = 0;
   let totalOpenIssues = 0;
   let totalOpenPrs = 0;
+  let totalGoodFirstIssues = 0;
 
   const indexList = [];
 
@@ -276,6 +282,7 @@ async function main() {
       syncedOk++;
       totalOpenIssues += item.issues.length;
       totalOpenPrs += item.pullRequests.length;
+      totalGoodFirstIssues += item.stats?.goodFirstIssueCount ?? 0;
       for (const a of item.assignedCoders) uniqueAssignees.add(a.login);
       for (const c of item.contributors) uniqueContributors.add(c.login);
     } else {
@@ -300,6 +307,7 @@ async function main() {
       error: item.error,
       syncedAt: item.syncedAt,
       stats: item.stats,
+      goodFirstIssueCount: item.stats?.goodFirstIssueCount ?? 0,
       assignedCoders: item.assignedCoders.map((a) => a.login),
       topContributors: item.contributors.slice(0, 5).map((c) => c.login),
     });
@@ -312,6 +320,7 @@ async function main() {
     failed,
     totalOpenIssues,
     totalOpenPrs,
+    totalGoodFirstIssues,
     uniqueAssignedCoders: uniqueAssignees.size,
     uniqueContributors: uniqueContributors.size,
   };
