@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-page: #ffffff;
+  --bg-subtle: #f4f4f5;
+  --text-primary: #09090b;
+  --text-secondary: #52525b;
+  --brand-lime: #bef264;
+  --brand-lime-hover: #a3e635;
+  --brand-ink: #09090b;
+}
+
+@theme inline {
+  --color-background: var(--bg-page);
+  --color-foreground: var(--text-primary);
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  background: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+}
+
+html.dark body {
+  background: #09090b;
+  color: #fafafa;
+}
+
+@keyframes mf-enter {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes mf-float-a {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes mf-float-b {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(7px);
+  }
+}
+
+.mf-enter {
+  animation: mf-enter 480ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.mf-stagger {
+  animation: mf-enter 520ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  animation-delay: var(--mf-delay, 0ms);
+}
+
+.mf-float-a {
+  animation: mf-enter 540ms cubic-bezier(0.2, 0.8, 0.2, 1) both,
+    mf-float-a 6s ease-in-out 540ms infinite;
+  animation-delay: var(--mf-delay, 0ms), var(--mf-delay, 0ms);
+}
+
+.mf-float-b {
+  animation: mf-enter 540ms cubic-bezier(0.2, 0.8, 0.2, 1) both,
+    mf-float-b 6.8s ease-in-out 540ms infinite;
+  animation-delay: var(--mf-delay, 0ms), var(--mf-delay, 0ms);
+}
+
+.mf-cluster-card {
+  transition: transform 220ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 220ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    border-color 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.mf-cluster-card:hover {
+  animation-play-state: paused;
+  transform: translateY(-4px) scale(1.03);
+  z-index: 30;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mf-enter,
+  .mf-stagger,
+  .mf-float-a,
+  .mf-float-b {
+    animation: none;
+  }
+  .mf-cluster-card:hover {
+    transform: none;
+  }
+}

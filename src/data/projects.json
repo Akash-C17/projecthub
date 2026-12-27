@@ -1,0 +1,794 @@
+[
+  {
+    "id": 1,
+    "slug": "online-bookstore",
+    "difficulty": "Beginner",
+    "name": "Online Bookstore",
+    "repo": "DarkSoul26/bookstore-mern",
+    "url": "https://github.com/DarkSoul26/bookstore-mern"
+  },
+  {
+    "id": 2,
+    "slug": "quiz-application",
+    "difficulty": "Beginner",
+    "name": "Quiz Application",
+    "repo": "safak/youtube/tree/quiz-app",
+    "url": "https://github.com/safak/youtube/tree/quiz-app"
+  },
+  {
+    "id": 3,
+    "slug": "student-portal-system",
+    "difficulty": "Beginner",
+    "name": "Student Portal System",
+    "repo": "mkkhedawat/student-management-system",
+    "url": "https://github.com/mkkhedawat/student-management-system"
+  },
+  {
+    "id": 4,
+    "slug": "portfolio-builder",
+    "difficulty": "Beginner",
+    "name": "Portfolio Builder",
+    "repo": "cobidev/gatsby-simplefolio",
+    "url": "https://github.com/cobidev/gatsby-simplefolio"
+  },
+  {
+    "id": 5,
+    "slug": "blog-platform-medium-clone",
+    "difficulty": "Beginner",
+    "name": "Blog Platform (Medium Clone)",
+    "repo": "gothinkster/realworld",
+    "url": "https://github.com/gothinkster/realworld"
+  },
+  {
+    "id": 6,
+    "slug": "recipe-sharing-platform",
+    "difficulty": "Beginner",
+    "name": "Recipe Sharing Platform",
+    "repo": "machadop1407/recipe-site",
+    "url": "https://github.com/machadop1407/recipe-site"
+  },
+  {
+    "id": 7,
+    "slug": "expense-tracker",
+    "difficulty": "Beginner",
+    "name": "Expense Tracker",
+    "repo": "machadop1407/Expense-Tracker-Fullstack",
+    "url": "https://github.com/machadop1407/Expense-Tracker-Fullstack"
+  },
+  {
+    "id": 8,
+    "slug": "fitness-tracker",
+    "difficulty": "Beginner",
+    "name": "Fitness Tracker",
+    "repo": "machadop1407/Fitness-Tracker-App",
+    "url": "https://github.com/machadop1407/Fitness-Tracker-App"
+  },
+  {
+    "id": 9,
+    "slug": "weather-application",
+    "difficulty": "Beginner",
+    "name": "Weather Application",
+    "repo": "adrianhajdin/project_weather_app",
+    "url": "https://github.com/adrianhajdin/project_weather_app"
+  },
+  {
+    "id": 10,
+    "slug": "news-aggregator",
+    "difficulty": "Beginner",
+    "name": "News Aggregator",
+    "repo": "machadop1407/News-App-Full-Stack",
+    "url": "https://github.com/machadop1407/News-App-Full-Stack"
+  },
+  {
+    "id": 11,
+    "slug": "meme-generator",
+    "difficulty": "Beginner",
+    "name": "Meme Generator",
+    "repo": "R3l3nt1ss/Meme_Api",
+    "url": "https://github.com/R3l3nt1ss/Meme_Api"
+  },
+  {
+    "id": 12,
+    "slug": "authentication-system-oauth",
+    "difficulty": "Beginner",
+    "name": "Authentication System (OAuth)",
+    "repo": "sahat/hackathon-starter",
+    "url": "https://github.com/sahat/hackathon-starter"
+  },
+  {
+    "id": 13,
+    "slug": "url-shortener",
+    "difficulty": "Beginner",
+    "name": "URL Shortener",
+    "repo": "thedeus-network/kutt",
+    "url": "https://github.com/thedeus-network/kutt"
+  },
+  {
+    "id": 14,
+    "slug": "note-taking-app-evernote-clone",
+    "difficulty": "Beginner",
+    "name": "Note-Taking App (Evernote Clone)",
+    "repo": "FaisalST32/note-taking-app",
+    "url": "https://github.com/FaisalST32/note-taking-app"
+  },
+  {
+    "id": 15,
+    "slug": "code-snippet-manager",
+    "difficulty": "Beginner",
+    "name": "Code Snippet Manager",
+    "repo": "antonreshetov/massCode",
+    "url": "https://github.com/antonreshetov/massCode"
+  },
+  {
+    "id": 16,
+    "slug": "meal-planner-app",
+    "difficulty": "Beginner",
+    "name": "Meal Planner App",
+    "repo": "chingu-voyages/v25-geckos-team-65",
+    "url": "https://github.com/chingu-voyages/v25-geckos-team-65"
+  },
+  {
+    "id": 17,
+    "slug": "restaurant-menu-management",
+    "difficulty": "Beginner",
+    "name": "Restaurant Menu Management",
+    "repo": "ipenywis/restaurant-webapp",
+    "url": "https://github.com/ipenywis/restaurant-webapp"
+  },
+  {
+    "id": 18,
+    "slug": "budget-planning-app",
+    "difficulty": "Beginner",
+    "name": "Budget Planning App",
+    "repo": "enaqx/awesome-react#expense-tracker",
+    "url": "https://github.com/enaqx/awesome-react"
+  },
+  {
+    "id": 19,
+    "slug": "newsletter-platform",
+    "difficulty": "Beginner",
+    "name": "Newsletter Platform",
+    "repo": "TryGhost/Ghost",
+    "url": "https://github.com/TryGhost/Ghost"
+  },
+  {
+    "id": 20,
+    "slug": "wiki-system",
+    "difficulty": "Beginner",
+    "name": "Wiki System",
+    "repo": "Requarks/wiki",
+    "url": "https://github.com/Requarks/wiki"
+  },
+  {
+    "id": 21,
+    "slug": "documentation-platform",
+    "difficulty": "Beginner",
+    "name": "Documentation Platform",
+    "repo": "facebook/docusaurus",
+    "url": "https://github.com/facebook/docusaurus"
+  },
+  {
+    "id": 22,
+    "slug": "location-based-service",
+    "difficulty": "Beginner",
+    "name": "Location-Based Service",
+    "repo": "adrianhajdin/project_travel_companion",
+    "url": "https://github.com/adrianhajdin/project_travel_companion"
+  },
+  {
+    "id": 23,
+    "slug": "map-visualization-tool",
+    "difficulty": "Beginner",
+    "name": "Map Visualization Tool",
+    "repo": "uber/kepler.gl",
+    "url": "https://github.com/uber/kepler.gl"
+  },
+  {
+    "id": 24,
+    "slug": "quiz-game-multiplayer",
+    "difficulty": "Beginner",
+    "name": "Quiz Game Multiplayer",
+    "repo": "adrianhajdin/project_corona_tracker",
+    "url": "https://github.com/adrianhajdin/project_corona_tracker"
+  },
+  {
+    "id": 25,
+    "slug": "tic-tac-toe-multiplayer",
+    "difficulty": "Beginner",
+    "name": "Tic-Tac-Toe Multiplayer",
+    "repo": "coding-garden/tic-tac-toe-multiplayer",
+    "url": "https://github.com/coding-garden/tic-tac-toe-multiplayer"
+  },
+  {
+    "id": 26,
+    "slug": "progressive-web-app-pwa-store",
+    "difficulty": "Beginner",
+    "name": "Progressive Web App (PWA) Store",
+    "repo": "GoogleChromeLabs/pwa-starter-kit",
+    "url": "https://github.com/GoogleChromeLabs/pwa-starter-kit"
+  },
+  {
+    "id": 27,
+    "slug": "online-course-platform",
+    "difficulty": "Beginner",
+    "name": "Online Course Platform",
+    "repo": "PacktPublishing/MERN-Stack-Course",
+    "url": "https://github.com/PacktPublishing/MERN-Stack-Course"
+  },
+  {
+    "id": 28,
+    "slug": "task-management-app",
+    "difficulty": "Beginner",
+    "name": "Task Management App",
+    "repo": "CleverProgrammers/mern-todo",
+    "url": "https://github.com/CleverProgrammers/mern-todo"
+  },
+  {
+    "id": 29,
+    "slug": "job-board-platform",
+    "difficulty": "Beginner",
+    "name": "Job Board Platform",
+    "repo": "safak/youtube/tree/job-board",
+    "url": "https://github.com/safak/youtube/tree/job-board"
+  },
+  {
+    "id": 30,
+    "slug": "inventory-management-system",
+    "difficulty": "Beginner",
+    "name": "Inventory Management System",
+    "repo": "saadpasta/inventory-management-system",
+    "url": "https://github.com/saadpasta/inventory-management-system"
+  },
+  {
+    "id": 31,
+    "slug": "social-media-platform-facebook-clone",
+    "difficulty": "Intermediate",
+    "name": "Social Media Platform (Facebook Clone)",
+    "repo": "adrianhajdin/project_mern_memories",
+    "url": "https://github.com/adrianhajdin/project_mern_memories"
+  },
+  {
+    "id": 32,
+    "slug": "instagram-clone",
+    "difficulty": "Intermediate",
+    "name": "Instagram Clone",
+    "repo": "safak/youtube/tree/mern-social-app",
+    "url": "https://github.com/safak/youtube/tree/mern-social-app"
+  },
+  {
+    "id": 33,
+    "slug": "twitter-clone",
+    "difficulty": "Intermediate",
+    "name": "Twitter Clone",
+    "repo": "ooloth/twitter-clone",
+    "url": "https://github.com/ooloth/twitter-clone"
+  },
+  {
+    "id": 34,
+    "slug": "real-time-chat-application",
+    "difficulty": "Intermediate",
+    "name": "Real-Time Chat Application",
+    "repo": "adrianhajdin/project_chat_application",
+    "url": "https://github.com/adrianhajdin/project_chat_application"
+  },
+  {
+    "id": 35,
+    "slug": "lms-platform-udemy-clone",
+    "difficulty": "Intermediate",
+    "name": "LMS Platform (Udemy Clone)",
+    "repo": "antonioerdeljac/next13-lms-platform",
+    "url": "https://github.com/antonioerdeljac/next13-lms-platform"
+  },
+  {
+    "id": 36,
+    "slug": "hotel-booking-system",
+    "difficulty": "Intermediate",
+    "name": "Hotel Booking System",
+    "repo": "machadop1407/hotel-management-full-stack",
+    "url": "https://github.com/machadop1407/hotel-management-full-stack"
+  },
+  {
+    "id": 37,
+    "slug": "restaurant-reservation-system",
+    "difficulty": "Intermediate",
+    "name": "Restaurant Reservation System",
+    "repo": "mikahe128/restaurant-reservation",
+    "url": "https://github.com/mikahe128/restaurant-reservation"
+  },
+  {
+    "id": 38,
+    "slug": "movie-ticket-booking",
+    "difficulty": "Intermediate",
+    "name": "Movie Ticket Booking",
+    "repo": "isurumb/online-movie-ticket-booking-system",
+    "url": "https://github.com/isurumb/online-movie-ticket-booking-system"
+  },
+  {
+    "id": 39,
+    "slug": "calendar-scheduling-app",
+    "difficulty": "Intermediate",
+    "name": "Calendar Scheduling App",
+    "repo": "calendso/calendso",
+    "url": "https://github.com/calendso/calendso"
+  },
+  {
+    "id": 40,
+    "slug": "grocery-delivery-app",
+    "difficulty": "Intermediate",
+    "name": "Grocery Delivery App",
+    "repo": "shakyShane/grocery-app",
+    "url": "https://github.com/shakyShane/grocery-app"
+  },
+  {
+    "id": 41,
+    "slug": "banking-application",
+    "difficulty": "Intermediate",
+    "name": "Banking Application",
+    "repo": "TannerGabriel/Banking-Application",
+    "url": "https://github.com/TannerGabriel/Banking-Application"
+  },
+  {
+    "id": 42,
+    "slug": "cryptocurrency-dashboard",
+    "difficulty": "Intermediate",
+    "name": "Cryptocurrency Dashboard",
+    "repo": "adrianhajdin/project_cryptoverse",
+    "url": "https://github.com/adrianhajdin/project_cryptoverse"
+  },
+  {
+    "id": 43,
+    "slug": "invoice-management-system",
+    "difficulty": "Intermediate",
+    "name": "Invoice Management System",
+    "repo": "invoiceninja/invoiceninja",
+    "url": "https://github.com/invoiceninja/invoiceninja"
+  },
+  {
+    "id": 44,
+    "slug": "doctor-appointment-system",
+    "difficulty": "Intermediate",
+    "name": "Doctor Appointment System",
+    "repo": "CodAffection/Hospital-Management-System",
+    "url": "https://github.com/CodAffection/Hospital-Management-System"
+  },
+  {
+    "id": 45,
+    "slug": "car-rental-system",
+    "difficulty": "Intermediate",
+    "name": "Car Rental System",
+    "repo": "zeeshanhanif/car-rental-system",
+    "url": "https://github.com/zeeshanhanif/car-rental-system"
+  },
+  {
+    "id": 46,
+    "slug": "travel-planner-app",
+    "difficulty": "Intermediate",
+    "name": "Travel Planner App",
+    "repo": "adrianhajdin/project_travel_advisor",
+    "url": "https://github.com/adrianhajdin/project_travel_advisor"
+  },
+  {
+    "id": 47,
+    "slug": "real-estate-listing-platform",
+    "difficulty": "Intermediate",
+    "name": "Real Estate Listing Platform",
+    "repo": "safak/youtube/tree/real-estate-app",
+    "url": "https://github.com/safak/youtube/tree/real-estate-app"
+  },
+  {
+    "id": 48,
+    "slug": "house-rental-platform",
+    "difficulty": "Intermediate",
+    "name": "House Rental Platform",
+    "repo": "machadop1407/real-estate-app",
+    "url": "https://github.com/machadop1407/real-estate-app"
+  },
+  {
+    "id": 49,
+    "slug": "email-client-gmail-clone",
+    "difficulty": "Intermediate",
+    "name": "Email Client (Gmail Clone)",
+    "repo": "CleverProgrammers/gmail-clone",
+    "url": "https://github.com/CleverProgrammers/gmail-clone"
+  },
+  {
+    "id": 50,
+    "slug": "crm-application",
+    "difficulty": "Intermediate",
+    "name": "CRM Application",
+    "repo": "cortezaproject/corteza-server",
+    "url": "https://github.com/cortezaproject/corteza-server"
+  },
+  {
+    "id": 51,
+    "slug": "warehouse-management-system",
+    "difficulty": "Intermediate",
+    "name": "Warehouse Management System",
+    "repo": "warehouse-management-system/wms",
+    "url": "https://github.com/warehouse-management-system/wms"
+  },
+  {
+    "id": 52,
+    "slug": "point-of-sale-pos-system",
+    "difficulty": "Intermediate",
+    "name": "Point of Sale (POS) System",
+    "repo": "loystar/POS-System",
+    "url": "https://github.com/loystar/POS-System"
+  },
+  {
+    "id": 53,
+    "slug": "photo-sharing-platform",
+    "difficulty": "Intermediate",
+    "name": "Photo Sharing Platform",
+    "repo": "safak/youtube/tree/instagram-clone",
+    "url": "https://github.com/safak/youtube/tree/instagram-clone"
+  },
+  {
+    "id": 54,
+    "slug": "admin-dashboard",
+    "difficulty": "Intermediate",
+    "name": "Admin Dashboard",
+    "repo": "flatlogic/sing-app-react",
+    "url": "https://github.com/flatlogic/sing-app-react"
+  },
+  {
+    "id": 55,
+    "slug": "analytics-platform",
+    "difficulty": "Intermediate",
+    "name": "Analytics Platform",
+    "repo": "keen/keen-js",
+    "url": "https://github.com/keen/keen-js"
+  },
+  {
+    "id": 56,
+    "slug": "chatbot-platform",
+    "difficulty": "Intermediate",
+    "name": "Chatbot Platform",
+    "repo": "botpress/botpress",
+    "url": "https://github.com/botpress/botpress"
+  },
+  {
+    "id": 57,
+    "slug": "sentiment-analysis-tool",
+    "difficulty": "Intermediate",
+    "name": "Sentiment Analysis Tool",
+    "repo": "vivekn/sentiment",
+    "url": "https://github.com/vivekn/sentiment"
+  },
+  {
+    "id": 58,
+    "slug": "forum-platform-reddit-clone",
+    "difficulty": "Intermediate",
+    "name": "Forum Platform (Reddit Clone)",
+    "repo": "levblanc/reddit-clone-mern-stack",
+    "url": "https://github.com/levblanc/reddit-clone-mern-stack"
+  },
+  {
+    "id": 59,
+    "slug": "food-delivery-app-uber-eats-clone",
+    "difficulty": "Intermediate",
+    "name": "Food Delivery App (Uber Eats Clone)",
+    "repo": "shakyShane/foodordering-mernstack",
+    "url": "https://github.com/shakyShane/foodordering-mernstack"
+  },
+  {
+    "id": 60,
+    "slug": "pharmacy-management-system",
+    "difficulty": "Intermediate",
+    "name": "Pharmacy Management System",
+    "repo": "shuvooa787/pharmacy-management-system",
+    "url": "https://github.com/shuvooa787/pharmacy-management-system"
+  },
+  {
+    "id": 61,
+    "slug": "stock-market-portfolio-tracker",
+    "difficulty": "Intermediate",
+    "name": "Stock Market Portfolio Tracker",
+    "repo": "prathyush/awesome-stock-resources",
+    "url": "https://github.com/prathyush/awesome-stock-resources"
+  },
+  {
+    "id": 62,
+    "slug": "cms-platform-wordpress-alternative",
+    "difficulty": "Intermediate",
+    "name": "CMS Platform (WordPress Alternative)",
+    "repo": "strapi/strapi",
+    "url": "https://github.com/strapi/strapi"
+  },
+  {
+    "id": 63,
+    "slug": "api-testing-tool-postman-clone",
+    "difficulty": "Intermediate",
+    "name": "API Testing Tool (Postman Clone)",
+    "repo": "hoppscotch/hoppscotch",
+    "url": "https://github.com/hoppscotch/hoppscotch"
+  },
+  {
+    "id": 64,
+    "slug": "data-visualization-dashboard",
+    "difficulty": "Intermediate",
+    "name": "Data Visualization Dashboard",
+    "repo": "apache/superset",
+    "url": "https://github.com/apache/superset"
+  },
+  {
+    "id": 65,
+    "slug": "hospital-management-system",
+    "difficulty": "Intermediate",
+    "name": "Hospital Management System",
+    "repo": "shubhammehra4/Hospital-Management-System",
+    "url": "https://github.com/shubhammehra4/Hospital-Management-System"
+  },
+  {
+    "id": 66,
+    "slug": "full-e-commerce-platform-amazon-clone",
+    "difficulty": "Advanced",
+    "name": "Full E-Commerce Platform (Amazon Clone)",
+    "repo": "basir/amazona",
+    "url": "https://github.com/basir/amazona"
+  },
+  {
+    "id": 67,
+    "slug": "multi-vendor-marketplace",
+    "difficulty": "Advanced",
+    "name": "Multi-Vendor Marketplace",
+    "repo": "6pm-tech/multi-vendor-ecommerce",
+    "url": "https://github.com/6pm-tech/multi-vendor-ecommerce"
+  },
+  {
+    "id": 68,
+    "slug": "fashion-store-with-ar-try-on",
+    "difficulty": "Advanced",
+    "name": "Fashion Store with AR Try-On",
+    "repo": "mithlesh-bit/E-Commerce-site",
+    "url": "https://github.com/mithlesh-bit/E-Commerce-site"
+  },
+  {
+    "id": 69,
+    "slug": "linkedin-clone",
+    "difficulty": "Advanced",
+    "name": "LinkedIn Clone",
+    "repo": "CleverProgrammers/linkedin-clone",
+    "url": "https://github.com/CleverProgrammers/linkedin-clone"
+  },
+  {
+    "id": 70,
+    "slug": "discord-clone",
+    "difficulty": "Advanced",
+    "name": "Discord Clone",
+    "repo": "antonioerdeljac/next13-discord-clone",
+    "url": "https://github.com/antonioerdeljac/next13-discord-clone"
+  },
+  {
+    "id": 71,
+    "slug": "whatsapp-clone",
+    "difficulty": "Advanced",
+    "name": "WhatsApp Clone",
+    "repo": "CleverProgrammers/whatsapp-mern",
+    "url": "https://github.com/CleverProgrammers/whatsapp-mern"
+  },
+  {
+    "id": 72,
+    "slug": "slack-clone",
+    "difficulty": "Advanced",
+    "name": "Slack Clone",
+    "repo": "pusher/slack-clone-client",
+    "url": "https://github.com/pusher/slack-clone-client"
+  },
+  {
+    "id": 73,
+    "slug": "netflix-clone",
+    "difficulty": "Advanced",
+    "name": "Netflix Clone",
+    "repo": "karlhadwen/netflix-clone",
+    "url": "https://github.com/karlhadwen/netflix-clone"
+  },
+  {
+    "id": 74,
+    "slug": "youtube-clone",
+    "difficulty": "Advanced",
+    "name": "YouTube Clone",
+    "repo": "manikandanraji/youtube-clone",
+    "url": "https://github.com/manikandanraji/youtube-clone"
+  },
+  {
+    "id": 75,
+    "slug": "spotify-clone",
+    "difficulty": "Advanced",
+    "name": "Spotify Clone",
+    "repo": "JL978/spotify-clone-client",
+    "url": "https://github.com/JL978/spotify-clone-client"
+  },
+  {
+    "id": 76,
+    "slug": "music-streaming-app",
+    "difficulty": "Advanced",
+    "name": "Music Streaming App",
+    "repo": "muhammederdem/mini-player",
+    "url": "https://github.com/muhammederdem/mini-player"
+  },
+  {
+    "id": 77,
+    "slug": "video-conferencing-app-zoom-clone",
+    "difficulty": "Advanced",
+    "name": "Video Conferencing App (Zoom Clone)",
+    "repo": "CleverProgrammers/zoom-clone",
+    "url": "https://github.com/CleverProgrammers/zoom-clone"
+  },
+  {
+    "id": 78,
+    "slug": "podcast-platform",
+    "difficulty": "Advanced",
+    "name": "Podcast Platform",
+    "repo": "johndoe/podcast-app",
+    "url": "https://github.com/johndoe/podcast-app"
+  },
+  {
+    "id": 79,
+    "slug": "airbnb-clone",
+    "difficulty": "Advanced",
+    "name": "Airbnb Clone",
+    "repo": "safak/youtube/tree/airbnb-clone",
+    "url": "https://github.com/safak/youtube/tree/airbnb-clone"
+  },
+  {
+    "id": 80,
+    "slug": "flight-booking-system",
+    "difficulty": "Advanced",
+    "name": "Flight Booking System",
+    "repo": "coding-dojo-sndip/flight-booking-system",
+    "url": "https://github.com/coding-dojo-sndip/flight-booking-system"
+  },
+  {
+    "id": 81,
+    "slug": "trello-clone",
+    "difficulty": "Advanced",
+    "name": "Trello Clone",
+    "repo": "reedbarger/trello-clone",
+    "url": "https://github.com/reedbarger/trello-clone"
+  },
+  {
+    "id": 82,
+    "slug": "notion-clone",
+    "difficulty": "Advanced",
+    "name": "Notion Clone",
+    "repo": "konstantinmuenster/notion-clone",
+    "url": "https://github.com/konstantinmuenster/notion-clone"
+  },
+  {
+    "id": 83,
+    "slug": "jira-clone",
+    "difficulty": "Advanced",
+    "name": "Jira Clone",
+    "repo": "oldboyxx/jira_clone",
+    "url": "https://github.com/oldboyxx/jira_clone"
+  },
+  {
+    "id": 84,
+    "slug": "kanban-board",
+    "difficulty": "Advanced",
+    "name": "Kanban Board",
+    "repo": "rcdexta/react-trello",
+    "url": "https://github.com/rcdexta/react-trello"
+  },
+  {
+    "id": 85,
+    "slug": "telemedicine-platform",
+    "difficulty": "Advanced",
+    "name": "Telemedicine Platform",
+    "repo": "simple-online-healthcare/telemedicine-platform",
+    "url": "https://github.com/simple-online-healthcare/telemedicine-platform"
+  },
+  {
+    "id": 86,
+    "slug": "uber-clone",
+    "difficulty": "Advanced",
+    "name": "Uber Clone",
+    "repo": "CleverProgrammers/uber-clone",
+    "url": "https://github.com/CleverProgrammers/uber-clone"
+  },
+  {
+    "id": 87,
+    "slug": "ride-sharing-app",
+    "difficulty": "Advanced",
+    "name": "Ride Sharing App",
+    "repo": "alex996/uber-clone",
+    "url": "https://github.com/alex996/uber-clone"
+  },
+  {
+    "id": 88,
+    "slug": "property-management-system",
+    "difficulty": "Advanced",
+    "name": "Property Management System",
+    "repo": "property-management-system/pms",
+    "url": "https://github.com/property-management-system/pms"
+  },
+  {
+    "id": 89,
+    "slug": "gaming-platform",
+    "difficulty": "Advanced",
+    "name": "Gaming Platform",
+    "repo": "iptv-org/iptv",
+    "url": "https://github.com/iptv-org/iptv"
+  },
+  {
+    "id": 90,
+    "slug": "chess-game-online",
+    "difficulty": "Advanced",
+    "name": "Chess Game Online",
+    "repo": "lichess-org/lila",
+    "url": "https://github.com/lichess-org/lila"
+  },
+  {
+    "id": 91,
+    "slug": "sms-marketing-platform",
+    "difficulty": "Advanced",
+    "name": "SMS Marketing Platform",
+    "repo": "plivo/plivo-examples-node",
+    "url": "https://github.com/plivo/plivo-examples-node"
+  },
+  {
+    "id": 92,
+    "slug": "design-collaboration-tool-figma-clone",
+    "difficulty": "Advanced",
+    "name": "Design Collaboration Tool (Figma Clone)",
+    "repo": "tldraw/tldraw",
+    "url": "https://github.com/tldraw/tldraw"
+  },
+  {
+    "id": 93,
+    "slug": "business-intelligence-tool",
+    "difficulty": "Advanced",
+    "name": "Business Intelligence Tool",
+    "repo": "metabase/metabase",
+    "url": "https://github.com/metabase/metabase"
+  },
+  {
+    "id": 94,
+    "slug": "password-manager",
+    "difficulty": "Advanced",
+    "name": "Password Manager",
+    "repo": "bitwarden/server",
+    "url": "https://github.com/bitwarden/server"
+  },
+  {
+    "id": 95,
+    "slug": "two-factor-authentication-system",
+    "difficulty": "Advanced",
+    "name": "Two-Factor Authentication System",
+    "repo": "google/google-authenticator",
+    "url": "https://github.com/google/google-authenticator"
+  },
+  {
+    "id": 96,
+    "slug": "image-recognition-app",
+    "difficulty": "Advanced",
+    "name": "Image Recognition App",
+    "repo": "tensorflow/tfjs-examples",
+    "url": "https://github.com/tensorflow/tfjs-examples"
+  },
+  {
+    "id": 97,
+    "slug": "recommendation-system",
+    "difficulty": "Advanced",
+    "name": "Recommendation System",
+    "repo": "NicolasHug/Surprise",
+    "url": "https://github.com/NicolasHug/Surprise"
+  },
+  {
+    "id": 98,
+    "slug": "delivery-route-optimizer",
+    "difficulty": "Advanced",
+    "name": "Delivery Route Optimizer",
+    "repo": "VROOM-Project/vroom",
+    "url": "https://github.com/VROOM-Project/vroom"
+  },
+  {
+    "id": 99,
+    "slug": "devops-dashboard",
+    "difficulty": "Advanced",
+    "name": "DevOps Dashboard",
+    "repo": "grafana/grafana",
+    "url": "https://github.com/grafana/grafana"
+  }
+]
