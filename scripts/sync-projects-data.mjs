@@ -64,7 +64,14 @@ async function ghGet(endpoint) {
     }
     return { ok: false, status: res.status, message, remaining };
   }
-  return { ok: true, status: res.status, data: await res.json(), remaining };
+  if (res.status === 204) {
+    return { ok: true, status: 204, data: [], remaining };
+  }
+  const text = await res.text();
+  if (!text.trim()) {
+    return { ok: true, status: res.status, data: [], remaining };
+  }
+  return { ok: true, status: res.status, data: JSON.parse(text), remaining };
 }
 
 async function syncProject(project) {
@@ -110,43 +117,45 @@ async function syncProject(project) {
   ]);
 
   // GitHub's /issues endpoint includes PRs; keep only true issues here.
-  const issues = issuesRes.ok
-    ? issuesRes.data
-        .filter((item) => !item.pull_request)
-        .map((item) => ({
-          number: item.number,
-          title: item.title,
-          url: item.html_url,
-          author: item.user?.login ?? null,
-          labels: (item.labels || []).map((l) => (typeof l === "string" ? l : l.name)),
-          assignees: (item.assignees || []).map((a) => ({
+  const issues =
+    issuesRes.ok && Array.isArray(issuesRes.data)
+      ? issuesRes.data
+          .filter((item) => !item.pull_request)
+          .map((item) => ({
+            number: item.number,
+            title: item.title,
+            url: item.html_url,
+            author: item.user?.login ?? null,
+            labels: (item.labels || []).map((l) => (typeof l === "string" ? l : l.name)),
+            assignees: (item.assignees || []).map((a) => ({
+              login: a.login,
+              avatarUrl: a.avatar_url,
+              profileUrl: a.html_url,
+            })),
+            comments: item.comments ?? 0,
+            createdAt: item.created_at,
+            updatedAt: item.updated_at,
+          }))
+      : [];
+
+  const pullRequests =
+    prsRes.ok && Array.isArray(prsRes.data)
+      ? prsRes.data.map((pr) => ({
+          number: pr.number,
+          title: pr.title,
+          url: pr.html_url,
+          author: pr.user?.login ?? null,
+          draft: Boolean(pr.draft),
+          labels: (pr.labels || []).map((l) => (typeof l === "string" ? l : l.name)),
+          assignees: (pr.assignees || []).map((a) => ({
             login: a.login,
             avatarUrl: a.avatar_url,
             profileUrl: a.html_url,
           })),
-          comments: item.comments ?? 0,
-          createdAt: item.created_at,
-          updatedAt: item.updated_at,
+          createdAt: pr.created_at,
+          updatedAt: pr.updated_at,
         }))
-    : [];
-
-  const pullRequests = prsRes.ok
-    ? prsRes.data.map((pr) => ({
-        number: pr.number,
-        title: pr.title,
-        url: pr.html_url,
-        author: pr.user?.login ?? null,
-        draft: Boolean(pr.draft),
-        labels: (pr.labels || []).map((l) => (typeof l === "string" ? l : l.name)),
-        assignees: (pr.assignees || []).map((a) => ({
-          login: a.login,
-          avatarUrl: a.avatar_url,
-          profileUrl: a.html_url,
-        })),
-        createdAt: pr.created_at,
-        updatedAt: pr.updated_at,
-      }))
-    : [];
+      : [];
 
   const contributors = contribRes.ok && Array.isArray(contribRes.data)
     ? contribRes.data.map((c) => ({
