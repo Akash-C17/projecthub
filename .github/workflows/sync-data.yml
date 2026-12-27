@@ -1,0 +1,60 @@
+name: Sync ProjectHub Data Branch
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  push:
+    branches:
+      - main
+    paths:
+      - "src/data/projects.json"
+      - "scripts/sync-projects-data.mjs"
+      - ".github/workflows/sync-data.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Fetch live GitHub data for all projects
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/sync-projects-data.mjs --out /tmp/projecthub-data
+
+      - name: Publish to data branch
+        run: |
+          set -e
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+            git fetch origin data
+            git worktree add /tmp/data-branch origin/data
+          else
+            git worktree add --detach /tmp/data-branch
+            git -C /tmp/data-branch checkout --orphan data
+            git -C /tmp/data-branch rm -rf . >/dev/null 2>&1 || true
+          fi
+
+          rm -rf /tmp/data-branch/projects
+          cp -r /tmp/projecthub-data/* /tmp/data-branch/
+
+          cd /tmp/data-branch
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(data): sync live GitHub issues, PRs, assignees, and contributors"
+          git push origin HEAD:data

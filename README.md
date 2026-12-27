@@ -100,6 +100,19 @@ projecthub/
 
 ---
 
+## Live Data Branch (`data`)
+
+A GitHub Actions workflow ([`.github/workflows/sync-data.yml`](.github/workflows/sync-data.yml)) automatically runs every 6 hours (and whenever `src/data/projects.json` changes) to poll all 99+ projects via [`scripts/sync-projects-data.mjs`](scripts/sync-projects-data.mjs) and publish live JSON snapshots to the [`data` branch](https://github.com/Akash-C17/projecthub/tree/data):
+
+- `summary.json` — Aggregate counts (projects synced, open issues, open PRs, unique assigned coders, contributors) and last sync timestamp.
+- `projects.json` — Summary array for every project in the catalog.
+- `projects/<id>.json` — Full open issues (with labels & assignees), open PRs (with authors & draft status), assigned coders, and top contributors.
+- `README.md` — Auto-generated live status table.
+
+Adding a new project to `src/data/projects.json` on `main` automatically includes it in the next sync.
+
+---
+
 ## Deploying
 
 This is a Next.js App Router application (with API routes under `/api/*`), so **[Vercel](https://vercel.com/)** is the easiest one-click hosting option:
