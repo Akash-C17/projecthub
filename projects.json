@@ -9,8 +9,9 @@
     "url": "https://github.com/DarkSoul26/bookstore-mern",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:34.271Z",
+    "syncedAt": "2026-12-27T19:02:26.059Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -24,7 +25,7 @@
     "url": "https://github.com/safak/youtube/tree/quiz-app",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:34.355Z",
+    "syncedAt": "2026-12-27T19:02:26.110Z",
     "stats": {
       "description": null,
       "language": "CSS",
@@ -33,6 +34,7 @@
       "openIssuesAndPrs": 135,
       "openIssuesSampled": 22,
       "openPrsSampled": 30,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 1,
       "license": null,
@@ -41,6 +43,7 @@
       "pushedAt": "2024-05-30T23:04:41Z",
       "updatedAt": "2026-12-27T16:18:00Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "safak"
@@ -56,8 +59,9 @@
     "url": "https://github.com/mkkhedawat/student-management-system",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:34.356Z",
+    "syncedAt": "2026-12-27T19:02:26.112Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -71,8 +75,9 @@
     "url": "https://github.com/cobidev/gatsby-simplefolio",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:34.356Z",
+    "syncedAt": "2026-12-27T19:02:26.113Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -86,7 +91,7 @@
     "url": "https://github.com/gothinkster/realworld",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:34.357Z",
+    "syncedAt": "2026-12-27T19:02:26.114Z",
     "stats": {
       "description": "\"The mother of all demo apps\" — Exemplary fullstack Medium.com clone powered by React, Angular, Node, Django, and many more",
       "language": "TypeScript",
@@ -95,6 +100,7 @@
       "openIssuesAndPrs": 33,
       "openIssuesSampled": 24,
       "openPrsSampled": 6,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 1,
       "contributorsCount": 15,
       "license": "NOASSERTION",
@@ -103,6 +109,7 @@
       "pushedAt": "2026-11-20T12:36:08Z",
       "updatedAt": "2026-12-27T18:48:03Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [
       "geromegrignon"
     ],
@@ -124,8 +131,9 @@
     "url": "https://github.com/machadop1407/recipe-site",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:34.500Z",
+    "syncedAt": "2026-12-27T19:02:26.341Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -139,8 +147,9 @@
     "url": "https://github.com/machadop1407/Expense-Tracker-Fullstack",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:34.501Z",
+    "syncedAt": "2026-12-27T19:02:26.345Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -154,8 +163,9 @@
     "url": "https://github.com/machadop1407/Fitness-Tracker-App",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:34.501Z",
+    "syncedAt": "2026-12-27T19:02:26.376Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -169,7 +179,7 @@
     "url": "https://github.com/adrianhajdin/project_weather_app",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:34.595Z",
+    "syncedAt": "2026-12-27T19:02:26.532Z",
     "stats": {
       "description": null,
       "language": "JavaScript",
@@ -178,6 +188,7 @@
       "openIssuesAndPrs": 20,
       "openIssuesSampled": 1,
       "openPrsSampled": 19,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 1,
       "license": null,
@@ -186,6 +197,7 @@
       "pushedAt": "2023-01-04T19:04:29Z",
       "updatedAt": "2026-12-21T20:17:19Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "adrianhajdin"
@@ -201,8 +213,9 @@
     "url": "https://github.com/machadop1407/News-App-Full-Stack",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:34.600Z",
+    "syncedAt": "2026-12-27T19:02:26.534Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -216,8 +229,9 @@
     "url": "https://github.com/R3l3nt1ss/Meme_Api",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:34.604Z",
+    "syncedAt": "2026-12-27T19:02:26.545Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -231,7 +245,7 @@
     "url": "https://github.com/sahat/hackathon-starter",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:34.683Z",
+    "syncedAt": "2026-12-27T19:02:26.732Z",
     "stats": {
       "description": "A boilerplate for Node.js web applications",
       "language": "JavaScript",
@@ -240,6 +254,7 @@
       "openIssuesAndPrs": 1,
       "openIssuesSampled": 1,
       "openPrsSampled": 0,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 15,
       "license": "MIT",
@@ -248,6 +263,7 @@
       "pushedAt": "2026-12-25T20:30:00Z",
       "updatedAt": "2026-12-27T06:55:36Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "sahat",
@@ -267,8 +283,9 @@
     "url": "https://github.com/thedeus-network/kutt",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:34.684Z",
+    "syncedAt": "2026-12-27T19:02:26.736Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -282,8 +299,9 @@
     "url": "https://github.com/FaisalST32/note-taking-app",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:34.762Z",
+    "syncedAt": "2026-12-27T19:02:26.885Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -297,7 +315,7 @@
     "url": "https://github.com/antonreshetov/massCode",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:34.848Z",
+    "syncedAt": "2026-12-27T19:02:26.918Z",
     "stats": {
       "description": "This repository is outdated and no longer maintained. A new version of massCode is available! https://github.com/massCodeIO/massCode. A free and open source code snippets manager for developers.",
       "language": "Vue",
@@ -306,6 +324,7 @@
       "openIssuesAndPrs": 68,
       "openIssuesSampled": 0,
       "openPrsSampled": 1,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 3,
       "license": "AGPL-3.0",
@@ -314,6 +333,7 @@
       "pushedAt": "2022-05-04T09:06:30Z",
       "updatedAt": "2026-12-21T20:17:13Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "antonreshetov",
@@ -331,8 +351,9 @@
     "url": "https://github.com/chingu-voyages/v25-geckos-team-65",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:35.307Z",
+    "syncedAt": "2026-12-27T19:02:27.072Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -346,8 +367,9 @@
     "url": "https://github.com/ipenywis/restaurant-webapp",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:35.309Z",
+    "syncedAt": "2026-12-27T19:02:27.214Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -361,15 +383,16 @@
     "url": "https://github.com/enaqx/awesome-react",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:35.353Z",
+    "syncedAt": "2026-12-27T19:02:27.216Z",
     "stats": {
       "description": "A collection of awesome things regarding React ecosystem",
       "language": null,
       "stars": 75702,
-      "forks": 7711,
+      "forks": 7712,
       "openIssuesAndPrs": 59,
       "openIssuesSampled": 0,
       "openPrsSampled": 0,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 0,
       "license": null,
@@ -378,6 +401,7 @@
       "pushedAt": "2026-09-04T01:13:20Z",
       "updatedAt": "2026-12-27T18:58:28Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -391,7 +415,7 @@
     "url": "https://github.com/TryGhost/Ghost",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:35.416Z",
+    "syncedAt": "2026-12-27T19:02:27.365Z",
     "stats": {
       "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
       "language": "TypeScript",
@@ -400,6 +424,7 @@
       "openIssuesAndPrs": 392,
       "openIssuesSampled": 13,
       "openPrsSampled": 30,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 2,
       "contributorsCount": 15,
       "license": "MIT",
@@ -408,6 +433,7 @@
       "pushedAt": "2026-12-27T18:20:24Z",
       "updatedAt": "2026-12-27T18:48:24Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [
       "ErisDS",
       "9larsons"
@@ -430,7 +456,7 @@
     "url": "https://github.com/Requarks/wiki",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:35.422Z",
+    "syncedAt": "2026-12-27T19:02:27.372Z",
     "stats": {
       "description": "Wiki.js | Next Generation Open Source Wiki",
       "language": "TypeScript",
@@ -439,6 +465,7 @@
       "openIssuesAndPrs": 1,
       "openIssuesSampled": 1,
       "openPrsSampled": 0,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 15,
       "license": "AGPL-3.0",
@@ -447,6 +474,7 @@
       "pushedAt": "2026-12-27T10:11:57Z",
       "updatedAt": "2026-12-27T11:44:29Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "NGPixel",
@@ -466,7 +494,7 @@
     "url": "https://github.com/facebook/docusaurus",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:35.542Z",
+    "syncedAt": "2026-12-27T19:02:27.427Z",
     "stats": {
       "description": "Easy to maintain open source documentation websites.",
       "language": "TypeScript",
@@ -475,6 +503,7 @@
       "openIssuesAndPrs": 486,
       "openIssuesSampled": 4,
       "openPrsSampled": 30,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 15,
       "license": "MIT",
@@ -483,6 +512,7 @@
       "pushedAt": "2026-12-25T20:38:11Z",
       "updatedAt": "2026-12-27T18:59:38Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "slorber",
@@ -502,8 +532,9 @@
     "url": "https://github.com/adrianhajdin/project_travel_companion",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:35.543Z",
+    "syncedAt": "2026-12-27T19:02:27.472Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -517,7 +548,7 @@
     "url": "https://github.com/uber/kepler.gl",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:35.631Z",
+    "syncedAt": "2026-12-27T19:02:27.667Z",
     "stats": {
       "description": "Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets.",
       "language": "TypeScript",
@@ -526,6 +557,7 @@
       "openIssuesAndPrs": 215,
       "openIssuesSampled": 21,
       "openPrsSampled": 14,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 4,
       "contributorsCount": 15,
       "license": "MIT",
@@ -534,6 +566,7 @@
       "pushedAt": "2026-12-27T08:42:50Z",
       "updatedAt": "2026-12-27T13:40:34Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [
       "lixun910",
       "igorDykhta",
@@ -558,7 +591,7 @@
     "url": "https://github.com/adrianhajdin/project_corona_tracker",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:35.938Z",
+    "syncedAt": "2026-12-27T19:02:27.777Z",
     "stats": {
       "description": "This is a code repository for the corresponding YouTube video. In this tutorial, we are going to build and deploy a corona tracker application. Covered topics: React.js, Chart.js, Material UI, and much more.",
       "language": "JavaScript",
@@ -567,6 +600,7 @@
       "openIssuesAndPrs": 47,
       "openIssuesSampled": 7,
       "openPrsSampled": 30,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 1,
       "license": null,
@@ -575,6 +609,7 @@
       "pushedAt": "2024-07-22T14:16:21Z",
       "updatedAt": "2026-12-21T20:17:06Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "adrianhajdin"
@@ -590,8 +625,9 @@
     "url": "https://github.com/coding-garden/tic-tac-toe-multiplayer",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:36.055Z",
+    "syncedAt": "2026-12-27T19:02:27.939Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -605,8 +641,9 @@
     "url": "https://github.com/GoogleChromeLabs/pwa-starter-kit",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:36.150Z",
+    "syncedAt": "2026-12-27T19:02:28.089Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -620,8 +657,9 @@
     "url": "https://github.com/PacktPublishing/MERN-Stack-Course",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:36.181Z",
+    "syncedAt": "2026-12-27T19:02:28.108Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -635,8 +673,9 @@
     "url": "https://github.com/CleverProgrammers/mern-todo",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:36.233Z",
+    "syncedAt": "2026-12-27T19:02:28.242Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -650,7 +689,7 @@
     "url": "https://github.com/safak/youtube/tree/job-board",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:36.261Z",
+    "syncedAt": "2026-12-27T19:02:28.305Z",
     "stats": {
       "description": null,
       "language": "CSS",
@@ -659,6 +698,7 @@
       "openIssuesAndPrs": 135,
       "openIssuesSampled": 22,
       "openPrsSampled": 30,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 1,
       "license": null,
@@ -667,6 +707,7 @@
       "pushedAt": "2024-05-30T23:04:41Z",
       "updatedAt": "2026-12-27T16:18:00Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "safak"
@@ -682,8 +723,9 @@
     "url": "https://github.com/saadpasta/inventory-management-system",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:36.317Z",
+    "syncedAt": "2026-12-27T19:02:28.331Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -697,7 +739,7 @@
     "url": "https://github.com/adrianhajdin/project_mern_memories",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:36.393Z",
+    "syncedAt": "2026-12-27T19:02:28.424Z",
     "stats": {
       "description": "This is a code repository for the corresponding video tutorial. Using React, Node.js, Express & MongoDB you'll learn how to build a Full Stack MERN Application - from start to finish. The App is called \"Memories\" and it is a simple social media app that allows users to post interesting events that happened in their lives.",
       "language": "JavaScript",
@@ -706,6 +748,7 @@
       "openIssuesAndPrs": 153,
       "openIssuesSampled": 16,
       "openPrsSampled": 30,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 1,
       "license": null,
@@ -714,6 +757,7 @@
       "pushedAt": "2024-10-29T08:38:26Z",
       "updatedAt": "2026-12-25T18:11:12Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "adrianhajdin"
@@ -729,7 +773,7 @@
     "url": "https://github.com/safak/youtube/tree/mern-social-app",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:36.711Z",
+    "syncedAt": "2026-12-27T19:02:28.561Z",
     "stats": {
       "description": null,
       "language": "CSS",
@@ -738,6 +782,7 @@
       "openIssuesAndPrs": 135,
       "openIssuesSampled": 22,
       "openPrsSampled": 30,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 1,
       "license": null,
@@ -746,6 +791,7 @@
       "pushedAt": "2024-05-30T23:04:41Z",
       "updatedAt": "2026-12-27T16:18:00Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "safak"
@@ -761,8 +807,9 @@
     "url": "https://github.com/ooloth/twitter-clone",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:36.730Z",
+    "syncedAt": "2026-12-27T19:02:28.626Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -776,7 +823,7 @@
     "url": "https://github.com/adrianhajdin/project_chat_application",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:36.831Z",
+    "syncedAt": "2026-12-27T19:02:28.733Z",
     "stats": {
       "description": "This is a code repository for the corresponding YouTube video. In this tutorial we are going to build and deploy a real time chat application. Covered topics: React.js, Node.js, Express.js, and Socket.io.",
       "language": "JavaScript",
@@ -785,6 +832,7 @@
       "openIssuesAndPrs": 111,
       "openIssuesSampled": 13,
       "openPrsSampled": 30,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 1,
       "license": null,
@@ -793,6 +841,7 @@
       "pushedAt": "2024-10-29T08:38:41Z",
       "updatedAt": "2026-12-25T17:40:43Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "adrianhajdin"
@@ -808,8 +857,9 @@
     "url": "https://github.com/antonioerdeljac/next13-lms-platform",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:37.085Z",
+    "syncedAt": "2026-12-27T19:02:28.929Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -823,8 +873,9 @@
     "url": "https://github.com/machadop1407/hotel-management-full-stack",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:37.121Z",
+    "syncedAt": "2026-12-27T19:02:29.121Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -838,8 +889,9 @@
     "url": "https://github.com/mikahe128/restaurant-reservation",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:37.199Z",
+    "syncedAt": "2026-12-27T19:02:29.126Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -853,8 +905,9 @@
     "url": "https://github.com/isurumb/online-movie-ticket-booking-system",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:37.244Z",
+    "syncedAt": "2026-12-27T19:02:29.225Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -868,7 +921,7 @@
     "url": "https://github.com/calendso/calendso",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:37.281Z",
+    "syncedAt": "2026-12-27T19:02:29.229Z",
     "stats": {
       "description": "Scheduling infrastructure for absolutely everyone.",
       "language": "TypeScript",
@@ -877,6 +930,7 @@
       "openIssuesAndPrs": 1787,
       "openIssuesSampled": 4,
       "openPrsSampled": 30,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 3,
       "contributorsCount": 15,
       "license": "MIT",
@@ -885,6 +939,7 @@
       "pushedAt": "2026-12-25T12:21:41Z",
       "updatedAt": "2026-12-27T18:53:27Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [
       "ThyMinimalDev",
       "romitg2",
@@ -908,8 +963,9 @@
     "url": "https://github.com/shakyShane/grocery-app",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:37.348Z",
+    "syncedAt": "2026-12-27T19:02:29.276Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -923,8 +979,9 @@
     "url": "https://github.com/TannerGabriel/Banking-Application",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:37.418Z",
+    "syncedAt": "2026-12-27T19:02:29.333Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -938,7 +995,7 @@
     "url": "https://github.com/adrianhajdin/project_cryptoverse",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:37.427Z",
+    "syncedAt": "2026-12-27T19:02:29.364Z",
     "stats": {
       "description": "Cryptocurrency App powered by RapidAPI",
       "language": "JavaScript",
@@ -947,6 +1004,7 @@
       "openIssuesAndPrs": 85,
       "openIssuesSampled": 21,
       "openPrsSampled": 23,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 2,
       "license": null,
@@ -955,6 +1013,7 @@
       "pushedAt": "2024-10-29T08:39:56Z",
       "updatedAt": "2026-12-22T15:28:22Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "adrianhajdin",
@@ -971,7 +1030,7 @@
     "url": "https://github.com/invoiceninja/invoiceninja",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:37.493Z",
+    "syncedAt": "2026-12-27T19:02:29.381Z",
     "stats": {
       "description": "A source-available invoice, quote, project and time-tracking app built with Laravel",
       "language": "PHP",
@@ -980,6 +1039,7 @@
       "openIssuesAndPrs": 262,
       "openIssuesSampled": 7,
       "openPrsSampled": 30,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 15,
       "license": "NOASSERTION",
@@ -988,6 +1048,7 @@
       "pushedAt": "2026-12-26T05:04:20Z",
       "updatedAt": "2026-12-27T16:03:12Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "turbo124",
@@ -1007,8 +1068,9 @@
     "url": "https://github.com/CodAffection/Hospital-Management-System",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:37.619Z",
+    "syncedAt": "2026-12-27T19:02:29.433Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -1022,8 +1084,9 @@
     "url": "https://github.com/zeeshanhanif/car-rental-system",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:37.697Z",
+    "syncedAt": "2026-12-27T19:02:29.523Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -1037,7 +1100,7 @@
     "url": "https://github.com/adrianhajdin/project_travel_advisor",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:37.775Z",
+    "syncedAt": "2026-12-27T19:02:29.546Z",
     "stats": {
       "description": "Tutorial created in collaboration with Enyel Sequeira, taught by JavaScript Mastery.",
       "language": "JavaScript",
@@ -1046,6 +1109,7 @@
       "openIssuesAndPrs": 57,
       "openIssuesSampled": 28,
       "openPrsSampled": 2,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 1,
       "license": "MIT",
@@ -1054,6 +1118,7 @@
       "pushedAt": "2023-10-15T13:12:23Z",
       "updatedAt": "2026-12-22T15:28:11Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "adrianhajdin"
@@ -1069,7 +1134,7 @@
     "url": "https://github.com/safak/youtube/tree/real-estate-app",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:37.796Z",
+    "syncedAt": "2026-12-27T19:02:29.620Z",
     "stats": {
       "description": null,
       "language": "CSS",
@@ -1078,6 +1143,7 @@
       "openIssuesAndPrs": 135,
       "openIssuesSampled": 22,
       "openPrsSampled": 30,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 1,
       "license": null,
@@ -1086,6 +1152,7 @@
       "pushedAt": "2024-05-30T23:04:41Z",
       "updatedAt": "2026-12-27T16:18:00Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "safak"
@@ -1101,8 +1168,9 @@
     "url": "https://github.com/machadop1407/real-estate-app",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:38.307Z",
+    "syncedAt": "2026-12-27T19:02:30.143Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -1116,8 +1184,9 @@
     "url": "https://github.com/CleverProgrammers/gmail-clone",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:38.387Z",
+    "syncedAt": "2026-12-27T19:02:30.253Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -1131,7 +1200,7 @@
     "url": "https://github.com/cortezaproject/corteza-server",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:38.475Z",
+    "syncedAt": "2026-12-27T19:02:30.283Z",
     "stats": {
       "description": "Low-code platform",
       "language": "Go",
@@ -1140,6 +1209,7 @@
       "openIssuesAndPrs": 27,
       "openIssuesSampled": 9,
       "openPrsSampled": 18,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 1,
       "contributorsCount": 15,
       "license": "Apache-2.0",
@@ -1148,6 +1218,7 @@
       "pushedAt": "2026-12-15T13:09:07Z",
       "updatedAt": "2026-12-24T00:08:50Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [
       "Fajfa"
     ],
@@ -1169,8 +1240,9 @@
     "url": "https://github.com/warehouse-management-system/wms",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:38.488Z",
+    "syncedAt": "2026-12-27T19:02:30.301Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -1184,8 +1256,9 @@
     "url": "https://github.com/loystar/POS-System",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:38.503Z",
+    "syncedAt": "2026-12-27T19:02:30.352Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -1199,7 +1272,7 @@
     "url": "https://github.com/safak/youtube/tree/instagram-clone",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:38.580Z",
+    "syncedAt": "2026-12-27T19:02:30.353Z",
     "stats": {
       "description": null,
       "language": "CSS",
@@ -1208,6 +1281,7 @@
       "openIssuesAndPrs": 135,
       "openIssuesSampled": 22,
       "openPrsSampled": 30,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 1,
       "license": null,
@@ -1216,6 +1290,7 @@
       "pushedAt": "2024-05-30T23:04:41Z",
       "updatedAt": "2026-12-27T16:18:00Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "safak"
@@ -1231,7 +1306,7 @@
     "url": "https://github.com/flatlogic/sing-app-react",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:38.588Z",
+    "syncedAt": "2026-12-27T19:02:30.405Z",
     "stats": {
       "description": "Sing App React - Admin Dashboard Template built with React",
       "language": "JavaScript",
@@ -1240,6 +1315,7 @@
       "openIssuesAndPrs": 3,
       "openIssuesSampled": 3,
       "openPrsSampled": 0,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 10,
       "license": "MIT",
@@ -1248,6 +1324,7 @@
       "pushedAt": "2026-11-05T14:39:16Z",
       "updatedAt": "2026-12-16T05:28:12Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "guardofparadise",
@@ -1267,7 +1344,7 @@
     "url": "https://github.com/keen/keen-js",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:38.607Z",
+    "syncedAt": "2026-12-27T19:02:30.438Z",
     "stats": {
       "description": "https://keen.io/ JavaScript SDKs. Track users and visualise the results. Demo http://keen.github.io/keen-dataviz.js/",
       "language": null,
@@ -1276,6 +1353,7 @@
       "openIssuesAndPrs": 2,
       "openIssuesSampled": 2,
       "openPrsSampled": 0,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 3,
       "license": "MIT",
@@ -1284,6 +1362,7 @@
       "pushedAt": "2019-06-18T10:10:53Z",
       "updatedAt": "2026-12-11T17:46:55Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "xrapz",
@@ -1301,7 +1380,7 @@
     "url": "https://github.com/botpress/botpress",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:38.620Z",
+    "syncedAt": "2026-12-27T19:02:30.459Z",
     "stats": {
       "description": "Botpress is the AI agent platform for customer support. This repo holds the integrations, SDK, CLI and plugins.",
       "language": "TypeScript",
@@ -1310,6 +1389,7 @@
       "openIssuesAndPrs": 43,
       "openIssuesSampled": 17,
       "openPrsSampled": 23,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 1,
       "contributorsCount": 15,
       "license": "MIT",
@@ -1318,6 +1398,7 @@
       "pushedAt": "2026-12-23T22:13:40Z",
       "updatedAt": "2026-12-27T16:29:47Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [
       "AugustDG"
     ],
@@ -1339,7 +1420,7 @@
     "url": "https://github.com/vivekn/sentiment",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:39.180Z",
+    "syncedAt": "2026-12-27T19:02:31.044Z",
     "stats": {
       "description": "Sentiment analysis using machine learning techniques.",
       "language": "Python",
@@ -1348,6 +1429,7 @@
       "openIssuesAndPrs": 8,
       "openIssuesSampled": 7,
       "openPrsSampled": 1,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 1,
       "license": "BSD-2-Clause",
@@ -1356,6 +1438,7 @@
       "pushedAt": "2020-10-01T02:12:26Z",
       "updatedAt": "2026-12-06T22:48:48Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "vivekn"
@@ -1371,8 +1454,9 @@
     "url": "https://github.com/levblanc/reddit-clone-mern-stack",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:39.234Z",
+    "syncedAt": "2026-12-27T19:02:31.161Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -1386,8 +1470,9 @@
     "url": "https://github.com/shakyShane/foodordering-mernstack",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:39.310Z",
+    "syncedAt": "2026-12-27T19:02:31.228Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -1401,8 +1486,9 @@
     "url": "https://github.com/shuvooa787/pharmacy-management-system",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:39.392Z",
+    "syncedAt": "2026-12-27T19:02:31.258Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -1416,8 +1502,9 @@
     "url": "https://github.com/prathyush/awesome-stock-resources",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:39.443Z",
+    "syncedAt": "2026-12-27T19:02:31.322Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -1431,7 +1518,7 @@
     "url": "https://github.com/strapi/strapi",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:39.478Z",
+    "syncedAt": "2026-12-27T19:02:31.346Z",
     "stats": {
       "description": "🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
       "language": "TypeScript",
@@ -1440,6 +1527,7 @@
       "openIssuesAndPrs": 521,
       "openIssuesSampled": 6,
       "openPrsSampled": 30,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 2,
       "contributorsCount": 15,
       "license": "NOASSERTION",
@@ -1448,6 +1536,7 @@
       "pushedAt": "2026-12-26T22:08:55Z",
       "updatedAt": "2026-12-27T18:48:10Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [
       "nclsndr",
       "giu1io"
@@ -1470,7 +1559,7 @@
     "url": "https://github.com/hoppscotch/hoppscotch",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:39.514Z",
+    "syncedAt": "2026-12-27T19:02:31.362Z",
     "stats": {
       "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
       "language": "TypeScript",
@@ -1479,6 +1568,7 @@
       "openIssuesAndPrs": 1025,
       "openIssuesSampled": 9,
       "openPrsSampled": 30,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 5,
       "contributorsCount": 15,
       "license": "MIT",
@@ -1487,6 +1577,7 @@
       "pushedAt": "2026-12-14T13:53:22Z",
       "updatedAt": "2026-12-27T18:48:05Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [
       "SandipGyawali",
       "mirarifhasan",
@@ -1512,15 +1603,16 @@
     "url": "https://github.com/apache/superset",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:39.517Z",
+    "syncedAt": "2026-12-27T19:02:31.434Z",
     "stats": {
       "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
       "language": "Python",
       "stars": 76157,
       "forks": 18772,
-      "openIssuesAndPrs": 503,
+      "openIssuesAndPrs": 504,
       "openIssuesSampled": 0,
       "openPrsSampled": 30,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 15,
       "license": "Apache-2.0",
@@ -1529,6 +1621,7 @@
       "pushedAt": "2026-12-27T18:16:06Z",
       "updatedAt": "2026-12-27T18:48:08Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "dependabot[bot]",
@@ -1548,8 +1641,9 @@
     "url": "https://github.com/shubhammehra4/Hospital-Management-System",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:39.603Z",
+    "syncedAt": "2026-12-27T19:02:31.530Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -1563,7 +1657,7 @@
     "url": "https://github.com/basir/amazona",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:39.684Z",
+    "syncedAt": "2026-12-27T19:02:31.626Z",
     "stats": {
       "description": "Build Ecommerce Like Amazon By MERN Stack",
       "language": "JavaScript",
@@ -1572,6 +1666,7 @@
       "openIssuesAndPrs": 42,
       "openIssuesSampled": 25,
       "openPrsSampled": 6,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 1,
       "license": null,
@@ -1580,6 +1675,7 @@
       "pushedAt": "2022-09-13T18:52:35Z",
       "updatedAt": "2026-12-21T08:31:57Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "basir"
@@ -1595,8 +1691,9 @@
     "url": "https://github.com/6pm-tech/multi-vendor-ecommerce",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:39.856Z",
+    "syncedAt": "2026-12-27T19:02:31.744Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -1610,8 +1707,9 @@
     "url": "https://github.com/mithlesh-bit/E-Commerce-site",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:39.929Z",
+    "syncedAt": "2026-12-27T19:02:31.831Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -1625,8 +1723,9 @@
     "url": "https://github.com/CleverProgrammers/linkedin-clone",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:40.048Z",
+    "syncedAt": "2026-12-27T19:02:31.923Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -1640,8 +1739,9 @@
     "url": "https://github.com/antonioerdeljac/next13-discord-clone",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:40.140Z",
+    "syncedAt": "2026-12-27T19:02:32.017Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -1655,8 +1755,9 @@
     "url": "https://github.com/CleverProgrammers/whatsapp-mern",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:40.256Z",
+    "syncedAt": "2026-12-27T19:02:32.184Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -1670,8 +1771,9 @@
     "url": "https://github.com/pusher/slack-clone-client",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:40.303Z",
+    "syncedAt": "2026-12-27T19:02:32.193Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -1685,8 +1787,9 @@
     "url": "https://github.com/karlhadwen/netflix-clone",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:40.307Z",
+    "syncedAt": "2026-12-27T19:02:32.214Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -1700,8 +1803,9 @@
     "url": "https://github.com/manikandanraji/youtube-clone",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:40.321Z",
+    "syncedAt": "2026-12-27T19:02:32.266Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -1715,7 +1819,7 @@
     "url": "https://github.com/JL978/spotify-clone-client",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:40.333Z",
+    "syncedAt": "2026-12-27T19:02:32.287Z",
     "stats": {
       "description": "A ReactJS clone application of the popular Spotify music streaming service. This application utilizes the Spotify API and the Spotify Web Playback SDK",
       "language": "JavaScript",
@@ -1724,6 +1828,7 @@
       "openIssuesAndPrs": 5,
       "openIssuesSampled": 5,
       "openPrsSampled": 0,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 1,
       "license": "MIT",
@@ -1732,6 +1837,7 @@
       "pushedAt": "2022-10-01T13:15:03Z",
       "updatedAt": "2026-12-19T20:11:35Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "JL978"
@@ -1747,7 +1853,7 @@
     "url": "https://github.com/muhammederdem/mini-player",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:40.389Z",
+    "syncedAt": "2026-12-27T19:02:32.292Z",
     "stats": {
       "description": null,
       "language": "HTML",
@@ -1756,6 +1862,7 @@
       "openIssuesAndPrs": 12,
       "openIssuesSampled": 10,
       "openPrsSampled": 2,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 1,
       "license": null,
@@ -1764,6 +1871,7 @@
       "pushedAt": "2024-03-11T03:34:10Z",
       "updatedAt": "2026-12-18T07:00:57Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "muhammed"
@@ -1779,7 +1887,7 @@
     "url": "https://github.com/CleverProgrammers/zoom-clone",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:40.390Z",
+    "syncedAt": "2026-12-27T19:02:32.324Z",
     "stats": {
       "description": null,
       "language": "JavaScript",
@@ -1788,6 +1896,7 @@
       "openIssuesAndPrs": 0,
       "openIssuesSampled": 0,
       "openPrsSampled": 0,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 1,
       "license": null,
@@ -1796,6 +1905,7 @@
       "pushedAt": "2021-09-23T22:32:23Z",
       "updatedAt": "2026-11-01T14:38:39Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "Nazariy995"
@@ -1811,8 +1921,9 @@
     "url": "https://github.com/johndoe/podcast-app",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:40.400Z",
+    "syncedAt": "2026-12-27T19:02:32.360Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -1826,7 +1937,7 @@
     "url": "https://github.com/safak/youtube/tree/airbnb-clone",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:40.477Z",
+    "syncedAt": "2026-12-27T19:02:32.410Z",
     "stats": {
       "description": null,
       "language": "CSS",
@@ -1835,6 +1946,7 @@
       "openIssuesAndPrs": 135,
       "openIssuesSampled": 22,
       "openPrsSampled": 30,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 1,
       "license": null,
@@ -1843,6 +1955,7 @@
       "pushedAt": "2024-05-30T23:04:41Z",
       "updatedAt": "2026-12-27T16:18:00Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "safak"
@@ -1858,8 +1971,9 @@
     "url": "https://github.com/coding-dojo-sndip/flight-booking-system",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:40.596Z",
+    "syncedAt": "2026-12-27T19:02:32.466Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -1873,8 +1987,9 @@
     "url": "https://github.com/reedbarger/trello-clone",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:40.674Z",
+    "syncedAt": "2026-12-27T19:02:32.550Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -1888,7 +2003,7 @@
     "url": "https://github.com/konstantinmuenster/notion-clone",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:40.751Z",
+    "syncedAt": "2026-12-27T19:02:32.642Z",
     "stats": {
       "description": "Edit Notes like in Notion.so. Full-Stack App using React/Express.",
       "language": "JavaScript",
@@ -1897,6 +2012,7 @@
       "openIssuesAndPrs": 9,
       "openIssuesSampled": 8,
       "openPrsSampled": 1,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 1,
       "license": null,
@@ -1905,6 +2021,7 @@
       "pushedAt": "2023-10-15T13:27:47Z",
       "updatedAt": "2026-12-19T18:01:50Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "konstantinruge"
@@ -1920,7 +2037,7 @@
     "url": "https://github.com/oldboyxx/jira_clone",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:40.926Z",
+    "syncedAt": "2026-12-27T19:02:32.826Z",
     "stats": {
       "description": "A simplified Jira clone built with React/Babel (Client), and Node/TypeScript (API). Auto formatted with Prettier, tested with Cypress.",
       "language": "JavaScript",
@@ -1929,6 +2046,7 @@
       "openIssuesAndPrs": 10,
       "openIssuesSampled": 0,
       "openPrsSampled": 8,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 1,
       "license": "MIT",
@@ -1937,6 +2055,7 @@
       "pushedAt": "2024-06-20T03:45:15Z",
       "updatedAt": "2026-12-27T03:28:22Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "oldboyxx"
@@ -1952,7 +2071,7 @@
     "url": "https://github.com/rcdexta/react-trello",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:41.004Z",
+    "syncedAt": "2026-12-27T19:02:32.997Z",
     "stats": {
       "description": "Pluggable components to add a kanban board to your application",
       "language": "JavaScript",
@@ -1961,6 +2080,7 @@
       "openIssuesAndPrs": 156,
       "openIssuesSampled": 23,
       "openPrsSampled": 28,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 1,
       "contributorsCount": 15,
       "license": "MIT",
@@ -1969,6 +2089,7 @@
       "pushedAt": "2024-08-06T22:00:08Z",
       "updatedAt": "2026-12-16T22:05:15Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [
       "dapi"
     ],
@@ -1990,8 +2111,9 @@
     "url": "https://github.com/simple-online-healthcare/telemedicine-platform",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:41.322Z",
+    "syncedAt": "2026-12-27T19:02:33.195Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -2005,8 +2127,9 @@
     "url": "https://github.com/CleverProgrammers/uber-clone",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:41.409Z",
+    "syncedAt": "2026-12-27T19:02:33.369Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -2020,8 +2143,9 @@
     "url": "https://github.com/alex996/uber-clone",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:41.459Z",
+    "syncedAt": "2026-12-27T19:02:33.399Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -2035,8 +2159,9 @@
     "url": "https://github.com/property-management-system/pms",
     "status": "not_found",
     "error": "GitHub API 404: Not Found",
-    "syncedAt": "2026-12-27T19:00:41.499Z",
+    "syncedAt": "2026-12-27T19:02:33.463Z",
     "stats": null,
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": []
   },
@@ -2050,7 +2175,7 @@
     "url": "https://github.com/iptv-org/iptv",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:41.545Z",
+    "syncedAt": "2026-12-27T19:02:33.506Z",
     "stats": {
       "description": "Collection of publicly available IPTV channels from all over the world",
       "language": "TypeScript",
@@ -2059,6 +2184,7 @@
       "openIssuesAndPrs": 24,
       "openIssuesSampled": 23,
       "openPrsSampled": 0,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 15,
       "license": "Unlicense",
@@ -2067,6 +2193,7 @@
       "pushedAt": "2026-12-27T16:05:35Z",
       "updatedAt": "2026-12-27T18:36:23Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "freearhey",
@@ -2086,7 +2213,7 @@
     "url": "https://github.com/lichess-org/lila",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:41.573Z",
+    "syncedAt": "2026-12-27T19:02:33.550Z",
     "stats": {
       "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
       "language": "Scala",
@@ -2095,6 +2222,7 @@
       "openIssuesAndPrs": 1331,
       "openIssuesSampled": 12,
       "openPrsSampled": 30,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 15,
       "license": "AGPL-3.0",
@@ -2103,6 +2231,7 @@
       "pushedAt": "2026-12-27T13:57:45Z",
       "updatedAt": "2026-12-27T18:00:05Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "ornicar",
@@ -2122,7 +2251,7 @@
     "url": "https://github.com/plivo/plivo-examples-node",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:41.644Z",
+    "syncedAt": "2026-12-27T19:02:33.561Z",
     "stats": {
       "description": "Plivo node.js examples",
       "language": "JavaScript",
@@ -2131,6 +2260,7 @@
       "openIssuesAndPrs": 6,
       "openIssuesSampled": 5,
       "openPrsSampled": 1,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 4,
       "license": null,
@@ -2139,6 +2269,7 @@
       "pushedAt": "2021-04-26T07:02:10Z",
       "updatedAt": "2026-11-26T23:18:22Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "Ramya-Raghu",
@@ -2157,7 +2288,7 @@
     "url": "https://github.com/tldraw/tldraw",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:41.834Z",
+    "syncedAt": "2026-12-27T19:02:33.730Z",
     "stats": {
       "description": "Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK.",
       "language": "TypeScript",
@@ -2166,6 +2297,7 @@
       "openIssuesAndPrs": 462,
       "openIssuesSampled": 29,
       "openPrsSampled": 1,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 2,
       "contributorsCount": 15,
       "license": "NOASSERTION",
@@ -2174,6 +2306,7 @@
       "pushedAt": "2026-12-23T17:44:26Z",
       "updatedAt": "2026-12-27T12:58:41Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [
       "AniKrisn",
       "MitjaBezensek"
@@ -2196,7 +2329,7 @@
     "url": "https://github.com/metabase/metabase",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:42.062Z",
+    "syncedAt": "2026-12-27T19:02:33.881Z",
     "stats": {
       "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
       "language": "Clojure",
@@ -2205,6 +2338,7 @@
       "openIssuesAndPrs": 4779,
       "openIssuesSampled": 3,
       "openPrsSampled": 30,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 9,
       "contributorsCount": 15,
       "license": "NOASSERTION",
@@ -2213,6 +2347,7 @@
       "pushedAt": "2026-12-27T18:58:53Z",
       "updatedAt": "2026-12-27T18:48:31Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [
       "kdoh",
       "github-automation-metabase",
@@ -2242,7 +2377,7 @@
     "url": "https://github.com/bitwarden/server",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:42.178Z",
+    "syncedAt": "2026-12-27T19:02:34.229Z",
     "stats": {
       "description": "Bitwarden infrastructure/backend (API, database, Docker, etc).",
       "language": "C#",
@@ -2251,6 +2386,7 @@
       "openIssuesAndPrs": 359,
       "openIssuesSampled": 0,
       "openPrsSampled": 30,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 15,
       "license": "NOASSERTION",
@@ -2259,6 +2395,7 @@
       "pushedAt": "2026-12-27T18:54:13Z",
       "updatedAt": "2026-12-27T18:50:21Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "kspearrin",
@@ -2278,7 +2415,7 @@
     "url": "https://github.com/google/google-authenticator",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:42.330Z",
+    "syncedAt": "2026-12-27T19:02:34.280Z",
     "stats": {
       "description": "Open source version of Google Authenticator (except the Android app)",
       "language": "Java",
@@ -2287,6 +2424,7 @@
       "openIssuesAndPrs": 165,
       "openIssuesSampled": 29,
       "openPrsSampled": 1,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 1,
       "contributorsCount": 15,
       "license": "Apache-2.0",
@@ -2295,6 +2433,7 @@
       "pushedAt": "2020-09-28T13:57:17Z",
       "updatedAt": "2026-12-22T19:27:28Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [
       "ThomasHabets"
     ],
@@ -2316,7 +2455,7 @@
     "url": "https://github.com/tensorflow/tfjs-examples",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:42.418Z",
+    "syncedAt": "2026-12-27T19:02:34.285Z",
     "stats": {
       "description": "Examples built with TensorFlow.js",
       "language": "JavaScript",
@@ -2325,6 +2464,7 @@
       "openIssuesAndPrs": 208,
       "openIssuesSampled": 0,
       "openPrsSampled": 30,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 1,
       "contributorsCount": 15,
       "license": "Apache-2.0",
@@ -2333,6 +2473,7 @@
       "pushedAt": "2026-09-22T17:21:45Z",
       "updatedAt": "2026-12-27T15:05:33Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [
       "caisq"
     ],
@@ -2354,15 +2495,16 @@
     "url": "https://github.com/NicolasHug/Surprise",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:42.768Z",
+    "syncedAt": "2026-12-27T19:02:34.581Z",
     "stats": {
       "description": "A Python scikit for building and analyzing recommender systems",
       "language": "Python",
       "stars": 6824,
       "forks": 1053,
-      "openIssuesAndPrs": 84,
-      "openIssuesSampled": 24,
-      "openPrsSampled": 13,
+      "openIssuesAndPrs": 85,
+      "openIssuesSampled": 23,
+      "openPrsSampled": 14,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 0,
       "contributorsCount": 15,
       "license": "BSD-3-Clause",
@@ -2371,6 +2513,7 @@
       "pushedAt": "2026-05-30T17:11:41Z",
       "updatedAt": "2026-12-27T05:21:05Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [],
     "topContributors": [
       "NicolasHug",
@@ -2390,7 +2533,7 @@
     "url": "https://github.com/VROOM-Project/vroom",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:42.823Z",
+    "syncedAt": "2026-12-27T19:02:34.739Z",
     "stats": {
       "description": "Vehicle Routing Open-source Optimization Machine",
       "language": "C++",
@@ -2399,6 +2542,7 @@
       "openIssuesAndPrs": 47,
       "openIssuesSampled": 20,
       "openPrsSampled": 10,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 3,
       "contributorsCount": 15,
       "license": "BSD-2-Clause",
@@ -2407,6 +2551,7 @@
       "pushedAt": "2026-12-23T09:06:26Z",
       "updatedAt": "2026-12-27T01:16:49Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [
       "lleuthar",
       "jcoupey",
@@ -2430,7 +2575,7 @@
     "url": "https://github.com/grafana/grafana",
     "status": "ok",
     "error": null,
-    "syncedAt": "2026-12-27T19:00:42.946Z",
+    "syncedAt": "2026-12-27T19:02:35.003Z",
     "stats": {
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
       "language": "Go",
@@ -2439,6 +2584,7 @@
       "openIssuesAndPrs": 3151,
       "openIssuesSampled": 11,
       "openPrsSampled": 30,
+      "goodFirstIssueCount": 0,
       "assignedCodersCount": 5,
       "contributorsCount": 15,
       "license": "AGPL-3.0",
@@ -2447,6 +2593,7 @@
       "pushedAt": "2026-12-27T14:43:25Z",
       "updatedAt": "2026-12-27T18:40:46Z"
     },
+    "goodFirstIssueCount": 0,
     "assignedCoders": [
       "leeoniya",
       "xnyo",

@@ -8,7 +8,7 @@
   "githubRepo": "konstantinmuenster/notion-clone",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:00:40.751Z",
+  "syncedAt": "2026-12-27T19:02:32.642Z",
   "stats": {
     "description": "Edit Notes like in Notion.so. Full-Stack App using React/Express.",
     "language": "JavaScript",
@@ -17,6 +17,7 @@
     "openIssuesAndPrs": 9,
     "openIssuesSampled": 8,
     "openPrsSampled": 1,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
     "contributorsCount": 1,
     "license": null,

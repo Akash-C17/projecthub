@@ -8,7 +8,7 @@
   "githubRepo": "adrianhajdin/project_weather_app",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:00:34.595Z",
+  "syncedAt": "2026-12-27T19:02:26.532Z",
   "stats": {
     "description": null,
     "language": "JavaScript",
@@ -17,6 +17,7 @@
     "openIssuesAndPrs": 20,
     "openIssuesSampled": 1,
     "openPrsSampled": 19,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
     "contributorsCount": 1,
     "license": null,

@@ -8,7 +8,7 @@
   "githubRepo": "rcdexta/react-trello",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:00:41.004Z",
+  "syncedAt": "2026-12-27T19:02:32.997Z",
   "stats": {
     "description": "Pluggable components to add a kanban board to your application",
     "language": "JavaScript",
@@ -17,6 +17,7 @@
     "openIssuesAndPrs": 156,
     "openIssuesSampled": 23,
     "openPrsSampled": 28,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 1,
     "contributorsCount": 15,
     "license": "MIT",

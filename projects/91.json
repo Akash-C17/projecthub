@@ -8,7 +8,7 @@
   "githubRepo": "plivo/plivo-examples-node",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:00:41.644Z",
+  "syncedAt": "2026-12-27T19:02:33.561Z",
   "stats": {
     "description": "Plivo node.js examples",
     "language": "JavaScript",
@@ -17,6 +17,7 @@
     "openIssuesAndPrs": 6,
     "openIssuesSampled": 5,
     "openPrsSampled": 1,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
     "contributorsCount": 4,
     "license": null,

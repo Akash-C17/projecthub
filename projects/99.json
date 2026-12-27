@@ -8,7 +8,7 @@
   "githubRepo": "grafana/grafana",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:00:42.946Z",
+  "syncedAt": "2026-12-27T19:02:35.003Z",
   "stats": {
     "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
     "language": "Go",
@@ -17,6 +17,7 @@
     "openIssuesAndPrs": 3151,
     "openIssuesSampled": 11,
     "openPrsSampled": 30,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 5,
     "contributorsCount": 15,
     "license": "AGPL-3.0",

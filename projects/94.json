@@ -8,7 +8,7 @@
   "githubRepo": "bitwarden/server",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:00:42.178Z",
+  "syncedAt": "2026-12-27T19:02:34.229Z",
   "stats": {
     "description": "Bitwarden infrastructure/backend (API, database, Docker, etc).",
     "language": "C#",
@@ -17,6 +17,7 @@
     "openIssuesAndPrs": 359,
     "openIssuesSampled": 0,
     "openPrsSampled": 30,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
     "contributorsCount": 15,
     "license": "NOASSERTION",

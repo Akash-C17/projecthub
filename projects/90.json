@@ -8,7 +8,7 @@
   "githubRepo": "lichess-org/lila",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:00:41.573Z",
+  "syncedAt": "2026-12-27T19:02:33.550Z",
   "stats": {
     "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
     "language": "Scala",
@@ -17,6 +17,7 @@
     "openIssuesAndPrs": 1331,
     "openIssuesSampled": 12,
     "openPrsSampled": 30,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
     "contributorsCount": 15,
     "license": "AGPL-3.0",

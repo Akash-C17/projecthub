@@ -8,7 +8,7 @@
   "githubRepo": "adrianhajdin/project_chat_application",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:00:36.831Z",
+  "syncedAt": "2026-12-27T19:02:28.733Z",
   "stats": {
     "description": "This is a code repository for the corresponding YouTube video. In this tutorial we are going to build and deploy a real time chat application. Covered topics: React.js, Node.js, Express.js, and Socket.io.",
     "language": "JavaScript",
@@ -17,6 +17,7 @@
     "openIssuesAndPrs": 111,
     "openIssuesSampled": 13,
     "openPrsSampled": 30,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
     "contributorsCount": 1,
     "license": null,

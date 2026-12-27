@@ -8,7 +8,7 @@
   "githubRepo": "adrianhajdin/project_travel_advisor",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:00:37.775Z",
+  "syncedAt": "2026-12-27T19:02:29.546Z",
   "stats": {
     "description": "Tutorial created in collaboration with Enyel Sequeira, taught by JavaScript Mastery.",
     "language": "JavaScript",
@@ -17,6 +17,7 @@
     "openIssuesAndPrs": 57,
     "openIssuesSampled": 28,
     "openPrsSampled": 2,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
     "contributorsCount": 1,
     "license": "MIT",

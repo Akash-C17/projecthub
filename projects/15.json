@@ -8,7 +8,7 @@
   "githubRepo": "antonreshetov/massCode",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:00:34.848Z",
+  "syncedAt": "2026-12-27T19:02:26.918Z",
   "stats": {
     "description": "This repository is outdated and no longer maintained. A new version of massCode is available! https://github.com/massCodeIO/massCode. A free and open source code snippets manager for developers.",
     "language": "Vue",
@@ -17,6 +17,7 @@
     "openIssuesAndPrs": 68,
     "openIssuesSampled": 0,
     "openPrsSampled": 1,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
     "contributorsCount": 3,
     "license": "AGPL-3.0",

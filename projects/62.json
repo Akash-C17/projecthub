@@ -8,7 +8,7 @@
   "githubRepo": "strapi/strapi",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:00:39.478Z",
+  "syncedAt": "2026-12-27T19:02:31.346Z",
   "stats": {
     "description": "🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
     "language": "TypeScript",
@@ -17,6 +17,7 @@
     "openIssuesAndPrs": 521,
     "openIssuesSampled": 6,
     "openPrsSampled": 30,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 2,
     "contributorsCount": 15,
     "license": "NOASSERTION",

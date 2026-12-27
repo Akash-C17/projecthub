@@ -8,15 +8,16 @@
   "githubRepo": "NicolasHug/Surprise",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:00:42.768Z",
+  "syncedAt": "2026-12-27T19:02:34.581Z",
   "stats": {
     "description": "A Python scikit for building and analyzing recommender systems",
     "language": "Python",
     "stars": 6824,
     "forks": 1053,
-    "openIssuesAndPrs": 84,
-    "openIssuesSampled": 24,
-    "openPrsSampled": 13,
+    "openIssuesAndPrs": 85,
+    "openIssuesSampled": 23,
+    "openPrsSampled": 14,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
     "contributorsCount": 15,
     "license": "BSD-3-Clause",
@@ -280,17 +281,6 @@
       "comments": 2,
       "createdAt": "2022-03-11T19:15:41Z",
       "updatedAt": "2022-11-05T07:11:11Z"
-    },
-    {
-      "number": 446,
-      "title": "how can svd in surprise predict ratings for new user or new item that svd does not even know them in the training set",
-      "url": "https://github.com/NicolasHug/Surprise/issues/446",
-      "author": "AbdElrahmanMostafaRifaat1432",
-      "labels": [],
-      "assignees": [],
-      "comments": 4,
-      "createdAt": "2022-11-02T02:08:29Z",
-      "updatedAt": "2022-11-02T11:27:31Z"
     }
   ],
   "pullRequests": [
@@ -436,6 +426,17 @@
       "assignees": [],
       "createdAt": "2026-12-18T08:20:41Z",
       "updatedAt": "2026-12-18T08:20:41Z"
+    },
+    {
+      "number": 511,
+      "title": "Fix FCP aggregation across users with different pair counts",
+      "url": "https://github.com/NicolasHug/Surprise/pull/511",
+      "author": "Qianhao-Li",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-27T19:01:42Z",
+      "updatedAt": "2026-12-27T19:01:42Z"
     }
   ],
   "assignedCoders": [],

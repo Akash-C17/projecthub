@@ -8,7 +8,7 @@
   "githubRepo": "sahat/hackathon-starter",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:00:34.683Z",
+  "syncedAt": "2026-12-27T19:02:26.732Z",
   "stats": {
     "description": "A boilerplate for Node.js web applications",
     "language": "JavaScript",
@@ -17,6 +17,7 @@
     "openIssuesAndPrs": 1,
     "openIssuesSampled": 1,
     "openPrsSampled": 0,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
     "contributorsCount": 15,
     "license": "MIT",

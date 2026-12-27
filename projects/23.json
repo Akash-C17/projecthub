@@ -8,7 +8,7 @@
   "githubRepo": "uber/kepler.gl",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:00:35.631Z",
+  "syncedAt": "2026-12-27T19:02:27.667Z",
   "stats": {
     "description": "Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets.",
     "language": "TypeScript",
@@ -17,6 +17,7 @@
     "openIssuesAndPrs": 215,
     "openIssuesSampled": 21,
     "openPrsSampled": 14,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 4,
     "contributorsCount": 15,
     "license": "MIT",

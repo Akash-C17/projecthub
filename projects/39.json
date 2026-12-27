@@ -8,7 +8,7 @@
   "githubRepo": "calendso/calendso",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:00:37.281Z",
+  "syncedAt": "2026-12-27T19:02:29.229Z",
   "stats": {
     "description": "Scheduling infrastructure for absolutely everyone.",
     "language": "TypeScript",
@@ -17,6 +17,7 @@
     "openIssuesAndPrs": 1787,
     "openIssuesSampled": 4,
     "openPrsSampled": 30,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 3,
     "contributorsCount": 15,
     "license": "MIT",

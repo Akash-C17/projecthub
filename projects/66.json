@@ -8,7 +8,7 @@
   "githubRepo": "basir/amazona",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:00:39.684Z",
+  "syncedAt": "2026-12-27T19:02:31.626Z",
   "stats": {
     "description": "Build Ecommerce Like Amazon By MERN Stack",
     "language": "JavaScript",
@@ -17,6 +17,7 @@
     "openIssuesAndPrs": 42,
     "openIssuesSampled": 25,
     "openPrsSampled": 6,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
     "contributorsCount": 1,
     "license": null,

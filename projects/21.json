@@ -8,7 +8,7 @@
   "githubRepo": "facebook/docusaurus",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:00:35.542Z",
+  "syncedAt": "2026-12-27T19:02:27.427Z",
   "stats": {
     "description": "Easy to maintain open source documentation websites.",
     "language": "TypeScript",
@@ -17,6 +17,7 @@
     "openIssuesAndPrs": 486,
     "openIssuesSampled": 4,
     "openPrsSampled": 30,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
     "contributorsCount": 15,
     "license": "MIT",

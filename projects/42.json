@@ -8,7 +8,7 @@
   "githubRepo": "adrianhajdin/project_cryptoverse",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:00:37.427Z",
+  "syncedAt": "2026-12-27T19:02:29.364Z",
   "stats": {
     "description": "Cryptocurrency App powered by RapidAPI",
     "language": "JavaScript",
@@ -17,6 +17,7 @@
     "openIssuesAndPrs": 85,
     "openIssuesSampled": 21,
     "openPrsSampled": 23,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
     "contributorsCount": 2,
     "license": null,

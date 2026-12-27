@@ -8,7 +8,7 @@
   "githubRepo": "CleverProgrammers/zoom-clone",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:00:40.390Z",
+  "syncedAt": "2026-12-27T19:02:32.324Z",
   "stats": {
     "description": null,
     "language": "JavaScript",
@@ -17,6 +17,7 @@
     "openIssuesAndPrs": 0,
     "openIssuesSampled": 0,
     "openPrsSampled": 0,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
     "contributorsCount": 1,
     "license": null,

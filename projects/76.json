@@ -8,7 +8,7 @@
   "githubRepo": "muhammederdem/mini-player",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:00:40.389Z",
+  "syncedAt": "2026-12-27T19:02:32.292Z",
   "stats": {
     "description": null,
     "language": "HTML",
@@ -17,6 +17,7 @@
     "openIssuesAndPrs": 12,
     "openIssuesSampled": 10,
     "openPrsSampled": 2,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
     "contributorsCount": 1,
     "license": null,

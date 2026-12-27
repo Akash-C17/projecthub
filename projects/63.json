@@ -8,7 +8,7 @@
   "githubRepo": "hoppscotch/hoppscotch",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:00:39.514Z",
+  "syncedAt": "2026-12-27T19:02:31.362Z",
   "stats": {
     "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
     "language": "TypeScript",
@@ -17,6 +17,7 @@
     "openIssuesAndPrs": 1025,
     "openIssuesSampled": 9,
     "openPrsSampled": 30,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 5,
     "contributorsCount": 15,
     "license": "MIT",

@@ -8,7 +8,7 @@
   "githubRepo": "safak/youtube",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:00:40.477Z",
+  "syncedAt": "2026-12-27T19:02:32.410Z",
   "stats": {
     "description": null,
     "language": "CSS",
@@ -17,6 +17,7 @@
     "openIssuesAndPrs": 135,
     "openIssuesSampled": 22,
     "openPrsSampled": 30,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
     "contributorsCount": 1,
     "license": null,

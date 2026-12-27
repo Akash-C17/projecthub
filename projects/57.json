@@ -8,7 +8,7 @@
   "githubRepo": "vivekn/sentiment",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:00:39.180Z",
+  "syncedAt": "2026-12-27T19:02:31.044Z",
   "stats": {
     "description": "Sentiment analysis using machine learning techniques.",
     "language": "Python",
@@ -17,6 +17,7 @@
     "openIssuesAndPrs": 8,
     "openIssuesSampled": 7,
     "openPrsSampled": 1,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
     "contributorsCount": 1,
     "license": "BSD-2-Clause",

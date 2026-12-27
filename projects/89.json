@@ -8,7 +8,7 @@
   "githubRepo": "iptv-org/iptv",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:00:41.545Z",
+  "syncedAt": "2026-12-27T19:02:33.506Z",
   "stats": {
     "description": "Collection of publicly available IPTV channels from all over the world",
     "language": "TypeScript",
@@ -17,6 +17,7 @@
     "openIssuesAndPrs": 24,
     "openIssuesSampled": 23,
     "openPrsSampled": 0,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
     "contributorsCount": 15,
     "license": "Unlicense",

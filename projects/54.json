@@ -8,7 +8,7 @@
   "githubRepo": "flatlogic/sing-app-react",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:00:38.588Z",
+  "syncedAt": "2026-12-27T19:02:30.405Z",
   "stats": {
     "description": "Sing App React - Admin Dashboard Template built with React",
     "language": "JavaScript",
@@ -17,6 +17,7 @@
     "openIssuesAndPrs": 3,
     "openIssuesSampled": 3,
     "openPrsSampled": 0,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
     "contributorsCount": 10,
     "license": "MIT",

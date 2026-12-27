@@ -8,7 +8,7 @@
   "githubRepo": "tensorflow/tfjs-examples",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:00:42.418Z",
+  "syncedAt": "2026-12-27T19:02:34.285Z",
   "stats": {
     "description": "Examples built with TensorFlow.js",
     "language": "JavaScript",
@@ -17,6 +17,7 @@
     "openIssuesAndPrs": 208,
     "openIssuesSampled": 0,
     "openPrsSampled": 30,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 1,
     "contributorsCount": 15,
     "license": "Apache-2.0",

@@ -8,7 +8,7 @@
   "githubRepo": "VROOM-Project/vroom",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:00:42.823Z",
+  "syncedAt": "2026-12-27T19:02:34.739Z",
   "stats": {
     "description": "Vehicle Routing Open-source Optimization Machine",
     "language": "C++",
@@ -17,6 +17,7 @@
     "openIssuesAndPrs": 47,
     "openIssuesSampled": 20,
     "openPrsSampled": 10,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 3,
     "contributorsCount": 15,
     "license": "BSD-2-Clause",

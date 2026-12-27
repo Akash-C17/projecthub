@@ -8,7 +8,7 @@
   "githubRepo": "TryGhost/Ghost",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:00:35.416Z",
+  "syncedAt": "2026-12-27T19:02:27.365Z",
   "stats": {
     "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
     "language": "TypeScript",
@@ -17,6 +17,7 @@
     "openIssuesAndPrs": 392,
     "openIssuesSampled": 13,
     "openPrsSampled": 30,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 2,
     "contributorsCount": 15,
     "license": "MIT",

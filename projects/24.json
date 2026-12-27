@@ -8,7 +8,7 @@
   "githubRepo": "adrianhajdin/project_corona_tracker",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:00:35.938Z",
+  "syncedAt": "2026-12-27T19:02:27.777Z",
   "stats": {
     "description": "This is a code repository for the corresponding YouTube video. In this tutorial, we are going to build and deploy a corona tracker application. Covered topics: React.js, Chart.js, Material UI, and much more.",
     "language": "JavaScript",
@@ -17,6 +17,7 @@
     "openIssuesAndPrs": 47,
     "openIssuesSampled": 7,
     "openPrsSampled": 30,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
     "contributorsCount": 1,
     "license": null,
