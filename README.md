@@ -1,30 +1,31 @@
-# ProjectHub (MergeForge)
+# MergeForge (`Akash-C17/projecthub`)
 
-A student-friendly web hub to explore **99 curated web development projects**, inspect live GitHub repository data and open issues, track contribution progress, and learn how to submit your first Pull Request.
+A student-friendly open-source engineering hub to explore **99 curated web development projects** in an interactive **3D Molecular Space**, inspect live GitHub issues, open PRs, and assigned coders, track contribution progress, and ship your first Pull Request.
 
-**Repository:** [Akash-C17/projecthub](https://github.com/Akash-C17/projecthub)
+- **Live Website:** [https://akash-c17.github.io/projecthub/](https://akash-c17.github.io/projecthub/)
+- **Repository:** [https://github.com/Akash-C17/projecthub](https://github.com/Akash-C17/projecthub)
+- **Live Data Branch:** [https://github.com/Akash-C17/projecthub/tree/data](https://github.com/Akash-C17/projecthub/tree/data)
 
 ---
 
 ## Features
 
-- **Interactive 3D Home Space (`/`)** — Visual entry point for exploring the project ecosystem.
-- **Projects Explorer (`/projects`)** — Browse, search, and filter 99 web development projects.
-- **Live Project Detail Pages (`/projects/[id]`)** — Displays live GitHub metadata (stars, forks, language, license, updated date), README preview, and real open issues with honest error/rate-limit handling.
-- **Live Issues Board (`/issues`)** — View real open issues from active repositories.
-- **How It Works (`/how-it-works`)** — Step-by-step PR guide for students making their first open-source contribution.
-- **Submit a Project (`/submit`)** — Verify any `owner/repo` live against the GitHub API and propose adding it to the hub.
-- **Student Progress Tracker** — Track projects locally (`Saved`, `In Progress`, `PR Submitted`) using browser `localStorage`.
-- **Light & Dark Theme** — Built-in theme toggle.
+- **Interactive 3D Molecular Space (`/`)** — 99 project nodes arranged on a 3D Fibonacci sphere around the MergeForge core, with drag-to-orbit, pinch-to-zoom, `+`/`−` zoom controls, difficulty filtering, **Random Project ↻** spin-and-pick, and a floating **Corner Project Info Box**.
+- **Projects Catalog (`/projects`)** — Browse, search, and filter all 99 projects (`30` Beginner, `35` Intermediate, `34` Advanced) in `Card Grid` or `All-99 Table` view with live `data`-branch badges (`language`, `stars`, `issues`, `PRs`).
+- **Live Project Detail Pages (`/projects/[id]`)** — Static-first pages (`/projects/1`–`/projects/99`) showing live GitHub stats, **Assigned Coders**, **Top Contributors**, **Open Issues** (`Assigned` / `Unassigned` badges), **Open Pull Requests**, **Live README Preview**, and **Share Contribution**.
+- **Live Open Issues Board (`/issues`)** — Select any catalog project or enter any `owner/repo` to filter open issues by label/search and expand **PR Quick Steps** git commands.
+- **Interactive PR Guide (`/how-it-works`)** — Step-by-step first-PR workflow with `?repo=` / `?issue=` command pre-fill and an interactive **PR Checklist Progress** bar.
+- **Submit Repo (`/submit`)** — Verify any public `owner/repo` live against the GitHub API, generate a `src/data/projects.json` PR entry, save locally, or launch a pre-filled GitHub issue.
+- **Student Progress Tracker & Theme Toggle** — Track projects locally (`Saved`, `In Progress`, `PR Submitted`) via `localStorage` and switch between **Light** and **Dark** modes.
 
 ---
 
 ## Tech Stack
 
-- **Framework:** Next.js 16 (App Router)
-- **UI:** React 19, TypeScript, Tailwind CSS v4
-- **Data:** GitHub REST API + curated JSON catalog (`src/data/projects.json`)
-- **State:** Browser `localStorage` for student progress tracking
+- **Framework:** Next.js 16 (App Router, static export for GitHub Pages)
+- **UI:** React 19, TypeScript, Tailwind CSS v4, HTML5 Canvas 3D engine
+- **Live Data:** Automated GitHub Actions `data` branch (`raw.githubusercontent.com`) + browser-side GitHub REST API with `sessionStorage` caching
+- **Client State:** Browser `localStorage` for student progress, custom repos, and theme preference
 
 ---
 
@@ -36,31 +37,32 @@ projecthub/
 │   ├── ISSUE_TEMPLATE/
 │   │   ├── bug_report.md
 │   │   └── suggest_project.md
+│   ├── workflows/
+│   │   ├── deploy-pages.yml    # Static export & deploy to GitHub Pages
+│   │   └── sync-data.yml       # Scheduled 6h sync to the `data` branch
 │   └── PULL_REQUEST_TEMPLATE.md
-├── public/                     # Static assets & icons
+├── scripts/
+│   └── sync-projects-data.mjs  # Polls 99+ repos and writes data branch JSON
 ├── src/
 │   ├── app/
-│   │   ├── api/
-│   │   │   ├── github/         # Live GitHub API proxy route
-│   │   │   └── projects/       # Curated projects API route
-│   │   ├── how-it-works/       # First-PR contribution guide
+│   │   ├── how-it-works/       # Interactive 4-step PR guide
 │   │   ├── issues/             # Live open issues board
 │   │   ├── projects/
-│   │   │   ├── [id]/           # Dynamic project detail page
-│   │   │   └── page.tsx        # Projects catalog explorer
-│   │   ├── submit/             # Verify & suggest a new project
+│   │   │   ├── [id]/           # Static-exported project detail pages (1-99)
+│   │   │   └── page.tsx        # 99-project catalog explorer
+│   │   ├── submit/             # Verify & propose a new repository
 │   │   ├── globals.css
 │   │   ├── layout.tsx
-│   │   └── page.tsx            # Home (3D project space)
-│   ├── components/             # Reusable UI & interactive components
+│   │   └── page.tsx            # Home (3D Molecular Space)
+│   ├── components/             # 3D engine, explorer, issues board, PR guide, theme toggle
 │   ├── data/
 │   │   └── projects.json       # Curated 99-project catalog
-│   ├── lib/                    # GitHub API helpers, catalog & localStorage store
+│   ├── lib/                    # Data-branch client, GitHub client, localStorage store
 │   └── types/                  # Shared TypeScript interfaces
-├── .env.example                # Optional GitHub token/repo env vars
+├── .env.example
 ├── CONTRIBUTING.md
 ├── LICENSE
-├── next.config.ts
+├── next.config.ts              # Static export + basePath when GITHUB_PAGES=true
 ├── package.json
 └── tsconfig.json
 ```
@@ -80,19 +82,13 @@ projecthub/
    npm install
    ```
 
-3. **Configure environment variables (optional)**
-   ```bash
-   cp .env.example .env.local
-   ```
-   Set a GitHub token in `.env.local` if you want higher GitHub API rate limits during local development.
-
-4. **Run the dev server**
+3. **Run locally**
    ```bash
    npm run dev
    ```
    Open [http://localhost:3000](http://localhost:3000).
 
-5. **Lint & build**
+4. **Lint & build**
    ```bash
    npm run lint
    npm run build
@@ -102,9 +98,9 @@ projecthub/
 
 ## Live Data Branch (`data`)
 
-A GitHub Actions workflow ([`.github/workflows/sync-data.yml`](.github/workflows/sync-data.yml)) automatically runs every 6 hours (and whenever `src/data/projects.json` changes) to poll all 99+ projects via [`scripts/sync-projects-data.mjs`](scripts/sync-projects-data.mjs) and publish live JSON snapshots to the [`data` branch](https://github.com/Akash-C17/projecthub/tree/data):
+A GitHub Actions workflow ([`.github/workflows/sync-data.yml`](.github/workflows/sync-data.yml)) runs every 6 hours (and whenever `src/data/projects.json` changes) to poll all 99+ projects via [`scripts/sync-projects-data.mjs`](scripts/sync-projects-data.mjs) and publish live JSON snapshots to the [`data` branch](https://github.com/Akash-C17/projecthub/tree/data):
 
-- `summary.json` — Aggregate counts (projects synced, open issues, open PRs, unique assigned coders, contributors) and last sync timestamp.
+- `summary.json` — Aggregate counts (projects synced, open issues, open PRs, `good first issue` count, unique assigned coders, contributors) and last sync timestamp.
 - `projects.json` — Summary array for every project in the catalog.
 - `projects/<id>.json` — Full open issues (with labels & assignees), open PRs (with authors & draft status), assigned coders, and top contributors.
 - `README.md` — Auto-generated live status table.
@@ -113,13 +109,9 @@ Adding a new project to `src/data/projects.json` on `main` automatically include
 
 ---
 
-## Deploying
+## Deployment (GitHub Pages)
 
-This is a Next.js App Router application (with API routes under `/api/*`), so **[Vercel](https://vercel.com/)** is the easiest one-click hosting option:
-
-1. Import `Akash-C17/projecthub` in Vercel.
-2. Add optional environment variables from `.env.example` in Project Settings.
-3. Click **Deploy**.
+[`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml) automatically builds a static export (`GITHUB_PAGES=true`, `output: "export"`, `basePath: "/projecthub"`) on every push to `main` and deploys `./out` to **[https://akash-c17.github.io/projecthub/](https://akash-c17.github.io/projecthub/)**.
 
 ---
 
