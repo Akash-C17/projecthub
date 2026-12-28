@@ -8,13 +8,13 @@
   "githubRepo": "lichess-org/lila",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T04:58:28.732Z",
+  "syncedAt": "2026-12-28T15:42:50.122Z",
   "stats": {
     "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
     "language": "Scala",
-    "stars": 19212,
-    "forks": 2884,
-    "openIssuesAndPrs": 1337,
+    "stars": 19214,
+    "forks": 2883,
+    "openIssuesAndPrs": 1333,
     "openIssuesSampled": 13,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
@@ -23,10 +23,43 @@
     "license": "AGPL-3.0",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-27T13:57:45Z",
-    "updatedAt": "2026-12-28T03:05:18Z"
+    "pushedAt": "2026-12-28T08:04:35Z",
+    "updatedAt": "2026-12-28T08:33:05Z"
   },
   "issues": [
+    {
+      "number": 22948,
+      "title": "Engine analysis lines cut off",
+      "url": "https://github.com/lichess-org/lila/issues/22948",
+      "author": "Sarconic123",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T09:26:17Z",
+      "updatedAt": "2026-12-28T09:26:17Z"
+    },
+    {
+      "number": 22941,
+      "title": "Game did not let me make any legal moves, treated them as premoves.",
+      "url": "https://github.com/lichess-org/lila/issues/22941",
+      "author": "Matt-Hoy",
+      "labels": [],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-12-27T22:53:20Z",
+      "updatedAt": "2026-12-28T07:55:55Z"
+    },
+    {
+      "number": 22947,
+      "title": "Opening Explorer: Time-control buttons shift/mismatch when switching between Broadcasts and Lichess tabs",
+      "url": "https://github.com/lichess-org/lila/issues/22947",
+      "author": "Sarconic123",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T06:55:44Z",
+      "updatedAt": "2026-12-28T06:55:44Z"
+    },
     {
       "number": 22945,
       "title": "Add retry only the ones you missed option to Learn from Your Mistakes tool",
@@ -39,39 +72,6 @@
       "updatedAt": "2026-12-28T03:59:27Z"
     },
     {
-      "number": 22935,
-      "title": "Spelling mistake",
-      "url": "https://github.com/lichess-org/lila/issues/22935",
-      "author": "SpeedTrain124",
-      "labels": [],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-27T12:50:34Z",
-      "updatedAt": "2026-12-28T02:17:26Z"
-    },
-    {
-      "number": 22941,
-      "title": "Game did not let me make any legal moves, treated them as premoves.",
-      "url": "https://github.com/lichess-org/lila/issues/22941",
-      "author": "Matt-Hoy",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-27T22:53:20Z",
-      "updatedAt": "2026-12-27T22:53:20Z"
-    },
-    {
-      "number": 22939,
-      "title": "How is this possible—a user making 20 moves in 1 second? Is this cheating, or are these bugs in your system?",
-      "url": "https://github.com/lichess-org/lila/issues/22939",
-      "author": "aleksandro-del-piero",
-      "labels": [],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-27T17:58:14Z",
-      "updatedAt": "2026-12-27T22:18:16Z"
-    },
-    {
       "number": 22940,
       "title": "Add Ctrl + Z for Board Editor",
       "url": "https://github.com/lichess-org/lila/issues/22940",
@@ -81,17 +81,6 @@
       "comments": 0,
       "createdAt": "2026-12-27T21:51:35Z",
       "updatedAt": "2026-12-27T21:51:35Z"
-    },
-    {
-      "number": 22937,
-      "title": "Marathon trophy icon too small on arena page",
-      "url": "https://github.com/lichess-org/lila/issues/22937",
-      "author": "AAArmstark",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-27T14:19:25Z",
-      "updatedAt": "2026-12-27T14:19:25Z"
     },
     {
       "number": 22702,
@@ -169,6 +158,17 @@
       "comments": 0,
       "createdAt": "2026-12-23T14:07:09Z",
       "updatedAt": "2026-12-23T14:07:09Z"
+    },
+    {
+      "number": 22863,
+      "title": "Wrong \"En passant\" (not really)",
+      "url": "https://github.com/lichess-org/lila/issues/22863",
+      "author": "5H4y-gon",
+      "labels": [],
+      "assignees": [],
+      "comments": 3,
+      "createdAt": "2026-12-18T19:27:20Z",
+      "updatedAt": "2026-12-22T18:28:09Z"
     }
   ],
   "pullRequests": [
@@ -527,7 +527,7 @@
       "login": "ornicar",
       "avatarUrl": "https://avatars.githubusercontent.com/u/140370?v=4",
       "profileUrl": "https://github.com/ornicar",
-      "contributions": 62219
+      "contributions": 62225
     },
     {
       "login": "niklasf",

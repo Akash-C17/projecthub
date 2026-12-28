@@ -8,14 +8,14 @@
   "githubRepo": "bitwarden/server",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T04:58:29.449Z",
+  "syncedAt": "2026-12-28T15:42:50.824Z",
   "stats": {
     "description": "Bitwarden infrastructure/backend (API, database, Docker, etc).",
     "language": "C#",
-    "stars": 20923,
+    "stars": 20926,
     "forks": 1896,
-    "openIssuesAndPrs": 363,
-    "openIssuesSampled": 0,
+    "openIssuesAndPrs": 360,
+    "openIssuesSampled": 2,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -23,10 +23,35 @@
     "license": "NOASSERTION",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-28T04:44:11Z",
-    "updatedAt": "2026-12-28T01:06:57Z"
+    "pushedAt": "2026-12-28T13:10:36Z",
+    "updatedAt": "2026-12-28T15:28:26Z"
   },
-  "issues": [],
+  "issues": [
+    {
+      "number": 9254,
+      "title": "Registering a login passkey silently overwrites the two-step login WebAuthn key on the same authenticator (shared user handle)",
+      "url": "https://github.com/bitwarden/server/issues/9254",
+      "author": "amalg",
+      "labels": [],
+      "assignees": [],
+      "comments": 3,
+      "createdAt": "2026-12-21T00:27:16Z",
+      "updatedAt": "2026-12-28T14:20:18Z"
+    },
+    {
+      "number": 7273,
+      "title": "MSSQL Keeps restarting after upgrading to 2026.3.0",
+      "url": "https://github.com/bitwarden/server/issues/7273",
+      "author": "nickjossy",
+      "labels": [
+        "bug"
+      ],
+      "assignees": [],
+      "comments": 102,
+      "createdAt": "2026-03-22T13:47:31Z",
+      "updatedAt": "2026-12-28T12:12:00Z"
+    }
+  ],
   "pullRequests": [
     {
       "number": 1775,

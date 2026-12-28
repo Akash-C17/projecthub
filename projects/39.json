@@ -8,14 +8,14 @@
   "githubRepo": "calendso/calendso",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T04:58:24.206Z",
+  "syncedAt": "2026-12-28T15:42:45.152Z",
   "stats": {
     "description": "Scheduling infrastructure for absolutely everyone.",
     "language": "TypeScript",
-    "stars": 51149,
-    "forks": 16034,
-    "openIssuesAndPrs": 1787,
-    "openIssuesSampled": 5,
+    "stars": 51156,
+    "forks": 16038,
+    "openIssuesAndPrs": 1789,
+    "openIssuesSampled": 6,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 3,
@@ -24,9 +24,20 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-25T12:21:41Z",
-    "updatedAt": "2026-12-28T00:59:47Z"
+    "updatedAt": "2026-12-28T15:38:49Z"
   },
   "issues": [
+    {
+      "number": 30831,
+      "title": "[Proposal] Add CONTRIBUTING.zh-CN — fixed $25 in USDT/USDC",
+      "url": "https://github.com/calcom/cal.diy/issues/30831",
+      "author": "minfengl289-svg",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T14:45:37Z",
+      "updatedAt": "2026-12-28T14:45:37Z"
+    },
     {
       "number": 28668,
       "title": "Create a central tracker for flaky automated tests and CI instability",

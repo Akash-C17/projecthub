@@ -8,12 +8,12 @@
   "githubRepo": "facebook/docusaurus",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T04:58:22.234Z",
+  "syncedAt": "2026-12-28T15:42:43.051Z",
   "stats": {
     "description": "Easy to maintain open source documentation websites.",
     "language": "TypeScript",
-    "stars": 67015,
-    "forks": 10163,
+    "stars": 67016,
+    "forks": 10164,
     "openIssuesAndPrs": 486,
     "openIssuesSampled": 4,
     "openPrsSampled": 30,
@@ -24,7 +24,7 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-25T20:38:11Z",
-    "updatedAt": "2026-12-28T01:08:57Z"
+    "updatedAt": "2026-12-28T15:41:36Z"
   },
   "issues": [
     {

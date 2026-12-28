@@ -8,14 +8,14 @@
   "githubRepo": "invoiceninja/invoiceninja",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T04:58:24.432Z",
+  "syncedAt": "2026-12-28T15:42:45.462Z",
   "stats": {
     "description": "A source-available invoice, quote, project and time-tracking app built with Laravel",
     "language": "PHP",
-    "stars": 10815,
-    "forks": 2892,
-    "openIssuesAndPrs": 256,
-    "openIssuesSampled": 9,
+    "stars": 10819,
+    "forks": 2895,
+    "openIssuesAndPrs": 258,
+    "openIssuesSampled": 7,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 1,
@@ -24,7 +24,7 @@
     "defaultBranch": "v5-stable",
     "archived": false,
     "pushedAt": "2026-12-28T01:04:52Z",
-    "updatedAt": "2026-12-28T03:05:50Z"
+    "updatedAt": "2026-12-28T15:37:29Z"
   },
   "issues": [
     {
@@ -117,30 +117,6 @@
       "comments": 8,
       "createdAt": "2018-04-25T13:11:39Z",
       "updatedAt": "2026-12-08T12:17:25Z"
-    },
-    {
-      "number": 12030,
-      "title": "Ability to subscribe to multiple webhook events for one URL instead of having to create them all individually.",
-      "url": "https://github.com/invoiceninja/invoiceninja/issues/12030",
-      "author": "mrkylegp",
-      "labels": [],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-06-12T00:45:13Z",
-      "updatedAt": "2026-12-08T12:17:02Z"
-    },
-    {
-      "number": 2140,
-      "title": "[Feature Request] Default Expense Category for Vendor",
-      "url": "https://github.com/invoiceninja/invoiceninja/issues/2140",
-      "author": "selabie68",
-      "labels": [
-        "feature request"
-      ],
-      "assignees": [],
-      "comments": 3,
-      "createdAt": "2018-06-02T23:54:01Z",
-      "updatedAt": "2026-12-08T12:16:50Z"
     }
   ],
   "pullRequests": [
@@ -442,39 +418,6 @@
       "updatedAt": "2026-12-25T21:07:54Z"
     },
     {
-      "number": 13581,
-      "title": "[docblock] Remove @param tags that repeat native types",
-      "url": "https://github.com/invoiceninja/invoiceninja/pull/13581",
-      "author": "TomasVotruba",
-      "draft": false,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-12-10T10:17:16Z",
-      "updatedAt": "2026-12-26T19:19:35Z"
-    },
-    {
-      "number": 13583,
-      "title": "[docblock] Remove @var tags that repeat native types",
-      "url": "https://github.com/invoiceninja/invoiceninja/pull/13583",
-      "author": "TomasVotruba",
-      "draft": false,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-12-10T10:17:22Z",
-      "updatedAt": "2026-12-26T19:19:35Z"
-    },
-    {
-      "number": 13582,
-      "title": "[docblock] Remove @return tags that repeat native types",
-      "url": "https://github.com/invoiceninja/invoiceninja/pull/13582",
-      "author": "TomasVotruba",
-      "draft": false,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-12-10T10:17:19Z",
-      "updatedAt": "2026-12-26T19:19:36Z"
-    },
-    {
       "number": 13624,
       "title": "Keep a cancelled invoice cancelled when its payment is refunded",
       "url": "https://github.com/invoiceninja/invoiceninja/pull/13624",
@@ -495,6 +438,39 @@
       "assignees": [],
       "createdAt": "2026-12-04T04:15:59Z",
       "updatedAt": "2026-12-28T00:46:58Z"
+    },
+    {
+      "number": 13650,
+      "title": "Fix endless reminder template resolution key matching for invoices",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13650",
+      "author": "kewayne",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-28T07:52:53Z",
+      "updatedAt": "2026-12-28T07:54:59Z"
+    },
+    {
+      "number": 13651,
+      "title": "Fix client portal custom fields losing a value of 0",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13651",
+      "author": "thefirstjt",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-28T09:50:19Z",
+      "updatedAt": "2026-12-28T09:51:20Z"
+    },
+    {
+      "number": 13583,
+      "title": "[docblock] Remove @var tags that repeat native types",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13583",
+      "author": "TomasVotruba",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-10T10:17:22Z",
+      "updatedAt": "2026-12-28T10:57:16Z"
     }
   ],
   "assignedCoders": [

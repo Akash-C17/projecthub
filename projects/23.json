@@ -8,11 +8,11 @@
   "githubRepo": "uber/kepler.gl",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T04:58:22.524Z",
+  "syncedAt": "2026-12-28T15:42:43.386Z",
   "stats": {
     "description": "Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets.",
     "language": "TypeScript",
-    "stars": 12176,
+    "stars": 12177,
     "forks": 1972,
     "openIssuesAndPrs": 210,
     "openIssuesSampled": 26,
@@ -23,8 +23,8 @@
     "license": "MIT",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-28T04:52:34Z",
-    "updatedAt": "2026-12-27T22:32:45Z"
+    "pushedAt": "2026-12-28T15:30:49Z",
+    "updatedAt": "2026-12-28T12:52:38Z"
   },
   "issues": [
     {
@@ -553,13 +553,13 @@
       "updatedAt": "2026-12-10T08:28:50Z"
     },
     {
-      "number": 5046,
-      "title": "fix(demo-app): load root .env before building the bundle config",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5046",
+      "number": 5067,
+      "title": "fix(jupyter): apply a config assigned to a displayed map",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5067",
       "author": "igorDykhta",
       "draft": false,
       "labels": [
-        "bug"
+        "python"
       ],
       "assignees": [
         {
@@ -568,46 +568,30 @@
           "profileUrl": "https://github.com/igorDykhta"
         }
       ],
-      "createdAt": "2026-12-28T04:19:03Z",
-      "updatedAt": "2026-12-28T04:32:35Z"
+      "createdAt": "2026-12-28T14:56:24Z",
+      "updatedAt": "2026-12-28T15:26:20Z"
     },
     {
-      "number": 5047,
-      "title": "fix(demo-app-sqlrooms): load root .env before building the bundle config",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5047",
+      "number": 5068,
+      "title": "feat(legend): tell the layer header when the legend is read-only",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5068",
       "author": "igorDykhta",
       "draft": false,
-      "labels": [
-        "bug"
-      ],
-      "assignees": [
-        {
-          "login": "igorDykhta",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
-          "profileUrl": "https://github.com/igorDykhta"
-        }
-      ],
-      "createdAt": "2026-12-28T04:48:44Z",
-      "updatedAt": "2026-12-28T04:49:02Z"
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-28T15:30:50Z",
+      "updatedAt": "2026-12-28T15:32:44Z"
     },
     {
-      "number": 5048,
-      "title": "feat(export): publish HTML maps to Hugging Face",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5048",
+      "number": 5069,
+      "title": "fix(types): let subclasses rename the 3D layer",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5069",
       "author": "igorDykhta",
       "draft": false,
-      "labels": [
-        "feature"
-      ],
-      "assignees": [
-        {
-          "login": "igorDykhta",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
-          "profileUrl": "https://github.com/igorDykhta"
-        }
-      ],
-      "createdAt": "2026-12-28T04:51:49Z",
-      "updatedAt": "2026-12-28T04:55:32Z"
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-28T15:30:53Z",
+      "updatedAt": "2026-12-28T15:32:44Z"
     }
   ],
   "assignedCoders": [
@@ -637,7 +621,7 @@
       "login": "igorDykhta",
       "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
       "profileUrl": "https://github.com/igorDykhta",
-      "contributions": 1804
+      "contributions": 1824
     },
     {
       "login": "heshan0131",

@@ -8,14 +8,14 @@
   "githubRepo": "apache/superset",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T04:58:26.519Z",
+  "syncedAt": "2026-12-28T15:42:47.795Z",
   "stats": {
     "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
     "language": "Python",
-    "stars": 76158,
-    "forks": 18775,
-    "openIssuesAndPrs": 514,
-    "openIssuesSampled": 3,
+    "stars": 76160,
+    "forks": 18782,
+    "openIssuesAndPrs": 550,
+    "openIssuesSampled": 1,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -23,46 +23,20 @@
     "license": "Apache-2.0",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-28T04:31:48Z",
-    "updatedAt": "2026-12-28T02:56:40Z"
+    "pushedAt": "2026-12-28T15:40:16Z",
+    "updatedAt": "2026-12-28T15:37:05Z"
   },
   "issues": [
     {
-      "number": 48798,
-      "title": "insertText on the SQL Lab editor leaves the cursor before the inserted text when called asynchronously",
-      "url": "https://github.com/apache/superset/issues/48798",
-      "author": "Ujjwaljain16",
+      "number": 48854,
+      "title": "feat(reports): add export and import for alerts and reports",
+      "url": "https://github.com/apache/superset/issues/48854",
+      "author": "Raman-Katiyar",
       "labels": [],
       "assignees": [],
       "comments": 0,
-      "createdAt": "2026-12-28T04:12:23Z",
-      "updatedAt": "2026-12-28T04:36:07Z"
-    },
-    {
-      "number": 48799,
-      "title": "[Bug] Big integers nested in array/JSON columns are sent as bare JSON numbers and rounded by the browser",
-      "url": "https://github.com/apache/superset/issues/48799",
-      "author": "Naman-Katiyar",
-      "labels": [
-        "#bug"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T04:35:46Z",
-      "updatedAt": "2026-12-28T04:35:46Z"
-    },
-    {
-      "number": 48768,
-      "title": "Failed \"Replace\" file upload deletes the existing table on MySQL",
-      "url": "https://github.com/apache/superset/issues/48768",
-      "author": "Ujjwaljain16",
-      "labels": [
-        "#bug"
-      ],
-      "assignees": [],
-      "comments": 3,
-      "createdAt": "2026-12-27T17:18:53Z",
-      "updatedAt": "2026-12-28T04:17:33Z"
+      "createdAt": "2026-12-28T15:04:18Z",
+      "updatedAt": "2026-12-28T15:04:18Z"
     }
   ],
   "pullRequests": [
@@ -282,22 +256,6 @@
       "updatedAt": "2026-12-16T17:36:41Z"
     },
     {
-      "number": 44668,
-      "title": "fix(explore): let per-column formatting overrides return to the chart-level setting",
-      "url": "https://github.com/apache/superset/pull/44668",
-      "author": "kokhlo",
-      "draft": false,
-      "labels": [
-        "i18n",
-        "size/XL",
-        "plugins",
-        "risk:chart-metadata"
-      ],
-      "assignees": [],
-      "createdAt": "2026-09-25T22:16:40Z",
-      "updatedAt": "2026-12-17T16:34:12Z"
-    },
-    {
       "number": 47490,
       "title": "feat(canvas): add an opt-in sandboxed HTML widget for trusted authors",
       "url": "https://github.com/apache/superset/pull/47490",
@@ -382,25 +340,6 @@
       "assignees": [],
       "createdAt": "2026-12-10T10:01:21Z",
       "updatedAt": "2026-12-18T12:48:49Z"
-    },
-    {
-      "number": 46037,
-      "title": "feat(dashboard): add optional per-dashboard auto-refresh policy",
-      "url": "https://github.com/apache/superset/pull/46037",
-      "author": "DamianPendrak",
-      "draft": false,
-      "labels": [
-        "i18n",
-        "requires:rebase",
-        "size/XXL",
-        "api",
-        "doc",
-        "packages",
-        "hold:audit-config"
-      ],
-      "assignees": [],
-      "createdAt": "2026-11-05T11:57:52Z",
-      "updatedAt": "2026-12-18T20:45:58Z"
     },
     {
       "number": 45217,
@@ -554,6 +493,37 @@
       "assignees": [],
       "createdAt": "2026-12-09T13:57:28Z",
       "updatedAt": "2026-12-21T21:52:28Z"
+    },
+    {
+      "number": 46285,
+      "title": "fix(semantic-layer): support unrestricted configuration choices",
+      "url": "https://github.com/apache/superset/pull/46285",
+      "author": "mikebridge",
+      "draft": true,
+      "labels": [
+        "size/XL",
+        "review:draft"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-17T21:02:32Z",
+      "updatedAt": "2026-12-22T00:47:19Z"
+    },
+    {
+      "number": 47205,
+      "title": "fix(a11y): meet WCAG contrast and focus visibility in default theme",
+      "url": "https://github.com/apache/superset/pull/47205",
+      "author": "sadpandajoe",
+      "draft": false,
+      "labels": [
+        "requires:rebase",
+        "risk:breaking-change",
+        "size/XXL",
+        "merge-if-green",
+        "packages"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-09T05:53:13Z",
+      "updatedAt": "2026-12-22T01:30:38Z"
     }
   ],
   "assignedCoders": [],
@@ -562,7 +532,7 @@
       "login": "dependabot[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/29110?v=4",
       "profileUrl": "https://github.com/apps/dependabot",
-      "contributions": 3546
+      "contributions": 3550
     },
     {
       "login": "mistercrunch",
@@ -574,7 +544,7 @@
       "login": "rusackas",
       "avatarUrl": "https://avatars.githubusercontent.com/u/812905?v=4",
       "profileUrl": "https://github.com/rusackas",
-      "contributions": 1738
+      "contributions": 1740
     },
     {
       "login": "villebro",
@@ -634,7 +604,7 @@
       "login": "aminghadersohi",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5183956?v=4",
       "profileUrl": "https://github.com/aminghadersohi",
-      "contributions": 438
+      "contributions": 439
     },
     {
       "login": "ktmud",

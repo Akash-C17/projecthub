@@ -8,14 +8,14 @@
   "githubRepo": "metabase/metabase",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T04:58:29.123Z",
+  "syncedAt": "2026-12-28T15:42:50.488Z",
   "stats": {
     "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
     "language": "Clojure",
-    "stars": 51155,
-    "forks": 7182,
+    "stars": 51164,
+    "forks": 7183,
     "openIssuesAndPrs": 4788,
-    "openIssuesSampled": 0,
+    "openIssuesSampled": 7,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 8,
@@ -23,10 +23,110 @@
     "license": "NOASSERTION",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-28T04:40:35Z",
-    "updatedAt": "2026-12-28T03:07:59Z"
+    "pushedAt": "2026-12-28T15:36:30Z",
+    "updatedAt": "2026-12-28T15:37:01Z"
   },
-  "issues": [],
+  "issues": [
+    {
+      "number": 91286,
+      "title": "Custom visualizations should keep running after an `await` in Safari",
+      "url": "https://github.com/metabase/metabase/issues/91286",
+      "author": "WiNloSt",
+      "labels": [
+        "Priority:P2",
+        ".Team/Gadget"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-28T13:32:39Z",
+      "updatedAt": "2026-12-28T14:21:34Z"
+    },
+    {
+      "number": 91290,
+      "title": "Stable names in Representations",
+      "url": "https://github.com/metabase/metabase/issues/91290",
+      "author": "linear[bot]",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-28T14:18:29Z",
+      "updatedAt": "2026-12-28T14:18:30Z"
+    },
+    {
+      "number": 91289,
+      "title": "Default time dimension for measures",
+      "url": "https://github.com/metabase/metabase/issues/91289",
+      "author": "linear[bot]",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-28T14:15:56Z",
+      "updatedAt": "2026-12-28T14:15:58Z"
+    },
+    {
+      "number": 10327,
+      "title": "Calculated Fields in the MB Data Model (alongside Segments and Metrics)",
+      "url": "https://github.com/metabase/metabase/issues/10327",
+      "author": "ryrobes",
+      "labels": [
+        "Type:New Feature",
+        "Semantic Layer/Dimensions",
+        "Semantic Layer/Metadata",
+        "Semantic Layer/Units",
+        ".Team/SemanticLayer"
+      ],
+      "assignees": [],
+      "comments": 3,
+      "createdAt": "2019-07-11T05:07:50Z",
+      "updatedAt": "2026-12-28T14:15:08Z"
+    },
+    {
+      "number": 59486,
+      "title": "Support Snowflake Semantic Views",
+      "url": "https://github.com/metabase/metabase/issues/59486",
+      "author": "likeshumidity",
+      "labels": [
+        "Type:New Feature",
+        "Database/Snowflake",
+        ".Team/SemanticLayer"
+      ],
+      "assignees": [],
+      "comments": 8,
+      "createdAt": "2025-06-13T17:54:00Z",
+      "updatedAt": "2026-12-28T14:07:35Z"
+    },
+    {
+      "number": 91287,
+      "title": "XLSX export silently changes integers above 2^53, so different IDs become the same ID",
+      "url": "https://github.com/metabase/metabase/issues/91287",
+      "author": "Satyanderkaushik2004",
+      "labels": [
+        "Type:Bug",
+        "Priority:P3",
+        ".Needs Triage"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-28T14:05:04Z",
+      "updatedAt": "2026-12-28T14:05:53Z"
+    },
+    {
+      "number": 89618,
+      "title": "Server-rendered dashboard PDF: Arabic letters in table cells are not joined",
+      "url": "https://github.com/metabase/metabase/issues/89618",
+      "author": "zbodi74",
+      "labels": [
+        "Type:Bug",
+        "Priority:P2",
+        ".Needs Triage",
+        ".Team/UXWest"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-12-09T14:21:06Z",
+      "updatedAt": "2026-12-28T13:57:01Z"
+    }
+  ],
   "pullRequests": [
     {
       "number": 83199,
@@ -643,13 +743,13 @@
       "login": "crisptrutski",
       "avatarUrl": "https://avatars.githubusercontent.com/u/881351?v=4",
       "profileUrl": "https://github.com/crisptrutski",
-      "contributions": 831
+      "contributions": 833
     },
     {
       "login": "github-automation-metabase",
       "avatarUrl": "https://avatars.githubusercontent.com/u/166700802?v=4",
       "profileUrl": "https://github.com/github-automation-metabase",
-      "contributions": 815
+      "contributions": 816
     },
     {
       "login": "alxnddr",

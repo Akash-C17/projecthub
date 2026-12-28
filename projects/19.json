@@ -8,13 +8,13 @@
   "githubRepo": "TryGhost/Ghost",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T04:58:22.199Z",
+  "syncedAt": "2026-12-28T15:42:42.939Z",
   "stats": {
     "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
     "language": "TypeScript",
-    "stars": 56105,
-    "forks": 12096,
-    "openIssuesAndPrs": 399,
+    "stars": 56107,
+    "forks": 12097,
+    "openIssuesAndPrs": 402,
     "openIssuesSampled": 12,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
@@ -23,8 +23,8 @@
     "license": "MIT",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-28T04:56:33Z",
-    "updatedAt": "2026-12-27T20:54:51Z"
+    "pushedAt": "2026-12-28T05:11:21Z",
+    "updatedAt": "2026-12-28T12:41:32Z"
   },
   "issues": [
     {
@@ -36,7 +36,33 @@
       "assignees": [],
       "comments": 0,
       "createdAt": "2026-05-26T19:16:48Z",
-      "updatedAt": "2026-12-28T03:55:22Z"
+      "updatedAt": "2026-12-28T14:22:53Z"
+    },
+    {
+      "number": 34426,
+      "title": "MySQL group replication - ER_BEFORE_DML_VALIDATION_ERROR",
+      "url": "https://github.com/TryGhost/Ghost/issues/34426",
+      "author": "lejeczek",
+      "labels": [
+        "needs:triage"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T09:54:36Z",
+      "updatedAt": "2026-12-28T09:55:04Z"
+    },
+    {
+      "number": 34425,
+      "title": "Announcement bar causes cumulative layout shift",
+      "url": "https://github.com/TryGhost/Ghost/issues/34425",
+      "author": "scottleechua",
+      "labels": [
+        "needs:triage"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T07:09:28Z",
+      "updatedAt": "2026-12-28T07:09:41Z"
     },
     {
       "number": 34414,
@@ -154,32 +180,6 @@
       "comments": 0,
       "createdAt": "2026-12-25T05:49:58Z",
       "updatedAt": "2026-12-25T05:50:12Z"
-    },
-    {
-      "number": 34358,
-      "title": "Members CSV export drops labels after about 41 on MySQL",
-      "url": "https://github.com/TryGhost/Ghost/issues/34358",
-      "author": "praveenbabuspb",
-      "labels": [
-        "needs:triage"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-23T08:38:57Z",
-      "updatedAt": "2026-12-23T08:39:25Z"
-    },
-    {
-      "number": 34357,
-      "title": "Members CSV import silently drops members after a stray quote",
-      "url": "https://github.com/TryGhost/Ghost/issues/34357",
-      "author": "praveenbabuspb",
-      "labels": [
-        "needs:triage"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-23T08:38:37Z",
-      "updatedAt": "2026-12-23T08:38:57Z"
     }
   ],
   "pullRequests": [

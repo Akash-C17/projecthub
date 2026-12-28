@@ -8,25 +8,78 @@
   "githubRepo": "hoppscotch/hoppscotch",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T04:58:26.502Z",
+  "syncedAt": "2026-12-28T15:42:47.689Z",
   "stats": {
     "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
     "language": "TypeScript",
-    "stars": 81232,
-    "forks": 6349,
-    "openIssuesAndPrs": 1028,
-    "openIssuesSampled": 10,
+    "stars": 81234,
+    "forks": 6354,
+    "openIssuesAndPrs": 1034,
+    "openIssuesSampled": 9,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
-    "assignedCodersCount": 5,
+    "assignedCodersCount": 4,
     "contributorsCount": 15,
     "license": "MIT",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-14T13:53:22Z",
-    "updatedAt": "2026-12-28T04:26:48Z"
+    "pushedAt": "2026-12-28T13:55:09Z",
+    "updatedAt": "2026-12-28T15:41:59Z"
   },
   "issues": [
+    {
+      "number": 6961,
+      "title": "[bug]: CLI signs requests without the Parameters tab entries (AWS Signature, Digest, HAWK)",
+      "url": "https://github.com/hoppscotch/hoppscotch/issues/6961",
+      "author": "Aarpit688",
+      "labels": [
+        "bug",
+        "need testing"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-12-26T12:57:42Z",
+      "updatedAt": "2026-12-28T11:34:37Z"
+    },
+    {
+      "number": 6974,
+      "title": "[bug]: CLI drops repeated form fields and sends disabled ones",
+      "url": "https://github.com/hoppscotch/hoppscotch/issues/6974",
+      "author": "Aarpit688",
+      "labels": [
+        "bug",
+        "need testing"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T07:21:32Z",
+      "updatedAt": "2026-12-28T07:21:32Z"
+    },
+    {
+      "number": 6950,
+      "title": "[bug]: Proxy interceptor changes raw response bytes when plain text parses as JSON",
+      "url": "https://github.com/hoppscotch/hoppscotch/issues/6950",
+      "author": "ritzykey",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-24T21:18:25Z",
+      "updatedAt": "2026-12-28T07:06:04Z"
+    },
+    {
+      "number": 5602,
+      "title": "[bug]: https://hoppscotch.io/oauth does not accept HTTP POST requests - Breaks App",
+      "url": "https://github.com/hoppscotch/hoppscotch/issues/5602",
+      "author": "EmperorArthur",
+      "labels": [
+        "bug",
+        "need testing"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2025-11-20T16:05:54Z",
+      "updatedAt": "2026-12-28T06:14:59Z"
+    },
     {
       "number": 6973,
       "title": "[bug]: Trying to login with the same account in the web app just creates a new account in the desktop app on current",
@@ -78,20 +131,6 @@
       "updatedAt": "2026-12-27T07:58:11Z"
     },
     {
-      "number": 6961,
-      "title": "[bug]: CLI signs requests without the Parameters tab entries (AWS Signature, Digest, HAWK)",
-      "url": "https://github.com/hoppscotch/hoppscotch/issues/6961",
-      "author": "Aarpit688",
-      "labels": [
-        "bug",
-        "need testing"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-26T12:57:42Z",
-      "updatedAt": "2026-12-26T12:57:42Z"
-    },
-    {
       "number": 6949,
       "title": "Team workspace: saving an open tab silently reverts a teammate's newer save",
       "url": "https://github.com/hoppscotch/hoppscotch/issues/6949",
@@ -101,61 +140,6 @@
       "comments": 1,
       "createdAt": "2026-12-24T19:27:41Z",
       "updatedAt": "2026-12-26T01:33:37Z"
-    },
-    {
-      "number": 6959,
-      "title": "[bug]: HAR import adds HTTP/2 pseudo-headers like :authority as request headers",
-      "url": "https://github.com/hoppscotch/hoppscotch/issues/6959",
-      "author": "CrimsonArrow26",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-25T21:03:56Z",
-      "updatedAt": "2026-12-25T21:19:54Z"
-    },
-    {
-      "number": 6475,
-      "title": "[bug]: updateMockServer fails with 'property input should not exist' in community 2026.5.0",
-      "url": "https://github.com/hoppscotch/hoppscotch/issues/6475",
-      "author": "dncouto",
-      "labels": [
-        "bug"
-      ],
-      "assignees": [
-        {
-          "login": "SandipGyawali",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/66510112?v=4",
-          "profileUrl": "https://github.com/SandipGyawali"
-        }
-      ],
-      "comments": 5,
-      "createdAt": "2026-06-26T18:15:30Z",
-      "updatedAt": "2026-12-25T20:29:58Z"
-    },
-    {
-      "number": 6958,
-      "title": "Improve Indonesian (id) translation — many strings still in English",
-      "url": "https://github.com/hoppscotch/hoppscotch/issues/6958",
-      "author": "wrvnnull",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-25T13:57:53Z",
-      "updatedAt": "2026-12-25T14:14:32Z"
-    },
-    {
-      "number": 6956,
-      "title": "[bug]: predefined variable tooltip shows on every second hover only",
-      "url": "https://github.com/hoppscotch/hoppscotch/issues/6956",
-      "author": "Disentinel",
-      "labels": [
-        "bug",
-        "need testing"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-25T12:53:15Z",
-      "updatedAt": "2026-12-25T12:53:15Z"
     }
   ],
   "pullRequests": [
@@ -574,11 +558,6 @@
     }
   ],
   "assignedCoders": [
-    {
-      "login": "SandipGyawali",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/66510112?v=4",
-      "profileUrl": "https://github.com/SandipGyawali"
-    },
     {
       "login": "mirarifhasan",
       "avatarUrl": "https://avatars.githubusercontent.com/u/30154643?v=4",

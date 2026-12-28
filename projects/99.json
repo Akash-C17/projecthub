@@ -8,132 +8,99 @@
   "githubRepo": "grafana/grafana",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T04:58:30.239Z",
+  "syncedAt": "2026-12-28T15:42:51.663Z",
   "stats": {
     "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
     "language": "Go",
-    "stars": 78622,
-    "forks": 15131,
-    "openIssuesAndPrs": 3138,
-    "openIssuesSampled": 7,
+    "stars": 78629,
+    "forks": 15134,
+    "openIssuesAndPrs": 3146,
+    "openIssuesSampled": 5,
     "openPrsSampled": 30,
-    "goodFirstIssueCount": 1,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 4,
     "contributorsCount": 15,
     "license": "AGPL-3.0",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-28T04:13:19Z",
-    "updatedAt": "2026-12-28T04:54:10Z"
+    "pushedAt": "2026-12-28T15:40:21Z",
+    "updatedAt": "2026-12-28T15:35:57Z"
   },
   "issues": [
     {
-      "number": 116099,
-      "title": "section right legend label breaks over to next line even though there is enough space",
-      "url": "https://github.com/grafana/grafana/issues/116099",
-      "author": "jonnytest1",
+      "number": 141232,
+      "title": "Histogram: keep matching options when the previous panel is not Graph",
+      "url": "https://github.com/grafana/grafana/issues/141232",
+      "author": "gtk-grafana",
+      "labels": [
+        "internal"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T15:19:53Z",
+      "updatedAt": "2026-12-28T15:22:21Z"
+    },
+    {
+      "number": 141228,
+      "title": "Grafana UI: Allow TimeRangeSelector to hide copy and paste when clipboard access is blocked",
+      "url": "https://github.com/grafana/grafana/issues/141228",
+      "author": "fastfrwrd",
+      "labels": [
+        "type/feature-request",
+        "help wanted",
+        "area/grafana/ui",
+        "internal"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T15:01:18Z",
+      "updatedAt": "2026-12-28T15:05:02Z"
+    },
+    {
+      "number": 140670,
+      "title": "On session timeout, pass login_hint to azuread login",
+      "url": "https://github.com/grafana/grafana/issues/140670",
+      "author": "ikonst",
+      "labels": [
+        "type/feature-request",
+        "area/auth/oauth",
+        "automated-triage"
+      ],
+      "assignees": [],
+      "comments": 3,
+      "createdAt": "2026-12-16T15:40:45Z",
+      "updatedAt": "2026-12-28T13:39:51Z"
+    },
+    {
+      "number": 114741,
+      "title": "Stat Panel: Label is drawn behind sparkline",
+      "url": "https://github.com/grafana/grafana/issues/114741",
+      "author": "jasuchard",
       "labels": [
         "type/bug",
-        "area/panel/timeseries",
-        "area/legend",
+        "stale",
+        "area/panel/stat",
         "automated-triage"
       ],
       "assignees": [],
       "comments": 2,
-      "createdAt": "2026-01-11T17:12:36Z",
-      "updatedAt": "2026-12-28T03:45:19Z"
+      "createdAt": "2025-12-03T00:29:51Z",
+      "updatedAt": "2026-12-28T13:35:47Z"
     },
     {
-      "number": 112165,
-      "title": "Dependency Dashboard",
-      "url": "https://github.com/grafana/grafana/issues/112165",
-      "author": "renovate-sh-app[bot]",
-      "labels": [
-        "dependencies"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2025-10-08T12:06:10Z",
-      "updatedAt": "2026-12-28T02:49:38Z"
-    },
-    {
-      "number": 134292,
-      "title": "Time range: decimal intervals are truncated (1.5h is treated as 1h)",
-      "url": "https://github.com/grafana/grafana/issues/134292",
-      "author": "sarmah-rup",
+      "number": 141219,
+      "title": "Transformations: Group to nested tables repeats the grand total for every group",
+      "url": "https://github.com/grafana/grafana/issues/141219",
+      "author": "fiks9",
       "labels": [
         "type/bug",
-        "area/dashboard/timerange",
+        "area/transformations",
         "automated-triage"
       ],
       "assignees": [],
       "comments": 0,
-      "createdAt": "2026-10-06T18:26:28Z",
-      "updatedAt": "2026-12-28T01:36:21Z"
-    },
-    {
-      "number": 79547,
-      "title": "time series with multiple units",
-      "url": "https://github.com/grafana/grafana/issues/79547",
-      "author": "calestyo",
-      "labels": [
-        "type/feature-request",
-        "effort/large",
-        "area/panel/timeseries"
-      ],
-      "assignees": [],
-      "comments": 17,
-      "createdAt": "2023-12-14T23:07:26Z",
-      "updatedAt": "2026-12-28T01:35:24Z"
-    },
-    {
-      "number": 125786,
-      "title": "@grafana/ui InteractiveTable leaks react-table types without re-exporting them",
-      "url": "https://github.com/grafana/grafana/issues/125786",
-      "author": "peterholmberg",
-      "labels": [
-        "type/bug",
-        "type/build-packaging",
-        "area/grafana/ui",
-        "automated-triage"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-06-02T08:05:37Z",
-      "updatedAt": "2026-12-27T21:16:22Z"
-    },
-    {
-      "number": 92633,
-      "title": "Dashboards: Pie chart tooltip values sort order don't work",
-      "url": "https://github.com/grafana/grafana/issues/92633",
-      "author": "rea1shane",
-      "labels": [
-        "type/bug",
-        "area/panel/piechart",
-        "area/tooltip",
-        "automated-triage"
-      ],
-      "assignees": [],
-      "comments": 9,
-      "createdAt": "2024-08-29T03:22:26Z",
-      "updatedAt": "2026-12-27T21:05:46Z"
-    },
-    {
-      "number": 59705,
-      "title": "metrics browser: Label values counter showing incorrect counts after selecting a label",
-      "url": "https://github.com/grafana/grafana/issues/59705",
-      "author": "gubjanos",
-      "labels": [
-        "type/bug",
-        "effort/small",
-        "prio/low",
-        "good first issue",
-        "area/query-editor"
-      ],
-      "assignees": [],
-      "comments": 9,
-      "createdAt": "2022-12-02T11:56:36Z",
-      "updatedAt": "2026-12-27T20:31:12Z"
+      "createdAt": "2026-12-28T12:39:54Z",
+      "updatedAt": "2026-12-28T12:42:56Z"
     }
   ],
   "pullRequests": [
@@ -690,7 +657,7 @@
       "login": "ryantxu",
       "avatarUrl": "https://avatars.githubusercontent.com/u/705951?v=4",
       "profileUrl": "https://github.com/ryantxu",
-      "contributions": 2286
+      "contributions": 2287
     },
     {
       "login": "marefr",

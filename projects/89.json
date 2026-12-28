@@ -8,30 +8,116 @@
   "githubRepo": "iptv-org/iptv",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T04:58:28.662Z",
+  "syncedAt": "2026-12-28T15:42:50.022Z",
   "stats": {
     "description": "Collection of publicly available IPTV channels from all over the world",
     "language": "TypeScript",
-    "stars": 147814,
+    "stars": 147859,
     "forks": 8824,
-    "openIssuesAndPrs": 4,
-    "openIssuesSampled": 2,
-    "openPrsSampled": 1,
+    "openIssuesAndPrs": 44,
+    "openIssuesSampled": 30,
+    "openPrsSampled": 0,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
     "contributorsCount": 15,
     "license": "Unlicense",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-28T00:25:08Z",
-    "updatedAt": "2026-12-28T04:57:26Z"
+    "pushedAt": "2026-12-28T12:14:40Z",
+    "updatedAt": "2026-12-28T15:38:13Z"
   },
   "issues": [
     {
-      "number": 63893,
-      "title": "Edit: Combate HD",
-      "url": "https://github.com/iptv-org/iptv/issues/63893",
-      "author": "jacksoncimarelli-ctrl",
+      "number": 63978,
+      "title": "Add: Cinema One Global SD",
+      "url": "https://github.com/iptv-org/iptv/issues/63978",
+      "author": "RaGe1217",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T15:33:12Z",
+      "updatedAt": "2026-12-28T15:34:17Z"
+    },
+    {
+      "number": 63974,
+      "title": "Add: Sky Mix",
+      "url": "https://github.com/iptv-org/iptv/issues/63974",
+      "author": "sanadeihu",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T15:20:26Z",
+      "updatedAt": "2026-12-28T15:30:48Z"
+    },
+    {
+      "number": 63977,
+      "title": "Add: Channel 5 (United Kingdom) SD",
+      "url": "https://github.com/iptv-org/iptv/issues/63977",
+      "author": "RoqueDJ",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T15:28:15Z",
+      "updatedAt": "2026-12-28T15:29:20Z"
+    },
+    {
+      "number": 63976,
+      "title": "Add: Channel 4 (United Kingdom) UK",
+      "url": "https://github.com/iptv-org/iptv/issues/63976",
+      "author": "RoqueDJ",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T15:27:09Z",
+      "updatedAt": "2026-12-28T15:28:05Z"
+    },
+    {
+      "number": 63975,
+      "title": "Add: AMC Europe UK",
+      "url": "https://github.com/iptv-org/iptv/issues/63975",
+      "author": "RoqueDJ",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T15:22:22Z",
+      "updatedAt": "2026-12-28T15:23:29Z"
+    },
+    {
+      "number": 63972,
+      "title": "Add: AXN Asia",
+      "url": "https://github.com/iptv-org/iptv/issues/63972",
+      "author": "sanadeihu",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T15:16:08Z",
+      "updatedAt": "2026-12-28T15:17:30Z"
+    },
+    {
+      "number": 63971,
+      "title": "Edit: FITE 24/7 SD",
+      "url": "https://github.com/iptv-org/iptv/issues/63971",
+      "author": "RoqueDJ",
       "labels": [
         "approved",
         "streams:edit",
@@ -39,45 +125,363 @@
       ],
       "assignees": [],
       "comments": 0,
-      "createdAt": "2026-12-28T02:29:38Z",
-      "updatedAt": "2026-12-28T03:35:52Z"
+      "createdAt": "2026-12-28T15:12:12Z",
+      "updatedAt": "2026-12-28T15:16:21Z"
     },
     {
-      "number": 63892,
-      "title": "Edit: World Channel (KOCETV) to World Channel (SD)",
-      "url": "https://github.com/iptv-org/iptv/issues/63892",
-      "author": "mayorplayszoz",
+      "number": 63970,
+      "title": "Edit: FITE 24/7 SD",
+      "url": "https://github.com/iptv-org/iptv/issues/63970",
+      "author": "RoqueDJ",
       "labels": [
         "approved",
         "streams:edit",
         "check:passed"
       ],
       "assignees": [],
-      "comments": 2,
-      "createdAt": "2026-12-28T01:27:59Z",
-      "updatedAt": "2026-12-28T03:35:15Z"
-    }
-  ],
-  "pullRequests": [
+      "comments": 0,
+      "createdAt": "2026-12-28T15:11:22Z",
+      "updatedAt": "2026-12-28T15:12:21Z"
+    },
     {
-      "number": 63896,
-      "title": "Add CodeRabbit config limiting reviews to code",
-      "url": "https://github.com/iptv-org/iptv/pull/63896",
-      "author": "Dev-next-gen",
-      "draft": false,
-      "labels": [],
+      "number": 63968,
+      "title": "Add: PTV News",
+      "url": "https://github.com/iptv-org/iptv/issues/63968",
+      "author": "tahirhassaan",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
       "assignees": [],
-      "createdAt": "2026-12-28T04:25:20Z",
-      "updatedAt": "2026-12-28T04:43:56Z"
+      "comments": 0,
+      "createdAt": "2026-12-28T14:43:11Z",
+      "updatedAt": "2026-12-28T15:12:18Z"
+    },
+    {
+      "number": 63967,
+      "title": "Add: Ten Sports Pakistan",
+      "url": "https://github.com/iptv-org/iptv/issues/63967",
+      "author": "tahirhassaan",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T14:42:19Z",
+      "updatedAt": "2026-12-28T15:12:18Z"
+    },
+    {
+      "number": 63966,
+      "title": "Add: National Geographic",
+      "url": "https://github.com/iptv-org/iptv/issues/63966",
+      "author": "tahirhassaan",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T14:40:16Z",
+      "updatedAt": "2026-12-28T15:12:17Z"
+    },
+    {
+      "number": 63965,
+      "title": "Add: Discover Pakistan",
+      "url": "https://github.com/iptv-org/iptv/issues/63965",
+      "author": "tahirhassaan",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T14:39:30Z",
+      "updatedAt": "2026-12-28T15:12:17Z"
+    },
+    {
+      "number": 63964,
+      "title": "Add: PTV Sports",
+      "url": "https://github.com/iptv-org/iptv/issues/63964",
+      "author": "tahirhassaan",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T14:38:51Z",
+      "updatedAt": "2026-12-28T15:12:16Z"
+    },
+    {
+      "number": 63963,
+      "title": "Add: A Sports",
+      "url": "https://github.com/iptv-org/iptv/issues/63963",
+      "author": "tahirhassaan",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T14:33:34Z",
+      "updatedAt": "2026-12-28T15:12:16Z"
+    },
+    {
+      "number": 63962,
+      "title": "Add: PTV Home",
+      "url": "https://github.com/iptv-org/iptv/issues/63962",
+      "author": "tahirhassaan",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T14:32:58Z",
+      "updatedAt": "2026-12-28T15:12:15Z"
+    },
+    {
+      "number": 63961,
+      "title": "Add: PTV Global",
+      "url": "https://github.com/iptv-org/iptv/issues/63961",
+      "author": "tahirhassaan",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T14:32:17Z",
+      "updatedAt": "2026-12-28T15:12:15Z"
+    },
+    {
+      "number": 63960,
+      "title": "Add: Kay2",
+      "url": "https://github.com/iptv-org/iptv/issues/63960",
+      "author": "tahirhassaan",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T14:31:33Z",
+      "updatedAt": "2026-12-28T15:12:14Z"
+    },
+    {
+      "number": 63959,
+      "title": "Add: HUM Sitaray",
+      "url": "https://github.com/iptv-org/iptv/issues/63959",
+      "author": "tahirhassaan",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T14:30:54Z",
+      "updatedAt": "2026-12-28T15:12:13Z"
+    },
+    {
+      "number": 63958,
+      "title": "Add: Express Entertainment",
+      "url": "https://github.com/iptv-org/iptv/issues/63958",
+      "author": "tahirhassaan",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T14:30:10Z",
+      "updatedAt": "2026-12-28T15:12:13Z"
+    },
+    {
+      "number": 63957,
+      "title": "Add: AVT Khyber",
+      "url": "https://github.com/iptv-org/iptv/issues/63957",
+      "author": "tahirhassaan",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T14:29:12Z",
+      "updatedAt": "2026-12-28T15:12:12Z"
+    },
+    {
+      "number": 63956,
+      "title": "Add: Saudi TV",
+      "url": "https://github.com/iptv-org/iptv/issues/63956",
+      "author": "tahirhassaan",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T14:28:31Z",
+      "updatedAt": "2026-12-28T15:12:12Z"
+    },
+    {
+      "number": 63955,
+      "title": "Add: Dunya News",
+      "url": "https://github.com/iptv-org/iptv/issues/63955",
+      "author": "tahirhassaan",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T14:27:45Z",
+      "updatedAt": "2026-12-28T15:12:11Z"
+    },
+    {
+      "number": 63954,
+      "title": "Add: ARY News",
+      "url": "https://github.com/iptv-org/iptv/issues/63954",
+      "author": "tahirhassaan",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T14:22:06Z",
+      "updatedAt": "2026-12-28T15:12:11Z"
+    },
+    {
+      "number": 63953,
+      "title": "Add: Geo News",
+      "url": "https://github.com/iptv-org/iptv/issues/63953",
+      "author": "tahirhassaan",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T14:20:52Z",
+      "updatedAt": "2026-12-28T15:12:10Z"
+    },
+    {
+      "number": 63952,
+      "title": "Add: MTV 00s UK (Old Replays)",
+      "url": "https://github.com/iptv-org/iptv/issues/63952",
+      "author": "ChoPsyer",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-28T14:01:40Z",
+      "updatedAt": "2026-12-28T14:04:26Z"
+    },
+    {
+      "number": 63944,
+      "title": "Report: Polish Stream Reports.",
+      "url": "https://github.com/iptv-org/iptv/issues/63944",
+      "author": "BlueyFan306",
+      "labels": [
+        "approved",
+        "streams:remove",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 3,
+      "createdAt": "2026-12-28T13:47:28Z",
+      "updatedAt": "2026-12-28T14:02:21Z"
+    },
+    {
+      "number": 63934,
+      "title": "Add: Comedy Central (Romania) SD",
+      "url": "https://github.com/iptv-org/iptv/issues/63934",
+      "author": "ChoPsyer",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T11:40:49Z",
+      "updatedAt": "2026-12-28T13:18:39Z"
+    },
+    {
+      "number": 63933,
+      "title": "Add: Pro Cinema SD",
+      "url": "https://github.com/iptv-org/iptv/issues/63933",
+      "author": "ChoPsyer",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T11:39:21Z",
+      "updatedAt": "2026-12-28T13:18:38Z"
+    },
+    {
+      "number": 63932,
+      "title": "Add: Digi Sport 4 SD",
+      "url": "https://github.com/iptv-org/iptv/issues/63932",
+      "author": "ChoPsyer",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T11:27:41Z",
+      "updatedAt": "2026-12-28T13:18:33Z"
+    },
+    {
+      "number": 63931,
+      "title": "Add: Digi Sport 3 (Romania) SD",
+      "url": "https://github.com/iptv-org/iptv/issues/63931",
+      "author": "ChoPsyer",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T11:26:49Z",
+      "updatedAt": "2026-12-28T13:18:33Z"
     }
   ],
+  "pullRequests": [],
   "assignedCoders": [],
   "contributors": [
     {
       "login": "freearhey",
       "avatarUrl": "https://avatars.githubusercontent.com/u/7253922?v=4",
       "profileUrl": "https://github.com/freearhey",
-      "contributions": 8582
+      "contributions": 8583
     },
     {
       "login": "BellezaEmporium",
@@ -89,7 +493,7 @@
       "login": "iptv-bot[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/117246?v=4",
       "profileUrl": "https://github.com/apps/iptv-bot",
-      "contributions": 3768
+      "contributions": 3770
     },
     {
       "login": "Dum4G",
