@@ -5,14 +5,15 @@
   "name": "Design Collaboration Tool (Figma Clone)",
   "repo": "tldraw/tldraw",
   "url": "https://github.com/tldraw/tldraw",
+  "description": "Collaborative infinite-canvas design and diagramming tool with real-time multiplayer.",
   "githubRepo": "tldraw/tldraw",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:50.447Z",
+  "syncedAt": "2026-12-28T16:27:22.097Z",
   "stats": {
     "description": "Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK.",
     "language": "TypeScript",
-    "stars": 51982,
+    "stars": 51983,
     "forks": 3656,
     "openIssuesAndPrs": 464,
     "openIssuesSampled": 29,
@@ -24,7 +25,7 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-23T17:44:26Z",
-    "updatedAt": "2026-12-28T14:13:50Z"
+    "updatedAt": "2026-12-28T15:55:34Z"
   },
   "issues": [
     {

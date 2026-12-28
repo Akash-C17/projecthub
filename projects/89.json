@@ -5,16 +5,17 @@
   "name": "Gaming Platform",
   "repo": "iptv-org/iptv",
   "url": "https://github.com/iptv-org/iptv",
+  "description": "Media and streaming directory aggregator supporting live playlists and channels.",
   "githubRepo": "iptv-org/iptv",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:50.022Z",
+  "syncedAt": "2026-12-28T16:27:21.911Z",
   "stats": {
     "description": "Collection of publicly available IPTV channels from all over the world",
     "language": "TypeScript",
-    "stars": 147859,
+    "stars": 147861,
     "forks": 8824,
-    "openIssuesAndPrs": 44,
+    "openIssuesAndPrs": 45,
     "openIssuesSampled": 30,
     "openPrsSampled": 0,
     "goodFirstIssueCount": 0,
@@ -24,22 +25,81 @@
     "defaultBranch": "master",
     "archived": false,
     "pushedAt": "2026-12-28T12:14:40Z",
-    "updatedAt": "2026-12-28T15:38:13Z"
+    "updatedAt": "2026-12-28T15:52:50Z"
   },
   "issues": [
     {
-      "number": 63978,
-      "title": "Add: Cinema One Global SD",
-      "url": "https://github.com/iptv-org/iptv/issues/63978",
-      "author": "RaGe1217",
+      "number": 63976,
+      "title": "Add: Channel 4 (United Kingdom) UK",
+      "url": "https://github.com/iptv-org/iptv/issues/63976",
+      "author": "RoqueDJ",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T15:27:09Z",
+      "updatedAt": "2026-12-28T16:02:10Z"
+    },
+    {
+      "number": 63975,
+      "title": "Add: AMC Europe UK",
+      "url": "https://github.com/iptv-org/iptv/issues/63975",
+      "author": "RoqueDJ",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-28T15:22:22Z",
+      "updatedAt": "2026-12-28T16:01:15Z"
+    },
+    {
+      "number": 63914,
+      "title": "Report: Disney Channel (Hungary) SD",
+      "url": "https://github.com/iptv-org/iptv/issues/63914",
+      "author": "kosinskialex411-debug",
+      "labels": [
+        "approved",
+        "streams:remove",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-28T10:57:16Z",
+      "updatedAt": "2026-12-28T15:58:24Z"
+    },
+    {
+      "number": 63980,
+      "title": "Add: Really (United Kingdom) SD",
+      "url": "https://github.com/iptv-org/iptv/issues/63980",
+      "author": "benmoussariadh02-cmyk",
       "labels": [
         "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
-      "createdAt": "2026-12-28T15:33:12Z",
-      "updatedAt": "2026-12-28T15:34:17Z"
+      "createdAt": "2026-12-28T15:52:26Z",
+      "updatedAt": "2026-12-28T15:53:11Z"
+    },
+    {
+      "number": 63979,
+      "title": "Add: E4 (United Kingdom) SD",
+      "url": "https://github.com/iptv-org/iptv/issues/63979",
+      "author": "benmoussariadh02-cmyk",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T15:50:46Z",
+      "updatedAt": "2026-12-28T15:51:59Z"
     },
     {
       "number": 63974,
@@ -69,34 +129,6 @@
       "comments": 0,
       "createdAt": "2026-12-28T15:28:15Z",
       "updatedAt": "2026-12-28T15:29:20Z"
-    },
-    {
-      "number": 63976,
-      "title": "Add: Channel 4 (United Kingdom) UK",
-      "url": "https://github.com/iptv-org/iptv/issues/63976",
-      "author": "RoqueDJ",
-      "labels": [
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T15:27:09Z",
-      "updatedAt": "2026-12-28T15:28:05Z"
-    },
-    {
-      "number": 63975,
-      "title": "Add: AMC Europe UK",
-      "url": "https://github.com/iptv-org/iptv/issues/63975",
-      "author": "RoqueDJ",
-      "labels": [
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T15:22:22Z",
-      "updatedAt": "2026-12-28T15:23:29Z"
     },
     {
       "number": 63972,
@@ -442,36 +474,6 @@
       "comments": 0,
       "createdAt": "2026-12-28T11:39:21Z",
       "updatedAt": "2026-12-28T13:18:38Z"
-    },
-    {
-      "number": 63932,
-      "title": "Add: Digi Sport 4 SD",
-      "url": "https://github.com/iptv-org/iptv/issues/63932",
-      "author": "ChoPsyer",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T11:27:41Z",
-      "updatedAt": "2026-12-28T13:18:33Z"
-    },
-    {
-      "number": 63931,
-      "title": "Add: Digi Sport 3 (Romania) SD",
-      "url": "https://github.com/iptv-org/iptv/issues/63931",
-      "author": "ChoPsyer",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T11:26:49Z",
-      "updatedAt": "2026-12-28T13:18:33Z"
     }
   ],
   "pullRequests": [],

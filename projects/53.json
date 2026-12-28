@@ -5,10 +5,11 @@
   "name": "Photo Sharing Platform",
   "repo": "safak/youtube/tree/instagram-clone",
   "url": "https://github.com/safak/youtube/tree/instagram-clone",
+  "description": "Photo-sharing social app with image uploads, feeds, likes, and user profiles.",
   "githubRepo": "safak/youtube",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:46.635Z",
+  "syncedAt": "2026-12-28T16:27:18.770Z",
   "stats": {
     "description": null,
     "language": "CSS",

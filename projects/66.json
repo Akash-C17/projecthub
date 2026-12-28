@@ -5,10 +5,11 @@
   "name": "Full E-Commerce Platform (Amazon Clone)",
   "repo": "basir/amazona",
   "url": "https://github.com/basir/amazona",
+  "description": "Full-stack e-commerce marketplace with product reviews, cart, payments, and admin panel.",
   "githubRepo": "basir/amazona",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:48.027Z",
+  "syncedAt": "2026-12-28T16:27:19.942Z",
   "stats": {
     "description": "Build Ecommerce Like Amazon By MERN Stack",
     "language": "JavaScript",

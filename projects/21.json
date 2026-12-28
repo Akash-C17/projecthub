@@ -5,10 +5,11 @@
   "name": "Documentation Platform",
   "repo": "facebook/docusaurus",
   "url": "https://github.com/facebook/docusaurus",
+  "description": "Static documentation site generator with versioned docs, search, and MDX support.",
   "githubRepo": "facebook/docusaurus",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:43.051Z",
+  "syncedAt": "2026-12-28T16:27:15.623Z",
   "stats": {
     "description": "Easy to maintain open source documentation websites.",
     "language": "TypeScript",

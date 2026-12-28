@@ -5,17 +5,18 @@
   "name": "Calendar Scheduling App",
   "repo": "calendso/calendso",
   "url": "https://github.com/calendso/calendso",
+  "description": "Open-source scheduling and calendar booking platform with time-zone support.",
   "githubRepo": "calendso/calendso",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:45.152Z",
+  "syncedAt": "2026-12-28T16:27:17.507Z",
   "stats": {
     "description": "Scheduling infrastructure for absolutely everyone.",
     "language": "TypeScript",
-    "stars": 51156,
-    "forks": 16038,
-    "openIssuesAndPrs": 1789,
-    "openIssuesSampled": 6,
+    "stars": 51157,
+    "forks": 16039,
+    "openIssuesAndPrs": 1790,
+    "openIssuesSampled": 5,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 3,
@@ -24,7 +25,7 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-25T12:21:41Z",
-    "updatedAt": "2026-12-28T15:38:49Z"
+    "updatedAt": "2026-12-28T16:23:04Z"
   },
   "issues": [
     {
@@ -34,9 +35,9 @@
       "author": "minfengl289-svg",
       "labels": [],
       "assignees": [],
-      "comments": 0,
+      "comments": 1,
       "createdAt": "2026-12-28T14:45:37Z",
-      "updatedAt": "2026-12-28T14:45:37Z"
+      "updatedAt": "2026-12-28T16:12:47Z"
     },
     {
       "number": 28668,
@@ -88,20 +89,6 @@
       "comments": 0,
       "createdAt": "2026-12-26T16:50:23Z",
       "updatedAt": "2026-12-26T16:50:23Z"
-    },
-    {
-      "number": 30819,
-      "title": "Add comprehensive API security guidelines and AI agent instructions",
-      "url": "https://github.com/calcom/cal.diy/issues/30819",
-      "author": "pradeep99909",
-      "labels": [
-        "✨ feature",
-        "🚨 needs approval"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-26T14:02:26Z",
-      "updatedAt": "2026-12-26T15:21:00Z"
     }
   ],
   "pullRequests": [

@@ -5,10 +5,11 @@
   "name": "Kanban Board",
   "repo": "rcdexta/react-trello",
   "url": "https://github.com/rcdexta/react-trello",
+  "description": "Interactive Kanban board component with drag-and-drop columns and task cards.",
   "githubRepo": "rcdexta/react-trello",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:49.420Z",
+  "syncedAt": "2026-12-28T16:27:21.357Z",
   "stats": {
     "description": "Pluggable components to add a kanban board to your application",
     "language": "JavaScript",

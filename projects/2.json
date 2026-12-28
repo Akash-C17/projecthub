@@ -5,10 +5,11 @@
   "name": "Quiz Application",
   "repo": "safak/youtube/tree/quiz-app",
   "url": "https://github.com/safak/youtube/tree/quiz-app",
+  "description": "Interactive quiz web app with timed questions, score tracking, and instant feedback.",
   "githubRepo": "safak/youtube",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:41.491Z",
+  "syncedAt": "2026-12-28T16:27:14.374Z",
   "stats": {
     "description": null,
     "language": "CSS",

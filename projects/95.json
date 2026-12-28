@@ -5,10 +5,11 @@
   "name": "Two-Factor Authentication System",
   "repo": "google/google-authenticator",
   "url": "https://github.com/google/google-authenticator",
+  "description": "Two-factor authentication (2FA) TOTP generator and verification reference.",
   "githubRepo": "google/google-authenticator",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:50.939Z",
+  "syncedAt": "2026-12-28T16:27:22.723Z",
   "stats": {
     "description": "Open source version of Google Authenticator (except the Android app)",
     "language": "Java",

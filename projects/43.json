@@ -5,10 +5,11 @@
   "name": "Invoice Management System",
   "repo": "invoiceninja/invoiceninja",
   "url": "https://github.com/invoiceninja/invoiceninja",
+  "description": "Invoicing and billing platform with client management, PDF invoices, and payment tracking.",
   "githubRepo": "invoiceninja/invoiceninja",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:45.462Z",
+  "syncedAt": "2026-12-28T16:27:17.708Z",
   "stats": {
     "description": "A source-available invoice, quote, project and time-tracking app built with Laravel",
     "language": "PHP",

@@ -5,10 +5,11 @@
   "name": "Delivery Route Optimizer",
   "repo": "VROOM-Project/vroom",
   "url": "https://github.com/VROOM-Project/vroom",
+  "description": "Vehicle routing optimization engine for multi-stop delivery scheduling.",
   "githubRepo": "VROOM-Project/vroom",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:51.373Z",
+  "syncedAt": "2026-12-28T16:27:23.434Z",
   "stats": {
     "description": "Vehicle Routing Open-source Optimization Machine",
     "language": "C++",

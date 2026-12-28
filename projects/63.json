@@ -5,14 +5,15 @@
   "name": "API Testing Tool (Postman Clone)",
   "repo": "hoppscotch/hoppscotch",
   "url": "https://github.com/hoppscotch/hoppscotch",
+  "description": "Open-source API development and testing client supporting REST, GraphQL, and WebSockets.",
   "githubRepo": "hoppscotch/hoppscotch",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:47.689Z",
+  "syncedAt": "2026-12-28T16:27:19.755Z",
   "stats": {
     "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
     "language": "TypeScript",
-    "stars": 81234,
+    "stars": 81235,
     "forks": 6354,
     "openIssuesAndPrs": 1034,
     "openIssuesSampled": 9,
@@ -24,7 +25,7 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-28T13:55:09Z",
-    "updatedAt": "2026-12-28T15:41:59Z"
+    "updatedAt": "2026-12-28T16:10:55Z"
   },
   "issues": [
     {

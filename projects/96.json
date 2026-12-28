@@ -5,10 +5,11 @@
   "name": "Image Recognition App",
   "repo": "tensorflow/tfjs-examples",
   "url": "https://github.com/tensorflow/tfjs-examples",
+  "description": "Browser-based image recognition and machine learning examples using TensorFlow.js.",
   "githubRepo": "tensorflow/tfjs-examples",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:50.965Z",
+  "syncedAt": "2026-12-28T16:27:22.947Z",
   "stats": {
     "description": "Examples built with TensorFlow.js",
     "language": "JavaScript",

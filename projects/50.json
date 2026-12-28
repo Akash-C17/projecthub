@@ -5,10 +5,11 @@
   "name": "CRM Application",
   "repo": "cortezaproject/corteza-server",
   "url": "https://github.com/cortezaproject/corteza-server",
+  "description": "Low-code CRM platform for managing leads, contacts, workflows, and team permissions.",
   "githubRepo": "cortezaproject/corteza-server",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:46.429Z",
+  "syncedAt": "2026-12-28T16:27:18.611Z",
   "stats": {
     "description": "Low-code platform",
     "language": "Go",

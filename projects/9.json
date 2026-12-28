@@ -5,10 +5,11 @@
   "name": "Weather Application",
   "repo": "adrianhajdin/project_weather_app",
   "url": "https://github.com/adrianhajdin/project_weather_app",
+  "description": "Weather forecast web app displaying current conditions and multi-day outlooks by city.",
   "githubRepo": "adrianhajdin/project_weather_app",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:41.933Z",
+  "syncedAt": "2026-12-28T16:27:14.676Z",
   "stats": {
     "description": null,
     "language": "JavaScript",

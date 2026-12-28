@@ -5,10 +5,11 @@
   "name": "Notion Clone",
   "repo": "konstantinmuenster/notion-clone",
   "url": "https://github.com/konstantinmuenster/notion-clone",
+  "description": "Block-based workspace and note-taking app with nested pages and rich editing.",
   "githubRepo": "konstantinmuenster/notion-clone",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:49.351Z",
+  "syncedAt": "2026-12-28T16:27:21.031Z",
   "stats": {
     "description": "Edit Notes like in Notion.so. Full-Stack App using React/Express.",
     "language": "JavaScript",

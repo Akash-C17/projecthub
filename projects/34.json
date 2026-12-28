@@ -5,10 +5,11 @@
   "name": "Real-Time Chat Application",
   "repo": "adrianhajdin/project_chat_application",
   "url": "https://github.com/adrianhajdin/project_chat_application",
+  "description": "Real-time chat app powered by WebSockets with rooms, typing status, and instant messaging.",
   "githubRepo": "adrianhajdin/project_chat_application",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:44.714Z",
+  "syncedAt": "2026-12-28T16:27:16.980Z",
   "stats": {
     "description": "This is a code repository for the corresponding YouTube video. In this tutorial we are going to build and deploy a real time chat application. Covered topics: React.js, Node.js, Express.js, and Socket.io.",
     "language": "JavaScript",

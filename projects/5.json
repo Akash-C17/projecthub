@@ -5,10 +5,11 @@
   "name": "Blog Platform (Medium Clone)",
   "repo": "gothinkster/realworld",
   "url": "https://github.com/gothinkster/realworld",
+  "description": "Full-stack blogging platform (RealWorld spec) with articles, tags, comments, and user profiles.",
   "githubRepo": "gothinkster/realworld",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:41.493Z",
+  "syncedAt": "2026-12-28T16:27:14.376Z",
   "stats": {
     "description": "\"The mother of all demo apps\" — Exemplary fullstack Medium.com clone powered by React, Angular, Node, Django, and many more",
     "language": "TypeScript",

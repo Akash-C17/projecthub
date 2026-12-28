@@ -5,10 +5,11 @@
   "name": "Travel Planner App",
   "repo": "adrianhajdin/project_travel_advisor",
   "url": "https://github.com/adrianhajdin/project_travel_advisor",
+  "description": "Travel planner app combining map pins, local ratings, and trip itinerary suggestions.",
   "githubRepo": "adrianhajdin/project_travel_advisor",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:45.644Z",
+  "syncedAt": "2026-12-28T16:27:17.870Z",
   "stats": {
     "description": "Tutorial created in collaboration with Enyel Sequeira, taught by JavaScript Mastery.",
     "language": "JavaScript",

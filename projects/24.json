@@ -5,10 +5,11 @@
   "name": "Quiz Game Multiplayer",
   "repo": "adrianhajdin/project_corona_tracker",
   "url": "https://github.com/adrianhajdin/project_corona_tracker",
+  "description": "Interactive data tracker and quiz-style dashboard with live chart visualizations.",
   "githubRepo": "adrianhajdin/project_corona_tracker",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:43.601Z",
+  "syncedAt": "2026-12-28T16:27:16.089Z",
   "stats": {
     "description": "This is a code repository for the corresponding YouTube video. In this tutorial, we are going to build and deploy a corona tracker application. Covered topics: React.js, Chart.js, Material UI, and much more.",
     "language": "JavaScript",

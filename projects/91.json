@@ -5,10 +5,11 @@
   "name": "SMS Marketing Platform",
   "repo": "plivo/plivo-examples-node",
   "url": "https://github.com/plivo/plivo-examples-node",
+  "description": "SMS marketing and messaging integration toolkit for campaigns and notifications.",
   "githubRepo": "plivo/plivo-examples-node",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:50.143Z",
+  "syncedAt": "2026-12-28T16:27:22.059Z",
   "stats": {
     "description": "Plivo node.js examples",
     "language": "JavaScript",

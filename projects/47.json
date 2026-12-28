@@ -5,10 +5,11 @@
   "name": "Real Estate Listing Platform",
   "repo": "safak/youtube/tree/real-estate-app",
   "url": "https://github.com/safak/youtube/tree/real-estate-app",
+  "description": "Real estate marketplace with property listings, map search, and agent contact.",
   "githubRepo": "safak/youtube",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:45.722Z",
+  "syncedAt": "2026-12-28T16:27:17.934Z",
   "stats": {
     "description": null,
     "language": "CSS",

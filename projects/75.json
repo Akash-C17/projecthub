@@ -5,10 +5,11 @@
   "name": "Spotify Clone",
   "repo": "JL978/spotify-clone-client",
   "url": "https://github.com/JL978/spotify-clone-client",
+  "description": "Music streaming web player with playlists, track search, and playback controls.",
   "githubRepo": "JL978/spotify-clone-client",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:48.672Z",
+  "syncedAt": "2026-12-28T16:27:20.711Z",
   "stats": {
     "description": "A ReactJS clone application of the popular Spotify music streaming service. This application utilizes the Spotify API and the Spotify Web Playback SDK",
     "language": "JavaScript",

@@ -5,17 +5,18 @@
   "name": "Data Visualization Dashboard",
   "repo": "apache/superset",
   "url": "https://github.com/apache/superset",
+  "description": "Business intelligence and data visualization platform with SQL Lab and interactive charts.",
   "githubRepo": "apache/superset",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:47.795Z",
+  "syncedAt": "2026-12-28T16:27:19.770Z",
   "stats": {
     "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
     "language": "Python",
     "stars": 76160,
-    "forks": 18782,
-    "openIssuesAndPrs": 550,
-    "openIssuesSampled": 1,
+    "forks": 18783,
+    "openIssuesAndPrs": 573,
+    "openIssuesSampled": 0,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -23,22 +24,10 @@
     "license": "Apache-2.0",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-28T15:40:16Z",
+    "pushedAt": "2026-12-28T15:44:58Z",
     "updatedAt": "2026-12-28T15:37:05Z"
   },
-  "issues": [
-    {
-      "number": 48854,
-      "title": "feat(reports): add export and import for alerts and reports",
-      "url": "https://github.com/apache/superset/issues/48854",
-      "author": "Raman-Katiyar",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T15:04:18Z",
-      "updatedAt": "2026-12-28T15:04:18Z"
-    }
-  ],
+  "issues": [],
   "pullRequests": [
     {
       "number": 35613,

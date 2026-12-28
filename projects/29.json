@@ -5,10 +5,11 @@
   "name": "Job Board Platform",
   "repo": "safak/youtube/tree/job-board",
   "url": "https://github.com/safak/youtube/tree/job-board",
+  "description": "Job board web app for posting openings, filtering roles, and submitting applications.",
   "githubRepo": "safak/youtube",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:44.079Z",
+  "syncedAt": "2026-12-28T16:27:16.661Z",
   "stats": {
     "description": null,
     "language": "CSS",

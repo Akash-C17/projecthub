@@ -5,10 +5,11 @@
   "name": "Map Visualization Tool",
   "repo": "uber/kepler.gl",
   "url": "https://github.com/uber/kepler.gl",
+  "description": "Geospatial data visualization tool for rendering large-scale interactive map layers.",
   "githubRepo": "uber/kepler.gl",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:43.386Z",
+  "syncedAt": "2026-12-28T16:27:15.782Z",
   "stats": {
     "description": "Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets.",
     "language": "TypeScript",
@@ -553,6 +554,28 @@
       "updatedAt": "2026-12-10T08:28:50Z"
     },
     {
+      "number": 5069,
+      "title": "fix(types): let subclasses rename the 3D layer",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5069",
+      "author": "igorDykhta",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-28T15:30:53Z",
+      "updatedAt": "2026-12-28T16:02:55Z"
+    },
+    {
+      "number": 5068,
+      "title": "feat(legend): tell the layer header when the legend is read-only",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5068",
+      "author": "igorDykhta",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-28T15:30:50Z",
+      "updatedAt": "2026-12-28T16:02:58Z"
+    },
+    {
       "number": 5067,
       "title": "fix(jupyter): apply a config assigned to a displayed map",
       "url": "https://github.com/keplergl/kepler.gl/pull/5067",
@@ -569,29 +592,7 @@
         }
       ],
       "createdAt": "2026-12-28T14:56:24Z",
-      "updatedAt": "2026-12-28T15:26:20Z"
-    },
-    {
-      "number": 5068,
-      "title": "feat(legend): tell the layer header when the legend is read-only",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5068",
-      "author": "igorDykhta",
-      "draft": false,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-12-28T15:30:50Z",
-      "updatedAt": "2026-12-28T15:32:44Z"
-    },
-    {
-      "number": 5069,
-      "title": "fix(types): let subclasses rename the 3D layer",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5069",
-      "author": "igorDykhta",
-      "draft": false,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-12-28T15:30:53Z",
-      "updatedAt": "2026-12-28T15:32:44Z"
+      "updatedAt": "2026-12-28T16:03:01Z"
     }
   ],
   "assignedCoders": [
@@ -621,7 +622,7 @@
       "login": "igorDykhta",
       "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
       "profileUrl": "https://github.com/igorDykhta",
-      "contributions": 1824
+      "contributions": 1825
     },
     {
       "login": "heshan0131",

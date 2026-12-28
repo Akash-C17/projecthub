@@ -5,10 +5,11 @@
   "name": "Cryptocurrency Dashboard",
   "repo": "adrianhajdin/project_cryptoverse",
   "url": "https://github.com/adrianhajdin/project_cryptoverse",
+  "description": "Cryptocurrency market dashboard tracking live coin prices, charts, and news.",
   "githubRepo": "adrianhajdin/project_cryptoverse",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:45.382Z",
+  "syncedAt": "2026-12-28T16:27:17.639Z",
   "stats": {
     "description": "Cryptocurrency App powered by RapidAPI",
     "language": "JavaScript",

@@ -5,10 +5,11 @@
   "name": "Airbnb Clone",
   "repo": "safak/youtube/tree/airbnb-clone",
   "url": "https://github.com/safak/youtube/tree/airbnb-clone",
+  "description": "Vacation rental marketplace with property search, date pickers, and host listings.",
   "githubRepo": "safak/youtube",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:48.906Z",
+  "syncedAt": "2026-12-28T16:27:20.825Z",
   "stats": {
     "description": null,
     "language": "CSS",

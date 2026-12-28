@@ -5,10 +5,11 @@
   "name": "Newsletter Platform",
   "repo": "TryGhost/Ghost",
   "url": "https://github.com/TryGhost/Ghost",
+  "description": "Publishing and newsletter platform with subscriber management and scheduled posts.",
   "githubRepo": "TryGhost/Ghost",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:42.939Z",
+  "syncedAt": "2026-12-28T16:27:15.544Z",
   "stats": {
     "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
     "language": "TypeScript",
@@ -23,7 +24,7 @@
     "license": "MIT",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-28T05:11:21Z",
+    "pushedAt": "2026-12-28T15:48:32Z",
     "updatedAt": "2026-12-28T12:41:32Z"
   },
   "issues": [

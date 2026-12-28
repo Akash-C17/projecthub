@@ -5,10 +5,11 @@
   "name": "Wiki System",
   "repo": "Requarks/wiki",
   "url": "https://github.com/Requarks/wiki",
+  "description": "Collaborative wiki engine with markdown editing, page history, and access control.",
   "githubRepo": "Requarks/wiki",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:43.013Z",
+  "syncedAt": "2026-12-28T16:27:15.587Z",
   "stats": {
     "description": "Wiki.js | Next Generation Open Source Wiki",
     "language": "TypeScript",
@@ -23,7 +24,7 @@
     "license": "AGPL-3.0",
     "defaultBranch": "scarlett",
     "archived": false,
-    "pushedAt": "2026-12-28T15:39:27Z",
+    "pushedAt": "2026-12-28T15:59:34Z",
     "updatedAt": "2026-12-28T11:02:41Z"
   },
   "issues": [
@@ -46,7 +47,7 @@
       "login": "NGPixel",
       "avatarUrl": "https://avatars.githubusercontent.com/u/15522395?v=4",
       "profileUrl": "https://github.com/NGPixel",
-      "contributions": 2548
+      "contributions": 2550
     },
     {
       "login": "regevbr",

@@ -5,10 +5,11 @@
   "name": "Instagram Clone",
   "repo": "safak/youtube/tree/mern-social-app",
   "url": "https://github.com/safak/youtube/tree/mern-social-app",
+  "description": "Social photo-sharing app with user feeds, follows, likes, and profile galleries.",
   "githubRepo": "safak/youtube",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:44.511Z",
+  "syncedAt": "2026-12-28T16:27:16.829Z",
   "stats": {
     "description": null,
     "language": "CSS",

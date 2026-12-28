@@ -5,10 +5,11 @@
   "name": "Music Streaming App",
   "repo": "muhammederdem/mini-player",
   "url": "https://github.com/muhammederdem/mini-player",
+  "description": "Interactive audio player with waveform/progress controls, album art, and queue support.",
   "githubRepo": "muhammederdem/mini-player",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:48.720Z",
+  "syncedAt": "2026-12-28T16:27:20.726Z",
   "stats": {
     "description": null,
     "language": "HTML",

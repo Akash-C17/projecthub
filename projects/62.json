@@ -5,17 +5,18 @@
   "name": "CMS Platform (WordPress Alternative)",
   "repo": "strapi/strapi",
   "url": "https://github.com/strapi/strapi",
+  "description": "Headless CMS platform with customizable content types, REST/GraphQL APIs, and roles.",
   "githubRepo": "strapi/strapi",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:47.686Z",
+  "syncedAt": "2026-12-28T16:27:19.748Z",
   "stats": {
     "description": "🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
     "language": "TypeScript",
     "stars": 73664,
     "forks": 9980,
-    "openIssuesAndPrs": 535,
-    "openIssuesSampled": 2,
+    "openIssuesAndPrs": 533,
+    "openIssuesSampled": 3,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 2,
@@ -23,10 +24,27 @@
     "license": "NOASSERTION",
     "defaultBranch": "develop",
     "archived": false,
-    "pushedAt": "2026-12-28T15:14:57Z",
+    "pushedAt": "2026-12-28T15:57:19Z",
     "updatedAt": "2026-12-28T14:37:11Z"
   },
   "issues": [
+    {
+      "number": 28531,
+      "title": "Using media library to add or edit image in content entry freezes page",
+      "url": "https://github.com/strapi/strapi/issues/28531",
+      "author": "wokalamps",
+      "labels": [
+        "issue: bug",
+        "severity: medium",
+        "source: core:admin",
+        "status: pending reproduction",
+        "version: 5"
+      ],
+      "assignees": [],
+      "comments": 18,
+      "createdAt": "2026-11-09T12:22:56Z",
+      "updatedAt": "2026-12-28T16:06:46Z"
+    },
     {
       "number": 29238,
       "title": "Per-environment config arrays are merged by index into base config arrays",

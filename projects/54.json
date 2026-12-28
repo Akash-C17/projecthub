@@ -5,10 +5,11 @@
   "name": "Admin Dashboard",
   "repo": "flatlogic/sing-app-react",
   "url": "https://github.com/flatlogic/sing-app-react",
+  "description": "React admin dashboard template with analytics widgets, tables, and responsive navigation.",
   "githubRepo": "flatlogic/sing-app-react",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:46.639Z",
+  "syncedAt": "2026-12-28T16:27:18.778Z",
   "stats": {
     "description": "Sing App React - Admin Dashboard Template built with React",
     "language": "JavaScript",

@@ -5,16 +5,17 @@
   "name": "Chatbot Platform",
   "repo": "botpress/botpress",
   "url": "https://github.com/botpress/botpress",
+  "description": "Conversational chatbot builder with visual flow design and multi-channel deployment.",
   "githubRepo": "botpress/botpress",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:46.851Z",
+  "syncedAt": "2026-12-28T16:27:18.843Z",
   "stats": {
     "description": "Botpress is the AI agent platform for customer support. This repo holds the integrations, SDK, CLI and plugins.",
     "language": "TypeScript",
     "stars": 15037,
     "forks": 2286,
-    "openIssuesAndPrs": 43,
+    "openIssuesAndPrs": 44,
     "openIssuesSampled": 17,
     "openPrsSampled": 23,
     "goodFirstIssueCount": 0,
@@ -27,6 +28,17 @@
     "updatedAt": "2026-12-28T13:27:11Z"
   },
   "issues": [
+    {
+      "number": 15607,
+      "title": "OpenAI shuts down whisper-1 on February 26, 2027 (index.ts)",
+      "url": "https://github.com/botpress/botpress/issues/15607",
+      "author": "jameskomo",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T15:53:33Z",
+      "updatedAt": "2026-12-28T15:53:33Z"
+    },
     {
       "number": 15579,
       "title": "llmz build bundles a lodash-es copy covered by published advisories",
@@ -202,25 +214,6 @@
       "comments": 0,
       "createdAt": "2026-08-20T06:38:09Z",
       "updatedAt": "2026-08-20T06:38:09Z"
-    },
-    {
-      "number": 14180,
-      "title": "[Integrations/WhatsApp] Interactive list options should not have required description",
-      "url": "https://github.com/botpress/botpress/issues/14180",
-      "author": "Rudigus",
-      "labels": [
-        "investigating"
-      ],
-      "assignees": [
-        {
-          "login": "AugustDG",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/33916325?v=4",
-          "profileUrl": "https://github.com/AugustDG"
-        }
-      ],
-      "comments": 3,
-      "createdAt": "2025-09-02T12:35:11Z",
-      "updatedAt": "2026-07-03T19:33:38Z"
     }
   ],
   "pullRequests": [

@@ -5,10 +5,11 @@
   "name": "Video Conferencing App (Zoom Clone)",
   "repo": "CleverProgrammers/zoom-clone",
   "url": "https://github.com/CleverProgrammers/zoom-clone",
+  "description": "Video conferencing web app with WebRTC rooms, participant grid, and screen sharing.",
   "githubRepo": "CleverProgrammers/zoom-clone",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T15:42:48.781Z",
+  "syncedAt": "2026-12-28T16:27:20.729Z",
   "stats": {
     "description": null,
     "language": "JavaScript",
