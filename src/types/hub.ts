@@ -9,6 +9,7 @@ export interface ProjectItem {
   name: string;
   repo: string;
   url: string;
+  description?: string;
 }
 
 export interface IssueLabel {

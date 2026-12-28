@@ -66,7 +66,7 @@ export function ProjectDetailClient({
   const contributorsCount = snapStats?.contributorsCount ?? stats?.contributors;
   const language = snapStats?.language ?? stats?.language;
   const license = snapStats?.license ?? stats?.license;
-  const description = snapStats?.description ?? stats?.description;
+  const description = snapStats?.description ?? stats?.description ?? project.description;
 
   const newIssueUrl = ownerRepo
     ? `https://github.com/${ownerRepo}/issues/new?title=${encodeURIComponent(

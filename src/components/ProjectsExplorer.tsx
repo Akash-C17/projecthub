@@ -303,6 +303,12 @@ export function ProjectsExplorer({
                       {project.repo}
                     </p>
 
+                    {project.description && (
+                      <p className="mt-2 line-clamp-2 text-xs leading-relaxed text-zinc-600 dark:text-zinc-300">
+                        {project.description}
+                      </p>
+                    )}
+
                     {syncedMap[project.id]?.status === "ok" && syncedMap[project.id].stats && (
                       <div className="mt-3 flex flex-wrap gap-1.5 text-[10px] font-bold">
                         {syncedMap[project.id].stats!.language && (

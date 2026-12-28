@@ -5,7 +5,8 @@
     "difficulty": "Beginner",
     "name": "Online Bookstore",
     "repo": "DarkSoul26/bookstore-mern",
-    "url": "https://github.com/DarkSoul26/bookstore-mern"
+    "url": "https://github.com/DarkSoul26/bookstore-mern",
+    "description": "MERN e-commerce bookstore with catalog browsing, cart management, and checkout flows."
   },
   {
     "id": 2,
@@ -13,7 +14,8 @@
     "difficulty": "Beginner",
     "name": "Quiz Application",
     "repo": "safak/youtube/tree/quiz-app",
-    "url": "https://github.com/safak/youtube/tree/quiz-app"
+    "url": "https://github.com/safak/youtube/tree/quiz-app",
+    "description": "Interactive quiz web app with timed questions, score tracking, and instant feedback."
   },
   {
     "id": 3,
@@ -21,7 +23,8 @@
     "difficulty": "Beginner",
     "name": "Student Portal System",
     "repo": "mkkhedawat/student-management-system",
-    "url": "https://github.com/mkkhedawat/student-management-system"
+    "url": "https://github.com/mkkhedawat/student-management-system",
+    "description": "Student management portal for courses, attendance, grades, and profile records."
   },
   {
     "id": 4,
@@ -29,7 +32,8 @@
     "difficulty": "Beginner",
     "name": "Portfolio Builder",
     "repo": "cobidev/gatsby-simplefolio",
-    "url": "https://github.com/cobidev/gatsby-simplefolio"
+    "url": "https://github.com/cobidev/gatsby-simplefolio",
+    "description": "Developer portfolio generator with customizable sections, project cards, and resume links."
   },
   {
     "id": 5,
@@ -37,7 +41,8 @@
     "difficulty": "Beginner",
     "name": "Blog Platform (Medium Clone)",
     "repo": "gothinkster/realworld",
-    "url": "https://github.com/gothinkster/realworld"
+    "url": "https://github.com/gothinkster/realworld",
+    "description": "Full-stack blogging platform (RealWorld spec) with articles, tags, comments, and user profiles."
   },
   {
     "id": 6,
@@ -45,7 +50,8 @@
     "difficulty": "Beginner",
     "name": "Recipe Sharing Platform",
     "repo": "machadop1407/recipe-site",
-    "url": "https://github.com/machadop1407/recipe-site"
+    "url": "https://github.com/machadop1407/recipe-site",
+    "description": "Recipe discovery and sharing app with ingredient lists, instructions, and search."
   },
   {
     "id": 7,
@@ -53,7 +59,8 @@
     "difficulty": "Beginner",
     "name": "Expense Tracker",
     "repo": "machadop1407/Expense-Tracker-Fullstack",
-    "url": "https://github.com/machadop1407/Expense-Tracker-Fullstack"
+    "url": "https://github.com/machadop1407/Expense-Tracker-Fullstack",
+    "description": "Personal expense tracker for logging income, categorizing spending, and viewing summaries."
   },
   {
     "id": 8,
@@ -61,7 +68,8 @@
     "difficulty": "Beginner",
     "name": "Fitness Tracker",
     "repo": "machadop1407/Fitness-Tracker-App",
-    "url": "https://github.com/machadop1407/Fitness-Tracker-App"
+    "url": "https://github.com/machadop1407/Fitness-Tracker-App",
+    "description": "Fitness and workout tracker for logging exercises, routines, and daily progress."
   },
   {
     "id": 9,
@@ -69,7 +77,8 @@
     "difficulty": "Beginner",
     "name": "Weather Application",
     "repo": "adrianhajdin/project_weather_app",
-    "url": "https://github.com/adrianhajdin/project_weather_app"
+    "url": "https://github.com/adrianhajdin/project_weather_app",
+    "description": "Weather forecast web app displaying current conditions and multi-day outlooks by city."
   },
   {
     "id": 10,
@@ -77,7 +86,8 @@
     "difficulty": "Beginner",
     "name": "News Aggregator",
     "repo": "machadop1407/News-App-Full-Stack",
-    "url": "https://github.com/machadop1407/News-App-Full-Stack"
+    "url": "https://github.com/machadop1407/News-App-Full-Stack",
+    "description": "News aggregator app pulling headlines by category with article previews and search."
   },
   {
     "id": 11,
@@ -85,7 +95,8 @@
     "difficulty": "Beginner",
     "name": "Meme Generator",
     "repo": "R3l3nt1ss/Meme_Api",
-    "url": "https://github.com/R3l3nt1ss/Meme_Api"
+    "url": "https://github.com/R3l3nt1ss/Meme_Api",
+    "description": "Meme generator and API client for creating and sharing custom captioned images."
   },
   {
     "id": 12,
@@ -93,7 +104,8 @@
     "difficulty": "Beginner",
     "name": "Authentication System (OAuth)",
     "repo": "sahat/hackathon-starter",
-    "url": "https://github.com/sahat/hackathon-starter"
+    "url": "https://github.com/sahat/hackathon-starter",
+    "description": "Boilerplate authentication system supporting OAuth providers, sessions, and user accounts."
   },
   {
     "id": 13,
@@ -101,7 +113,8 @@
     "difficulty": "Beginner",
     "name": "URL Shortener",
     "repo": "thedeus-network/kutt",
-    "url": "https://github.com/thedeus-network/kutt"
+    "url": "https://github.com/thedeus-network/kutt",
+    "description": "URL shortener service with custom aliases, click analytics, and link management."
   },
   {
     "id": 14,
@@ -109,7 +122,8 @@
     "difficulty": "Beginner",
     "name": "Note-Taking App (Evernote Clone)",
     "repo": "FaisalST32/note-taking-app",
-    "url": "https://github.com/FaisalST32/note-taking-app"
+    "url": "https://github.com/FaisalST32/note-taking-app",
+    "description": "Note-taking workspace with rich text notes, notebooks, and quick search."
   },
   {
     "id": 15,
@@ -117,7 +131,8 @@
     "difficulty": "Beginner",
     "name": "Code Snippet Manager",
     "repo": "antonreshetov/massCode",
-    "url": "https://github.com/antonreshetov/massCode"
+    "url": "https://github.com/antonreshetov/massCode",
+    "description": "Developer code snippet manager with syntax highlighting, folders, and tag organization."
   },
   {
     "id": 16,
@@ -125,7 +140,8 @@
     "difficulty": "Beginner",
     "name": "Meal Planner App",
     "repo": "chingu-voyages/v25-geckos-team-65",
-    "url": "https://github.com/chingu-voyages/v25-geckos-team-65"
+    "url": "https://github.com/chingu-voyages/v25-geckos-team-65",
+    "description": "Weekly meal planner app for organizing recipes, nutrition goals, and grocery lists."
   },
   {
     "id": 17,
@@ -133,7 +149,8 @@
     "difficulty": "Beginner",
     "name": "Restaurant Menu Management",
     "repo": "ipenywis/restaurant-webapp",
-    "url": "https://github.com/ipenywis/restaurant-webapp"
+    "url": "https://github.com/ipenywis/restaurant-webapp",
+    "description": "Restaurant menu web app with dish categories, pricing, and responsive ordering UI."
   },
   {
     "id": 18,
@@ -141,7 +158,8 @@
     "difficulty": "Beginner",
     "name": "Budget Planning App",
     "repo": "enaqx/awesome-react#expense-tracker",
-    "url": "https://github.com/enaqx/awesome-react"
+    "url": "https://github.com/enaqx/awesome-react",
+    "description": "Personal budget planner for tracking monthly allowances, expenses, and savings targets."
   },
   {
     "id": 19,
@@ -149,7 +167,8 @@
     "difficulty": "Beginner",
     "name": "Newsletter Platform",
     "repo": "TryGhost/Ghost",
-    "url": "https://github.com/TryGhost/Ghost"
+    "url": "https://github.com/TryGhost/Ghost",
+    "description": "Publishing and newsletter platform with subscriber management and scheduled posts."
   },
   {
     "id": 20,
@@ -157,7 +176,8 @@
     "difficulty": "Beginner",
     "name": "Wiki System",
     "repo": "Requarks/wiki",
-    "url": "https://github.com/Requarks/wiki"
+    "url": "https://github.com/Requarks/wiki",
+    "description": "Collaborative wiki engine with markdown editing, page history, and access control."
   },
   {
     "id": 21,
@@ -165,7 +185,8 @@
     "difficulty": "Beginner",
     "name": "Documentation Platform",
     "repo": "facebook/docusaurus",
-    "url": "https://github.com/facebook/docusaurus"
+    "url": "https://github.com/facebook/docusaurus",
+    "description": "Static documentation site generator with versioned docs, search, and MDX support."
   },
   {
     "id": 22,
@@ -173,7 +194,8 @@
     "difficulty": "Beginner",
     "name": "Location-Based Service",
     "repo": "adrianhajdin/project_travel_companion",
-    "url": "https://github.com/adrianhajdin/project_travel_companion"
+    "url": "https://github.com/adrianhajdin/project_travel_companion",
+    "description": "Location-based travel companion displaying nearby attractions, restaurants, and maps."
   },
   {
     "id": 23,
@@ -181,7 +203,8 @@
     "difficulty": "Beginner",
     "name": "Map Visualization Tool",
     "repo": "uber/kepler.gl",
-    "url": "https://github.com/uber/kepler.gl"
+    "url": "https://github.com/uber/kepler.gl",
+    "description": "Geospatial data visualization tool for rendering large-scale interactive map layers."
   },
   {
     "id": 24,
@@ -189,7 +212,8 @@
     "difficulty": "Beginner",
     "name": "Quiz Game Multiplayer",
     "repo": "adrianhajdin/project_corona_tracker",
-    "url": "https://github.com/adrianhajdin/project_corona_tracker"
+    "url": "https://github.com/adrianhajdin/project_corona_tracker",
+    "description": "Interactive data tracker and quiz-style dashboard with live chart visualizations."
   },
   {
     "id": 25,
@@ -197,7 +221,8 @@
     "difficulty": "Beginner",
     "name": "Tic-Tac-Toe Multiplayer",
     "repo": "coding-garden/tic-tac-toe-multiplayer",
-    "url": "https://github.com/coding-garden/tic-tac-toe-multiplayer"
+    "url": "https://github.com/coding-garden/tic-tac-toe-multiplayer",
+    "description": "Real-time multiplayer Tic-Tac-Toe game with room codes and live turn synchronization."
   },
   {
     "id": 26,
@@ -205,7 +230,8 @@
     "difficulty": "Beginner",
     "name": "Progressive Web App (PWA) Store",
     "repo": "GoogleChromeLabs/pwa-starter-kit",
-    "url": "https://github.com/GoogleChromeLabs/pwa-starter-kit"
+    "url": "https://github.com/GoogleChromeLabs/pwa-starter-kit",
+    "description": "Progressive Web App starter kit with offline caching, service workers, and installability."
   },
   {
     "id": 27,
@@ -213,7 +239,8 @@
     "difficulty": "Beginner",
     "name": "Online Course Platform",
     "repo": "PacktPublishing/MERN-Stack-Course",
-    "url": "https://github.com/PacktPublishing/MERN-Stack-Course"
+    "url": "https://github.com/PacktPublishing/MERN-Stack-Course",
+    "description": "Online course platform with video lessons, enrollments, and student progress tracking."
   },
   {
     "id": 28,
@@ -221,7 +248,8 @@
     "difficulty": "Beginner",
     "name": "Task Management App",
     "repo": "CleverProgrammers/mern-todo",
-    "url": "https://github.com/CleverProgrammers/mern-todo"
+    "url": "https://github.com/CleverProgrammers/mern-todo",
+    "description": "Task and to-do management app with CRUD operations, status filters, and persistence."
   },
   {
     "id": 29,
@@ -229,7 +257,8 @@
     "difficulty": "Beginner",
     "name": "Job Board Platform",
     "repo": "safak/youtube/tree/job-board",
-    "url": "https://github.com/safak/youtube/tree/job-board"
+    "url": "https://github.com/safak/youtube/tree/job-board",
+    "description": "Job board web app for posting openings, filtering roles, and submitting applications."
   },
   {
     "id": 30,
@@ -237,7 +266,8 @@
     "difficulty": "Beginner",
     "name": "Inventory Management System",
     "repo": "saadpasta/inventory-management-system",
-    "url": "https://github.com/saadpasta/inventory-management-system"
+    "url": "https://github.com/saadpasta/inventory-management-system",
+    "description": "Inventory management system for tracking stock levels, SKUs, and supplier updates."
   },
   {
     "id": 31,
@@ -245,7 +275,8 @@
     "difficulty": "Intermediate",
     "name": "Social Media Platform (Facebook Clone)",
     "repo": "adrianhajdin/project_mern_memories",
-    "url": "https://github.com/adrianhajdin/project_mern_memories"
+    "url": "https://github.com/adrianhajdin/project_mern_memories",
+    "description": "Social media memories app with posts, likes, comments, and user authentication."
   },
   {
     "id": 32,
@@ -253,7 +284,8 @@
     "difficulty": "Intermediate",
     "name": "Instagram Clone",
     "repo": "safak/youtube/tree/mern-social-app",
-    "url": "https://github.com/safak/youtube/tree/mern-social-app"
+    "url": "https://github.com/safak/youtube/tree/mern-social-app",
+    "description": "Social photo-sharing app with user feeds, follows, likes, and profile galleries."
   },
   {
     "id": 33,
@@ -261,7 +293,8 @@
     "difficulty": "Intermediate",
     "name": "Twitter Clone",
     "repo": "ooloth/twitter-clone",
-    "url": "https://github.com/ooloth/twitter-clone"
+    "url": "https://github.com/ooloth/twitter-clone",
+    "description": "Microblogging platform with timelines, posts, replies, and follower graphs."
   },
   {
     "id": 34,
@@ -269,7 +302,8 @@
     "difficulty": "Intermediate",
     "name": "Real-Time Chat Application",
     "repo": "adrianhajdin/project_chat_application",
-    "url": "https://github.com/adrianhajdin/project_chat_application"
+    "url": "https://github.com/adrianhajdin/project_chat_application",
+    "description": "Real-time chat app powered by WebSockets with rooms, typing status, and instant messaging."
   },
   {
     "id": 35,
@@ -277,7 +311,8 @@
     "difficulty": "Intermediate",
     "name": "LMS Platform (Udemy Clone)",
     "repo": "antonioerdeljac/next13-lms-platform",
-    "url": "https://github.com/antonioerdeljac/next13-lms-platform"
+    "url": "https://github.com/antonioerdeljac/next13-lms-platform",
+    "description": "Learning management system with course creation, video chapters, and Stripe checkout."
   },
   {
     "id": 36,
@@ -285,7 +320,8 @@
     "difficulty": "Intermediate",
     "name": "Hotel Booking System",
     "repo": "machadop1407/hotel-management-full-stack",
-    "url": "https://github.com/machadop1407/hotel-management-full-stack"
+    "url": "https://github.com/machadop1407/hotel-management-full-stack",
+    "description": "Full-stack hotel booking system with room availability, reservations, and admin controls."
   },
   {
     "id": 37,
@@ -293,7 +329,8 @@
     "difficulty": "Intermediate",
     "name": "Restaurant Reservation System",
     "repo": "mikahe128/restaurant-reservation",
-    "url": "https://github.com/mikahe128/restaurant-reservation"
+    "url": "https://github.com/mikahe128/restaurant-reservation",
+    "description": "Restaurant table reservation app with time-slot selection and booking management."
   },
   {
     "id": 38,
@@ -301,7 +338,8 @@
     "difficulty": "Intermediate",
     "name": "Movie Ticket Booking",
     "repo": "isurumb/online-movie-ticket-booking-system",
-    "url": "https://github.com/isurumb/online-movie-ticket-booking-system"
+    "url": "https://github.com/isurumb/online-movie-ticket-booking-system",
+    "description": "Online movie ticket booking system with showtimes, seat selection, and reservations."
   },
   {
     "id": 39,
@@ -309,7 +347,8 @@
     "difficulty": "Intermediate",
     "name": "Calendar Scheduling App",
     "repo": "calendso/calendso",
-    "url": "https://github.com/calendso/calendso"
+    "url": "https://github.com/calendso/calendso",
+    "description": "Open-source scheduling and calendar booking platform with time-zone support."
   },
   {
     "id": 40,
@@ -317,7 +356,8 @@
     "difficulty": "Intermediate",
     "name": "Grocery Delivery App",
     "repo": "shakyShane/grocery-app",
-    "url": "https://github.com/shakyShane/grocery-app"
+    "url": "https://github.com/shakyShane/grocery-app",
+    "description": "Online grocery ordering app with product categories, cart state, and delivery checkout."
   },
   {
     "id": 41,
@@ -325,7 +365,8 @@
     "difficulty": "Intermediate",
     "name": "Banking Application",
     "repo": "TannerGabriel/Banking-Application",
-    "url": "https://github.com/TannerGabriel/Banking-Application"
+    "url": "https://github.com/TannerGabriel/Banking-Application",
+    "description": "Digital banking app with account balances, fund transfers, and transaction history."
   },
   {
     "id": 42,
@@ -333,7 +374,8 @@
     "difficulty": "Intermediate",
     "name": "Cryptocurrency Dashboard",
     "repo": "adrianhajdin/project_cryptoverse",
-    "url": "https://github.com/adrianhajdin/project_cryptoverse"
+    "url": "https://github.com/adrianhajdin/project_cryptoverse",
+    "description": "Cryptocurrency market dashboard tracking live coin prices, charts, and news."
   },
   {
     "id": 43,
@@ -341,7 +383,8 @@
     "difficulty": "Intermediate",
     "name": "Invoice Management System",
     "repo": "invoiceninja/invoiceninja",
-    "url": "https://github.com/invoiceninja/invoiceninja"
+    "url": "https://github.com/invoiceninja/invoiceninja",
+    "description": "Invoicing and billing platform with client management, PDF invoices, and payment tracking."
   },
   {
     "id": 44,
@@ -349,7 +392,8 @@
     "difficulty": "Intermediate",
     "name": "Doctor Appointment System",
     "repo": "CodAffection/Hospital-Management-System",
-    "url": "https://github.com/CodAffection/Hospital-Management-System"
+    "url": "https://github.com/CodAffection/Hospital-Management-System",
+    "description": "Hospital and doctor appointment system for scheduling visits and managing patient records."
   },
   {
     "id": 45,
@@ -357,7 +401,8 @@
     "difficulty": "Intermediate",
     "name": "Car Rental System",
     "repo": "zeeshanhanif/car-rental-system",
-    "url": "https://github.com/zeeshanhanif/car-rental-system"
+    "url": "https://github.com/zeeshanhanif/car-rental-system",
+    "description": "Car rental booking platform with vehicle listings, date-range availability, and pricing."
   },
   {
     "id": 46,
@@ -365,7 +410,8 @@
     "difficulty": "Intermediate",
     "name": "Travel Planner App",
     "repo": "adrianhajdin/project_travel_advisor",
-    "url": "https://github.com/adrianhajdin/project_travel_advisor"
+    "url": "https://github.com/adrianhajdin/project_travel_advisor",
+    "description": "Travel planner app combining map pins, local ratings, and trip itinerary suggestions."
   },
   {
     "id": 47,
@@ -373,7 +419,8 @@
     "difficulty": "Intermediate",
     "name": "Real Estate Listing Platform",
     "repo": "safak/youtube/tree/real-estate-app",
-    "url": "https://github.com/safak/youtube/tree/real-estate-app"
+    "url": "https://github.com/safak/youtube/tree/real-estate-app",
+    "description": "Real estate marketplace with property listings, map search, and agent contact."
   },
   {
     "id": 48,
@@ -381,7 +428,8 @@
     "difficulty": "Intermediate",
     "name": "House Rental Platform",
     "repo": "machadop1407/real-estate-app",
-    "url": "https://github.com/machadop1407/real-estate-app"
+    "url": "https://github.com/machadop1407/real-estate-app",
+    "description": "House rental platform with property filtering, photo galleries, and booking requests."
   },
   {
     "id": 49,
@@ -389,7 +437,8 @@
     "difficulty": "Intermediate",
     "name": "Email Client (Gmail Clone)",
     "repo": "CleverProgrammers/gmail-clone",
-    "url": "https://github.com/CleverProgrammers/gmail-clone"
+    "url": "https://github.com/CleverProgrammers/gmail-clone",
+    "description": "Webmail client interface with inbox folders, compose modal, and thread previews."
   },
   {
     "id": 50,
@@ -397,7 +446,8 @@
     "difficulty": "Intermediate",
     "name": "CRM Application",
     "repo": "cortezaproject/corteza-server",
-    "url": "https://github.com/cortezaproject/corteza-server"
+    "url": "https://github.com/cortezaproject/corteza-server",
+    "description": "Low-code CRM platform for managing leads, contacts, workflows, and team permissions."
   },
   {
     "id": 51,
@@ -405,7 +455,8 @@
     "difficulty": "Intermediate",
     "name": "Warehouse Management System",
     "repo": "warehouse-management-system/wms",
-    "url": "https://github.com/warehouse-management-system/wms"
+    "url": "https://github.com/warehouse-management-system/wms",
+    "description": "Warehouse management system for tracking inventory locations, shipments, and orders."
   },
   {
     "id": 52,
@@ -413,7 +464,8 @@
     "difficulty": "Intermediate",
     "name": "Point of Sale (POS) System",
     "repo": "loystar/POS-System",
-    "url": "https://github.com/loystar/POS-System"
+    "url": "https://github.com/loystar/POS-System",
+    "description": "Point-of-Sale (POS) system for retail checkout, receipts, and daily sales tracking."
   },
   {
     "id": 53,
@@ -421,7 +473,8 @@
     "difficulty": "Intermediate",
     "name": "Photo Sharing Platform",
     "repo": "safak/youtube/tree/instagram-clone",
-    "url": "https://github.com/safak/youtube/tree/instagram-clone"
+    "url": "https://github.com/safak/youtube/tree/instagram-clone",
+    "description": "Photo-sharing social app with image uploads, feeds, likes, and user profiles."
   },
   {
     "id": 54,
@@ -429,7 +482,8 @@
     "difficulty": "Intermediate",
     "name": "Admin Dashboard",
     "repo": "flatlogic/sing-app-react",
-    "url": "https://github.com/flatlogic/sing-app-react"
+    "url": "https://github.com/flatlogic/sing-app-react",
+    "description": "React admin dashboard template with analytics widgets, tables, and responsive navigation."
   },
   {
     "id": 55,
@@ -437,7 +491,8 @@
     "difficulty": "Intermediate",
     "name": "Analytics Platform",
     "repo": "keen/keen-js",
-    "url": "https://github.com/keen/keen-js"
+    "url": "https://github.com/keen/keen-js",
+    "description": "Event analytics platform for collecting, querying, and visualizing user metrics."
   },
   {
     "id": 56,
@@ -445,7 +500,8 @@
     "difficulty": "Intermediate",
     "name": "Chatbot Platform",
     "repo": "botpress/botpress",
-    "url": "https://github.com/botpress/botpress"
+    "url": "https://github.com/botpress/botpress",
+    "description": "Conversational chatbot builder with visual flow design and multi-channel deployment."
   },
   {
     "id": 57,
@@ -453,7 +509,8 @@
     "difficulty": "Intermediate",
     "name": "Sentiment Analysis Tool",
     "repo": "vivekn/sentiment",
-    "url": "https://github.com/vivekn/sentiment"
+    "url": "https://github.com/vivekn/sentiment",
+    "description": "Natural-language sentiment analysis tool scoring text polarity in Node.js."
   },
   {
     "id": 58,
@@ -461,7 +518,8 @@
     "difficulty": "Intermediate",
     "name": "Forum Platform (Reddit Clone)",
     "repo": "levblanc/reddit-clone-mern-stack",
-    "url": "https://github.com/levblanc/reddit-clone-mern-stack"
+    "url": "https://github.com/levblanc/reddit-clone-mern-stack",
+    "description": "Community forum platform with subreddits, threaded comments, and upvoting."
   },
   {
     "id": 59,
@@ -469,7 +527,8 @@
     "difficulty": "Intermediate",
     "name": "Food Delivery App (Uber Eats Clone)",
     "repo": "shakyShane/foodordering-mernstack",
-    "url": "https://github.com/shakyShane/foodordering-mernstack"
+    "url": "https://github.com/shakyShane/foodordering-mernstack",
+    "description": "Food delivery app with restaurant menus, cart management, and order tracking."
   },
   {
     "id": 60,
@@ -477,7 +536,8 @@
     "difficulty": "Intermediate",
     "name": "Pharmacy Management System",
     "repo": "shuvooa787/pharmacy-management-system",
-    "url": "https://github.com/shuvooa787/pharmacy-management-system"
+    "url": "https://github.com/shuvooa787/pharmacy-management-system",
+    "description": "Pharmacy management system for medicine inventory, prescriptions, and billing."
   },
   {
     "id": 61,
@@ -485,7 +545,8 @@
     "difficulty": "Intermediate",
     "name": "Stock Market Portfolio Tracker",
     "repo": "prathyush/awesome-stock-resources",
-    "url": "https://github.com/prathyush/awesome-stock-resources"
+    "url": "https://github.com/prathyush/awesome-stock-resources",
+    "description": "Stock market portfolio tracker and curated financial data resources."
   },
   {
     "id": 62,
@@ -493,7 +554,8 @@
     "difficulty": "Intermediate",
     "name": "CMS Platform (WordPress Alternative)",
     "repo": "strapi/strapi",
-    "url": "https://github.com/strapi/strapi"
+    "url": "https://github.com/strapi/strapi",
+    "description": "Headless CMS platform with customizable content types, REST/GraphQL APIs, and roles."
   },
   {
     "id": 63,
@@ -501,7 +563,8 @@
     "difficulty": "Intermediate",
     "name": "API Testing Tool (Postman Clone)",
     "repo": "hoppscotch/hoppscotch",
-    "url": "https://github.com/hoppscotch/hoppscotch"
+    "url": "https://github.com/hoppscotch/hoppscotch",
+    "description": "Open-source API development and testing client supporting REST, GraphQL, and WebSockets."
   },
   {
     "id": 64,
@@ -509,7 +572,8 @@
     "difficulty": "Intermediate",
     "name": "Data Visualization Dashboard",
     "repo": "apache/superset",
-    "url": "https://github.com/apache/superset"
+    "url": "https://github.com/apache/superset",
+    "description": "Business intelligence and data visualization platform with SQL Lab and interactive charts."
   },
   {
     "id": 65,
@@ -517,7 +581,8 @@
     "difficulty": "Intermediate",
     "name": "Hospital Management System",
     "repo": "shubhammehra4/Hospital-Management-System",
-    "url": "https://github.com/shubhammehra4/Hospital-Management-System"
+    "url": "https://github.com/shubhammehra4/Hospital-Management-System",
+    "description": "Hospital management system covering patient intake, doctor schedules, and billing."
   },
   {
     "id": 66,
@@ -525,7 +590,8 @@
     "difficulty": "Advanced",
     "name": "Full E-Commerce Platform (Amazon Clone)",
     "repo": "basir/amazona",
-    "url": "https://github.com/basir/amazona"
+    "url": "https://github.com/basir/amazona",
+    "description": "Full-stack e-commerce marketplace with product reviews, cart, payments, and admin panel."
   },
   {
     "id": 67,
@@ -533,7 +599,8 @@
     "difficulty": "Advanced",
     "name": "Multi-Vendor Marketplace",
     "repo": "6pm-tech/multi-vendor-ecommerce",
-    "url": "https://github.com/6pm-tech/multi-vendor-ecommerce"
+    "url": "https://github.com/6pm-tech/multi-vendor-ecommerce",
+    "description": "Multi-vendor e-commerce platform supporting seller storefronts, commissions, and orders."
   },
   {
     "id": 68,
@@ -541,7 +608,8 @@
     "difficulty": "Advanced",
     "name": "Fashion Store with AR Try-On",
     "repo": "mithlesh-bit/E-Commerce-site",
-    "url": "https://github.com/mithlesh-bit/E-Commerce-site"
+    "url": "https://github.com/mithlesh-bit/E-Commerce-site",
+    "description": "Fashion e-commerce storefront featuring product previews and interactive try-on concepts."
   },
   {
     "id": 69,
@@ -549,7 +617,8 @@
     "difficulty": "Advanced",
     "name": "LinkedIn Clone",
     "repo": "CleverProgrammers/linkedin-clone",
-    "url": "https://github.com/CleverProgrammers/linkedin-clone"
+    "url": "https://github.com/CleverProgrammers/linkedin-clone",
+    "description": "Professional networking platform with user profiles, posts, connections, and feeds."
   },
   {
     "id": 70,
@@ -557,7 +626,8 @@
     "difficulty": "Advanced",
     "name": "Discord Clone",
     "repo": "antonioerdeljac/next13-discord-clone",
-    "url": "https://github.com/antonioerdeljac/next13-discord-clone"
+    "url": "https://github.com/antonioerdeljac/next13-discord-clone",
+    "description": "Real-time community chat platform with servers, text/voice channels, and role permissions."
   },
   {
     "id": 71,
@@ -565,7 +635,8 @@
     "difficulty": "Advanced",
     "name": "WhatsApp Clone",
     "repo": "CleverProgrammers/whatsapp-mern",
-    "url": "https://github.com/CleverProgrammers/whatsapp-mern"
+    "url": "https://github.com/CleverProgrammers/whatsapp-mern",
+    "description": "Real-time messaging app with direct chats, message status, and instant updates."
   },
   {
     "id": 72,
@@ -573,7 +644,8 @@
     "difficulty": "Advanced",
     "name": "Slack Clone",
     "repo": "pusher/slack-clone-client",
-    "url": "https://github.com/pusher/slack-clone-client"
+    "url": "https://github.com/pusher/slack-clone-client",
+    "description": "Team workspace messaging client with channels, threads, and real-time notifications."
   },
   {
     "id": 73,
@@ -581,7 +653,8 @@
     "difficulty": "Advanced",
     "name": "Netflix Clone",
     "repo": "karlhadwen/netflix-clone",
-    "url": "https://github.com/karlhadwen/netflix-clone"
+    "url": "https://github.com/karlhadwen/netflix-clone",
+    "description": "Video streaming platform UI with curated carousels, search, and media playback."
   },
   {
     "id": 74,
@@ -589,7 +662,8 @@
     "difficulty": "Advanced",
     "name": "YouTube Clone",
     "repo": "manikandanraji/youtube-clone",
-    "url": "https://github.com/manikandanraji/youtube-clone"
+    "url": "https://github.com/manikandanraji/youtube-clone",
+    "description": "Video sharing platform with channel pages, subscriptions, comments, and watch history."
   },
   {
     "id": 75,
@@ -597,7 +671,8 @@
     "difficulty": "Advanced",
     "name": "Spotify Clone",
     "repo": "JL978/spotify-clone-client",
-    "url": "https://github.com/JL978/spotify-clone-client"
+    "url": "https://github.com/JL978/spotify-clone-client",
+    "description": "Music streaming web player with playlists, track search, and playback controls."
   },
   {
     "id": 76,
@@ -605,7 +680,8 @@
     "difficulty": "Advanced",
     "name": "Music Streaming App",
     "repo": "muhammederdem/mini-player",
-    "url": "https://github.com/muhammederdem/mini-player"
+    "url": "https://github.com/muhammederdem/mini-player",
+    "description": "Interactive audio player with waveform/progress controls, album art, and queue support."
   },
   {
     "id": 77,
@@ -613,7 +689,8 @@
     "difficulty": "Advanced",
     "name": "Video Conferencing App (Zoom Clone)",
     "repo": "CleverProgrammers/zoom-clone",
-    "url": "https://github.com/CleverProgrammers/zoom-clone"
+    "url": "https://github.com/CleverProgrammers/zoom-clone",
+    "description": "Video conferencing web app with WebRTC rooms, participant grid, and screen sharing."
   },
   {
     "id": 78,
@@ -621,7 +698,8 @@
     "difficulty": "Advanced",
     "name": "Podcast Platform",
     "repo": "johndoe/podcast-app",
-    "url": "https://github.com/johndoe/podcast-app"
+    "url": "https://github.com/johndoe/podcast-app",
+    "description": "Podcast publishing and listening platform with episode feeds and audio playback."
   },
   {
     "id": 79,
@@ -629,7 +707,8 @@
     "difficulty": "Advanced",
     "name": "Airbnb Clone",
     "repo": "safak/youtube/tree/airbnb-clone",
-    "url": "https://github.com/safak/youtube/tree/airbnb-clone"
+    "url": "https://github.com/safak/youtube/tree/airbnb-clone",
+    "description": "Vacation rental marketplace with property search, date pickers, and host listings."
   },
   {
     "id": 80,
@@ -637,7 +716,8 @@
     "difficulty": "Advanced",
     "name": "Flight Booking System",
     "repo": "coding-dojo-sndip/flight-booking-system",
-    "url": "https://github.com/coding-dojo-sndip/flight-booking-system"
+    "url": "https://github.com/coding-dojo-sndip/flight-booking-system",
+    "description": "Flight reservation system for searching routes, comparing fares, and booking seats."
   },
   {
     "id": 81,
@@ -645,7 +725,8 @@
     "difficulty": "Advanced",
     "name": "Trello Clone",
     "repo": "reedbarger/trello-clone",
-    "url": "https://github.com/reedbarger/trello-clone"
+    "url": "https://github.com/reedbarger/trello-clone",
+    "description": "Collaborative project board with draggable lists, cards, checklists, and labels."
   },
   {
     "id": 82,
@@ -653,7 +734,8 @@
     "difficulty": "Advanced",
     "name": "Notion Clone",
     "repo": "konstantinmuenster/notion-clone",
-    "url": "https://github.com/konstantinmuenster/notion-clone"
+    "url": "https://github.com/konstantinmuenster/notion-clone",
+    "description": "Block-based workspace and note-taking app with nested pages and rich editing."
   },
   {
     "id": 83,
@@ -661,7 +743,8 @@
     "difficulty": "Advanced",
     "name": "Jira Clone",
     "repo": "oldboyxx/jira_clone",
-    "url": "https://github.com/oldboyxx/jira_clone"
+    "url": "https://github.com/oldboyxx/jira_clone",
+    "description": "Agile issue tracker with sprint boards, backlog management, and ticket workflows."
   },
   {
     "id": 84,
@@ -669,7 +752,8 @@
     "difficulty": "Advanced",
     "name": "Kanban Board",
     "repo": "rcdexta/react-trello",
-    "url": "https://github.com/rcdexta/react-trello"
+    "url": "https://github.com/rcdexta/react-trello",
+    "description": "Interactive Kanban board component with drag-and-drop columns and task cards."
   },
   {
     "id": 85,
@@ -677,7 +761,8 @@
     "difficulty": "Advanced",
     "name": "Telemedicine Platform",
     "repo": "simple-online-healthcare/telemedicine-platform",
-    "url": "https://github.com/simple-online-healthcare/telemedicine-platform"
+    "url": "https://github.com/simple-online-healthcare/telemedicine-platform",
+    "description": "Telemedicine platform connecting patients and doctors for online consultations."
   },
   {
     "id": 86,
@@ -685,7 +770,8 @@
     "difficulty": "Advanced",
     "name": "Uber Clone",
     "repo": "CleverProgrammers/uber-clone",
-    "url": "https://github.com/CleverProgrammers/uber-clone"
+    "url": "https://github.com/CleverProgrammers/uber-clone",
+    "description": "Ride-hailing app with pickup/dropoff routing, fare estimation, and trip status."
   },
   {
     "id": 87,
@@ -693,7 +779,8 @@
     "difficulty": "Advanced",
     "name": "Ride Sharing App",
     "repo": "alex996/uber-clone",
-    "url": "https://github.com/alex996/uber-clone"
+    "url": "https://github.com/alex996/uber-clone",
+    "description": "Real-time ride-sharing platform with map matching and driver/rider workflows."
   },
   {
     "id": 88,
@@ -701,7 +788,8 @@
     "difficulty": "Advanced",
     "name": "Property Management System",
     "repo": "property-management-system/pms",
-    "url": "https://github.com/property-management-system/pms"
+    "url": "https://github.com/property-management-system/pms",
+    "description": "Property management system for leases, tenants, maintenance tickets, and rent logs."
   },
   {
     "id": 89,
@@ -709,7 +797,8 @@
     "difficulty": "Advanced",
     "name": "Gaming Platform",
     "repo": "iptv-org/iptv",
-    "url": "https://github.com/iptv-org/iptv"
+    "url": "https://github.com/iptv-org/iptv",
+    "description": "Media and streaming directory aggregator supporting live playlists and channels."
   },
   {
     "id": 90,
@@ -717,7 +806,8 @@
     "difficulty": "Advanced",
     "name": "Chess Game Online",
     "repo": "lichess-org/lila",
-    "url": "https://github.com/lichess-org/lila"
+    "url": "https://github.com/lichess-org/lila",
+    "description": "Online multiplayer chess server with live boards, matchmaking, and game analysis."
   },
   {
     "id": 91,
@@ -725,7 +815,8 @@
     "difficulty": "Advanced",
     "name": "SMS Marketing Platform",
     "repo": "plivo/plivo-examples-node",
-    "url": "https://github.com/plivo/plivo-examples-node"
+    "url": "https://github.com/plivo/plivo-examples-node",
+    "description": "SMS marketing and messaging integration toolkit for campaigns and notifications."
   },
   {
     "id": 92,
@@ -733,7 +824,8 @@
     "difficulty": "Advanced",
     "name": "Design Collaboration Tool (Figma Clone)",
     "repo": "tldraw/tldraw",
-    "url": "https://github.com/tldraw/tldraw"
+    "url": "https://github.com/tldraw/tldraw",
+    "description": "Collaborative infinite-canvas design and diagramming tool with real-time multiplayer."
   },
   {
     "id": 93,
@@ -741,7 +833,8 @@
     "difficulty": "Advanced",
     "name": "Business Intelligence Tool",
     "repo": "metabase/metabase",
-    "url": "https://github.com/metabase/metabase"
+    "url": "https://github.com/metabase/metabase",
+    "description": "Open-source BI and analytics tool for querying databases and building dashboards."
   },
   {
     "id": 94,
@@ -749,7 +842,8 @@
     "difficulty": "Advanced",
     "name": "Password Manager",
     "repo": "bitwarden/server",
-    "url": "https://github.com/bitwarden/server"
+    "url": "https://github.com/bitwarden/server",
+    "description": "Self-hosted password manager backend with encrypted vaults and team sharing."
   },
   {
     "id": 95,
@@ -757,7 +851,8 @@
     "difficulty": "Advanced",
     "name": "Two-Factor Authentication System",
     "repo": "google/google-authenticator",
-    "url": "https://github.com/google/google-authenticator"
+    "url": "https://github.com/google/google-authenticator",
+    "description": "Two-factor authentication (2FA) TOTP generator and verification reference."
   },
   {
     "id": 96,
@@ -765,7 +860,8 @@
     "difficulty": "Advanced",
     "name": "Image Recognition App",
     "repo": "tensorflow/tfjs-examples",
-    "url": "https://github.com/tensorflow/tfjs-examples"
+    "url": "https://github.com/tensorflow/tfjs-examples",
+    "description": "Browser-based image recognition and machine learning examples using TensorFlow.js."
   },
   {
     "id": 97,
@@ -773,7 +869,8 @@
     "difficulty": "Advanced",
     "name": "Recommendation System",
     "repo": "NicolasHug/Surprise",
-    "url": "https://github.com/NicolasHug/Surprise"
+    "url": "https://github.com/NicolasHug/Surprise",
+    "description": "Recommender system library for building and evaluating collaborative filtering models."
   },
   {
     "id": 98,
@@ -781,7 +878,8 @@
     "difficulty": "Advanced",
     "name": "Delivery Route Optimizer",
     "repo": "VROOM-Project/vroom",
-    "url": "https://github.com/VROOM-Project/vroom"
+    "url": "https://github.com/VROOM-Project/vroom",
+    "description": "Vehicle routing optimization engine for multi-stop delivery scheduling."
   },
   {
     "id": 99,
@@ -789,6 +887,7 @@
     "difficulty": "Advanced",
     "name": "DevOps Dashboard",
     "repo": "grafana/grafana",
-    "url": "https://github.com/grafana/grafana"
+    "url": "https://github.com/grafana/grafana",
+    "description": "Observability and monitoring dashboard for metrics, logs, and alerting."
   }
 ]

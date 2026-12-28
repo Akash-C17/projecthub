@@ -779,14 +779,21 @@ export function ProjectAtomSpace({ projects, heroMode = false }: ProjectAtomSpac
               </p>
 
               {loadingLiveInfo ? (
-                <p className="mt-2.5 text-[11px] text-zinc-400">
-                  Fetching live GitHub details...
-                </p>
+                <div className="mt-2.5 space-y-1.5">
+                  {selectedProject.description && (
+                    <p className="line-clamp-2 text-[11px] leading-relaxed text-zinc-300">
+                      {selectedProject.description}
+                    </p>
+                  )}
+                  <p className="text-[11px] text-zinc-400">
+                    Fetching live GitHub details...
+                  </p>
+                </div>
               ) : liveInfo?.mode === "live" && liveInfo.stats ? (
                 <div className="mt-2.5 space-y-2">
-                  {liveInfo.stats.description && (
+                  {(liveInfo.stats.description || selectedProject.description) && (
                     <p className="line-clamp-2 text-[11px] leading-relaxed text-zinc-300">
-                      {liveInfo.stats.description}
+                      {liveInfo.stats.description ?? selectedProject.description}
                     </p>
                   )}
                   <div className="flex flex-wrap gap-1.5 text-[10px] font-semibold">
@@ -803,11 +810,20 @@ export function ProjectAtomSpace({ projects, heroMode = false }: ProjectAtomSpac
                     )}
                   </div>
                 </div>
-              ) : liveInfo?.notice ? (
-                <p className="mt-2.5 text-[11px] text-zinc-400">
-                  {liveInfo.notice}
-                </p>
-              ) : null}
+              ) : (
+                <div className="mt-2.5 space-y-1.5">
+                  {selectedProject.description && (
+                    <p className="line-clamp-2 text-[11px] leading-relaxed text-zinc-300">
+                      {selectedProject.description}
+                    </p>
+                  )}
+                  {liveInfo?.notice && (
+                    <p className="text-[11px] text-zinc-400">
+                      {liveInfo.notice}
+                    </p>
+                  )}
+                </div>
+              )}
 
               <div className="mt-3 flex items-center gap-2 border-t border-zinc-800 pt-3">
                 {selectedProject.id <= 100 && (
