@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { fetchDataProjectById } from "@/lib/data-branch";
+import { fetchDataProjectById, HUB_GITHUB_REPO } from "@/lib/data-branch";
 import { fetchGitHubClient } from "@/lib/github-client";
 import type { GitHubHubResponse, ProjectItem } from "@/types/hub";
 
@@ -23,9 +23,10 @@ export function IssuesBoard({ initialData, catalogOptions }: IssuesBoardProps) {
   const router = useRouter();
   const searchParams = useSearchParams();
   const urlRepo = searchParams.get("repo") ?? "";
+  const effectiveRepo = urlRepo || HUB_GITHUB_REPO;
   const [data, setData] = useState<GitHubHubResponse>(initialData);
   const [repoInput, setRepoInput] = useState(
-    urlRepo || (initialData.mode === "live" && initialData.stats ? initialData.stats.repo : "")
+    effectiveRepo || (initialData.mode === "live" && initialData.stats ? initialData.stats.repo : "")
   );
   const [loadingRepo, setLoadingRepo] = useState(false);
   const [labelFilter, setLabelFilter] = useState("All");
@@ -139,9 +140,9 @@ export function IssuesBoard({ initialData, catalogOptions }: IssuesBoardProps) {
   );
 
   useEffect(() => {
-    if (!urlRepo) return;
     let cancelled = false;
-    const target = urlRepo.trim();
+    const target = effectiveRepo.trim();
+    if (!target) return;
     const matchedCatalog = catalogOptions.find(
       (c) => c.ownerRepo.toLowerCase() === target.toLowerCase()
     );
@@ -183,7 +184,7 @@ export function IssuesBoard({ initialData, catalogOptions }: IssuesBoardProps) {
     return () => {
       cancelled = true;
     };
-  }, [urlRepo, catalogOptions]);
+  }, [effectiveRepo, catalogOptions]);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -242,6 +243,14 @@ export function IssuesBoard({ initialData, catalogOptions }: IssuesBoardProps) {
           >
             ← All Projects
           </Link>
+          <a
+            href={`https://github.com/${HUB_GITHUB_REPO}/issues/new/choose`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="rounded-full bg-zinc-950 px-4 py-2 text-xs font-bold text-white hover:bg-zinc-800 dark:bg-white dark:text-zinc-950 dark:hover:bg-zinc-200 transition-colors"
+          >
+            + Raise Issue ↗
+          </a>
           <Link
             href={prGuideHref}
             className="rounded-full bg-lime-300 px-4 py-2 text-xs font-bold text-zinc-950 hover:bg-lime-400 transition-colors"
