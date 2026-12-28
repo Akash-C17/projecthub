@@ -1,8 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { useRouter } from "next/navigation";
-import { useMemo, useState } from "react";
+import { useRouter, useSearchParams } from "next/navigation";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { fetchDataProjectById } from "@/lib/data-branch";
 import { fetchGitHubClient } from "@/lib/github-client";
 import type { GitHubHubResponse, ProjectItem } from "@/types/hub";
@@ -21,9 +21,11 @@ interface IssuesBoardProps {
 
 export function IssuesBoard({ initialData, catalogOptions }: IssuesBoardProps) {
   const router = useRouter();
+  const searchParams = useSearchParams();
+  const urlRepo = searchParams.get("repo") ?? "";
   const [data, setData] = useState<GitHubHubResponse>(initialData);
   const [repoInput, setRepoInput] = useState(
-    initialData.mode === "live" && initialData.stats ? initialData.stats.repo : ""
+    urlRepo || (initialData.mode === "live" && initialData.stats ? initialData.stats.repo : "")
   );
   const [loadingRepo, setLoadingRepo] = useState(false);
   const [labelFilter, setLabelFilter] = useState("All");
@@ -69,67 +71,119 @@ export function IssuesBoard({ initialData, catalogOptions }: IssuesBoardProps) {
     });
   }, [data.issues, labelFilter, query]);
 
-  const loadRepo = async (targetRepo: string) => {
-    const target = targetRepo.trim();
-    setLoadingRepo(true);
-    setRepoInput(target);
-    setLabelFilter("All");
-    setQuery("");
-    setExpandedIssueId(null);
+  const loadRepo = useCallback(
+    async (targetRepo: string, updateUrl = true) => {
+      const target = targetRepo.trim();
+      setLoadingRepo(true);
+      setRepoInput(target);
+      setLabelFilter("All");
+      setQuery("");
+      setExpandedIssueId(null);
 
-    router.replace(target ? `/issues?repo=${encodeURIComponent(target)}` : "/issues", {
-      scroll: false,
-    });
-
-    try {
-      if (!target) {
-        setData({
-          mode: "unconfigured",
-          notice:
-            "No GitHub repository is connected yet. Select a project or enter an owner/repo above to load live issues.",
-          stats: null,
-          issues: [],
+      if (updateUrl) {
+        router.replace(target ? `/issues?repo=${encodeURIComponent(target)}` : "/issues", {
+          scroll: false,
         });
-      } else {
-        const matchedCatalog = catalogOptions.find(
-          (c) => c.ownerRepo.toLowerCase() === target.toLowerCase()
-        );
-        const snap = matchedCatalog ? await fetchDataProjectById(matchedCatalog.id) : null;
-        if (snap && snap.status === "ok" && snap.stats) {
+      }
+
+      try {
+        if (!target) {
           setData({
-            mode: "live",
-            stats: {
-              repo: snap.githubRepo ?? target,
-              stars: snap.stats.stars,
-              forks: snap.stats.forks,
-              openIssues: snap.issues.length,
-              contributors: snap.stats.contributorsCount,
-            },
-            issues: snap.issues.map((i, idx) => ({
-              id: i.number * 1000 + idx,
-              number: i.number,
-              title: i.title,
-              body:
-                i.assignees.length > 0
-                  ? `Assigned to: ${i.assignees.map((a) => `@${a.login}`).join(", ")}`
-                  : "Unassigned — comment on GitHub to ask for assignment before coding.",
-              state: "open",
-              htmlUrl: i.url,
-              createdAt: i.createdAt,
-              comments: i.comments,
-              author: { login: i.author ?? "contributor" },
-              labels: i.labels.map((name) => ({ name, color: "2563eb" })),
-            })),
+            mode: "unconfigured",
+            notice:
+              "No GitHub repository is connected yet. Select a project or enter an owner/repo above to load live issues.",
+            stats: null,
+            issues: [],
           });
         } else {
-          const json = await fetchGitHubClient(target);
-          setData(json);
+          const matchedCatalog = catalogOptions.find(
+            (c) => c.ownerRepo.toLowerCase() === target.toLowerCase()
+          );
+          const snap = matchedCatalog ? await fetchDataProjectById(matchedCatalog.id) : null;
+          if (snap && snap.status === "ok" && snap.stats) {
+            setData({
+              mode: "live",
+              stats: {
+                repo: snap.githubRepo ?? target,
+                stars: snap.stats.stars,
+                forks: snap.stats.forks,
+                openIssues: snap.issues.length,
+                contributors: snap.stats.contributorsCount,
+              },
+              issues: snap.issues.map((i, idx) => ({
+                id: i.number * 1000 + idx,
+                number: i.number,
+                title: i.title,
+                body:
+                  i.assignees.length > 0
+                    ? `Assigned to: ${i.assignees.map((a) => `@${a.login}`).join(", ")}`
+                    : "Unassigned — comment on GitHub to ask for assignment before coding.",
+                state: "open",
+                htmlUrl: i.url,
+                createdAt: i.createdAt,
+                comments: i.comments,
+                author: { login: i.author ?? "contributor" },
+                labels: i.labels.map((name) => ({ name, color: "2563eb" })),
+              })),
+            });
+          } else {
+            const json = await fetchGitHubClient(target);
+            setData(json);
+          }
         }
+      } finally {
+        setLoadingRepo(false);
       }
-    } finally {
-      setLoadingRepo(false);
-    }
-  };
+    },
+    [catalogOptions, router]
+  );
+
+  useEffect(() => {
+    if (!urlRepo) return;
+    let cancelled = false;
+    const target = urlRepo.trim();
+    const matchedCatalog = catalogOptions.find(
+      (c) => c.ownerRepo.toLowerCase() === target.toLowerCase()
+    );
+    const run = async () => {
+      const snap = matchedCatalog ? await fetchDataProjectById(matchedCatalog.id) : null;
+      if (cancelled) return;
+      if (snap && snap.status === "ok" && snap.stats) {
+        setData({
+          mode: "live",
+          stats: {
+            repo: snap.githubRepo ?? target,
+            stars: snap.stats.stars,
+            forks: snap.stats.forks,
+            openIssues: snap.issues.length,
+            contributors: snap.stats.contributorsCount,
+          },
+          issues: snap.issues.map((i, idx) => ({
+            id: i.number * 1000 + idx,
+            number: i.number,
+            title: i.title,
+            body:
+              i.assignees.length > 0
+                ? `Assigned to: ${i.assignees.map((a) => `@${a.login}`).join(", ")}`
+                : "Unassigned — comment on GitHub to ask for assignment before coding.",
+            state: "open",
+            htmlUrl: i.url,
+            createdAt: i.createdAt,
+            comments: i.comments,
+            author: { login: i.author ?? "contributor" },
+            labels: i.labels.map((name) => ({ name, color: "2563eb" })),
+          })),
+        });
+        return;
+      }
+      const json = await fetchGitHubClient(target);
+      if (!cancelled) setData(json);
+    };
+    void run();
+    return () => {
+      cancelled = true;
+    };
+  }, [urlRepo, catalogOptions]);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();

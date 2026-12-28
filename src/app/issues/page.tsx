@@ -1,8 +1,8 @@
 import { Suspense } from "react";
+import projectsData from "@/data/projects.json";
 import { IssuesBoard } from "@/components/IssuesBoard";
-import { extractOwnerRepo, getGitHubHubData } from "@/lib/github";
-import { getProjectsCatalog } from "@/lib/projects";
-import type { ProjectItem } from "@/types/hub";
+import { extractOwnerRepo } from "@/lib/github";
+import type { GitHubHubResponse, ProjectItem } from "@/types/hub";
 
 export const metadata = {
   title: "Open Issues — MergeForge",
@@ -32,36 +32,26 @@ function toCatalogOptions(projects: ProjectItem[]) {
   return options;
 }
 
-async function IssuesContent({
-  searchParams,
-}: {
-  searchParams: Promise<{ repo?: string }>;
-}) {
-  const [params, catalog] = await Promise.all([searchParams, getProjectsCatalog()]);
-  const initialData = await getGitHubHubData(params.repo);
+const INITIAL_EMPTY: GitHubHubResponse = {
+  mode: "unconfigured",
+  notice:
+    "No GitHub repository is connected yet. Select a project or enter an owner/repo above to load live issues.",
+  stats: null,
+  issues: [],
+};
 
-  return (
-    <IssuesBoard
-      initialData={initialData}
-      catalogOptions={toCatalogOptions(catalog.projects)}
-    />
-  );
-}
+export default function IssuesPage() {
+  const catalogOptions = toCatalogOptions(projectsData as ProjectItem[]);
 
-export default function IssuesPage({
-  searchParams,
-}: {
-  searchParams: Promise<{ repo?: string }>;
-}) {
   return (
     <Suspense
       fallback={
-        <div className="mx-auto max-w-7xl px-4 py-12 text-sm font-semibold text-slate-500 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-7xl px-4 py-12 text-sm font-semibold text-zinc-500 sm:px-6 lg:px-8">
           Loading open issues...
         </div>
       }
     >
-      <IssuesContent searchParams={searchParams} />
+      <IssuesBoard initialData={INITIAL_EMPTY} catalogOptions={catalogOptions} />
     </Suspense>
   );
 }

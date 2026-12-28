@@ -1,14 +1,15 @@
 "use client";
 
 import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { useState } from "react";
+import { extractOwnerRepoClient } from "@/lib/github-client";
 
-interface PrGuideProps {
-  repo?: string;
-  issueNumber?: string;
-}
-
-export function PrGuide({ repo, issueNumber }: PrGuideProps) {
+export function PrGuide() {
+  const searchParams = useSearchParams();
+  const rawRepo = searchParams.get("repo") ?? "";
+  const repo = rawRepo ? (extractOwnerRepoClient(rawRepo) ?? undefined) : undefined;
+  const issueNumber = searchParams.get("issue") ?? undefined;
   const [copiedStep, setCopiedStep] = useState<string | null>(null);
   const [completedSteps, setCompletedSteps] = useState<Record<string, boolean>>({});
 
