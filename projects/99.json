@@ -8,55 +8,40 @@
   "githubRepo": "grafana/grafana",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:02:35.003Z",
+  "syncedAt": "2026-12-28T04:58:30.239Z",
   "stats": {
     "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
     "language": "Go",
-    "stars": 78608,
+    "stars": 78622,
     "forks": 15131,
-    "openIssuesAndPrs": 3151,
-    "openIssuesSampled": 11,
+    "openIssuesAndPrs": 3138,
+    "openIssuesSampled": 7,
     "openPrsSampled": 30,
-    "goodFirstIssueCount": 0,
-    "assignedCodersCount": 5,
+    "goodFirstIssueCount": 1,
+    "assignedCodersCount": 4,
     "contributorsCount": 15,
     "license": "AGPL-3.0",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-27T14:43:25Z",
-    "updatedAt": "2026-12-27T18:40:46Z"
+    "pushedAt": "2026-12-28T04:13:19Z",
+    "updatedAt": "2026-12-28T04:54:10Z"
   },
   "issues": [
     {
-      "number": 140113,
-      "title": "Dashboards: a crash right after creating a dashboard leaves it without default permissions (Viewers and Editors get 403, retry gets 409)",
-      "url": "https://github.com/grafana/grafana/issues/140113",
-      "author": "nasserwahbeh",
+      "number": 116099,
+      "title": "section right legend label breaks over to next line even though there is enough space",
+      "url": "https://github.com/grafana/grafana/issues/116099",
+      "author": "jonnytest1",
       "labels": [
         "type/bug",
-        "area/backend/db",
-        "automated-triage",
-        "area/permissions"
-      ],
-      "assignees": [],
-      "comments": 3,
-      "createdAt": "2026-12-10T07:36:36Z",
-      "updatedAt": "2026-12-27T18:21:04Z"
-    },
-    {
-      "number": 130469,
-      "title": "Tooltip: unguarded floating-ui setDomReference causes Maximum update depth exceeded (React error #185) on mouse-driven ref re-attach",
-      "url": "https://github.com/grafana/grafana/issues/130469",
-      "author": "tsouza",
-      "labels": [
-        "type/bug",
-        "area/tooltip",
+        "area/panel/timeseries",
+        "area/legend",
         "automated-triage"
       ],
       "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-08-11T08:48:11Z",
-      "updatedAt": "2026-12-27T17:23:57Z"
+      "comments": 2,
+      "createdAt": "2026-01-11T17:12:36Z",
+      "updatedAt": "2026-12-28T03:45:19Z"
     },
     {
       "number": 112165,
@@ -69,112 +54,22 @@
       "assignees": [],
       "comments": 0,
       "createdAt": "2025-10-08T12:06:10Z",
-      "updatedAt": "2026-12-27T14:43:21Z"
+      "updatedAt": "2026-12-28T02:49:38Z"
     },
     {
-      "number": 114946,
-      "title": "Bar chart panel: x axis rotation leaves whitespace unused",
-      "url": "https://github.com/grafana/grafana/issues/114946",
-      "author": "sibebleuze",
+      "number": 134292,
+      "title": "Time range: decimal intervals are truncated (1.5h is treated as 1h)",
+      "url": "https://github.com/grafana/grafana/issues/134292",
+      "author": "sarmah-rup",
       "labels": [
         "type/bug",
-        "area/panel/barchart",
-        "type/regression",
-        "automated-triage"
-      ],
-      "assignees": [],
-      "comments": 4,
-      "createdAt": "2025-12-07T02:24:58Z",
-      "updatedAt": "2026-12-27T12:57:52Z"
-    },
-    {
-      "number": 133745,
-      "title": "Text panel v2: HTML mode autocomplete suggests `on*` event handler attributes",
-      "url": "https://github.com/grafana/grafana/issues/133745",
-      "author": "adela-almasan",
-      "labels": [
-        "type/bug",
-        "area/panel/text",
-        "internal"
-      ],
-      "assignees": [],
-      "comments": 2,
-      "createdAt": "2026-09-28T18:37:37Z",
-      "updatedAt": "2026-12-27T09:28:23Z"
-    },
-    {
-      "number": 140670,
-      "title": "On session timeout, pass login_hint to azuread login",
-      "url": "https://github.com/grafana/grafana/issues/140670",
-      "author": "ikonst",
-      "labels": [
-        "type/feature-request",
-        "area/auth/oauth",
-        "automated-triage"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-16T15:40:45Z",
-      "updatedAt": "2026-12-27T05:46:46Z"
-    },
-    {
-      "number": 141138,
-      "title": "Git Sync: allow excluding files that are not Grafana resources",
-      "url": "https://github.com/grafana/grafana/issues/141138",
-      "author": "tiennm99",
-      "labels": [
-        "type/feature-request",
-        "automated-triage",
-        "area/gitsync"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-24T12:51:53Z",
-      "updatedAt": "2026-12-27T05:40:17Z"
-    },
-    {
-      "number": 37617,
-      "title": "Content of text panel is difficult to edit due to forced no-wrap",
-      "url": "https://github.com/grafana/grafana/issues/37617",
-      "author": "Krinkle",
-      "labels": [
-        "area/frontend"
-      ],
-      "assignees": [],
-      "comments": 7,
-      "createdAt": "2021-08-05T21:49:22Z",
-      "updatedAt": "2026-12-27T05:32:16Z"
-    },
-    {
-      "number": 141187,
-      "title": "Authentication: Entra ID OAuth Integration \"User Last\" Active reported wrongly",
-      "url": "https://github.com/grafana/grafana/issues/141187",
-      "author": "Prashanthan1987",
-      "labels": [
-        "type/bug",
-        "area/admin/user",
-        "area/auth/oauth",
+        "area/dashboard/timerange",
         "automated-triage"
       ],
       "assignees": [],
       "comments": 0,
-      "createdAt": "2026-12-27T04:17:48Z",
-      "updatedAt": "2026-12-27T04:22:03Z"
-    },
-    {
-      "number": 105290,
-      "title": "Variable interpolation not working for link targets if field name contains colon symbol",
-      "url": "https://github.com/grafana/grafana/issues/105290",
-      "author": "taleena",
-      "labels": [
-        "type/bug",
-        "area/dashboard",
-        "team/grafana-dashboards"
-      ],
-      "assignees": [],
-      "comments": 9,
-      "createdAt": "2025-05-12T16:05:53Z",
-      "updatedAt": "2026-12-27T02:35:00Z"
+      "createdAt": "2026-10-06T18:26:28Z",
+      "updatedAt": "2026-12-28T01:36:21Z"
     },
     {
       "number": 79547,
@@ -184,13 +79,61 @@
       "labels": [
         "type/feature-request",
         "effort/large",
-        "stale",
         "area/panel/timeseries"
       ],
       "assignees": [],
       "comments": 17,
       "createdAt": "2023-12-14T23:07:26Z",
-      "updatedAt": "2026-12-27T02:03:52Z"
+      "updatedAt": "2026-12-28T01:35:24Z"
+    },
+    {
+      "number": 125786,
+      "title": "@grafana/ui InteractiveTable leaks react-table types without re-exporting them",
+      "url": "https://github.com/grafana/grafana/issues/125786",
+      "author": "peterholmberg",
+      "labels": [
+        "type/bug",
+        "type/build-packaging",
+        "area/grafana/ui",
+        "automated-triage"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-06-02T08:05:37Z",
+      "updatedAt": "2026-12-27T21:16:22Z"
+    },
+    {
+      "number": 92633,
+      "title": "Dashboards: Pie chart tooltip values sort order don't work",
+      "url": "https://github.com/grafana/grafana/issues/92633",
+      "author": "rea1shane",
+      "labels": [
+        "type/bug",
+        "area/panel/piechart",
+        "area/tooltip",
+        "automated-triage"
+      ],
+      "assignees": [],
+      "comments": 9,
+      "createdAt": "2024-08-29T03:22:26Z",
+      "updatedAt": "2026-12-27T21:05:46Z"
+    },
+    {
+      "number": 59705,
+      "title": "metrics browser: Label values counter showing incorrect counts after selecting a label",
+      "url": "https://github.com/grafana/grafana/issues/59705",
+      "author": "gubjanos",
+      "labels": [
+        "type/bug",
+        "effort/small",
+        "prio/low",
+        "good first issue",
+        "area/query-editor"
+      ],
+      "assignees": [],
+      "comments": 9,
+      "createdAt": "2022-12-02T11:56:36Z",
+      "updatedAt": "2026-12-27T20:31:12Z"
     }
   ],
   "pullRequests": [
@@ -524,134 +467,6 @@
       "updatedAt": "2026-11-13T12:08:10Z"
     },
     {
-      "number": 139103,
-      "title": "Command palette: Add extension search feature flag",
-      "url": "https://github.com/grafana/grafana/pull/139103",
-      "author": "cedricziel",
-      "draft": true,
-      "labels": [
-        "area/backend",
-        "area/frontend"
-      ],
-      "assignees": [],
-      "createdAt": "2026-11-27T10:12:17Z",
-      "updatedAt": "2026-11-27T10:12:42Z"
-    },
-    {
-      "number": 138218,
-      "title": "Provisioning: Add Git Sync support for library panels",
-      "url": "https://github.com/grafana/grafana/pull/138218",
-      "author": "ferruvich",
-      "draft": true,
-      "labels": [
-        "area/frontend"
-      ],
-      "assignees": [
-        {
-          "login": "ferruvich",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/6943389?v=4",
-          "profileUrl": "https://github.com/ferruvich"
-        }
-      ],
-      "createdAt": "2026-11-18T15:27:52Z",
-      "updatedAt": "2026-11-27T10:30:11Z"
-    },
-    {
-      "number": 139116,
-      "title": "Command palette: Add a runner for plugin search providers",
-      "url": "https://github.com/grafana/grafana/pull/139116",
-      "author": "cedricziel",
-      "draft": true,
-      "labels": [
-        "area/frontend"
-      ],
-      "assignees": [],
-      "createdAt": "2026-11-27T12:08:36Z",
-      "updatedAt": "2026-11-27T12:08:50Z"
-    },
-    {
-      "number": 139117,
-      "title": "Command palette: Keep the active result when results change",
-      "url": "https://github.com/grafana/grafana/pull/139117",
-      "author": "cedricziel",
-      "draft": true,
-      "labels": [
-        "area/frontend"
-      ],
-      "assignees": [],
-      "createdAt": "2026-11-27T12:08:39Z",
-      "updatedAt": "2026-11-27T12:08:51Z"
-    },
-    {
-      "number": 139118,
-      "title": "Command palette: Keep plugin search results in view",
-      "url": "https://github.com/grafana/grafana/pull/139118",
-      "author": "cedricziel",
-      "draft": true,
-      "labels": [
-        "area/frontend"
-      ],
-      "assignees": [],
-      "createdAt": "2026-11-27T12:08:42Z",
-      "updatedAt": "2026-11-27T12:08:55Z"
-    },
-    {
-      "number": 139104,
-      "title": "Command palette: Let plugins contribute search results",
-      "url": "https://github.com/grafana/grafana/pull/139104",
-      "author": "cedricziel",
-      "draft": true,
-      "labels": [
-        "area/frontend"
-      ],
-      "assignees": [],
-      "createdAt": "2026-11-27T10:12:20Z",
-      "updatedAt": "2026-11-27T12:09:20Z"
-    },
-    {
-      "number": 138464,
-      "title": "Datasources: Log legacy and API proxy request outcomes",
-      "url": "https://github.com/grafana/grafana/pull/138464",
-      "author": "Multimo",
-      "draft": true,
-      "labels": [
-        "area/alerting",
-        "area/backend"
-      ],
-      "assignees": [],
-      "createdAt": "2026-11-20T13:08:21Z",
-      "updatedAt": "2026-11-27T13:21:39Z"
-    },
-    {
-      "number": 138054,
-      "title": "Datasources: Expose a completion hook for proxy request metrics",
-      "url": "https://github.com/grafana/grafana/pull/138054",
-      "author": "Multimo",
-      "draft": true,
-      "labels": [
-        "area/alerting",
-        "area/backend"
-      ],
-      "assignees": [],
-      "createdAt": "2026-11-17T13:05:52Z",
-      "updatedAt": "2026-11-27T13:21:51Z"
-    },
-    {
-      "number": 139130,
-      "title": "[POC] Kinds: Add the kinds app plugins declare in plugin.json at startup",
-      "url": "https://github.com/grafana/grafana/pull/139130",
-      "author": "Clarity-89",
-      "draft": true,
-      "labels": [
-        "type/poc",
-        "area/frontend",
-        "no-changelog"
-      ],
-      "assignees": [],
-      "createdAt": "2026-11-27T14:42:48Z",
-      "updatedAt": "2026-11-27T14:46:49Z"
-    },
-    {
       "number": 139171,
       "title": "Chore: Fix maxDepth handling for sibling branches in flatten utility",
       "url": "https://github.com/grafana/grafana/pull/139171",
@@ -698,6 +513,136 @@
       "assignees": [],
       "createdAt": "2026-11-26T12:42:38Z",
       "updatedAt": "2026-11-30T01:37:20Z"
+    },
+    {
+      "number": 139189,
+      "title": "Dashboard: Let Composer arrange the layout by hand, over Viewing too",
+      "url": "https://github.com/grafana/grafana/pull/139189",
+      "author": "oscarkilhed",
+      "draft": true,
+      "labels": [
+        "area/frontend"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-30T10:05:09Z",
+      "updatedAt": "2026-11-30T10:05:23Z"
+    },
+    {
+      "number": 139191,
+      "title": "Dashboards: Edit an Assistant plan preview with Composer",
+      "url": "https://github.com/grafana/grafana/pull/139191",
+      "author": "oscarkilhed",
+      "draft": true,
+      "labels": [
+        "area/frontend"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-30T10:20:29Z",
+      "updatedAt": "2026-11-30T10:20:42Z"
+    },
+    {
+      "number": 139195,
+      "title": "Dashboards: Arrange an Assistant plan preview only in Composer",
+      "url": "https://github.com/grafana/grafana/pull/139195",
+      "author": "oscarkilhed",
+      "draft": true,
+      "labels": [
+        "area/frontend"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-30T10:31:01Z",
+      "updatedAt": "2026-11-30T10:31:14Z"
+    },
+    {
+      "number": 139197,
+      "title": "Dashboards: Open Composer by itself on an Assistant plan preview",
+      "url": "https://github.com/grafana/grafana/pull/139197",
+      "author": "oscarkilhed",
+      "draft": true,
+      "labels": [
+        "area/frontend"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-30T10:33:33Z",
+      "updatedAt": "2026-11-30T10:33:45Z"
+    },
+    {
+      "number": 139180,
+      "title": "Alerting: Fix rule list Actions column overflow and alignment in non-English locales",
+      "url": "https://github.com/grafana/grafana/pull/139180",
+      "author": "Zguigo00",
+      "draft": false,
+      "labels": [
+        "area/alerting",
+        "area/frontend",
+        "pr/external"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-30T06:06:16Z",
+      "updatedAt": "2026-11-30T11:35:13Z"
+    },
+    {
+      "number": 130587,
+      "title": "Plugins: Serve plugin assets by build hash to prevent ChunkLoadError",
+      "url": "https://github.com/grafana/grafana/pull/130587",
+      "author": "eugeneo17",
+      "draft": false,
+      "labels": [
+        "type/docs",
+        "area/backend",
+        "area/frontend",
+        "pr/external",
+        "area/backend/db/migration",
+        "pr/auto-triaged",
+        "type/feature",
+        "size/large"
+      ],
+      "assignees": [],
+      "createdAt": "2026-08-12T13:41:56Z",
+      "updatedAt": "2026-11-30T11:38:54Z"
+    },
+    {
+      "number": 139227,
+      "title": "docs(grafana-ui): Explain loading states and searchable multi-select",
+      "url": "https://github.com/grafana/grafana/pull/139227",
+      "author": "codecapitano",
+      "draft": true,
+      "labels": [
+        "area/frontend"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-30T13:29:06Z",
+      "updatedAt": "2026-11-30T13:42:48Z"
+    },
+    {
+      "number": 136889,
+      "title": "Dashboards: Show an error when export download fails",
+      "url": "https://github.com/grafana/grafana/pull/136889",
+      "author": "tchowdhury101",
+      "draft": false,
+      "labels": [
+        "type/bug",
+        "area/frontend",
+        "pr/external",
+        "pr/auto-triaged",
+        "size/medium"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-03T18:54:00Z",
+      "updatedAt": "2026-11-30T13:53:17Z"
+    },
+    {
+      "number": 139214,
+      "title": "DataSources: group plugin dashboards by the data sources they need",
+      "url": "https://github.com/grafana/grafana/pull/139214",
+      "author": "zoltanbedi",
+      "draft": false,
+      "labels": [
+        "area/frontend"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-30T12:22:32Z",
+      "updatedAt": "2026-11-30T14:52:14Z"
     }
   ],
   "assignedCoders": [
@@ -720,11 +665,6 @@
       "login": "wbrowne",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1173299?v=4",
       "profileUrl": "https://github.com/wbrowne"
-    },
-    {
-      "login": "ferruvich",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6943389?v=4",
-      "profileUrl": "https://github.com/ferruvich"
     }
   ],
   "contributors": [

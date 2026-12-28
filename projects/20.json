@@ -8,25 +8,42 @@
   "githubRepo": "Requarks/wiki",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:02:27.372Z",
+  "syncedAt": "2026-12-28T04:58:22.221Z",
   "stats": {
     "description": "Wiki.js | Next Generation Open Source Wiki",
     "language": "TypeScript",
-    "stars": 29544,
+    "stars": 29547,
     "forks": 3385,
-    "openIssuesAndPrs": 1,
-    "openIssuesSampled": 1,
+    "openIssuesAndPrs": 2,
+    "openIssuesSampled": 2,
     "openPrsSampled": 0,
     "goodFirstIssueCount": 0,
-    "assignedCodersCount": 0,
+    "assignedCodersCount": 1,
     "contributorsCount": 15,
     "license": "AGPL-3.0",
     "defaultBranch": "scarlett",
     "archived": false,
     "pushedAt": "2026-12-27T10:11:57Z",
-    "updatedAt": "2026-12-27T11:44:29Z"
+    "updatedAt": "2026-12-28T02:19:10Z"
   },
   "issues": [
+    {
+      "number": 8433,
+      "title": "Not possible to use different formats in a table cell (visual editor)",
+      "url": "https://github.com/requarks/wiki/issues/8433",
+      "author": "dog-rgb",
+      "labels": [],
+      "assignees": [
+        {
+          "login": "NGPixel",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/15522395?v=4",
+          "profileUrl": "https://github.com/NGPixel"
+        }
+      ],
+      "comments": 0,
+      "createdAt": "2026-12-27T20:19:10Z",
+      "updatedAt": "2026-12-27T20:19:10Z"
+    },
     {
       "number": 8292,
       "title": "READ ME FIRST / IMPORTANT",
@@ -40,7 +57,13 @@
     }
   ],
   "pullRequests": [],
-  "assignedCoders": [],
+  "assignedCoders": [
+    {
+      "login": "NGPixel",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/15522395?v=4",
+      "profileUrl": "https://github.com/NGPixel"
+    }
+  ],
   "contributors": [
     {
       "login": "NGPixel",

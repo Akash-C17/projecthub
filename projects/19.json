@@ -8,14 +8,14 @@
   "githubRepo": "TryGhost/Ghost",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:02:27.365Z",
+  "syncedAt": "2026-12-28T04:58:22.199Z",
   "stats": {
     "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
     "language": "TypeScript",
-    "stars": 56106,
-    "forks": 12098,
-    "openIssuesAndPrs": 392,
-    "openIssuesSampled": 13,
+    "stars": 56105,
+    "forks": 12096,
+    "openIssuesAndPrs": 399,
+    "openIssuesSampled": 12,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 2,
@@ -23,8 +23,8 @@
     "license": "MIT",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-27T18:20:24Z",
-    "updatedAt": "2026-12-27T18:48:24Z"
+    "pushedAt": "2026-12-28T04:56:33Z",
+    "updatedAt": "2026-12-27T20:54:51Z"
   },
   "issues": [
     {
@@ -36,7 +36,20 @@
       "assignees": [],
       "comments": 0,
       "createdAt": "2026-05-26T19:16:48Z",
-      "updatedAt": "2026-12-27T18:20:22Z"
+      "updatedAt": "2026-12-28T03:55:22Z"
+    },
+    {
+      "number": 34414,
+      "title": "Spam complaints from Yahoo, AOL and AT&T are never recorded, because Mailgun joins their tags into one",
+      "url": "https://github.com/TryGhost/Ghost/issues/34414",
+      "author": "betschki",
+      "labels": [
+        "needs:triage"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-27T22:25:37Z",
+      "updatedAt": "2026-12-27T22:25:47Z"
     },
     {
       "number": 34395,
@@ -167,32 +180,6 @@
       "comments": 0,
       "createdAt": "2026-12-23T08:38:37Z",
       "updatedAt": "2026-12-23T08:38:57Z"
-    },
-    {
-      "number": 34335,
-      "title": "Verbose Error Message Leaks SQL Query",
-      "url": "https://github.com/TryGhost/Ghost/issues/34335",
-      "author": "l4rm4nd",
-      "labels": [
-        "needs:triage"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-21T14:15:41Z",
-      "updatedAt": "2026-12-21T14:17:02Z"
-    },
-    {
-      "number": 34326,
-      "title": "HTML import drops an image that is wrapped in a link inside a paragraph",
-      "url": "https://github.com/TryGhost/Ghost/issues/34326",
-      "author": "arnavsharma93",
-      "labels": [
-        "needs:triage"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-20T20:19:19Z",
-      "updatedAt": "2026-12-20T20:19:27Z"
     }
   ],
   "pullRequests": [

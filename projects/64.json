@@ -8,14 +8,14 @@
   "githubRepo": "apache/superset",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:02:31.434Z",
+  "syncedAt": "2026-12-28T04:58:26.519Z",
   "stats": {
     "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
     "language": "Python",
-    "stars": 76157,
-    "forks": 18772,
-    "openIssuesAndPrs": 504,
-    "openIssuesSampled": 0,
+    "stars": 76158,
+    "forks": 18775,
+    "openIssuesAndPrs": 514,
+    "openIssuesSampled": 3,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -23,10 +23,48 @@
     "license": "Apache-2.0",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-27T18:16:06Z",
-    "updatedAt": "2026-12-27T18:48:08Z"
+    "pushedAt": "2026-12-28T04:31:48Z",
+    "updatedAt": "2026-12-28T02:56:40Z"
   },
-  "issues": [],
+  "issues": [
+    {
+      "number": 48798,
+      "title": "insertText on the SQL Lab editor leaves the cursor before the inserted text when called asynchronously",
+      "url": "https://github.com/apache/superset/issues/48798",
+      "author": "Ujjwaljain16",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T04:12:23Z",
+      "updatedAt": "2026-12-28T04:36:07Z"
+    },
+    {
+      "number": 48799,
+      "title": "[Bug] Big integers nested in array/JSON columns are sent as bare JSON numbers and rounded by the browser",
+      "url": "https://github.com/apache/superset/issues/48799",
+      "author": "Naman-Katiyar",
+      "labels": [
+        "#bug"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T04:35:46Z",
+      "updatedAt": "2026-12-28T04:35:46Z"
+    },
+    {
+      "number": 48768,
+      "title": "Failed \"Replace\" file upload deletes the existing table on MySQL",
+      "url": "https://github.com/apache/superset/issues/48768",
+      "author": "Ujjwaljain16",
+      "labels": [
+        "#bug"
+      ],
+      "assignees": [],
+      "comments": 3,
+      "createdAt": "2026-12-27T17:18:53Z",
+      "updatedAt": "2026-12-28T04:17:33Z"
+    }
+  ],
   "pullRequests": [
     {
       "number": 35613,
@@ -447,30 +485,6 @@
       "updatedAt": "2026-12-20T18:05:13Z"
     },
     {
-      "number": 40078,
-      "title": "feat(country-map): redesign with worldview selection, Admin 0/1 support [SIP draft]",
-      "url": "https://github.com/apache/superset/pull/40078",
-      "author": "rusackas",
-      "draft": true,
-      "labels": [
-        "i18n",
-        "requires:rebase",
-        "size/XXL",
-        "plugins",
-        "dependencies:npm",
-        "github_actions",
-        "packages",
-        "dependencies:python",
-        "review:draft",
-        "🎪 ⌛ 48h",
-        "risk:chart-metadata",
-        "hold:audit-gha"
-      ],
-      "assignees": [],
-      "createdAt": "2026-05-12T22:16:40Z",
-      "updatedAt": "2026-12-20T22:13:49Z"
-    },
-    {
       "number": 46491,
       "title": "fix(chart-data): roll back db.session after SQLAlchemyError in ChartDataCommand",
       "url": "https://github.com/apache/superset/pull/46491",
@@ -527,6 +541,19 @@
       "assignees": [],
       "createdAt": "2026-12-18T14:21:36Z",
       "updatedAt": "2026-12-21T20:42:12Z"
+    },
+    {
+      "number": 47226,
+      "title": "fix(reports): handle missing report_schedule table/grants in find_active",
+      "url": "https://github.com/apache/superset/pull/47226",
+      "author": "eschutho",
+      "draft": false,
+      "labels": [
+        "size/M"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-09T13:57:28Z",
+      "updatedAt": "2026-12-21T21:52:28Z"
     }
   ],
   "assignedCoders": [],
@@ -619,7 +646,7 @@
       "login": "mikebridge",
       "avatarUrl": "https://avatars.githubusercontent.com/u/213273?v=4",
       "profileUrl": "https://github.com/mikebridge",
-      "contributions": 384
+      "contributions": 386
     }
   ]
 }

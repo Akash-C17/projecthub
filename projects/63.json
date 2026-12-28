@@ -8,14 +8,14 @@
   "githubRepo": "hoppscotch/hoppscotch",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:02:31.362Z",
+  "syncedAt": "2026-12-28T04:58:26.502Z",
   "stats": {
     "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
     "language": "TypeScript",
-    "stars": 81226,
-    "forks": 6348,
-    "openIssuesAndPrs": 1025,
-    "openIssuesSampled": 9,
+    "stars": 81232,
+    "forks": 6349,
+    "openIssuesAndPrs": 1028,
+    "openIssuesSampled": 10,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 5,
@@ -24,9 +24,37 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-14T13:53:22Z",
-    "updatedAt": "2026-12-27T18:48:05Z"
+    "updatedAt": "2026-12-28T04:26:48Z"
   },
   "issues": [
+    {
+      "number": 6973,
+      "title": "[bug]: Trying to login with the same account in the web app just creates a new account in the desktop app on current",
+      "url": "https://github.com/hoppscotch/hoppscotch/issues/6973",
+      "author": "kiteBartlett4810",
+      "labels": [
+        "bug",
+        "need testing"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T04:40:54Z",
+      "updatedAt": "2026-12-28T04:40:54Z"
+    },
+    {
+      "number": 6971,
+      "title": "[bug]: A team can end up with no owner when two owners leave together",
+      "url": "https://github.com/hoppscotch/hoppscotch/issues/6971",
+      "author": "PerryAlex-hub",
+      "labels": [
+        "bug",
+        "need testing"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T00:34:12Z",
+      "updatedAt": "2026-12-28T00:34:12Z"
+    },
     {
       "number": 6945,
       "title": "[bug]: Importing multiple HAR files silently skips every file after the first",
@@ -128,17 +156,6 @@
       "comments": 0,
       "createdAt": "2026-12-25T12:53:15Z",
       "updatedAt": "2026-12-25T12:53:15Z"
-    },
-    {
-      "number": 6954,
-      "title": "[bug]: AWS Signature auth is rejected for binary file bodies (the signature covers the text \"[object File]\")",
-      "url": "https://github.com/hoppscotch/hoppscotch/issues/6954",
-      "author": "mr-Imran",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-25T05:32:09Z",
-      "updatedAt": "2026-12-25T05:32:09Z"
     }
   ],
   "pullRequests": [

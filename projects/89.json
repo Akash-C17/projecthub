@@ -8,372 +8,69 @@
   "githubRepo": "iptv-org/iptv",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:02:33.506Z",
+  "syncedAt": "2026-12-28T04:58:28.662Z",
   "stats": {
     "description": "Collection of publicly available IPTV channels from all over the world",
     "language": "TypeScript",
-    "stars": 147757,
-    "forks": 8820,
-    "openIssuesAndPrs": 24,
-    "openIssuesSampled": 23,
-    "openPrsSampled": 0,
+    "stars": 147814,
+    "forks": 8824,
+    "openIssuesAndPrs": 4,
+    "openIssuesSampled": 2,
+    "openPrsSampled": 1,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
     "contributorsCount": 15,
     "license": "Unlicense",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-27T16:05:35Z",
-    "updatedAt": "2026-12-27T18:36:23Z"
+    "pushedAt": "2026-12-28T00:25:08Z",
+    "updatedAt": "2026-12-28T04:57:26Z"
   },
   "issues": [
     {
-      "number": 63806,
-      "title": "Add: CNN Headlines International [Geo-blocked] (New Zealand)",
-      "url": "https://github.com/iptv-org/iptv/issues/63806",
-      "author": "BlueyFan306",
+      "number": 63893,
+      "title": "Edit: Combate HD",
+      "url": "https://github.com/iptv-org/iptv/issues/63893",
+      "author": "jacksoncimarelli-ctrl",
       "labels": [
         "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-27T12:46:59Z",
-      "updatedAt": "2026-12-27T17:52:16Z"
-    },
-    {
-      "number": 63825,
-      "title": "Report: wer.hopslan.com",
-      "url": "https://github.com/iptv-org/iptv/issues/63825",
-      "author": "sanadeihu",
-      "labels": [
-        "approved",
-        "streams:remove",
+        "streams:edit",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
-      "createdAt": "2026-12-27T15:57:29Z",
-      "updatedAt": "2026-12-27T17:50:55Z"
+      "createdAt": "2026-12-28T02:29:38Z",
+      "updatedAt": "2026-12-28T03:35:52Z"
     },
     {
-      "number": 63828,
-      "title": "Report: AXN White PT",
-      "url": "https://github.com/iptv-org/iptv/issues/63828",
-      "author": "sanadeihu",
+      "number": 63892,
+      "title": "Edit: World Channel (KOCETV) to World Channel (SD)",
+      "url": "https://github.com/iptv-org/iptv/issues/63892",
+      "author": "mayorplayszoz",
       "labels": [
         "approved",
-        "streams:remove",
+        "streams:edit",
         "check:passed"
       ],
       "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-27T16:02:26Z",
-      "updatedAt": "2026-12-27T17:50:41Z"
-    },
-    {
-      "number": 63845,
-      "title": "Add: Cine+ Classic (France) SD",
-      "url": "https://github.com/iptv-org/iptv/issues/63845",
-      "author": "kosinskialex411-debug",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-27T16:38:20Z",
-      "updatedAt": "2026-12-27T16:39:23Z"
-    },
-    {
-      "number": 63842,
-      "title": "Add: Cine+ OCS SD",
-      "url": "https://github.com/iptv-org/iptv/issues/63842",
-      "author": "kosinskialex411-debug",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-27T16:31:50Z",
-      "updatedAt": "2026-12-27T16:37:15Z"
-    },
-    {
-      "number": 63840,
-      "title": "Add: ERTU 8 Teba SD",
-      "url": "https://github.com/iptv-org/iptv/issues/63840",
-      "author": "benmoussariadh02-cmyk",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-27T16:11:35Z",
-      "updatedAt": "2026-12-27T16:19:27Z"
-    },
-    {
-      "number": 63839,
-      "title": "Add: ERTU 7 Al Saeed SD",
-      "url": "https://github.com/iptv-org/iptv/issues/63839",
-      "author": "benmoussariadh02-cmyk",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-27T16:11:34Z",
-      "updatedAt": "2026-12-27T16:19:26Z"
-    },
-    {
-      "number": 63838,
-      "title": "Add: ERTU 6 Al Delta SD",
-      "url": "https://github.com/iptv-org/iptv/issues/63838",
-      "author": "benmoussariadh02-cmyk",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-27T16:11:33Z",
-      "updatedAt": "2026-12-27T16:19:26Z"
-    },
-    {
-      "number": 63837,
-      "title": "Add: ERTU 5 Al Askandria SD",
-      "url": "https://github.com/iptv-org/iptv/issues/63837",
-      "author": "benmoussariadh02-cmyk",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-27T16:11:32Z",
-      "updatedAt": "2026-12-27T16:19:25Z"
-    },
-    {
-      "number": 63836,
-      "title": "Add: ERTU 4 Al Kanal SD",
-      "url": "https://github.com/iptv-org/iptv/issues/63836",
-      "author": "benmoussariadh02-cmyk",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-27T16:11:30Z",
-      "updatedAt": "2026-12-27T16:19:25Z"
-    },
-    {
-      "number": 63835,
-      "title": "Add: ERTU 3 Al Kahera SD",
-      "url": "https://github.com/iptv-org/iptv/issues/63835",
-      "author": "benmoussariadh02-cmyk",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-27T16:11:29Z",
-      "updatedAt": "2026-12-27T16:19:24Z"
-    },
-    {
-      "number": 63834,
-      "title": "Add: ERTU 2 SD",
-      "url": "https://github.com/iptv-org/iptv/issues/63834",
-      "author": "benmoussariadh02-cmyk",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-27T16:11:27Z",
-      "updatedAt": "2026-12-27T16:19:24Z"
-    },
-    {
-      "number": 63833,
-      "title": "Add: ERTU 1 SD",
-      "url": "https://github.com/iptv-org/iptv/issues/63833",
-      "author": "benmoussariadh02-cmyk",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-27T16:11:26Z",
-      "updatedAt": "2026-12-27T16:19:23Z"
-    },
-    {
-      "number": 63832,
-      "title": "Add: Disney Channel (Bulgaria) SD",
-      "url": "https://github.com/iptv-org/iptv/issues/63832",
-      "author": "kosinskialex411-debug",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-27T16:08:38Z",
-      "updatedAt": "2026-12-27T16:10:48Z"
-    },
-    {
-      "number": 63830,
-      "title": "Add: Cartoonito CEE Poland",
-      "url": "https://github.com/iptv-org/iptv/issues/63830",
-      "author": "kosinskialex411-debug",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-27T16:03:57Z",
-      "updatedAt": "2026-12-27T16:06:06Z"
-    },
-    {
-      "number": 63797,
-      "title": "Add: Canal+ Sport 1 CZ",
-      "url": "https://github.com/iptv-org/iptv/issues/63797",
-      "author": "sanadeihu",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 3,
-      "createdAt": "2026-12-27T12:18:33Z",
-      "updatedAt": "2026-12-27T15:52:58Z"
-    },
-    {
-      "number": 63821,
-      "title": "Add: TV Zagora — official HTTPS 1080p",
-      "url": "https://github.com/iptv-org/iptv/issues/63821",
-      "author": "davidsmavrov-debug",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-27T15:38:35Z",
-      "updatedAt": "2026-12-27T15:40:20Z"
-    },
-    {
-      "number": 63802,
-      "title": "Add: Polsat CC Extra",
-      "url": "https://github.com/iptv-org/iptv/issues/63802",
-      "author": "sanadeihu",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-27T12:30:58Z",
-      "updatedAt": "2026-12-27T15:25:01Z"
-    },
-    {
-      "number": 63799,
-      "title": "Add: Bravo FR",
-      "url": "https://github.com/iptv-org/iptv/issues/63799",
-      "author": "sanadeihu",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-27T12:20:30Z",
-      "updatedAt": "2026-12-27T15:24:42Z"
-    },
-    {
-      "number": 63798,
-      "title": "Add: Canal+ Sport 2 CZ",
-      "url": "https://github.com/iptv-org/iptv/issues/63798",
-      "author": "sanadeihu",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-27T12:19:34Z",
-      "updatedAt": "2026-12-27T15:24:30Z"
-    },
-    {
-      "number": 63805,
-      "title": "Add: Harbin Lifestyle Channel",
-      "url": "https://github.com/iptv-org/iptv/issues/63805",
-      "author": "yuanzhe30",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-27T12:45:02Z",
-      "updatedAt": "2026-12-27T13:36:17Z"
-    },
-    {
-      "number": 63807,
-      "title": "Add: Disney Channel (Czech Republic) SD",
-      "url": "https://github.com/iptv-org/iptv/issues/63807",
-      "author": "kosinskialex411-debug",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-27T13:00:45Z",
-      "updatedAt": "2026-12-27T13:31:33Z"
-    },
-    {
-      "number": 63801,
-      "title": "Report: axn asia",
-      "url": "https://github.com/iptv-org/iptv/issues/63801",
-      "author": "natant888",
-      "labels": [
-        "approved",
-        "streams:remove",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-27T12:30:39Z",
-      "updatedAt": "2026-12-27T12:31:23Z"
+      "comments": 2,
+      "createdAt": "2026-12-28T01:27:59Z",
+      "updatedAt": "2026-12-28T03:35:15Z"
     }
   ],
-  "pullRequests": [],
+  "pullRequests": [
+    {
+      "number": 63896,
+      "title": "Add CodeRabbit config limiting reviews to code",
+      "url": "https://github.com/iptv-org/iptv/pull/63896",
+      "author": "Dev-next-gen",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-28T04:25:20Z",
+      "updatedAt": "2026-12-28T04:43:56Z"
+    }
+  ],
   "assignedCoders": [],
   "contributors": [
     {
@@ -392,7 +89,7 @@
       "login": "iptv-bot[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/117246?v=4",
       "profileUrl": "https://github.com/apps/iptv-bot",
-      "contributions": 3766
+      "contributions": 3768
     },
     {
       "login": "Dum4G",

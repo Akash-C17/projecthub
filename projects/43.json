@@ -8,23 +8,23 @@
   "githubRepo": "invoiceninja/invoiceninja",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:02:29.381Z",
+  "syncedAt": "2026-12-28T04:58:24.432Z",
   "stats": {
     "description": "A source-available invoice, quote, project and time-tracking app built with Laravel",
     "language": "PHP",
-    "stars": 10807,
-    "forks": 2889,
-    "openIssuesAndPrs": 262,
-    "openIssuesSampled": 7,
+    "stars": 10815,
+    "forks": 2892,
+    "openIssuesAndPrs": 256,
+    "openIssuesSampled": 9,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
-    "assignedCodersCount": 0,
+    "assignedCodersCount": 1,
     "contributorsCount": 15,
     "license": "NOASSERTION",
     "defaultBranch": "v5-stable",
     "archived": false,
-    "pushedAt": "2026-12-26T05:04:20Z",
-    "updatedAt": "2026-12-27T16:03:12Z"
+    "pushedAt": "2026-12-28T01:04:52Z",
+    "updatedAt": "2026-12-28T03:05:50Z"
   },
   "issues": [
     {
@@ -37,19 +37,6 @@
       "comments": 2,
       "createdAt": "2026-12-11T06:57:16Z",
       "updatedAt": "2026-12-27T08:37:43Z"
-    },
-    {
-      "number": 13642,
-      "title": "is_deleted=true list filter returns the records that are not deleted",
-      "url": "https://github.com/invoiceninja/invoiceninja/issues/13642",
-      "author": "SparshKesari",
-      "labels": [
-        "triage"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-26T19:48:23Z",
-      "updatedAt": "2026-12-26T19:48:23Z"
     },
     {
       "number": 13621,
@@ -85,17 +72,6 @@
       "updatedAt": "2026-12-23T08:53:29Z"
     },
     {
-      "number": 13623,
-      "title": "Updating a recurring invoice over the API moves its next send date back a day",
-      "url": "https://github.com/invoiceninja/invoiceninja/issues/13623",
-      "author": "arnavsharma93",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-19T22:04:18Z",
-      "updatedAt": "2026-12-19T22:04:18Z"
-    },
-    {
       "number": 13594,
       "title": "Peppol UBL with inclusive taxes: invoice lines fail PEPPOL-EN16931-R120 (gross price with line discount, rounded net price without)",
       "url": "https://github.com/invoiceninja/invoiceninja/issues/13594",
@@ -108,6 +84,63 @@
       "comments": 3,
       "createdAt": "2026-12-11T13:31:22Z",
       "updatedAt": "2026-12-17T03:30:50Z"
+    },
+    {
+      "number": 13347,
+      "title": "XRechnung/ZUGFeRD: configured SEPA direct debit (59) silently becomes payment means 68",
+      "url": "https://github.com/invoiceninja/invoiceninja/issues/13347",
+      "author": "juergen-schadek",
+      "labels": [
+        "feature request"
+      ],
+      "assignees": [
+        {
+          "login": "turbo124",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/5827962?v=4",
+          "profileUrl": "https://github.com/turbo124"
+        }
+      ],
+      "comments": 8,
+      "createdAt": "2026-10-13T17:13:29Z",
+      "updatedAt": "2026-12-08T14:28:24Z"
+    },
+    {
+      "number": 2053,
+      "title": "Feature Request: travel costs",
+      "url": "https://github.com/invoiceninja/invoiceninja/issues/2053",
+      "author": "oetti77",
+      "labels": [
+        "feature request",
+        "custom module"
+      ],
+      "assignees": [],
+      "comments": 8,
+      "createdAt": "2018-04-25T13:11:39Z",
+      "updatedAt": "2026-12-08T12:17:25Z"
+    },
+    {
+      "number": 12030,
+      "title": "Ability to subscribe to multiple webhook events for one URL instead of having to create them all individually.",
+      "url": "https://github.com/invoiceninja/invoiceninja/issues/12030",
+      "author": "mrkylegp",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-06-12T00:45:13Z",
+      "updatedAt": "2026-12-08T12:17:02Z"
+    },
+    {
+      "number": 2140,
+      "title": "[Feature Request] Default Expense Category for Vendor",
+      "url": "https://github.com/invoiceninja/invoiceninja/issues/2140",
+      "author": "selabie68",
+      "labels": [
+        "feature request"
+      ],
+      "assignees": [],
+      "comments": 3,
+      "createdAt": "2018-06-02T23:54:01Z",
+      "updatedAt": "2026-12-08T12:16:50Z"
     }
   ],
   "pullRequests": [
@@ -322,17 +355,6 @@
       "updatedAt": "2026-12-18T11:59:34Z"
     },
     {
-      "number": 13554,
-      "title": "Binance gateway integration",
-      "url": "https://github.com/invoiceninja/invoiceninja/pull/13554",
-      "author": "gabriez",
-      "draft": false,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-12-04T04:15:59Z",
-      "updatedAt": "2026-12-20T21:23:51Z"
-    },
-    {
       "number": 13627,
       "title": "Bump hono from 4.13.13 to 4.13.28 in /tools/mcp",
       "url": "https://github.com/invoiceninja/invoiceninja/pull/13627",
@@ -345,17 +367,6 @@
       "assignees": [],
       "createdAt": "2026-12-23T03:49:57Z",
       "updatedAt": "2026-12-23T03:50:04Z"
-    },
-    {
-      "number": 13629,
-      "title": "Refuse to refund a deleted payment",
-      "url": "https://github.com/invoiceninja/invoiceninja/pull/13629",
-      "author": "A-RYAN-1",
-      "draft": false,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-12-23T13:31:17Z",
-      "updatedAt": "2026-12-23T13:31:17Z"
     },
     {
       "number": 13613,
@@ -462,9 +473,37 @@
       "assignees": [],
       "createdAt": "2026-12-10T10:17:19Z",
       "updatedAt": "2026-12-26T19:19:36Z"
+    },
+    {
+      "number": 13624,
+      "title": "Keep a cancelled invoice cancelled when its payment is refunded",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13624",
+      "author": "slvs26",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-19T22:52:41Z",
+      "updatedAt": "2026-12-27T16:11:17Z"
+    },
+    {
+      "number": 13554,
+      "title": "Binance gateway integration",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13554",
+      "author": "gabriez",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-04T04:15:59Z",
+      "updatedAt": "2026-12-28T00:46:58Z"
     }
   ],
-  "assignedCoders": [],
+  "assignedCoders": [
+    {
+      "login": "turbo124",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5827962?v=4",
+      "profileUrl": "https://github.com/turbo124"
+    }
+  ],
   "contributors": [
     {
       "login": "turbo124",

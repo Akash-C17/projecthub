@@ -8,14 +8,14 @@
   "githubRepo": "calendso/calendso",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:02:29.229Z",
+  "syncedAt": "2026-12-28T04:58:24.206Z",
   "stats": {
     "description": "Scheduling infrastructure for absolutely everyone.",
     "language": "TypeScript",
-    "stars": 51141,
-    "forks": 16031,
+    "stars": 51149,
+    "forks": 16034,
     "openIssuesAndPrs": 1787,
-    "openIssuesSampled": 4,
+    "openIssuesSampled": 5,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 3,
@@ -24,9 +24,24 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-25T12:21:41Z",
-    "updatedAt": "2026-12-27T18:53:27Z"
+    "updatedAt": "2026-12-28T00:59:47Z"
   },
   "issues": [
+    {
+      "number": 28668,
+      "title": "Create a central tracker for flaky automated tests and CI instability",
+      "url": "https://github.com/calcom/cal.diy/issues/28668",
+      "author": "vaibhavkumar-in",
+      "labels": [
+        "✨ feature",
+        "Stale",
+        "🚨 needs approval"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-03-30T06:49:04Z",
+      "updatedAt": "2026-12-28T04:00:29Z"
+    },
     {
       "number": 30805,
       "title": "MCP OAuth metadata at mcp.cal.com omits scopes_supported (OAUTH-003)",
@@ -34,9 +49,9 @@
       "author": "epistemedeus",
       "labels": [],
       "assignees": [],
-      "comments": 1,
+      "comments": 2,
       "createdAt": "2026-12-24T10:11:22Z",
-      "updatedAt": "2026-12-27T18:13:29Z"
+      "updatedAt": "2026-12-27T19:26:52Z"
     },
     {
       "number": 24817,

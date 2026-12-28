@@ -8,23 +8,23 @@
   "githubRepo": "uber/kepler.gl",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:02:27.667Z",
+  "syncedAt": "2026-12-28T04:58:22.524Z",
   "stats": {
     "description": "Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets.",
     "language": "TypeScript",
-    "stars": 12175,
+    "stars": 12176,
     "forks": 1972,
-    "openIssuesAndPrs": 215,
-    "openIssuesSampled": 21,
-    "openPrsSampled": 14,
+    "openIssuesAndPrs": 210,
+    "openIssuesSampled": 26,
+    "openPrsSampled": 9,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 4,
     "contributorsCount": 15,
     "license": "MIT",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-27T08:42:50Z",
-    "updatedAt": "2026-12-27T13:40:34Z"
+    "pushedAt": "2026-12-28T04:52:34Z",
+    "updatedAt": "2026-12-27T22:32:45Z"
   },
   "issues": [
     {
@@ -381,6 +381,93 @@
       "comments": 6,
       "createdAt": "2021-06-10T21:16:52Z",
       "updatedAt": "2026-12-04T10:11:51Z"
+    },
+    {
+      "number": 1534,
+      "title": "Change uiState in jupyterlab",
+      "url": "https://github.com/keplergl/kepler.gl/issues/1534",
+      "author": "sham-sr",
+      "labels": [],
+      "assignees": [
+        {
+          "login": "heshan0131",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
+          "profileUrl": "https://github.com/heshan0131"
+        }
+      ],
+      "comments": 1,
+      "createdAt": "2021-07-06T17:33:01Z",
+      "updatedAt": "2026-12-04T10:11:49Z"
+    },
+    {
+      "number": 1581,
+      "title": "[Bug][Jupyter Widget] Kepler will not display a map in docker if built non-interactively",
+      "url": "https://github.com/keplergl/kepler.gl/issues/1581",
+      "author": "amerenda",
+      "labels": [],
+      "assignees": [
+        {
+          "login": "heshan0131",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
+          "profileUrl": "https://github.com/heshan0131"
+        }
+      ],
+      "comments": 2,
+      "createdAt": "2021-08-20T14:01:23Z",
+      "updatedAt": "2026-12-04T10:11:46Z"
+    },
+    {
+      "number": 1587,
+      "title": "[Bug][Jupyter Widget] - Unable to Render the Map (Without Data Too) : Jupyter Notebook",
+      "url": "https://github.com/keplergl/kepler.gl/issues/1587",
+      "author": "portofaman",
+      "labels": [],
+      "assignees": [
+        {
+          "login": "heshan0131",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
+          "profileUrl": "https://github.com/heshan0131"
+        }
+      ],
+      "comments": 18,
+      "createdAt": "2021-08-28T10:50:29Z",
+      "updatedAt": "2026-12-04T10:11:43Z"
+    },
+    {
+      "number": 1610,
+      "title": "[Bug][Jupyter Widget] height is undefined",
+      "url": "https://github.com/keplergl/kepler.gl/issues/1610",
+      "author": "franperezlopez",
+      "labels": [],
+      "assignees": [
+        {
+          "login": "heshan0131",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
+          "profileUrl": "https://github.com/heshan0131"
+        }
+      ],
+      "comments": 0,
+      "createdAt": "2021-09-09T06:51:27Z",
+      "updatedAt": "2026-12-04T10:11:40Z"
+    },
+    {
+      "number": 1626,
+      "title": "[Bug][Jupyter Widget] Map Config Section is missing",
+      "url": "https://github.com/keplergl/kepler.gl/issues/1626",
+      "author": "rahatfcc",
+      "labels": [
+        "bug"
+      ],
+      "assignees": [
+        {
+          "login": "heshan0131",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
+          "profileUrl": "https://github.com/heshan0131"
+        }
+      ],
+      "comments": 6,
+      "createdAt": "2021-09-19T17:22:24Z",
+      "updatedAt": "2026-12-04T10:11:38Z"
     }
   ],
   "pullRequests": [
@@ -466,83 +553,9 @@
       "updatedAt": "2026-12-10T08:28:50Z"
     },
     {
-      "number": 4981,
-      "title": "fix(globe): make polygon fills follow the globe surface",
-      "url": "https://github.com/keplergl/kepler.gl/pull/4981",
-      "author": "igorDykhta",
-      "draft": false,
-      "labels": [
-        "bug",
-        "investigation needed"
-      ],
-      "assignees": [
-        {
-          "login": "igorDykhta",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
-          "profileUrl": "https://github.com/igorDykhta"
-        }
-      ],
-      "createdAt": "2026-12-24T15:35:21Z",
-      "updatedAt": "2026-12-26T02:58:03Z"
-    },
-    {
-      "number": 4980,
-      "title": "feat(raster): build terrain from DEM tiles without a mesh server",
-      "url": "https://github.com/keplergl/kepler.gl/pull/4980",
-      "author": "igorDykhta",
-      "draft": false,
-      "labels": [
-        "feature",
-        "investigation needed"
-      ],
-      "assignees": [
-        {
-          "login": "igorDykhta",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
-          "profileUrl": "https://github.com/igorDykhta"
-        }
-      ],
-      "createdAt": "2026-12-24T15:35:10Z",
-      "updatedAt": "2026-12-26T03:00:29Z"
-    },
-    {
-      "number": 5016,
-      "title": "feat(layers): add ArcGIS image layer",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5016",
-      "author": "igorDykhta",
-      "draft": false,
-      "labels": [
-        "feature",
-        "investigation needed"
-      ],
-      "assignees": [
-        {
-          "login": "igorDykhta",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
-          "profileUrl": "https://github.com/igorDykhta"
-        }
-      ],
-      "createdAt": "2026-12-25T20:07:42Z",
-      "updatedAt": "2026-12-26T07:24:50Z"
-    },
-    {
-      "number": 5036,
-      "title": "chore(deps): Bump es-toolkit from 1.51.0 to 1.53.1 in /examples/demo-app-sqlrooms",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5036",
-      "author": "dependabot[bot]",
-      "draft": false,
-      "labels": [
-        "dependencies",
-        "javascript"
-      ],
-      "assignees": [],
-      "createdAt": "2026-12-27T07:07:05Z",
-      "updatedAt": "2026-12-27T07:07:06Z"
-    },
-    {
-      "number": 5038,
-      "title": "fix(components): include effects in the first exported image",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5038",
+      "number": 5046,
+      "title": "fix(demo-app): load root .env before building the bundle config",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5046",
       "author": "igorDykhta",
       "draft": false,
       "labels": [
@@ -555,13 +568,13 @@
           "profileUrl": "https://github.com/igorDykhta"
         }
       ],
-      "createdAt": "2026-12-27T08:04:42Z",
-      "updatedAt": "2026-12-27T08:06:35Z"
+      "createdAt": "2026-12-28T04:19:03Z",
+      "updatedAt": "2026-12-28T04:32:35Z"
     },
     {
-      "number": 5037,
-      "title": "fix(processors): keep decimals in mostly whole-number columns",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5037",
+      "number": 5047,
+      "title": "fix(demo-app-sqlrooms): load root .env before building the bundle config",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5047",
       "author": "igorDykhta",
       "draft": false,
       "labels": [
@@ -574,17 +587,17 @@
           "profileUrl": "https://github.com/igorDykhta"
         }
       ],
-      "createdAt": "2026-12-27T08:04:33Z",
-      "updatedAt": "2026-12-27T08:38:43Z"
+      "createdAt": "2026-12-28T04:48:44Z",
+      "updatedAt": "2026-12-28T04:49:02Z"
     },
     {
-      "number": 5039,
-      "title": "fix(processors): report cut-off JSON files instead of loading part of them",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5039",
+      "number": 5048,
+      "title": "feat(export): publish HTML maps to Hugging Face",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5048",
       "author": "igorDykhta",
       "draft": false,
       "labels": [
-        "bug"
+        "feature"
       ],
       "assignees": [
         {
@@ -593,27 +606,8 @@
           "profileUrl": "https://github.com/igorDykhta"
         }
       ],
-      "createdAt": "2026-12-27T08:04:50Z",
-      "updatedAt": "2026-12-27T08:42:59Z"
-    },
-    {
-      "number": 5040,
-      "title": "fix(filters): refresh time histograms after loading a saved map",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5040",
-      "author": "igorDykhta",
-      "draft": false,
-      "labels": [
-        "bug"
-      ],
-      "assignees": [
-        {
-          "login": "igorDykhta",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
-          "profileUrl": "https://github.com/igorDykhta"
-        }
-      ],
-      "createdAt": "2026-12-27T08:04:58Z",
-      "updatedAt": "2026-12-27T16:02:54Z"
+      "createdAt": "2026-12-28T04:51:49Z",
+      "updatedAt": "2026-12-28T04:55:32Z"
     }
   ],
   "assignedCoders": [
@@ -643,7 +637,7 @@
       "login": "igorDykhta",
       "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
       "profileUrl": "https://github.com/igorDykhta",
-      "contributions": 1793
+      "contributions": 1804
     },
     {
       "login": "heshan0131",
@@ -655,7 +649,7 @@
       "login": "dependabot[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/29110?v=4",
       "profileUrl": "https://github.com/apps/dependabot",
-      "contributions": 196
+      "contributions": 197
     },
     {
       "login": "macrigiuseppe",

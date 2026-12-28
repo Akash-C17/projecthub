@@ -8,11 +8,11 @@
   "githubRepo": "cortezaproject/corteza-server",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:02:30.283Z",
+  "syncedAt": "2026-12-28T04:58:25.494Z",
   "stats": {
     "description": "Low-code platform",
     "language": "Go",
-    "stars": 2207,
+    "stars": 2208,
     "forks": 544,
     "openIssuesAndPrs": 27,
     "openIssuesSampled": 9,
@@ -24,7 +24,7 @@
     "defaultBranch": "2026.9.x",
     "archived": false,
     "pushedAt": "2026-12-15T13:09:07Z",
-    "updatedAt": "2026-12-24T00:08:50Z"
+    "updatedAt": "2026-12-28T01:30:11Z"
   },
   "issues": [
     {

@@ -8,13 +8,13 @@
   "githubRepo": "bitwarden/server",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-27T19:02:34.229Z",
+  "syncedAt": "2026-12-28T04:58:29.449Z",
   "stats": {
     "description": "Bitwarden infrastructure/backend (API, database, Docker, etc).",
     "language": "C#",
-    "stars": 20921,
+    "stars": 20923,
     "forks": 1896,
-    "openIssuesAndPrs": 359,
+    "openIssuesAndPrs": 363,
     "openIssuesSampled": 0,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
@@ -23,8 +23,8 @@
     "license": "NOASSERTION",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-27T18:54:13Z",
-    "updatedAt": "2026-12-27T18:50:21Z"
+    "pushedAt": "2026-12-28T04:44:11Z",
+    "updatedAt": "2026-12-28T01:06:57Z"
   },
   "issues": [],
   "pullRequests": [
