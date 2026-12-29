@@ -9,22 +9,22 @@
   "githubRepo": "uber/kepler.gl",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T16:12:29.437Z",
+  "syncedAt": "2026-12-29T16:20:58.411Z",
   "stats": {
     "description": "Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets.",
     "language": "TypeScript",
     "stars": 12179,
     "forks": 1972,
-    "openIssuesAndPrs": 212,
-    "openIssuesSampled": 24,
-    "openPrsSampled": 11,
+    "openIssuesAndPrs": 213,
+    "openIssuesSampled": 23,
+    "openPrsSampled": 12,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 4,
     "contributorsCount": 15,
     "license": "MIT",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-29T16:08:46Z",
+    "pushedAt": "2026-12-29T16:15:42Z",
     "updatedAt": "2026-12-29T09:29:17Z"
   },
   "issues": [
@@ -416,23 +416,6 @@
       "comments": 2,
       "createdAt": "2021-08-20T14:01:23Z",
       "updatedAt": "2026-12-04T10:11:46Z"
-    },
-    {
-      "number": 1587,
-      "title": "[Bug][Jupyter Widget] - Unable to Render the Map (Without Data Too) : Jupyter Notebook",
-      "url": "https://github.com/keplergl/kepler.gl/issues/1587",
-      "author": "portofaman",
-      "labels": [],
-      "assignees": [
-        {
-          "login": "heshan0131",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
-          "profileUrl": "https://github.com/heshan0131"
-        }
-      ],
-      "comments": 18,
-      "createdAt": "2021-08-28T10:50:29Z",
-      "updatedAt": "2026-12-04T10:11:43Z"
     }
   ],
   "pullRequests": [
@@ -526,19 +509,6 @@
       "updatedAt": "2026-12-29T06:16:48Z"
     },
     {
-      "number": 2942,
-      "title": "[chore] DuckDB demo app",
-      "url": "https://github.com/keplergl/kepler.gl/pull/2942",
-      "author": "igorDykhta",
-      "draft": false,
-      "labels": [
-        "DuckDB"
-      ],
-      "assignees": [],
-      "createdAt": "2025-01-27T16:05:52Z",
-      "updatedAt": "2026-12-29T09:24:19Z"
-    },
-    {
       "number": 5105,
       "title": "feat(layers): add particle emitter layer",
       "url": "https://github.com/keplergl/kepler.gl/pull/5105",
@@ -579,26 +549,6 @@
       "updatedAt": "2026-12-29T16:03:02Z"
     },
     {
-      "number": 5109,
-      "title": "fix(duckdb): load GeoJSON and Arrow files added by URL",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5109",
-      "author": "igorDykhta",
-      "draft": false,
-      "labels": [
-        "bug",
-        "DuckDB"
-      ],
-      "assignees": [
-        {
-          "login": "igorDykhta",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
-          "profileUrl": "https://github.com/igorDykhta"
-        }
-      ],
-      "createdAt": "2026-12-29T16:09:59Z",
-      "updatedAt": "2026-12-29T16:10:39Z"
-    },
-    {
       "number": 5108,
       "title": "fix(duckdb): load raster, WMS, image and other tiled datasets",
       "url": "https://github.com/keplergl/kepler.gl/pull/5108",
@@ -617,6 +567,58 @@
       ],
       "createdAt": "2026-12-29T16:09:53Z",
       "updatedAt": "2026-12-29T16:12:19Z"
+    },
+    {
+      "number": 5109,
+      "title": "fix(duckdb): load GeoJSON and Arrow files added by URL",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5109",
+      "author": "igorDykhta",
+      "draft": false,
+      "labels": [
+        "bug",
+        "DuckDB"
+      ],
+      "assignees": [
+        {
+          "login": "igorDykhta",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
+          "profileUrl": "https://github.com/igorDykhta"
+        }
+      ],
+      "createdAt": "2026-12-29T16:09:59Z",
+      "updatedAt": "2026-12-29T16:14:27Z"
+    },
+    {
+      "number": 2942,
+      "title": "[chore] DuckDB demo app",
+      "url": "https://github.com/keplergl/kepler.gl/pull/2942",
+      "author": "igorDykhta",
+      "draft": false,
+      "labels": [
+        "DuckDB"
+      ],
+      "assignees": [],
+      "createdAt": "2025-01-27T16:05:52Z",
+      "updatedAt": "2026-12-29T16:16:21Z"
+    },
+    {
+      "number": 5110,
+      "title": "fix(schemas): leave the geocoder pin out of saved maps",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5110",
+      "author": "igorDykhta",
+      "draft": false,
+      "labels": [
+        "bug"
+      ],
+      "assignees": [
+        {
+          "login": "igorDykhta",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
+          "profileUrl": "https://github.com/igorDykhta"
+        }
+      ],
+      "createdAt": "2026-12-29T16:15:45Z",
+      "updatedAt": "2026-12-29T16:19:17Z"
     }
   ],
   "assignedCoders": [

@@ -9,13 +9,13 @@
   "githubRepo": "iptv-org/iptv",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T16:12:36.110Z",
+  "syncedAt": "2026-12-29T16:21:04.571Z",
   "stats": {
     "description": "Collection of publicly available IPTV channels from all over the world",
     "language": "TypeScript",
-    "stars": 147948,
+    "stars": 147949,
     "forks": 8828,
-    "openIssuesAndPrs": 61,
+    "openIssuesAndPrs": 62,
     "openIssuesSampled": 30,
     "openPrsSampled": 0,
     "goodFirstIssueCount": 0,
@@ -25,9 +25,23 @@
     "defaultBranch": "master",
     "archived": false,
     "pushedAt": "2026-12-29T13:07:19Z",
-    "updatedAt": "2026-12-29T16:00:57Z"
+    "updatedAt": "2026-12-29T16:19:00Z"
   },
   "issues": [
+    {
+      "number": 64192,
+      "title": "Report: Zee Marathi HD",
+      "url": "https://github.com/iptv-org/iptv/issues/64192",
+      "author": "Btpatil",
+      "labels": [
+        "streams:remove",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T16:16:53Z",
+      "updatedAt": "2026-12-29T16:17:24Z"
+    },
     {
       "number": 64191,
       "title": "Report: ha tinh tv",
@@ -451,20 +465,6 @@
       "comments": 0,
       "createdAt": "2026-12-29T15:18:04Z",
       "updatedAt": "2026-12-29T15:18:27Z"
-    },
-    {
-      "number": 64177,
-      "title": "Add: E4 SD [Geo-blocked] (United Kingdom)",
-      "url": "https://github.com/iptv-org/iptv/issues/64177",
-      "author": "BlueyFan306",
-      "labels": [
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T15:16:17Z",
-      "updatedAt": "2026-12-29T15:16:43Z"
     }
   ],
   "pullRequests": [],

@@ -1,12 +1,42 @@
 {
   "repo": "Akash-C17/projecthub",
-  "syncedAt": "2026-12-29T16:12:39.236Z",
+  "syncedAt": "2026-12-29T16:21:07.513Z",
   "stars": 2,
   "forks": 2,
-  "openIssuesCount": 20,
+  "openIssuesCount": 22,
   "openPrsCount": 0,
   "contributorsCount": 1,
   "issues": [
+    {
+      "number": 27,
+      "title": "[Enhance #92] Add static canvas fallback & undo/redo shortcuts (CanvasFlow)",
+      "url": "https://github.com/Akash-C17/projecthub/issues/27",
+      "author": "Akash-C17",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "good first issue"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T16:20:43Z",
+      "updatedAt": "2026-12-29T16:20:43Z"
+    },
+    {
+      "number": 26,
+      "title": "[Enhance #38] Add GitHub Pages demo fallback & booking receipt polish (CineCraft)",
+      "url": "https://github.com/Akash-C17/projecthub/issues/26",
+      "author": "Akash-C17",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "good first issue"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T16:20:40Z",
+      "updatedAt": "2026-12-29T16:20:40Z"
+    },
     {
       "number": 21,
       "title": "[Project] Build #25 Tic-Tac-Toe Multiplayer (projects/25-tic-tac-toe-multiplayer/)",

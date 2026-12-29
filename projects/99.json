@@ -9,14 +9,14 @@
   "githubRepo": "grafana/grafana",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T16:12:37.728Z",
+  "syncedAt": "2026-12-29T16:21:06.009Z",
   "stats": {
     "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
     "language": "Go",
     "stars": 78643,
     "forks": 15134,
     "openIssuesAndPrs": 3127,
-    "openIssuesSampled": 6,
+    "openIssuesSampled": 5,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 5,
@@ -111,22 +111,6 @@
       "comments": 3,
       "createdAt": "2026-12-23T09:41:57Z",
       "updatedAt": "2026-12-29T12:33:46Z"
-    },
-    {
-      "number": 114663,
-      "title": "[auth.jwt]: Configure multiple JWT auth providers (or JWKS URLs)",
-      "url": "https://github.com/grafana/grafana/issues/114663",
-      "author": "taraspos",
-      "labels": [
-        "type/feature-request",
-        "area/auth",
-        "stale",
-        "automated-triage"
-      ],
-      "assignees": [],
-      "comments": 2,
-      "createdAt": "2025-12-01T17:55:44Z",
-      "updatedAt": "2026-12-29T12:31:50Z"
     }
   ],
   "pullRequests": [
