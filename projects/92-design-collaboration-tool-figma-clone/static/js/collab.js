@@ -3,6 +3,7 @@ export class CollabClient {
     this.roomId = roomId;
     this.onEvent = onEvent;
     this.ws = null;
+    this.localMode = false;
     this.peer = null;
     this.peers = new Map();
     this.lastCursorSent = 0;
@@ -27,11 +28,13 @@ export class CollabClient {
     try {
       this.ws = new WebSocket(url);
     } catch {
-      this.onEvent({ type: "status", online: false, label: "Local Tab Sync" });
+      this.enterLocalMode();
       return;
     }
 
+    let opened = false;
     this.ws.addEventListener("open", () => {
+      opened = true;
       this.onEvent({ type: "status", online: true, label: "Live Sync" });
     });
 
@@ -58,14 +61,25 @@ export class CollabClient {
     });
 
     this.ws.addEventListener("close", () => {
+      if (!opened) {
+        this.enterLocalMode();
+        return;
+      }
       this.onEvent({ type: "status", online: false, label: "Reconnecting..." });
       clearTimeout(this.reconnectTimer);
       this.reconnectTimer = setTimeout(() => this.connect(), 2500);
     });
 
     this.ws.addEventListener("error", () => {
-      this.onEvent({ type: "status", online: false, label: "Local Mode" });
+      if (!opened) this.enterLocalMode();
     });
+  }
+
+  enterLocalMode() {
+    if (this.localMode) return;
+    this.localMode = true;
+    this.ws = null;
+    this.onEvent({ type: "status", online: false, label: "Local Mode" });
   }
 
   send(payload) {

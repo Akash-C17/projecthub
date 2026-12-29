@@ -710,6 +710,7 @@ document.addEventListener("keydown", (e) => {
   if (e.code === "Space") { view.spaceHeld = true; stage.dataset.tool = "hand"; return; }
   if (e.ctrlKey || e.metaKey) {
     if (k === "z") { e.preventDefault(); if (e.shiftKey ? store.redo() : store.undo()) collab.syncAll(store.elements); }
+    else if (k === "y") { e.preventDefault(); if (store.redo()) collab.syncAll(store.elements); }
     else if (k === "d") { e.preventDefault(); duplicateSelected(); }
     return;
   }

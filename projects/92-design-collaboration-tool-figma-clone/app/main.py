@@ -255,4 +255,4 @@ if STATIC_DIR.exists():
 
 @app.get("/")
 def serve_index():
-    return FileResponse(str(STATIC_DIR / "index.html"))
+    return FileResponse(str(BASE_DIR / "index.html"))
