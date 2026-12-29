@@ -670,8 +670,6 @@ export function ProjectAtomSpace({ projects, heroMode = false }: ProjectAtomSpac
                 <span className="h-1.5 w-1.5 rounded-full bg-lime-300" />
                 <span>{dataSummary.totalOpenIssues.toLocaleString()} Open Issues</span>
                 <span>•</span>
-                <span>{dataSummary.totalOpenPrs.toLocaleString()} Open PRs</span>
-                <span>•</span>
                 <span>{dataSummary.uniqueAssignedCoders} Assigned Coders</span>
               </div>
             )}
@@ -801,9 +799,6 @@ export function ProjectAtomSpace({ projects, heroMode = false }: ProjectAtomSpac
                     </p>
                   )}
                   <div className="flex flex-wrap gap-1.5 text-[10px] font-semibold">
-                    <span className="rounded-full bg-zinc-900 px-2 py-0.5 text-lime-300">
-                      ★ {liveInfo.stats.stars.toLocaleString()}
-                    </span>
                     <span className="rounded-full bg-zinc-900 px-2 py-0.5 text-sky-300">
                       {liveInfo.stats.openIssues} issues
                     </span>

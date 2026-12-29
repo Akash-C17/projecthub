@@ -314,9 +314,6 @@ export function ProjectsExplorer({
                             {synced.stats.language}
                           </span>
                         )}
-                        <span className="rounded-full bg-lime-200/80 px-2 py-0.5 text-zinc-950">
-                          ★ {synced.stats.stars.toLocaleString()}
-                        </span>
                         <span className="rounded-full bg-zinc-100 px-2 py-0.5 text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300">
                           {synced.stats.openIssuesSampled} issues
                         </span>

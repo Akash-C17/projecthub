@@ -64,8 +64,6 @@ export function ProjectDetailClient({
   const snapStats = snapshot?.status === "ok" ? snapshot.stats : null;
   const stats = githubData.stats;
 
-  const stars = snapStats?.stars ?? stats?.stars;
-  const forks = snapStats?.forks ?? stats?.forks;
   const openIssuesCount = snapStats?.openIssuesSampled ?? stats?.openIssues;
   const contributorsCount = snapStats?.contributorsCount ?? stats?.contributors;
   const language = snapStats?.language ?? stats?.language;
@@ -248,19 +246,7 @@ export function ProjectDetailClient({
         </div>
 
         {/* Live Stats */}
-        <div className="mt-6 grid grid-cols-2 gap-3 border-t border-zinc-100 pt-5 dark:border-zinc-800 sm:grid-cols-4">
-          <div className="rounded-2xl border border-zinc-200 bg-zinc-50 p-3 text-center dark:border-zinc-800 dark:bg-zinc-950">
-            <div className="text-xl font-extrabold text-zinc-950 dark:text-white">
-              {loading && stars === undefined ? "..." : stars !== undefined ? stars.toLocaleString() : "—"}
-            </div>
-            <div className="text-[11px] font-semibold text-zinc-500">GitHub Stars</div>
-          </div>
-          <div className="rounded-2xl border border-zinc-200 bg-zinc-50 p-3 text-center dark:border-zinc-800 dark:bg-zinc-950">
-            <div className="text-xl font-extrabold text-zinc-950 dark:text-white">
-              {loading && forks === undefined ? "..." : forks !== undefined ? forks.toLocaleString() : "—"}
-            </div>
-            <div className="text-[11px] font-semibold text-zinc-500">Forks</div>
-          </div>
+        <div className="mt-6 grid grid-cols-2 gap-3 border-t border-zinc-100 pt-5 dark:border-zinc-800">
           <div className="rounded-2xl border border-zinc-200 bg-zinc-50 p-3 text-center dark:border-zinc-800 dark:bg-zinc-950">
             <div className="text-xl font-extrabold text-zinc-950 dark:text-white">
               {loading && openIssuesCount === undefined ? "..." : openIssuesCount ?? "—"}
@@ -392,36 +378,6 @@ export function ProjectDetailClient({
               </div>
             )}
           </div>
-
-          {snapshot && snapshot.pullRequests.length > 0 && (
-            <div className="rounded-2xl border border-zinc-200 bg-white p-5 dark:border-zinc-800 dark:bg-zinc-900">
-              <h2 className="text-lg font-extrabold text-zinc-950 dark:text-white">
-                Open Pull Requests ({snapshot.pullRequests.length})
-              </h2>
-              <div className="mt-3 space-y-2.5">
-                {snapshot.pullRequests.slice(0, 6).map((pr) => (
-                  <a
-                    key={pr.number}
-                    href={pr.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="block rounded-xl border border-zinc-200 bg-zinc-50 p-3 hover:border-zinc-950 dark:border-zinc-800 dark:bg-zinc-950 dark:hover:border-lime-300"
-                  >
-                    <div className="flex items-center justify-between gap-2 text-xs">
-                      <span className="font-mono font-bold text-zinc-950 dark:text-lime-300">
-                        PR #{pr.number}
-                      </span>
-                      <span className="rounded-full bg-zinc-200 px-2 py-0.5 text-[10px] font-bold text-zinc-800 dark:bg-zinc-800 dark:text-zinc-200">
-                        {pr.draft ? "Draft" : "Open"}
-                      </span>
-                    </div>
-                    <p className="mt-1 text-xs font-bold text-zinc-950 dark:text-white">{pr.title}</p>
-                    <p className="mt-0.5 text-[11px] text-zinc-500">by @{pr.author ?? "contributor"}</p>
-                  </a>
-                ))}
-              </div>
-            </div>
-          )}
         </section>
 
         <section className="lg:col-span-7">
