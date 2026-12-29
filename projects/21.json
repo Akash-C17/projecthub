@@ -9,14 +9,14 @@
   "githubRepo": "facebook/docusaurus",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T14:38:15.353Z",
+  "syncedAt": "2026-12-29T16:10:24.996Z",
   "stats": {
     "description": "Easy to maintain open source documentation websites.",
     "language": "TypeScript",
     "stars": 67022,
     "forks": 10167,
     "openIssuesAndPrs": 476,
-    "openIssuesSampled": 7,
+    "openIssuesSampled": 9,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -24,10 +24,36 @@
     "license": "MIT",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-29T13:45:16Z",
+    "pushedAt": "2026-12-29T15:59:40Z",
     "updatedAt": "2026-12-29T14:29:35Z"
   },
   "issues": [
+    {
+      "number": 10881,
+      "title": "Theme switch button position should be configurable",
+      "url": "https://github.com/meta/docusaurus/issues/10881",
+      "author": "enesgules",
+      "labels": [
+        "feature"
+      ],
+      "assignees": [],
+      "comments": 7,
+      "createdAt": "2025-01-29T18:58:41Z",
+      "updatedAt": "2026-12-29T15:20:05Z"
+    },
+    {
+      "number": 10045,
+      "title": "blogTitle is overridden by site title when at site root",
+      "url": "https://github.com/meta/docusaurus/issues/10045",
+      "author": "root-io",
+      "labels": [
+        "bug"
+      ],
+      "assignees": [],
+      "comments": 7,
+      "createdAt": "2024-04-14T15:22:04Z",
+      "updatedAt": "2026-12-29T15:19:59Z"
+    },
     {
       "number": 13326,
       "title": "DocSearch v5: known problems and limitations",

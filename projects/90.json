@@ -9,14 +9,14 @@
   "githubRepo": "lichess-org/lila",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T14:38:22.546Z",
+  "syncedAt": "2026-12-29T16:10:31.431Z",
   "stats": {
     "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
     "language": "Scala",
-    "stars": 19224,
+    "stars": 19225,
     "forks": 2886,
-    "openIssuesAndPrs": 1337,
-    "openIssuesSampled": 10,
+    "openIssuesAndPrs": 1338,
+    "openIssuesSampled": 9,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -25,9 +25,20 @@
     "defaultBranch": "master",
     "archived": false,
     "pushedAt": "2026-12-29T13:46:24Z",
-    "updatedAt": "2026-12-29T12:40:09Z"
+    "updatedAt": "2026-12-29T15:39:14Z"
   },
   "issues": [
+    {
+      "number": 22950,
+      "title": "Unable to get paired after threefold repetition draw in the Winter Marathon",
+      "url": "https://github.com/lichess-org/lila/issues/22950",
+      "author": "Mizer0",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-28T18:52:01Z",
+      "updatedAt": "2026-12-29T15:07:19Z"
+    },
     {
       "number": 22967,
       "title": "3D board \"Woodi\": front edge colors are swapped",
@@ -60,17 +71,6 @@
       "comments": 0,
       "createdAt": "2026-12-29T08:31:02Z",
       "updatedAt": "2026-12-29T08:36:14Z"
-    },
-    {
-      "number": 22950,
-      "title": "Unable to get paired after threefold repetition draw in the Winter Marathon",
-      "url": "https://github.com/lichess-org/lila/issues/22950",
-      "author": "Mizer0",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T18:52:01Z",
-      "updatedAt": "2026-12-28T19:36:23Z"
     },
     {
       "number": 22941,
@@ -126,17 +126,6 @@
       "comments": 0,
       "createdAt": "2026-12-25T20:44:21Z",
       "updatedAt": "2026-12-25T20:44:21Z"
-    },
-    {
-      "number": 22913,
-      "title": "Stockfish stops working when translating study pages",
-      "url": "https://github.com/lichess-org/lila/issues/22913",
-      "author": "XasevY",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-24T19:01:25Z",
-      "updatedAt": "2026-12-24T19:01:25Z"
     }
   ],
   "pullRequests": [
@@ -532,7 +521,7 @@
       "login": "Simek",
       "avatarUrl": "https://avatars.githubusercontent.com/u/719641?v=4",
       "profileUrl": "https://github.com/Simek",
-      "contributions": 878
+      "contributions": 879
     },
     {
       "login": "kraktus",

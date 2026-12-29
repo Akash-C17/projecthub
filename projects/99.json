@@ -9,25 +9,77 @@
   "githubRepo": "grafana/grafana",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T14:38:24.130Z",
+  "syncedAt": "2026-12-29T16:10:33.020Z",
   "stats": {
     "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
     "language": "Go",
-    "stars": 78640,
-    "forks": 15135,
-    "openIssuesAndPrs": 3139,
-    "openIssuesSampled": 5,
+    "stars": 78643,
+    "forks": 15134,
+    "openIssuesAndPrs": 3127,
+    "openIssuesSampled": 6,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
-    "assignedCodersCount": 4,
+    "assignedCodersCount": 5,
     "contributorsCount": 15,
     "license": "AGPL-3.0",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-29T14:37:37Z",
-    "updatedAt": "2026-12-29T13:56:39Z"
+    "pushedAt": "2026-12-29T16:10:15Z",
+    "updatedAt": "2026-12-29T15:26:48Z"
   },
   "issues": [
+    {
+      "number": 141303,
+      "title": "SystemTransformations: Beta in Grafana 14",
+      "url": "https://github.com/grafana/grafana/issues/141303",
+      "author": "gtk-grafana",
+      "labels": [
+        "area/plugins",
+        "area/frontend",
+        "type/epic",
+        "area/transformations",
+        "internal",
+        "area/dashboards/panel"
+      ],
+      "assignees": [
+        {
+          "login": "gtk-grafana",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/109082771?v=4",
+          "profileUrl": "https://github.com/gtk-grafana"
+        }
+      ],
+      "comments": 0,
+      "createdAt": "2026-12-29T15:38:04Z",
+      "updatedAt": "2026-12-29T15:40:33Z"
+    },
+    {
+      "number": 112165,
+      "title": "Dependency Dashboard",
+      "url": "https://github.com/grafana/grafana/issues/112165",
+      "author": "renovate-sh-app[bot]",
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2025-10-08T12:06:10Z",
+      "updatedAt": "2026-12-29T14:39:31Z"
+    },
+    {
+      "number": 141280,
+      "title": "CSV export: quote cells containing standalone carriage returns",
+      "url": "https://github.com/grafana/grafana/issues/141280",
+      "author": "poplolioi11",
+      "labels": [
+        "type/bug",
+        "area/data/export",
+        "automated-triage"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-12-29T03:48:36Z",
+      "updatedAt": "2026-12-29T14:38:20Z"
+    },
     {
       "number": 136813,
       "title": "Plugins: make run fails to load core plugins when pnpm workspace plugins have node_modules",
@@ -75,36 +127,6 @@
       "comments": 2,
       "createdAt": "2025-12-01T17:55:44Z",
       "updatedAt": "2026-12-29T12:31:50Z"
-    },
-    {
-      "number": 132842,
-      "title": "Public dashboards: Tabs are replaced with rows when using an external shared link",
-      "url": "https://github.com/grafana/grafana/issues/132842",
-      "author": "Go1den",
-      "labels": [
-        "type/bug",
-        "area/public-dashboards",
-        "area/dashboard/rows",
-        "team/grafana-dashboards",
-        "automated-triage"
-      ],
-      "assignees": [],
-      "comments": 3,
-      "createdAt": "2026-09-16T21:35:55Z",
-      "updatedAt": "2026-12-29T11:44:07Z"
-    },
-    {
-      "number": 112165,
-      "title": "Dependency Dashboard",
-      "url": "https://github.com/grafana/grafana/issues/112165",
-      "author": "renovate-sh-app[bot]",
-      "labels": [
-        "dependencies"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2025-10-08T12:06:10Z",
-      "updatedAt": "2026-12-29T11:43:28Z"
     }
   ],
   "pullRequests": [
@@ -611,6 +633,11 @@
     }
   ],
   "assignedCoders": [
+    {
+      "login": "gtk-grafana",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/109082771?v=4",
+      "profileUrl": "https://github.com/gtk-grafana"
+    },
     {
       "login": "leeoniya",
       "avatarUrl": "https://avatars.githubusercontent.com/u/43234?v=4",

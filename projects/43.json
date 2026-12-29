@@ -9,14 +9,14 @@
   "githubRepo": "invoiceninja/invoiceninja",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T14:38:17.640Z",
+  "syncedAt": "2026-12-29T16:10:27.116Z",
   "stats": {
     "description": "A source-available invoice, quote, project and time-tracking app built with Laravel",
     "language": "PHP",
     "stars": 10830,
-    "forks": 2897,
+    "forks": 2899,
     "openIssuesAndPrs": 252,
-    "openIssuesSampled": 9,
+    "openIssuesSampled": 8,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 1,
@@ -24,23 +24,10 @@
     "license": "NOASSERTION",
     "defaultBranch": "v5-stable",
     "archived": false,
-    "pushedAt": "2026-12-29T14:37:54Z",
+    "pushedAt": "2026-12-29T14:51:35Z",
     "updatedAt": "2026-12-29T13:30:43Z"
   },
   "issues": [
-    {
-      "number": 13658,
-      "title": "Release digest missing for v5.14.2",
-      "url": "https://github.com/invoiceninja/invoiceninja/issues/13658",
-      "author": "DrDBanner",
-      "labels": [
-        "triage"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T09:46:28Z",
-      "updatedAt": "2026-12-29T09:46:28Z"
-    },
     {
       "number": 13621,
       "title": "Refunding a payment on a cancelled invoice reopens it with a balance due",

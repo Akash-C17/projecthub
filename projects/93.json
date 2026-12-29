@@ -9,13 +9,13 @@
   "githubRepo": "metabase/metabase",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T14:38:22.974Z",
+  "syncedAt": "2026-12-29T16:10:31.687Z",
   "stats": {
     "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
     "language": "Clojure",
-    "stars": 51183,
+    "stars": 51185,
     "forks": 7184,
-    "openIssuesAndPrs": 4797,
+    "openIssuesAndPrs": 4796,
     "openIssuesSampled": 0,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
@@ -24,8 +24,8 @@
     "license": "NOASSERTION",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-29T14:27:22Z",
-    "updatedAt": "2026-12-29T13:41:31Z"
+    "pushedAt": "2026-12-29T16:08:20Z",
+    "updatedAt": "2026-12-29T14:44:50Z"
   },
   "issues": [],
   "pullRequests": [

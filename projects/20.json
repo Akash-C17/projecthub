@@ -9,11 +9,11 @@
   "githubRepo": "Requarks/wiki",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T14:38:15.316Z",
+  "syncedAt": "2026-12-29T16:10:24.899Z",
   "stats": {
     "description": "Wiki.js | Next Generation Open Source Wiki",
     "language": "TypeScript",
-    "stars": 29557,
+    "stars": 29559,
     "forks": 3384,
     "openIssuesAndPrs": 2,
     "openIssuesSampled": 2,
@@ -24,8 +24,8 @@
     "license": "AGPL-3.0",
     "defaultBranch": "scarlett",
     "archived": false,
-    "pushedAt": "2026-12-28T15:59:34Z",
-    "updatedAt": "2026-12-29T14:13:01Z"
+    "pushedAt": "2026-12-29T16:05:50Z",
+    "updatedAt": "2026-12-29T15:41:00Z"
   },
   "issues": [
     {
@@ -70,7 +70,7 @@
       "login": "NGPixel",
       "avatarUrl": "https://avatars.githubusercontent.com/u/15522395?v=4",
       "profileUrl": "https://github.com/NGPixel",
-      "contributions": 2550
+      "contributions": 2551
     },
     {
       "login": "regevbr",

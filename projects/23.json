@@ -9,22 +9,22 @@
   "githubRepo": "uber/kepler.gl",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T14:38:15.728Z",
+  "syncedAt": "2026-12-29T16:10:25.301Z",
   "stats": {
     "description": "Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets.",
     "language": "TypeScript",
     "stars": 12179,
     "forks": 1972,
-    "openIssuesAndPrs": 210,
-    "openIssuesSampled": 26,
-    "openPrsSampled": 9,
+    "openIssuesAndPrs": 212,
+    "openIssuesSampled": 24,
+    "openPrsSampled": 11,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 4,
     "contributorsCount": 15,
     "license": "MIT",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-29T09:22:30Z",
+    "pushedAt": "2026-12-29T16:08:46Z",
     "updatedAt": "2026-12-29T09:29:17Z"
   },
   "issues": [
@@ -433,42 +433,6 @@
       "comments": 18,
       "createdAt": "2021-08-28T10:50:29Z",
       "updatedAt": "2026-12-04T10:11:43Z"
-    },
-    {
-      "number": 1610,
-      "title": "[Bug][Jupyter Widget] height is undefined",
-      "url": "https://github.com/keplergl/kepler.gl/issues/1610",
-      "author": "franperezlopez",
-      "labels": [],
-      "assignees": [
-        {
-          "login": "heshan0131",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
-          "profileUrl": "https://github.com/heshan0131"
-        }
-      ],
-      "comments": 0,
-      "createdAt": "2021-09-09T06:51:27Z",
-      "updatedAt": "2026-12-04T10:11:40Z"
-    },
-    {
-      "number": 1626,
-      "title": "[Bug][Jupyter Widget] Map Config Section is missing",
-      "url": "https://github.com/keplergl/kepler.gl/issues/1626",
-      "author": "rahatfcc",
-      "labels": [
-        "bug"
-      ],
-      "assignees": [
-        {
-          "login": "heshan0131",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
-          "profileUrl": "https://github.com/heshan0131"
-        }
-      ],
-      "comments": 6,
-      "createdAt": "2021-09-19T17:22:24Z",
-      "updatedAt": "2026-12-04T10:11:38Z"
     }
   ],
   "pullRequests": [
@@ -562,6 +526,19 @@
       "updatedAt": "2026-12-29T06:16:48Z"
     },
     {
+      "number": 2942,
+      "title": "[chore] DuckDB demo app",
+      "url": "https://github.com/keplergl/kepler.gl/pull/2942",
+      "author": "igorDykhta",
+      "draft": false,
+      "labels": [
+        "DuckDB"
+      ],
+      "assignees": [],
+      "createdAt": "2025-01-27T16:05:52Z",
+      "updatedAt": "2026-12-29T09:24:19Z"
+    },
+    {
       "number": 5105,
       "title": "feat(layers): add particle emitter layer",
       "url": "https://github.com/keplergl/kepler.gl/pull/5105",
@@ -579,7 +556,7 @@
         }
       ],
       "createdAt": "2026-12-29T09:12:44Z",
-      "updatedAt": "2026-12-29T09:21:48Z"
+      "updatedAt": "2026-12-29T16:02:59Z"
     },
     {
       "number": 5104,
@@ -599,20 +576,47 @@
         }
       ],
       "createdAt": "2026-12-29T09:11:17Z",
-      "updatedAt": "2026-12-29T09:22:46Z"
+      "updatedAt": "2026-12-29T16:03:02Z"
     },
     {
-      "number": 2942,
-      "title": "[chore] DuckDB demo app",
-      "url": "https://github.com/keplergl/kepler.gl/pull/2942",
+      "number": 5108,
+      "title": "fix(duckdb): load raster, WMS, image and other tiled datasets",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5108",
       "author": "igorDykhta",
       "draft": false,
       "labels": [
+        "bug",
         "DuckDB"
       ],
-      "assignees": [],
-      "createdAt": "2025-01-27T16:05:52Z",
-      "updatedAt": "2026-12-29T09:24:19Z"
+      "assignees": [
+        {
+          "login": "igorDykhta",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
+          "profileUrl": "https://github.com/igorDykhta"
+        }
+      ],
+      "createdAt": "2026-12-29T16:09:53Z",
+      "updatedAt": "2026-12-29T16:09:56Z"
+    },
+    {
+      "number": 5109,
+      "title": "fix(duckdb): load GeoJSON and Arrow files added by URL",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5109",
+      "author": "igorDykhta",
+      "draft": false,
+      "labels": [
+        "bug",
+        "DuckDB"
+      ],
+      "assignees": [
+        {
+          "login": "igorDykhta",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
+          "profileUrl": "https://github.com/igorDykhta"
+        }
+      ],
+      "createdAt": "2026-12-29T16:09:59Z",
+      "updatedAt": "2026-12-29T16:10:03Z"
     }
   ],
   "assignedCoders": [

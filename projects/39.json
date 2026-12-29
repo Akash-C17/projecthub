@@ -9,12 +9,12 @@
   "githubRepo": "calendso/calendso",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T14:38:17.466Z",
+  "syncedAt": "2026-12-29T16:10:26.941Z",
   "stats": {
     "description": "Scheduling infrastructure for absolutely everyone.",
     "language": "TypeScript",
-    "stars": 51180,
-    "forks": 16044,
+    "stars": 51181,
+    "forks": 16042,
     "openIssuesAndPrs": 1795,
     "openIssuesSampled": 1,
     "openPrsSampled": 30,
@@ -25,7 +25,7 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-25T12:21:41Z",
-    "updatedAt": "2026-12-29T13:45:50Z"
+    "updatedAt": "2026-12-29T14:58:36Z"
   },
   "issues": [
     {
