@@ -9,7 +9,7 @@
   "githubRepo": "iptv-org/iptv",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T05:14:47.004Z",
+  "syncedAt": "2026-12-29T05:15:39.465Z",
   "stats": {
     "description": "Collection of publicly available IPTV channels from all over the world",
     "language": "TypeScript",

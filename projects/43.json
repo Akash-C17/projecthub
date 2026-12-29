@@ -9,7 +9,7 @@
   "githubRepo": "invoiceninja/invoiceninja",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T05:14:42.098Z",
+  "syncedAt": "2026-12-29T05:15:34.676Z",
   "stats": {
     "description": "A source-available invoice, quote, project and time-tracking app built with Laravel",
     "language": "PHP",

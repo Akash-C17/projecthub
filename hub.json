@@ -1,12 +1,96 @@
 {
   "repo": "Akash-C17/projecthub",
-  "syncedAt": "2026-12-29T05:14:50.692Z",
+  "syncedAt": "2026-12-29T05:15:42.872Z",
   "stars": 2,
   "forks": 0,
-  "openIssuesCount": 8,
+  "openIssuesCount": 14,
   "openPrsCount": 0,
   "contributorsCount": 1,
   "issues": [
+    {
+      "number": 15,
+      "title": "[Project] Build #99 DevOps Dashboard (projects/99-devops-dashboard/)",
+      "url": "https://github.com/Akash-C17/projecthub/issues/15",
+      "author": "Akash-C17",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T05:15:18Z",
+      "updatedAt": "2026-12-29T05:15:18Z"
+    },
+    {
+      "number": 14,
+      "title": "[Project] Build #96 Image Recognition App (projects/96-image-recognition-app/)",
+      "url": "https://github.com/Akash-C17/projecthub/issues/14",
+      "author": "Akash-C17",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T05:15:15Z",
+      "updatedAt": "2026-12-29T05:15:15Z"
+    },
+    {
+      "number": 13,
+      "title": "[Project] Build #59 Food Delivery App (projects/59-food-delivery-app-uber-eats-clone/)",
+      "url": "https://github.com/Akash-C17/projecthub/issues/13",
+      "author": "Akash-C17",
+      "labels": [
+        "help wanted",
+        "good first issue"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T05:15:12Z",
+      "updatedAt": "2026-12-29T05:15:12Z"
+    },
+    {
+      "number": 12,
+      "title": "[Project] Build #31 Social Media Platform (projects/31-social-media-platform-facebook-clone/)",
+      "url": "https://github.com/Akash-C17/projecthub/issues/12",
+      "author": "Akash-C17",
+      "labels": [
+        "help wanted",
+        "good first issue"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T05:15:09Z",
+      "updatedAt": "2026-12-29T05:15:09Z"
+    },
+    {
+      "number": 11,
+      "title": "[Project] Build #02 Quiz Application (projects/02-quiz-application/)",
+      "url": "https://github.com/Akash-C17/projecthub/issues/11",
+      "author": "Akash-C17",
+      "labels": [
+        "good first issue",
+        "first-timers-only"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T05:15:06Z",
+      "updatedAt": "2026-12-29T05:15:06Z"
+    },
+    {
+      "number": 10,
+      "title": "[Project] Build #01 Online Bookstore (projects/01-online-bookstore/)",
+      "url": "https://github.com/Akash-C17/projecthub/issues/10",
+      "author": "Akash-C17",
+      "labels": [
+        "good first issue",
+        "first-timers-only"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T05:15:04Z",
+      "updatedAt": "2026-12-29T05:15:04Z"
+    },
     {
       "number": 8,
       "title": "[Feature] Add 'good first issue' quick-filter button on /issues",

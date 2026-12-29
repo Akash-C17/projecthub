@@ -9,7 +9,7 @@
   "githubRepo": "metabase/metabase",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T05:14:47.459Z",
+  "syncedAt": "2026-12-29T05:15:39.857Z",
   "stats": {
     "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
     "language": "Clojure",
@@ -24,7 +24,7 @@
     "license": "NOASSERTION",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-29T05:09:47Z",
+    "pushedAt": "2026-12-29T05:15:37Z",
     "updatedAt": "2026-12-29T03:46:07Z"
   },
   "issues": [],
