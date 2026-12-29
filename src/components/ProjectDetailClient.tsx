@@ -68,6 +68,14 @@ export function ProjectDetailClient({
   const license = snapStats?.license ?? stats?.license;
   const description = snapStats?.description ?? stats?.description ?? project.description;
 
+  const folderSlug = `${String(project.id).padStart(2, "0")}-${project.slug}`;
+  const hubFolderUrl = `https://github.com/Akash-C17/projecthub/tree/main/projects/${folderSlug}`;
+  const claimProjectUrl = `https://github.com/Akash-C17/projecthub/issues/new?title=${encodeURIComponent(
+    `[Claim] #${String(project.id).padStart(2, "0")} ${project.name} (projects/${folderSlug})`
+  )}&body=${encodeURIComponent(
+    `I would like to work on **#${String(project.id).padStart(2, "0")} ${project.name}** inside \`projects/${folderSlug}/\`.\n\nPlease assign this project to me!`
+  )}`;
+
   const newIssueUrl = ownerRepo
     ? `https://github.com/${ownerRepo}/issues/new?title=${encodeURIComponent(
         `[MergeForge] Enhancement for ${project.name}`
@@ -179,12 +187,20 @@ export function ProjectDetailClient({
 
           <div className="flex flex-wrap gap-2.5 shrink-0">
             <a
-              href={project.url}
+              href={hubFolderUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="rounded-full bg-zinc-950 px-4 py-2.5 text-xs font-bold text-white hover:bg-zinc-800 dark:bg-white dark:text-zinc-950 dark:hover:bg-zinc-200 transition-colors"
             >
-              Open on GitHub ↗
+              Hub Folder ↗
+            </a>
+            <a
+              href={claimProjectUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-full bg-lime-300 px-4 py-2.5 text-xs font-bold text-zinc-950 hover:bg-lime-400 transition-colors"
+            >
+              Claim to Build ↗
             </a>
             <a
               href={newIssueUrl}
@@ -197,7 +213,7 @@ export function ProjectDetailClient({
             {ownerRepo && (
               <Link
                 href={`/how-it-works?repo=${encodeURIComponent(ownerRepo)}`}
-                className="rounded-full bg-lime-300 px-4 py-2.5 text-xs font-bold text-zinc-950 hover:bg-lime-400 transition-colors"
+                className="rounded-full border border-zinc-300 bg-white px-4 py-2.5 text-xs font-bold text-zinc-900 hover:border-zinc-950 dark:border-zinc-700 dark:bg-zinc-900 dark:text-white transition-colors"
               >
                 PR Guide →
               </Link>

@@ -266,6 +266,10 @@ export function ProjectsExplorer({
               const ownerRepo = getOwnerRepo(project.repo);
               const status = progressMap[project.id] ?? "none";
               const isCustom = project.id > 100;
+              const folderSlug = `${String(project.id).padStart(2, "0")}-${project.slug}`;
+              const hubFolderUrl = `https://github.com/Akash-C17/projecthub/tree/main/projects/${folderSlug}`;
+              const synced = syncedMap[project.id];
+              const hasAssigned = (synced?.assignedCoders?.length ?? 0) > 0;
 
               return (
                 <article
@@ -309,24 +313,30 @@ export function ProjectsExplorer({
                       </p>
                     )}
 
-                    {syncedMap[project.id]?.status === "ok" && syncedMap[project.id].stats && (
+                    {synced?.status === "ok" && synced.stats ? (
                       <div className="mt-3 flex flex-wrap gap-1.5 text-[10px] font-bold">
-                        {syncedMap[project.id].stats!.language && (
+                        {synced.stats.language && (
                           <span className="rounded-full bg-zinc-100 px-2 py-0.5 text-zinc-800 dark:bg-zinc-800 dark:text-zinc-200">
-                            {syncedMap[project.id].stats!.language}
+                            {synced.stats.language}
                           </span>
                         )}
                         <span className="rounded-full bg-lime-200/80 px-2 py-0.5 text-zinc-950">
-                          ★ {syncedMap[project.id].stats!.stars.toLocaleString()}
+                          ★ {synced.stats.stars.toLocaleString()}
                         </span>
                         <span className="rounded-full bg-zinc-100 px-2 py-0.5 text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300">
-                          {syncedMap[project.id].stats!.openIssuesSampled} issues
+                          {synced.stats.openIssuesSampled} issues
                         </span>
                         <span className="rounded-full bg-zinc-100 px-2 py-0.5 text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300">
-                          {syncedMap[project.id].stats!.openPrsSampled} PRs
+                          {hasAssigned ? `${synced.assignedCoders.length} assigned` : "Open to Claim"}
                         </span>
                       </div>
-                    )}
+                    ) : !isCustom ? (
+                      <div className="mt-3 flex flex-wrap gap-1.5 text-[10px] font-bold">
+                        <span className="rounded-full bg-lime-200/80 px-2 py-0.5 text-zinc-950">
+                          Starter Folder Ready
+                        </span>
+                      </div>
+                    ) : null}
                   </div>
 
                   <div className="mt-4 space-y-2.5 border-t border-zinc-100 pt-3.5 dark:border-zinc-800">
@@ -372,15 +382,17 @@ export function ProjectsExplorer({
                           Find Issues
                         </Link>
                       )}
-                      <a
-                        href={project.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="rounded-full border border-zinc-200 bg-white px-3 py-2 text-center text-xs font-bold text-zinc-700 hover:border-zinc-950 hover:text-zinc-950 transition-colors"
-                        title="Open GitHub repository"
-                      >
-                        Repo ↗
-                      </a>
+                      {!isCustom && (
+                        <a
+                          href={hubFolderUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="rounded-full border border-zinc-200 bg-white px-3 py-2 text-center text-xs font-bold text-zinc-700 hover:border-zinc-950 hover:text-zinc-950 transition-colors"
+                          title="Open starter folder in Akash-C17/projecthub"
+                        >
+                          Folder ↗
+                        </a>
+                      )}
                     </div>
                   </div>
                 </article>
