@@ -3,17 +3,38 @@ name: Sync ProjectHub Data Branch
 on:
   schedule:
     - cron: "0 */6 * * *"
+  issues:
+    types:
+      - opened
+      - edited
+      - closed
+      - reopened
+      - assigned
+      - unassigned
+      - labeled
+      - unlabeled
+  pull_request_target:
+    types:
+      - opened
+      - closed
+      - reopened
   push:
     branches:
       - main
     paths:
       - "src/data/projects.json"
+      - "projects/**"
       - "scripts/sync-projects-data.mjs"
+      - "scripts/sync-hub-self.mjs"
       - ".github/workflows/sync-data.yml"
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: "sync-data"
+  cancel-in-progress: true
 
 jobs:
   sync:
@@ -31,6 +52,12 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/sync-projects-data.mjs --out /tmp/projecthub-data
+
+      - name: Fetch live GitHub data for ProjectHub repo itself
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          HUB_REPO: ${{ github.repository }}
+        run: node scripts/sync-hub-self.mjs --out /tmp/projecthub-data
 
       - name: Publish to data branch
         run: |
