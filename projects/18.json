@@ -9,12 +9,12 @@
   "githubRepo": "enaqx/awesome-react#expense-tracker",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T16:27:15.517Z",
+  "syncedAt": "2026-12-29T01:31:22.307Z",
   "stats": {
     "description": "A collection of awesome things regarding React ecosystem",
     "language": null,
-    "stars": 75709,
-    "forks": 7714,
+    "stars": 75721,
+    "forks": 7715,
     "openIssuesAndPrs": 62,
     "openIssuesSampled": 0,
     "openPrsSampled": 0,
@@ -25,7 +25,7 @@
     "defaultBranch": "master",
     "archived": false,
     "pushedAt": "2026-09-04T01:13:20Z",
-    "updatedAt": "2026-12-28T15:17:51Z"
+    "updatedAt": "2026-12-29T00:53:22Z"
   },
   "issues": [],
   "pullRequests": [],

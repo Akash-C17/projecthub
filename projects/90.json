@@ -9,14 +9,14 @@
   "githubRepo": "lichess-org/lila",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T16:27:21.965Z",
+  "syncedAt": "2026-12-29T01:31:29.889Z",
   "stats": {
     "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
     "language": "Scala",
-    "stars": 19214,
-    "forks": 2883,
-    "openIssuesAndPrs": 1333,
-    "openIssuesSampled": 13,
+    "stars": 19221,
+    "forks": 2885,
+    "openIssuesAndPrs": 1339,
+    "openIssuesSampled": 11,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -25,19 +25,30 @@
     "defaultBranch": "master",
     "archived": false,
     "pushedAt": "2026-12-28T08:04:35Z",
-    "updatedAt": "2026-12-28T16:02:46Z"
+    "updatedAt": "2026-12-29T01:31:22Z"
   },
   "issues": [
     {
-      "number": 22948,
-      "title": "Engine analysis lines cut off",
-      "url": "https://github.com/lichess-org/lila/issues/22948",
-      "author": "Sarconic123",
+      "number": 22954,
+      "title": "Storm dashboard API returns the wrong year for the last days of December",
+      "url": "https://github.com/lichess-org/lila/issues/22954",
+      "author": "HamzaTadlaoui",
       "labels": [],
       "assignees": [],
       "comments": 0,
-      "createdAt": "2026-12-28T09:26:17Z",
-      "updatedAt": "2026-12-28T09:26:17Z"
+      "createdAt": "2026-12-28T22:23:42Z",
+      "updatedAt": "2026-12-28T22:23:42Z"
+    },
+    {
+      "number": 22950,
+      "title": "Unable to get paired after threefold repetition draw in the Winter Marathon",
+      "url": "https://github.com/lichess-org/lila/issues/22950",
+      "author": "Mizer0",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T18:52:01Z",
+      "updatedAt": "2026-12-28T19:36:23Z"
     },
     {
       "number": 22941,
@@ -137,39 +148,6 @@
       "comments": 0,
       "createdAt": "2026-12-24T17:01:14Z",
       "updatedAt": "2026-12-24T17:01:14Z"
-    },
-    {
-      "number": 22854,
-      "title": "Best move arrow persists in Studies across sessions even after analysis is turned off and all annotations is cleared",
-      "url": "https://github.com/lichess-org/lila/issues/22854",
-      "author": "mboedigh",
-      "labels": [],
-      "assignees": [],
-      "comments": 3,
-      "createdAt": "2026-12-17T21:22:43Z",
-      "updatedAt": "2026-12-23T19:35:14Z"
-    },
-    {
-      "number": 22904,
-      "title": "Recalculate Arena tournament scores when cheaters are banned after the tournament ends",
-      "url": "https://github.com/lichess-org/lila/issues/22904",
-      "author": "DincerTasdogen",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-23T14:07:09Z",
-      "updatedAt": "2026-12-23T14:07:09Z"
-    },
-    {
-      "number": 22863,
-      "title": "Wrong \"En passant\" (not really)",
-      "url": "https://github.com/lichess-org/lila/issues/22863",
-      "author": "5H4y-gon",
-      "labels": [],
-      "assignees": [],
-      "comments": 3,
-      "createdAt": "2026-12-18T19:27:20Z",
-      "updatedAt": "2026-12-22T18:28:09Z"
     }
   ],
   "pullRequests": [

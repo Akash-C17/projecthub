@@ -9,14 +9,14 @@
   "githubRepo": "bitwarden/server",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T16:27:22.707Z",
+  "syncedAt": "2026-12-29T01:31:30.652Z",
   "stats": {
     "description": "Bitwarden infrastructure/backend (API, database, Docker, etc).",
     "language": "C#",
-    "stars": 20927,
+    "stars": 20934,
     "forks": 1896,
-    "openIssuesAndPrs": 360,
-    "openIssuesSampled": 2,
+    "openIssuesAndPrs": 363,
+    "openIssuesSampled": 3,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -24,20 +24,20 @@
     "license": "NOASSERTION",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-28T13:10:36Z",
-    "updatedAt": "2026-12-28T16:02:44Z"
+    "pushedAt": "2026-12-28T23:57:49Z",
+    "updatedAt": "2026-12-29T01:16:27Z"
   },
   "issues": [
     {
-      "number": 9254,
-      "title": "Registering a login passkey silently overwrites the two-step login WebAuthn key on the same authenticator (shared user handle)",
-      "url": "https://github.com/bitwarden/server/issues/9254",
-      "author": "amalg",
+      "number": 8091,
+      "title": "Self-host SMTP TLS to Microsoft 365 broken by DigiCert G1 root distrust (Alpine CA bundle); bwdata/ca-certificates silently ignores DER certs",
+      "url": "https://github.com/bitwarden/server/issues/8091",
+      "author": "FonduemangVI",
       "labels": [],
       "assignees": [],
-      "comments": 3,
-      "createdAt": "2026-12-21T00:27:16Z",
-      "updatedAt": "2026-12-28T15:59:04Z"
+      "comments": 2,
+      "createdAt": "2026-07-30T01:47:07Z",
+      "updatedAt": "2026-12-28T20:35:22Z"
     },
     {
       "number": 7273,
@@ -48,9 +48,20 @@
         "bug"
       ],
       "assignees": [],
-      "comments": 102,
+      "comments": 103,
       "createdAt": "2026-03-22T13:47:31Z",
-      "updatedAt": "2026-12-28T12:12:00Z"
+      "updatedAt": "2026-12-28T18:58:22Z"
+    },
+    {
+      "number": 9254,
+      "title": "Registering a login passkey silently overwrites the two-step login WebAuthn key on the same authenticator (shared user handle)",
+      "url": "https://github.com/bitwarden/server/issues/9254",
+      "author": "amalg",
+      "labels": [],
+      "assignees": [],
+      "comments": 3,
+      "createdAt": "2026-12-21T00:27:16Z",
+      "updatedAt": "2026-12-28T15:59:04Z"
     }
   ],
   "pullRequests": [

@@ -9,13 +9,13 @@
   "githubRepo": "apache/superset",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T16:27:19.770Z",
+  "syncedAt": "2026-12-29T01:31:27.551Z",
   "stats": {
     "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
     "language": "Python",
-    "stars": 76160,
+    "stars": 76162,
     "forks": 18783,
-    "openIssuesAndPrs": 573,
+    "openIssuesAndPrs": 578,
     "openIssuesSampled": 0,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
@@ -24,8 +24,8 @@
     "license": "Apache-2.0",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-28T15:44:58Z",
-    "updatedAt": "2026-12-28T15:37:05Z"
+    "pushedAt": "2026-12-29T01:24:20Z",
+    "updatedAt": "2026-12-28T23:11:53Z"
   },
   "issues": [],
   "pullRequests": [
@@ -179,22 +179,6 @@
       "updatedAt": "2026-12-12T00:33:39Z"
     },
     {
-      "number": 40907,
-      "title": "feat(chart): add server-side column sorting for table and drill-detail views",
-      "url": "https://github.com/apache/superset/pull/40907",
-      "author": "ponichWebKnight",
-      "draft": false,
-      "labels": [
-        "requires:rebase",
-        "size/XL",
-        "api",
-        "plugins"
-      ],
-      "assignees": [],
-      "createdAt": "2026-06-09T16:20:32Z",
-      "updatedAt": "2026-12-12T02:18:07Z"
-    },
-    {
       "number": 47342,
       "title": "chore(build): unify OS base image to Debian 13 Trixie",
       "url": "https://github.com/apache/superset/pull/47342",
@@ -228,21 +212,6 @@
       "assignees": [],
       "createdAt": "2026-12-07T22:18:46Z",
       "updatedAt": "2026-12-16T14:39:48Z"
-    },
-    {
-      "number": 46646,
-      "title": "fix(helm): harden chart defaults: Redis auth, NetworkPolicy, non-root web pod",
-      "url": "https://github.com/apache/superset/pull/46646",
-      "author": "sha174n",
-      "draft": false,
-      "labels": [
-        "requires:rebase",
-        "size/L",
-        "github_actions"
-      ],
-      "assignees": [],
-      "createdAt": "2026-11-27T18:03:46Z",
-      "updatedAt": "2026-12-16T17:36:41Z"
     },
     {
       "number": 47490,
@@ -349,51 +318,6 @@
       "updatedAt": "2026-12-18T23:11:28Z"
     },
     {
-      "number": 47622,
-      "title": "feat(security): add scheduled user deprovisioning task",
-      "url": "https://github.com/apache/superset/pull/47622",
-      "author": "seunggabi",
-      "draft": false,
-      "labels": [
-        "size/XXL",
-        "doc",
-        "hold:sip!",
-        "hold:audit-config"
-      ],
-      "assignees": [],
-      "createdAt": "2026-12-15T09:04:14Z",
-      "updatedAt": "2026-12-19T16:32:59Z"
-    },
-    {
-      "number": 39231,
-      "title": "fix(a11y): WCAG 1.3.3 — add aria-pressed/expanded to toggle buttons",
-      "url": "https://github.com/apache/superset/pull/39231",
-      "author": "Aitema-gmbh",
-      "draft": false,
-      "labels": [
-        "requires:rebase",
-        "size/XXL",
-        "change:frontend",
-        "design:accessibility"
-      ],
-      "assignees": [],
-      "createdAt": "2026-04-09T19:01:33Z",
-      "updatedAt": "2026-12-19T22:50:23Z"
-    },
-    {
-      "number": 46363,
-      "title": "fix: roll back session after OAuth2 token refresh flush failure",
-      "url": "https://github.com/apache/superset/pull/46363",
-      "author": "eschutho",
-      "draft": false,
-      "labels": [
-        "size/L"
-      ],
-      "assignees": [],
-      "createdAt": "2026-11-19T10:05:35Z",
-      "updatedAt": "2026-12-20T00:32:52Z"
-    },
-    {
       "number": 39236,
       "title": "fix(a11y): WCAG 1.4.5 — opt-in SVG rendering for ECharts behind ACCESSIBLE_CHART_RENDERING",
       "url": "https://github.com/apache/superset/pull/39236",
@@ -424,22 +348,6 @@
       "assignees": [],
       "createdAt": "2026-11-23T20:06:36Z",
       "updatedAt": "2026-12-21T05:30:58Z"
-    },
-    {
-      "number": 45817,
-      "title": "feat: apply chart number formatting to CSV/Excel chart-data exports",
-      "url": "https://github.com/apache/superset/pull/45817",
-      "author": "eugeneo17",
-      "draft": false,
-      "labels": [
-        "requires:rebase",
-        "size/XXL",
-        "doc",
-        "hold:sip!"
-      ],
-      "assignees": [],
-      "createdAt": "2026-10-28T13:06:08Z",
-      "updatedAt": "2026-12-21T05:37:09Z"
     },
     {
       "number": 47830,
@@ -513,6 +421,111 @@
       "assignees": [],
       "createdAt": "2026-12-09T05:53:13Z",
       "updatedAt": "2026-12-22T01:30:38Z"
+    },
+    {
+      "number": 47245,
+      "title": "chore: require Python 3.13, drop Python 3.11 and 3.12 support",
+      "url": "https://github.com/apache/superset/pull/47245",
+      "author": "sadpandajoe",
+      "draft": true,
+      "labels": [
+        "requires:rebase",
+        "size/XL",
+        "doc",
+        "github_actions",
+        "dependencies:python",
+        "review:draft",
+        "hold:next-major",
+        "risk:ci-script",
+        "hold:audit-gha",
+        "hold:audit-scripts",
+        "hold:audit-extensions",
+        "docker"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-09T21:00:19Z",
+      "updatedAt": "2026-12-22T04:03:34Z"
+    },
+    {
+      "number": 36961,
+      "title": "feat(ci): add GitHub Action to track role permission changes",
+      "url": "https://github.com/apache/superset/pull/36961",
+      "author": "eschutho",
+      "draft": true,
+      "labels": [
+        "size/XL",
+        "authentication:RBAC",
+        "github_actions",
+        "review:draft",
+        "risk:ci-script"
+      ],
+      "assignees": [],
+      "createdAt": "2026-01-08T00:04:05Z",
+      "updatedAt": "2026-12-22T06:22:45Z"
+    },
+    {
+      "number": 45207,
+      "title": "docs(alerts-reports): add Teams notification recipe using Power Automate",
+      "url": "https://github.com/apache/superset/pull/45207",
+      "author": "KristiDodaj",
+      "draft": true,
+      "labels": [
+        "size/L",
+        "doc",
+        "review:draft",
+        "utsc2026"
+      ],
+      "assignees": [],
+      "createdAt": "2026-10-12T02:27:31Z",
+      "updatedAt": "2026-12-22T06:23:03Z"
+    },
+    {
+      "number": 46047,
+      "title": "fix(security): grant Explore access through dashboard RBAC",
+      "url": "https://github.com/apache/superset/pull/46047",
+      "author": "Raman-Katiyar",
+      "draft": false,
+      "labels": [
+        "size/XXL",
+        "api",
+        "doc"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-05T22:48:59Z",
+      "updatedAt": "2026-12-22T08:42:28Z"
+    },
+    {
+      "number": 46346,
+      "title": "feat(ci): read the informational path labels from the wiki",
+      "url": "https://github.com/apache/superset/pull/46346",
+      "author": "rusackas",
+      "draft": false,
+      "labels": [
+        "size/L",
+        "preset-io",
+        "doc",
+        "github_actions",
+        "hold:audit-gha"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-19T01:00:58Z",
+      "updatedAt": "2026-12-22T14:15:32Z"
+    },
+    {
+      "number": 47191,
+      "title": "fix(translations): handle CLDR plural keys and keep catalog wrapping in the backfill script",
+      "url": "https://github.com/apache/superset/pull/47191",
+      "author": "rusackas",
+      "draft": false,
+      "labels": [
+        "size/XL",
+        "preset-io",
+        "risk:ci-script",
+        "hold:audit-scripts"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-09T02:12:22Z",
+      "updatedAt": "2026-12-22T17:46:00Z"
     }
   ],
   "assignedCoders": [],
@@ -533,7 +546,7 @@
       "login": "rusackas",
       "avatarUrl": "https://avatars.githubusercontent.com/u/812905?v=4",
       "profileUrl": "https://github.com/rusackas",
-      "contributions": 1740
+      "contributions": 1741
     },
     {
       "login": "villebro",

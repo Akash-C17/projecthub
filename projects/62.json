@@ -9,13 +9,13 @@
   "githubRepo": "strapi/strapi",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T16:27:19.748Z",
+  "syncedAt": "2026-12-29T01:31:27.461Z",
   "stats": {
     "description": "🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
     "language": "TypeScript",
-    "stars": 73664,
-    "forks": 9980,
-    "openIssuesAndPrs": 533,
+    "stars": 73669,
+    "forks": 9981,
+    "openIssuesAndPrs": 525,
     "openIssuesSampled": 3,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
@@ -24,10 +24,27 @@
     "license": "NOASSERTION",
     "defaultBranch": "develop",
     "archived": false,
-    "pushedAt": "2026-12-28T15:57:19Z",
-    "updatedAt": "2026-12-28T14:37:11Z"
+    "pushedAt": "2026-12-28T18:55:08Z",
+    "updatedAt": "2026-12-29T01:15:14Z"
   },
   "issues": [
+    {
+      "number": 29347,
+      "title": "Transfer/export progress treats the KB `size` column as bytes; the CLI crashes when a non-local provider's files total under 1 KB",
+      "url": "https://github.com/strapi/strapi/issues/29347",
+      "author": "unrevised6419",
+      "labels": [
+        "issue: bug",
+        "severity: medium",
+        "status: pending reproduction",
+        "source: core:data-transfer",
+        "version: 5"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-28T19:18:48Z",
+      "updatedAt": "2026-12-28T19:19:58Z"
+    },
     {
       "number": 28531,
       "title": "Using media library to add or edit image in content entry freezes page",
@@ -44,24 +61,6 @@
       "comments": 18,
       "createdAt": "2026-11-09T12:22:56Z",
       "updatedAt": "2026-12-28T16:06:46Z"
-    },
-    {
-      "number": 29238,
-      "title": "Per-environment config arrays are merged by index into base config arrays",
-      "url": "https://github.com/strapi/strapi/issues/29238",
-      "author": "ben-is-my-name",
-      "labels": [
-        "severity: medium",
-        "status: pending reproduction",
-        "flag: invalid template",
-        "version: 5",
-        "source: core:core",
-        "Bug"
-      ],
-      "assignees": [],
-      "comments": 2,
-      "createdAt": "2026-12-17T15:55:07Z",
-      "updatedAt": "2026-12-28T13:18:32Z"
     },
     {
       "number": 28993,
@@ -423,17 +422,6 @@
       "updatedAt": "2026-12-22T09:47:55Z"
     },
     {
-      "number": 29210,
-      "title": "chore(core): remove unused package-path helper and stop inlining the whole package.json",
-      "url": "https://github.com/strapi/strapi/pull/29210",
-      "author": "unrevised6419",
-      "draft": false,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-12-16T20:14:06Z",
-      "updatedAt": "2026-12-22T09:47:55Z"
-    },
-    {
       "number": 29213,
       "title": "fix(content-manager): count draft relations for non-DP list views",
       "url": "https://github.com/strapi/strapi/pull/29213",
@@ -479,6 +467,17 @@
       "labels": [],
       "assignees": [],
       "createdAt": "2026-12-17T06:32:41Z",
+      "updatedAt": "2026-12-22T09:47:55Z"
+    },
+    {
+      "number": 29220,
+      "title": "fix(upload-local): uploaded files are empty after a power loss",
+      "url": "https://github.com/strapi/strapi/pull/29220",
+      "author": "jasleenkaur-qed42",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-17T08:06:47Z",
       "updatedAt": "2026-12-22T09:47:55Z"
     }
   ],

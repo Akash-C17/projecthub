@@ -9,13 +9,13 @@
   "githubRepo": "metabase/metabase",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T16:27:22.361Z",
+  "syncedAt": "2026-12-29T01:31:30.071Z",
   "stats": {
     "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
     "language": "Clojure",
-    "stars": 51164,
+    "stars": 51172,
     "forks": 7184,
-    "openIssuesAndPrs": 4789,
+    "openIssuesAndPrs": 4797,
     "openIssuesSampled": 0,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
@@ -24,270 +24,11 @@
     "license": "NOASSERTION",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-28T16:26:13Z",
-    "updatedAt": "2026-12-28T15:37:01Z"
+    "pushedAt": "2026-12-29T01:30:11Z",
+    "updatedAt": "2026-12-28T23:26:48Z"
   },
   "issues": [],
   "pullRequests": [
-    {
-      "number": 83199,
-      "title": "Update translations 2026-09-29",
-      "url": "https://github.com/metabase/metabase/pull/83199",
-      "author": "github-automation-metabase",
-      "draft": false,
-      "labels": [
-        "Customization/i18n",
-        "no-backport"
-      ],
-      "assignees": [
-        {
-          "login": "github-automation-metabase",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/166700802?v=4",
-          "profileUrl": "https://github.com/github-automation-metabase"
-        }
-      ],
-      "createdAt": "2026-09-29T05:51:46Z",
-      "updatedAt": "2026-09-29T05:52:20Z"
-    },
-    {
-      "number": 83167,
-      "title": "Test that bookmarking a dashboard refetches the bookmark list",
-      "url": "https://github.com/metabase/metabase/pull/83167",
-      "author": "fraserdrops",
-      "draft": true,
-      "labels": [
-        ".Team/DevEx"
-      ],
-      "assignees": [
-        {
-          "login": "fraserdrops",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/18131282?v=4",
-          "profileUrl": "https://github.com/fraserdrops"
-        }
-      ],
-      "createdAt": "2026-09-29T01:01:54Z",
-      "updatedAt": "2026-09-29T09:47:22Z"
-    },
-    {
-      "number": 83227,
-      "title": "Test that mutations invalidate every query caching what they change",
-      "url": "https://github.com/metabase/metabase/pull/83227",
-      "author": "fraserdrops",
-      "draft": true,
-      "labels": [
-        ".Team/DevEx"
-      ],
-      "assignees": [
-        {
-          "login": "fraserdrops",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/18131282?v=4",
-          "profileUrl": "https://github.com/fraserdrops"
-        }
-      ],
-      "createdAt": "2026-09-29T09:46:48Z",
-      "updatedAt": "2026-09-29T09:47:22Z"
-    },
-    {
-      "number": 83238,
-      "title": "Refetch the collection tree after creating a card",
-      "url": "https://github.com/metabase/metabase/pull/83238",
-      "author": "fraserdrops",
-      "draft": true,
-      "labels": [
-        ".Team/DevEx"
-      ],
-      "assignees": [
-        {
-          "login": "fraserdrops",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/18131282?v=4",
-          "profileUrl": "https://github.com/fraserdrops"
-        }
-      ],
-      "createdAt": "2026-09-29T10:02:33Z",
-      "updatedAt": "2026-09-29T10:03:13Z"
-    },
-    {
-      "number": 83239,
-      "title": "Refetch cards and the collection tree after copying a dashboard",
-      "url": "https://github.com/metabase/metabase/pull/83239",
-      "author": "fraserdrops",
-      "draft": true,
-      "labels": [
-        ".Team/DevEx"
-      ],
-      "assignees": [
-        {
-          "login": "fraserdrops",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/18131282?v=4",
-          "profileUrl": "https://github.com/fraserdrops"
-        }
-      ],
-      "createdAt": "2026-09-29T10:04:53Z",
-      "updatedAt": "2026-09-29T10:05:19Z"
-    },
-    {
-      "number": 83243,
-      "title": "Make the e2e stress workflow's throttling input take effect",
-      "url": "https://github.com/metabase/metabase/pull/83243",
-      "author": "fraserdrops",
-      "draft": true,
-      "labels": [
-        ".Team/DevEx"
-      ],
-      "assignees": [
-        {
-          "login": "fraserdrops",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/18131282?v=4",
-          "profileUrl": "https://github.com/fraserdrops"
-        }
-      ],
-      "createdAt": "2026-09-29T10:26:37Z",
-      "updatedAt": "2026-09-29T10:27:04Z"
-    },
-    {
-      "number": 83054,
-      "title": "Add the regression corpus under e2e/regression-corpus",
-      "url": "https://github.com/metabase/metabase/pull/83054",
-      "author": "fraserdrops",
-      "draft": true,
-      "labels": [
-        ".Team/DevEx"
-      ],
-      "assignees": [
-        {
-          "login": "fraserdrops",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/18131282?v=4",
-          "profileUrl": "https://github.com/fraserdrops"
-        }
-      ],
-      "createdAt": "2026-09-26T19:26:37Z",
-      "updatedAt": "2026-09-29T11:05:52Z"
-    },
-    {
-      "number": 83255,
-      "title": "Render absolute-datetime filter values as dates in display names",
-      "url": "https://github.com/metabase/metabase/pull/83255",
-      "author": "mysticaltech",
-      "draft": false,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-09-29T15:00:46Z",
-      "updatedAt": "2026-09-29T15:00:50Z"
-    },
-    {
-      "number": 82611,
-      "title": "Bind the values metabase-enterprise.remote-sync.db passes to the app DB",
-      "url": "https://github.com/metabase/metabase/pull/82611",
-      "author": "escherize",
-      "draft": true,
-      "labels": [
-        ".Team/Graphy"
-      ],
-      "assignees": [
-        {
-          "login": "escherize",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/343288?v=4",
-          "profileUrl": "https://github.com/escherize"
-        }
-      ],
-      "createdAt": "2026-09-16T21:58:23Z",
-      "updatedAt": "2026-09-29T16:18:30Z"
-    },
-    {
-      "number": 82612,
-      "title": "Bind the values metabase.sync.db passes to the app DB",
-      "url": "https://github.com/metabase/metabase/pull/82612",
-      "author": "escherize",
-      "draft": true,
-      "labels": [
-        ".Team/Graphy"
-      ],
-      "assignees": [
-        {
-          "login": "escherize",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/343288?v=4",
-          "profileUrl": "https://github.com/escherize"
-        }
-      ],
-      "createdAt": "2026-09-16T21:58:41Z",
-      "updatedAt": "2026-09-29T16:19:28Z"
-    },
-    {
-      "number": 82613,
-      "title": "Bind the values metabase-enterprise.dependencies.db passes to the app DB",
-      "url": "https://github.com/metabase/metabase/pull/82613",
-      "author": "escherize",
-      "draft": true,
-      "labels": [
-        ".Team/Graphy"
-      ],
-      "assignees": [
-        {
-          "login": "escherize",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/343288?v=4",
-          "profileUrl": "https://github.com/escherize"
-        }
-      ],
-      "createdAt": "2026-09-16T21:58:55Z",
-      "updatedAt": "2026-09-29T16:25:24Z"
-    },
-    {
-      "number": 82610,
-      "title": "Bind the values metabase.permissions.db passes to the app DB",
-      "url": "https://github.com/metabase/metabase/pull/82610",
-      "author": "escherize",
-      "draft": true,
-      "labels": [
-        ".Team/Graphy"
-      ],
-      "assignees": [
-        {
-          "login": "escherize",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/343288?v=4",
-          "profileUrl": "https://github.com/escherize"
-        }
-      ],
-      "createdAt": "2026-09-16T21:58:13Z",
-      "updatedAt": "2026-09-29T16:25:56Z"
-    },
-    {
-      "number": 82609,
-      "title": "Bind the values metabase.collections.db passes to the app DB",
-      "url": "https://github.com/metabase/metabase/pull/82609",
-      "author": "escherize",
-      "draft": true,
-      "labels": [
-        ".Team/Graphy"
-      ],
-      "assignees": [
-        {
-          "login": "escherize",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/343288?v=4",
-          "profileUrl": "https://github.com/escherize"
-        }
-      ],
-      "createdAt": "2026-09-16T21:58:00Z",
-      "updatedAt": "2026-09-29T16:26:27Z"
-    },
-    {
-      "number": 83304,
-      "title": "Make side panels resizable and remember their widths",
-      "url": "https://github.com/metabase/metabase/pull/83304",
-      "author": "mazameli",
-      "draft": true,
-      "labels": [
-        "PR-Env-Stats-Dump"
-      ],
-      "assignees": [
-        {
-          "login": "mazameli",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/2223916?v=4",
-          "profileUrl": "https://github.com/mazameli"
-        }
-      ],
-      "createdAt": "2026-09-30T00:06:28Z",
-      "updatedAt": "2026-09-30T00:34:15Z"
-    },
     {
       "number": 83041,
       "title": "Add a moon task graph",
@@ -529,29 +270,258 @@
       "assignees": [],
       "createdAt": "2026-10-06T20:34:09Z",
       "updatedAt": "2026-10-06T20:34:13Z"
+    },
+    {
+      "number": 83687,
+      "title": "Add a skill that checks PRs replacing e2e tests with unit tests",
+      "url": "https://github.com/metabase/metabase/pull/83687",
+      "author": "fraserdrops",
+      "draft": false,
+      "labels": [
+        "no-backport",
+        ".Team/DevEx"
+      ],
+      "assignees": [
+        {
+          "login": "fraserdrops",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/18131282?v=4",
+          "profileUrl": "https://github.com/fraserdrops"
+        }
+      ],
+      "createdAt": "2026-10-05T20:05:33Z",
+      "updatedAt": "2026-10-07T00:01:04Z"
+    },
+    {
+      "number": 83826,
+      "title": "Backport E2E test selection to v63",
+      "url": "https://github.com/metabase/metabase/pull/83826",
+      "author": "fraserdrops",
+      "draft": true,
+      "labels": [
+        ".Team/DevEx"
+      ],
+      "assignees": [
+        {
+          "login": "fraserdrops",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/18131282?v=4",
+          "profileUrl": "https://github.com/fraserdrops"
+        }
+      ],
+      "createdAt": "2026-10-07T02:54:36Z",
+      "updatedAt": "2026-10-07T02:55:07Z"
+    },
+    {
+      "number": 83724,
+      "title": "Type-check without building ClojureScript",
+      "url": "https://github.com/metabase/metabase/pull/83724",
+      "author": "fraserdrops",
+      "draft": true,
+      "labels": [
+        ".Team/DevEx"
+      ],
+      "assignees": [
+        {
+          "login": "romeovs",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/1250185?v=4",
+          "profileUrl": "https://github.com/romeovs"
+        },
+        {
+          "login": "fraserdrops",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/18131282?v=4",
+          "profileUrl": "https://github.com/fraserdrops"
+        }
+      ],
+      "createdAt": "2026-10-06T04:09:47Z",
+      "updatedAt": "2026-10-07T03:12:36Z"
+    },
+    {
+      "number": 83831,
+      "title": "Disable CLJS analyzer caching in clean CI builds",
+      "url": "https://github.com/metabase/metabase/pull/83831",
+      "author": "fraserdrops",
+      "draft": true,
+      "labels": [
+        ".Team/DevEx"
+      ],
+      "assignees": [
+        {
+          "login": "fraserdrops",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/18131282?v=4",
+          "profileUrl": "https://github.com/fraserdrops"
+        }
+      ],
+      "createdAt": "2026-10-07T06:52:33Z",
+      "updatedAt": "2026-10-07T07:49:46Z"
+    },
+    {
+      "number": 83880,
+      "title": "[mfa] Add Snowplow analytics and stats reporting on MFA config and usage",
+      "url": "https://github.com/metabase/metabase/pull/83880",
+      "author": "bshepherdson",
+      "draft": false,
+      "labels": [
+        ".Team/UXWest"
+      ],
+      "assignees": [
+        {
+          "login": "bshepherdson",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/157812?v=4",
+          "profileUrl": "https://github.com/bshepherdson"
+        }
+      ],
+      "createdAt": "2026-10-07T18:28:39Z",
+      "updatedAt": "2026-10-07T18:29:13Z"
+    },
+    {
+      "number": 83874,
+      "title": "Track admin session revocations in product analytics",
+      "url": "https://github.com/metabase/metabase/pull/83874",
+      "author": "johnswanson",
+      "draft": false,
+      "labels": [
+        ".Team/UXWest"
+      ],
+      "assignees": [
+        {
+          "login": "johnswanson",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/2152134?v=4",
+          "profileUrl": "https://github.com/johnswanson"
+        }
+      ],
+      "createdAt": "2026-10-07T17:25:34Z",
+      "updatedAt": "2026-10-07T22:07:48Z"
+    },
+    {
+      "number": 84011,
+      "title": "[util] Remove snake-hating-map and clear up its users",
+      "url": "https://github.com/metabase/metabase/pull/84011",
+      "author": "alexander-yakushev",
+      "draft": false,
+      "labels": [],
+      "assignees": [
+        {
+          "login": "alexander-yakushev",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/468477?v=4",
+          "profileUrl": "https://github.com/alexander-yakushev"
+        }
+      ],
+      "createdAt": "2026-10-08T22:55:23Z",
+      "updatedAt": "2026-10-09T01:07:56Z"
+    },
+    {
+      "number": 84068,
+      "title": "Remove :deprecated-var suppressions that suppress nothing",
+      "url": "https://github.com/metabase/metabase/pull/84068",
+      "author": "dpsutton",
+      "draft": true,
+      "labels": [
+        ".Team/Graphy"
+      ],
+      "assignees": [
+        {
+          "login": "dpsutton",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6377293?v=4",
+          "profileUrl": "https://github.com/dpsutton"
+        }
+      ],
+      "createdAt": "2026-10-09T17:12:03Z",
+      "updatedAt": "2026-10-09T17:12:35Z"
+    },
+    {
+      "number": 80264,
+      "title": "Preload the chunk a route needs from index.html",
+      "url": "https://github.com/metabase/metabase/pull/80264",
+      "author": "romeovs",
+      "draft": false,
+      "labels": [
+        ".Performance",
+        ".Team/DevEx",
+        "PR-Env"
+      ],
+      "assignees": [
+        {
+          "login": "romeovs",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/1250185?v=4",
+          "profileUrl": "https://github.com/romeovs"
+        }
+      ],
+      "createdAt": "2026-08-20T02:16:00Z",
+      "updatedAt": "2026-10-11T03:50:48Z"
+    },
+    {
+      "number": 84113,
+      "title": "Fix CLAUDE.md test-agent examples that use the removed workspaces module",
+      "url": "https://github.com/metabase/metabase/pull/84113",
+      "author": "SandeepTakasi",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-10-10T14:29:00Z",
+      "updatedAt": "2026-10-11T06:25:36Z"
+    },
+    {
+      "number": 84128,
+      "title": "Bump cider/piggieback from 0.6.1 to 0.8.0",
+      "url": "https://github.com/metabase/metabase/pull/84128",
+      "author": "github-automation-metabase",
+      "draft": false,
+      "labels": [
+        "no-backport"
+      ],
+      "assignees": [
+        {
+          "login": "github-automation-metabase",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/166700802?v=4",
+          "profileUrl": "https://github.com/github-automation-metabase"
+        }
+      ],
+      "createdAt": "2026-10-12T01:01:17Z",
+      "updatedAt": "2026-10-12T01:01:47Z"
+    },
+    {
+      "number": 84129,
+      "title": "Run only the production bundle for SDK compat tests on PRs",
+      "url": "https://github.com/metabase/metabase/pull/84129",
+      "author": "austenstone",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-10-12T03:32:46Z",
+      "updatedAt": "2026-10-12T03:42:06Z"
+    },
+    {
+      "number": 84119,
+      "title": "[chore] Update E2E test timings with recent data",
+      "url": "https://github.com/metabase/metabase/pull/84119",
+      "author": "github-automation-metabase",
+      "draft": false,
+      "labels": [
+        ".CI & Tests",
+        "no-backport"
+      ],
+      "assignees": [
+        {
+          "login": "github-automation-metabase",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/166700802?v=4",
+          "profileUrl": "https://github.com/github-automation-metabase"
+        }
+      ],
+      "createdAt": "2026-10-11T06:26:43Z",
+      "updatedAt": "2026-10-12T08:33:04Z"
+    },
+    {
+      "number": 79985,
+      "title": "Accept URL-safe base64 in x-ray adhoc query params",
+      "url": "https://github.com/metabase/metabase/pull/79985",
+      "author": "Donnype",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-08-17T12:13:49Z",
+      "updatedAt": "2026-10-12T08:39:52Z"
     }
   ],
   "assignedCoders": [
-    {
-      "login": "github-automation-metabase",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/166700802?v=4",
-      "profileUrl": "https://github.com/github-automation-metabase"
-    },
-    {
-      "login": "fraserdrops",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/18131282?v=4",
-      "profileUrl": "https://github.com/fraserdrops"
-    },
-    {
-      "login": "escherize",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/343288?v=4",
-      "profileUrl": "https://github.com/escherize"
-    },
-    {
-      "login": "mazameli",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/2223916?v=4",
-      "profileUrl": "https://github.com/mazameli"
-    },
     {
       "login": "romeovs",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1250185?v=4",
@@ -568,9 +538,29 @@
       "profileUrl": "https://github.com/johnswanson"
     },
     {
+      "login": "github-automation-metabase",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/166700802?v=4",
+      "profileUrl": "https://github.com/github-automation-metabase"
+    },
+    {
+      "login": "fraserdrops",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/18131282?v=4",
+      "profileUrl": "https://github.com/fraserdrops"
+    },
+    {
       "login": "nvoxland",
       "avatarUrl": "https://avatars.githubusercontent.com/u/438312?v=4",
       "profileUrl": "https://github.com/nvoxland"
+    },
+    {
+      "login": "bshepherdson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/157812?v=4",
+      "profileUrl": "https://github.com/bshepherdson"
+    },
+    {
+      "login": "alexander-yakushev",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/468477?v=4",
+      "profileUrl": "https://github.com/alexander-yakushev"
     }
   ],
   "contributors": [
@@ -644,7 +634,7 @@
       "login": "crisptrutski",
       "avatarUrl": "https://avatars.githubusercontent.com/u/881351?v=4",
       "profileUrl": "https://github.com/crisptrutski",
-      "contributions": 833
+      "contributions": 836
     },
     {
       "login": "github-automation-metabase",

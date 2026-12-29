@@ -9,22 +9,22 @@
   "githubRepo": "uber/kepler.gl",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-28T16:27:15.782Z",
+  "syncedAt": "2026-12-29T01:31:23.441Z",
   "stats": {
     "description": "Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets.",
     "language": "TypeScript",
     "stars": 12177,
-    "forks": 1972,
-    "openIssuesAndPrs": 210,
-    "openIssuesSampled": 26,
-    "openPrsSampled": 9,
+    "forks": 1973,
+    "openIssuesAndPrs": 214,
+    "openIssuesSampled": 22,
+    "openPrsSampled": 13,
     "goodFirstIssueCount": 0,
-    "assignedCodersCount": 4,
+    "assignedCodersCount": 5,
     "contributorsCount": 15,
     "license": "MIT",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-28T15:30:49Z",
+    "pushedAt": "2026-12-29T01:29:42Z",
     "updatedAt": "2026-12-28T12:52:38Z"
   },
   "issues": [
@@ -399,76 +399,6 @@
       "comments": 1,
       "createdAt": "2021-07-06T17:33:01Z",
       "updatedAt": "2026-12-04T10:11:49Z"
-    },
-    {
-      "number": 1581,
-      "title": "[Bug][Jupyter Widget] Kepler will not display a map in docker if built non-interactively",
-      "url": "https://github.com/keplergl/kepler.gl/issues/1581",
-      "author": "amerenda",
-      "labels": [],
-      "assignees": [
-        {
-          "login": "heshan0131",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
-          "profileUrl": "https://github.com/heshan0131"
-        }
-      ],
-      "comments": 2,
-      "createdAt": "2021-08-20T14:01:23Z",
-      "updatedAt": "2026-12-04T10:11:46Z"
-    },
-    {
-      "number": 1587,
-      "title": "[Bug][Jupyter Widget] - Unable to Render the Map (Without Data Too) : Jupyter Notebook",
-      "url": "https://github.com/keplergl/kepler.gl/issues/1587",
-      "author": "portofaman",
-      "labels": [],
-      "assignees": [
-        {
-          "login": "heshan0131",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
-          "profileUrl": "https://github.com/heshan0131"
-        }
-      ],
-      "comments": 18,
-      "createdAt": "2021-08-28T10:50:29Z",
-      "updatedAt": "2026-12-04T10:11:43Z"
-    },
-    {
-      "number": 1610,
-      "title": "[Bug][Jupyter Widget] height is undefined",
-      "url": "https://github.com/keplergl/kepler.gl/issues/1610",
-      "author": "franperezlopez",
-      "labels": [],
-      "assignees": [
-        {
-          "login": "heshan0131",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
-          "profileUrl": "https://github.com/heshan0131"
-        }
-      ],
-      "comments": 0,
-      "createdAt": "2021-09-09T06:51:27Z",
-      "updatedAt": "2026-12-04T10:11:40Z"
-    },
-    {
-      "number": 1626,
-      "title": "[Bug][Jupyter Widget] Map Config Section is missing",
-      "url": "https://github.com/keplergl/kepler.gl/issues/1626",
-      "author": "rahatfcc",
-      "labels": [
-        "bug"
-      ],
-      "assignees": [
-        {
-          "login": "heshan0131",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
-          "profileUrl": "https://github.com/heshan0131"
-        }
-      ],
-      "comments": 6,
-      "createdAt": "2021-09-19T17:22:24Z",
-      "updatedAt": "2026-12-04T10:11:38Z"
     }
   ],
   "pullRequests": [
@@ -554,35 +484,13 @@
       "updatedAt": "2026-12-10T08:28:50Z"
     },
     {
-      "number": 5069,
-      "title": "fix(types): let subclasses rename the 3D layer",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5069",
-      "author": "igorDykhta",
-      "draft": false,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-12-28T15:30:53Z",
-      "updatedAt": "2026-12-28T16:02:55Z"
-    },
-    {
-      "number": 5068,
-      "title": "feat(legend): tell the layer header when the legend is read-only",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5068",
-      "author": "igorDykhta",
-      "draft": false,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-12-28T15:30:50Z",
-      "updatedAt": "2026-12-28T16:02:58Z"
-    },
-    {
-      "number": 5067,
-      "title": "fix(jupyter): apply a config assigned to a displayed map",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5067",
+      "number": 5076,
+      "title": "feat(layers): pick a 3D model for each point from a field",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5076",
       "author": "igorDykhta",
       "draft": false,
       "labels": [
-        "python"
+        "feature"
       ],
       "assignees": [
         {
@@ -591,8 +499,125 @@
           "profileUrl": "https://github.com/igorDykhta"
         }
       ],
-      "createdAt": "2026-12-28T14:56:24Z",
-      "updatedAt": "2026-12-28T16:03:01Z"
+      "createdAt": "2026-12-28T19:18:56Z",
+      "updatedAt": "2026-12-28T20:10:27Z"
+    },
+    {
+      "number": 5082,
+      "title": "feat(sqlrooms): support SQLRooms 0.30",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5082",
+      "author": "ilyabo",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "sqlrooms"
+      ],
+      "assignees": [
+        {
+          "login": "ilyabo",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/351828?v=4",
+          "profileUrl": "https://github.com/ilyabo"
+        }
+      ],
+      "createdAt": "2026-12-28T22:41:10Z",
+      "updatedAt": "2026-12-28T22:41:23Z"
+    },
+    {
+      "number": 5080,
+      "title": "fix(sqlrooms): show the filter id in the remove filter error",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5080",
+      "author": "ilyabo",
+      "draft": false,
+      "labels": [
+        "bug",
+        "sqlrooms"
+      ],
+      "assignees": [
+        {
+          "login": "ilyabo",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/351828?v=4",
+          "profileUrl": "https://github.com/ilyabo"
+        }
+      ],
+      "createdAt": "2026-12-28T22:40:58Z",
+      "updatedAt": "2026-12-28T22:42:26Z"
+    },
+    {
+      "number": 5081,
+      "title": "chore(sqlrooms)!: remove the unused S3 browser",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5081",
+      "author": "ilyabo",
+      "draft": false,
+      "labels": [
+        "chore",
+        "sqlrooms"
+      ],
+      "assignees": [
+        {
+          "login": "ilyabo",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/351828?v=4",
+          "profileUrl": "https://github.com/ilyabo"
+        }
+      ],
+      "createdAt": "2026-12-28T22:41:04Z",
+      "updatedAt": "2026-12-28T22:42:52Z"
+    },
+    {
+      "number": 5079,
+      "title": "fix(layers): stop loading indicator after a 3D model fails to load",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5079",
+      "author": "igorDykhta",
+      "draft": false,
+      "labels": [
+        "bug"
+      ],
+      "assignees": [
+        {
+          "login": "igorDykhta",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
+          "profileUrl": "https://github.com/igorDykhta"
+        }
+      ],
+      "createdAt": "2026-12-28T20:30:54Z",
+      "updatedAt": "2026-12-29T00:35:46Z"
+    },
+    {
+      "number": 5085,
+      "title": "fix(layers): load a failed 3D model again when the layer is reset",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5085",
+      "author": "igorDykhta",
+      "draft": false,
+      "labels": [
+        "bug"
+      ],
+      "assignees": [
+        {
+          "login": "igorDykhta",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
+          "profileUrl": "https://github.com/igorDykhta"
+        }
+      ],
+      "createdAt": "2026-12-29T00:41:36Z",
+      "updatedAt": "2026-12-29T01:05:04Z"
+    },
+    {
+      "number": 5087,
+      "title": "chore(plugins): prepare kepler-gl for the Claude and ChatGPT directories",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5087",
+      "author": "igorDykhta",
+      "draft": false,
+      "labels": [
+        "chore"
+      ],
+      "assignees": [
+        {
+          "login": "igorDykhta",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
+          "profileUrl": "https://github.com/igorDykhta"
+        }
+      ],
+      "createdAt": "2026-12-29T01:17:08Z",
+      "updatedAt": "2026-12-29T01:29:46Z"
     }
   ],
   "assignedCoders": [
@@ -615,6 +640,11 @@
       "login": "macrigiuseppe",
       "avatarUrl": "https://avatars.githubusercontent.com/u/2554552?v=4",
       "profileUrl": "https://github.com/macrigiuseppe"
+    },
+    {
+      "login": "ilyabo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/351828?v=4",
+      "profileUrl": "https://github.com/ilyabo"
     }
   ],
   "contributors": [
@@ -622,7 +652,7 @@
       "login": "igorDykhta",
       "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
       "profileUrl": "https://github.com/igorDykhta",
-      "contributions": 1825
+      "contributions": 1840
     },
     {
       "login": "heshan0131",
