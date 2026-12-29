@@ -9,14 +9,14 @@
   "githubRepo": "apache/superset",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T12:34:56.399Z",
+  "syncedAt": "2026-12-29T14:38:20.112Z",
   "stats": {
     "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
     "language": "Python",
-    "stars": 76165,
-    "forks": 18781,
-    "openIssuesAndPrs": 570,
-    "openIssuesSampled": 0,
+    "stars": 76169,
+    "forks": 18783,
+    "openIssuesAndPrs": 578,
+    "openIssuesSampled": 1,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -24,10 +24,22 @@
     "license": "Apache-2.0",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-29T12:20:07Z",
-    "updatedAt": "2026-12-29T12:01:05Z"
+    "pushedAt": "2026-12-29T13:41:10Z",
+    "updatedAt": "2026-12-29T13:49:55Z"
   },
-  "issues": [],
+  "issues": [
+    {
+      "number": 48938,
+      "title": "Excel download of a Pivot Table shows dates and years as formatted numbers",
+      "url": "https://github.com/apache/superset/issues/48938",
+      "author": "SEPURI-SAI-KRISHNA",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-29T13:55:19Z",
+      "updatedAt": "2026-12-29T14:05:14Z"
+    }
+  ],
   "pullRequests": [
     {
       "number": 35613,

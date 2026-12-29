@@ -2,10 +2,10 @@
 
 This branch is **automatically updated by GitHub Actions** every 6 hours from [`main:src/data/projects.json`](https://github.com/Akash-C17/projecthub/blob/main/src/data/projects.json).
 
-- **Last synced:** `2026-12-29T12:35:01.495Z`
+- **Last synced:** `2026-12-29T14:38:25.066Z`
 - **Total projects:** 99 (48 synced, 51 unavailable/errored)
-- **Open issues tracked:** 555
-- **Open PRs tracked:** 806
+- **Open issues tracked:** 570
+- **Open PRs tracked:** 805
 - **Unique assigned coders:** 41
 - **Unique contributors sampled:** 377
 
@@ -36,9 +36,9 @@ This branch is **automatically updated by GitHub Actions** every 6 hours from [`
 | 15 | Code Snippet Manager | [`antonreshetov/massCode`](https://github.com/antonreshetov/massCode) | Vue | 2012 | 0 | 1 | 0 |
 | 16 | Meal Planner App | [`chingu-voyages/v25-geckos-team-65`](https://github.com/chingu-voyages/v25-geckos-team-65) | not_found | - | - | - | - |
 | 17 | Restaurant Menu Management | [`ipenywis/restaurant-webapp`](https://github.com/ipenywis/restaurant-webapp) | not_found | - | - | - | - |
-| 18 | Budget Planning App | [`enaqx/awesome-react#expense-tracker`](https://github.com/enaqx/awesome-react#expense-tracker) | - | 75723 | 0 | 0 | 0 |
-| 19 | Newsletter Platform | [`TryGhost/Ghost`](https://github.com/TryGhost/Ghost) | TypeScript | 56108 | 9 | 30 | 2 |
-| 20 | Wiki System | [`Requarks/wiki`](https://github.com/Requarks/wiki) | TypeScript | 29555 | 2 | 0 | 1 |
+| 18 | Budget Planning App | [`enaqx/awesome-react#expense-tracker`](https://github.com/enaqx/awesome-react#expense-tracker) | - | 75722 | 0 | 0 | 0 |
+| 19 | Newsletter Platform | [`TryGhost/Ghost`](https://github.com/TryGhost/Ghost) | TypeScript | 56109 | 9 | 30 | 2 |
+| 20 | Wiki System | [`Requarks/wiki`](https://github.com/Requarks/wiki) | TypeScript | 29557 | 2 | 0 | 1 |
 | 21 | Documentation Platform | [`facebook/docusaurus`](https://github.com/facebook/docusaurus) | TypeScript | 67022 | 7 | 30 | 0 |
 | 22 | Location-Based Service | [`adrianhajdin/project_travel_companion`](https://github.com/adrianhajdin/project_travel_companion) | not_found | - | - | - | - |
 | 23 | Map Visualization Tool | [`uber/kepler.gl`](https://github.com/uber/kepler.gl) | TypeScript | 12179 | 26 | 9 | 4 |
@@ -57,11 +57,11 @@ This branch is **automatically updated by GitHub Actions** every 6 hours from [`
 | 36 | Hotel Booking System | [`machadop1407/hotel-management-full-stack`](https://github.com/machadop1407/hotel-management-full-stack) | not_found | - | - | - | - |
 | 37 | Restaurant Reservation System | [`mikahe128/restaurant-reservation`](https://github.com/mikahe128/restaurant-reservation) | not_found | - | - | - | - |
 | 38 | Movie Ticket Booking | [`isurumb/online-movie-ticket-booking-system`](https://github.com/isurumb/online-movie-ticket-booking-system) | not_found | - | - | - | - |
-| 39 | Calendar Scheduling App | [`calendso/calendso`](https://github.com/calendso/calendso) | TypeScript | 51179 | 1 | 30 | 3 |
+| 39 | Calendar Scheduling App | [`calendso/calendso`](https://github.com/calendso/calendso) | TypeScript | 51180 | 1 | 30 | 3 |
 | 40 | Grocery Delivery App | [`shakyShane/grocery-app`](https://github.com/shakyShane/grocery-app) | not_found | - | - | - | - |
 | 41 | Banking Application | [`TannerGabriel/Banking-Application`](https://github.com/TannerGabriel/Banking-Application) | not_found | - | - | - | - |
 | 42 | Cryptocurrency Dashboard | [`adrianhajdin/project_cryptoverse`](https://github.com/adrianhajdin/project_cryptoverse) | JavaScript | 1360 | 21 | 23 | 0 |
-| 43 | Invoice Management System | [`invoiceninja/invoiceninja`](https://github.com/invoiceninja/invoiceninja) | PHP | 10828 | 9 | 30 | 1 |
+| 43 | Invoice Management System | [`invoiceninja/invoiceninja`](https://github.com/invoiceninja/invoiceninja) | PHP | 10830 | 9 | 30 | 1 |
 | 44 | Doctor Appointment System | [`CodAffection/Hospital-Management-System`](https://github.com/CodAffection/Hospital-Management-System) | not_found | - | - | - | - |
 | 45 | Car Rental System | [`zeeshanhanif/car-rental-system`](https://github.com/zeeshanhanif/car-rental-system) | not_found | - | - | - | - |
 | 46 | Travel Planner App | [`adrianhajdin/project_travel_advisor`](https://github.com/adrianhajdin/project_travel_advisor) | JavaScript | 2081 | 28 | 2 | 0 |
@@ -74,15 +74,15 @@ This branch is **automatically updated by GitHub Actions** every 6 hours from [`
 | 53 | Photo Sharing Platform | [`safak/youtube`](https://github.com/safak/youtube) | CSS | 5241 | 22 | 30 | 0 |
 | 54 | Admin Dashboard | [`flatlogic/sing-app-react`](https://github.com/flatlogic/sing-app-react) | JavaScript | 37 | 3 | 0 | 0 |
 | 55 | Analytics Platform | [`keen/keen-js`](https://github.com/keen/keen-js) | - | 572 | 2 | 0 | 0 |
-| 56 | Chatbot Platform | [`botpress/botpress`](https://github.com/botpress/botpress) | TypeScript | 15040 | 17 | 24 | 1 |
+| 56 | Chatbot Platform | [`botpress/botpress`](https://github.com/botpress/botpress) | TypeScript | 15042 | 17 | 24 | 1 |
 | 57 | Sentiment Analysis Tool | [`vivekn/sentiment`](https://github.com/vivekn/sentiment) | Python | 507 | 7 | 1 | 0 |
 | 58 | Forum Platform (Reddit Clone) | [`levblanc/reddit-clone-mern-stack`](https://github.com/levblanc/reddit-clone-mern-stack) | not_found | - | - | - | - |
 | 59 | Food Delivery App (Uber Eats Clone) | [`shakyShane/foodordering-mernstack`](https://github.com/shakyShane/foodordering-mernstack) | not_found | - | - | - | - |
 | 60 | Pharmacy Management System | [`shuvooa787/pharmacy-management-system`](https://github.com/shuvooa787/pharmacy-management-system) | not_found | - | - | - | - |
 | 61 | Stock Market Portfolio Tracker | [`prathyush/awesome-stock-resources`](https://github.com/prathyush/awesome-stock-resources) | not_found | - | - | - | - |
-| 62 | CMS Platform (WordPress Alternative) | [`strapi/strapi`](https://github.com/strapi/strapi) | TypeScript | 73669 | 4 | 30 | 2 |
-| 63 | API Testing Tool (Postman Clone) | [`hoppscotch/hoppscotch`](https://github.com/hoppscotch/hoppscotch) | TypeScript | 81248 | 5 | 30 | 4 |
-| 64 | Data Visualization Dashboard | [`apache/superset`](https://github.com/apache/superset) | Python | 76165 | 0 | 30 | 0 |
+| 62 | CMS Platform (WordPress Alternative) | [`strapi/strapi`](https://github.com/strapi/strapi) | TypeScript | 73671 | 4 | 30 | 2 |
+| 63 | API Testing Tool (Postman Clone) | [`hoppscotch/hoppscotch`](https://github.com/hoppscotch/hoppscotch) | TypeScript | 81251 | 5 | 30 | 4 |
+| 64 | Data Visualization Dashboard | [`apache/superset`](https://github.com/apache/superset) | Python | 76169 | 1 | 30 | 0 |
 | 65 | Hospital Management System | [`shubhammehra4/Hospital-Management-System`](https://github.com/shubhammehra4/Hospital-Management-System) | not_found | - | - | - | - |
 | 66 | Full E-Commerce Platform (Amazon Clone) | [`basir/amazona`](https://github.com/basir/amazona) | JavaScript | 659 | 25 | 6 | 0 |
 | 67 | Multi-Vendor Marketplace | [`6pm-tech/multi-vendor-ecommerce`](https://github.com/6pm-tech/multi-vendor-ecommerce) | not_found | - | - | - | - |
@@ -107,14 +107,14 @@ This branch is **automatically updated by GitHub Actions** every 6 hours from [`
 | 86 | Uber Clone | [`CleverProgrammers/uber-clone`](https://github.com/CleverProgrammers/uber-clone) | not_found | - | - | - | - |
 | 87 | Ride Sharing App | [`alex996/uber-clone`](https://github.com/alex996/uber-clone) | not_found | - | - | - | - |
 | 88 | Property Management System | [`property-management-system/pms`](https://github.com/property-management-system/pms) | not_found | - | - | - | - |
-| 89 | Gaming Platform | [`iptv-org/iptv`](https://github.com/iptv-org/iptv) | TypeScript | 147934 | 18 | 1 | 0 |
-| 90 | Chess Game Online | [`lichess-org/lila`](https://github.com/lichess-org/lila) | Scala | 19223 | 8 | 30 | 0 |
+| 89 | Gaming Platform | [`iptv-org/iptv`](https://github.com/iptv-org/iptv) | TypeScript | 147939 | 30 | 0 | 0 |
+| 90 | Chess Game Online | [`lichess-org/lila`](https://github.com/lichess-org/lila) | Scala | 19224 | 10 | 30 | 0 |
 | 91 | SMS Marketing Platform | [`plivo/plivo-examples-node`](https://github.com/plivo/plivo-examples-node) | JavaScript | 31 | 5 | 1 | 0 |
-| 92 | Design Collaboration Tool (Figma Clone) | [`tldraw/tldraw`](https://github.com/tldraw/tldraw) | TypeScript | 51988 | 29 | 1 | 2 |
-| 93 | Business Intelligence Tool | [`metabase/metabase`](https://github.com/metabase/metabase) | Clojure | 51183 | 1 | 30 | 9 |
+| 92 | Design Collaboration Tool (Figma Clone) | [`tldraw/tldraw`](https://github.com/tldraw/tldraw) | TypeScript | 51989 | 29 | 1 | 2 |
+| 93 | Business Intelligence Tool | [`metabase/metabase`](https://github.com/metabase/metabase) | Clojure | 51183 | 0 | 30 | 9 |
 | 94 | Password Manager | [`bitwarden/server`](https://github.com/bitwarden/server) | C# | 20938 | 3 | 30 | 0 |
 | 95 | Two-Factor Authentication System | [`google/google-authenticator`](https://github.com/google/google-authenticator) | Java | 5352 | 29 | 1 | 1 |
 | 96 | Image Recognition App | [`tensorflow/tfjs-examples`](https://github.com/tensorflow/tfjs-examples) | JavaScript | 6776 | 0 | 30 | 1 |
 | 97 | Recommendation System | [`NicolasHug/Surprise`](https://github.com/NicolasHug/Surprise) | Python | 6824 | 23 | 14 | 0 |
 | 98 | Delivery Route Optimizer | [`VROOM-Project/vroom`](https://github.com/VROOM-Project/vroom) | C++ | 1965 | 20 | 10 | 3 |
-| 99 | DevOps Dashboard | [`grafana/grafana`](https://github.com/grafana/grafana) | Go | 78639 | 4 | 30 | 4 |
+| 99 | DevOps Dashboard | [`grafana/grafana`](https://github.com/grafana/grafana) | Go | 78640 | 5 | 30 | 4 |

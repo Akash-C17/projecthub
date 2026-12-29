@@ -9,25 +9,375 @@
   "githubRepo": "iptv-org/iptv",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T12:34:58.826Z",
+  "syncedAt": "2026-12-29T14:38:22.510Z",
   "stats": {
     "description": "Collection of publicly available IPTV channels from all over the world",
     "language": "TypeScript",
-    "stars": 147934,
+    "stars": 147939,
     "forks": 8828,
-    "openIssuesAndPrs": 20,
-    "openIssuesSampled": 18,
-    "openPrsSampled": 1,
+    "openIssuesAndPrs": 43,
+    "openIssuesSampled": 30,
+    "openPrsSampled": 0,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
     "contributorsCount": 15,
     "license": "Unlicense",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-29T12:16:03Z",
-    "updatedAt": "2026-12-29T12:29:35Z"
+    "pushedAt": "2026-12-29T13:07:19Z",
+    "updatedAt": "2026-12-29T14:37:20Z"
   },
   "issues": [
+    {
+      "number": 64163,
+      "title": "Edit: Parlamentsfernsehen 1 FHD [Not 24/7]",
+      "url": "https://github.com/iptv-org/iptv/issues/64163",
+      "author": "BlueyFan306",
+      "labels": [
+        "approved",
+        "streams:edit",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T13:56:55Z",
+      "updatedAt": "2026-12-29T14:31:51Z"
+    },
+    {
+      "number": 64113,
+      "title": "Add: HBO Asia SD",
+      "url": "https://github.com/iptv-org/iptv/issues/64113",
+      "author": "sanadeihu",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T08:53:52Z",
+      "updatedAt": "2026-12-29T14:20:40Z"
+    },
+    {
+      "number": 64164,
+      "title": "Add: Jiangsu TV",
+      "url": "https://github.com/iptv-org/iptv/issues/64164",
+      "author": "yuanzhe30",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T13:57:24Z",
+      "updatedAt": "2026-12-29T13:57:44Z"
+    },
+    {
+      "number": 64162,
+      "title": "Add: Guizhou TV",
+      "url": "https://github.com/iptv-org/iptv/issues/64162",
+      "author": "yuanzhe30",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T13:56:54Z",
+      "updatedAt": "2026-12-29T13:57:24Z"
+    },
+    {
+      "number": 64161,
+      "title": "Add: Chongqing tv",
+      "url": "https://github.com/iptv-org/iptv/issues/64161",
+      "author": "yuanzhe30",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T13:56:22Z",
+      "updatedAt": "2026-12-29T13:56:49Z"
+    },
+    {
+      "number": 64160,
+      "title": "Add: Jiangxi TV",
+      "url": "https://github.com/iptv-org/iptv/issues/64160",
+      "author": "yuanzhe30",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T13:55:43Z",
+      "updatedAt": "2026-12-29T13:56:11Z"
+    },
+    {
+      "number": 64159,
+      "title": "Add: Liaoning TV",
+      "url": "https://github.com/iptv-org/iptv/issues/64159",
+      "author": "yuanzhe30",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T13:55:10Z",
+      "updatedAt": "2026-12-29T13:55:40Z"
+    },
+    {
+      "number": 64158,
+      "title": "Add: Tianjin TV",
+      "url": "https://github.com/iptv-org/iptv/issues/64158",
+      "author": "yuanzhe30",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T13:54:39Z",
+      "updatedAt": "2026-12-29T13:55:02Z"
+    },
+    {
+      "number": 64157,
+      "title": "Add: Shandong TV",
+      "url": "https://github.com/iptv-org/iptv/issues/64157",
+      "author": "yuanzhe30",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T13:54:12Z",
+      "updatedAt": "2026-12-29T13:54:39Z"
+    },
+    {
+      "number": 64156,
+      "title": "Add: Shanghai Oriental TV",
+      "url": "https://github.com/iptv-org/iptv/issues/64156",
+      "author": "yuanzhe30",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T13:53:38Z",
+      "updatedAt": "2026-12-29T13:54:00Z"
+    },
+    {
+      "number": 64155,
+      "title": "Add: HunanTV",
+      "url": "https://github.com/iptv-org/iptv/issues/64155",
+      "author": "yuanzhe30",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T13:52:46Z",
+      "updatedAt": "2026-12-29T13:53:14Z"
+    },
+    {
+      "number": 64154,
+      "title": "Add: Sichuan TV",
+      "url": "https://github.com/iptv-org/iptv/issues/64154",
+      "author": "yuanzhe30",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T13:52:10Z",
+      "updatedAt": "2026-12-29T13:52:36Z"
+    },
+    {
+      "number": 64153,
+      "title": "Add: Zhejiang TV",
+      "url": "https://github.com/iptv-org/iptv/issues/64153",
+      "author": "yuanzhe30",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T13:51:35Z",
+      "updatedAt": "2026-12-29T13:52:07Z"
+    },
+    {
+      "number": 64152,
+      "title": "Add: Shenzhen TV",
+      "url": "https://github.com/iptv-org/iptv/issues/64152",
+      "author": "yuanzhe30",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T13:50:49Z",
+      "updatedAt": "2026-12-29T13:51:31Z"
+    },
+    {
+      "number": 64151,
+      "title": "Add: Guangdong TV",
+      "url": "https://github.com/iptv-org/iptv/issues/64151",
+      "author": "yuanzhe30",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T13:45:02Z",
+      "updatedAt": "2026-12-29T13:45:28Z"
+    },
+    {
+      "number": 64150,
+      "title": "Add: Beijing TV",
+      "url": "https://github.com/iptv-org/iptv/issues/64150",
+      "author": "yuanzhe30",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T13:42:26Z",
+      "updatedAt": "2026-12-29T13:43:12Z"
+    },
+    {
+      "number": 64149,
+      "title": "Add: Beijing TV",
+      "url": "https://github.com/iptv-org/iptv/issues/64149",
+      "author": "yuanzhe30",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T13:41:42Z",
+      "updatedAt": "2026-12-29T13:42:19Z"
+    },
+    {
+      "number": 64148,
+      "title": "Add: Jiangsu TV",
+      "url": "https://github.com/iptv-org/iptv/issues/64148",
+      "author": "yuanzhe30",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T13:40:11Z",
+      "updatedAt": "2026-12-29T13:40:42Z"
+    },
+    {
+      "number": 64146,
+      "title": "Report: Ahlulbayt TV SD",
+      "url": "https://github.com/iptv-org/iptv/issues/64146",
+      "author": "pajaramilloec",
+      "labels": [
+        "streams:remove",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-12-29T12:56:53Z",
+      "updatedAt": "2026-12-29T13:15:05Z"
+    },
+    {
+      "number": 64147,
+      "title": "SleutelstadTV Double",
+      "url": "https://github.com/iptv-org/iptv/issues/64147",
+      "author": "kr79vrwpz7-ops",
+      "labels": [
+        "bug"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T13:01:21Z",
+      "updatedAt": "2026-12-29T13:03:14Z"
+    },
+    {
+      "number": 64145,
+      "title": "Edit: Akaal Channel SD",
+      "url": "https://github.com/iptv-org/iptv/issues/64145",
+      "author": "pajaramilloec",
+      "labels": [
+        "streams:edit",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T12:55:30Z",
+      "updatedAt": "2026-12-29T12:56:35Z"
+    },
+    {
+      "number": 64144,
+      "title": "Add: Islam Channel SD",
+      "url": "https://github.com/iptv-org/iptv/issues/64144",
+      "author": "pajaramilloec",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T12:55:02Z",
+      "updatedAt": "2026-12-29T12:56:01Z"
+    },
+    {
+      "number": 64142,
+      "title": "Report: Utsav Plus SD",
+      "url": "https://github.com/iptv-org/iptv/issues/64142",
+      "author": "pajaramilloec",
+      "labels": [
+        "streams:remove",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T12:42:58Z",
+      "updatedAt": "2026-12-29T12:44:03Z"
+    },
+    {
+      "number": 64141,
+      "title": "Add: Aur Life HD",
+      "url": "https://github.com/iptv-org/iptv/issues/64141",
+      "author": "tahirhassaan",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T12:39:45Z",
+      "updatedAt": "2026-12-29T12:40:50Z"
+    },
+    {
+      "number": 64140,
+      "title": "Add: 8XM HD",
+      "url": "https://github.com/iptv-org/iptv/issues/64140",
+      "author": "tahirhassaan",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T12:38:41Z",
+      "updatedAt": "2026-12-29T12:39:26Z"
+    },
     {
       "number": 64136,
       "title": "Report: Four broken Pakistan streams",
@@ -97,203 +447,9 @@
       "comments": 0,
       "createdAt": "2026-12-29T11:40:13Z",
       "updatedAt": "2026-12-29T11:41:13Z"
-    },
-    {
-      "number": 64131,
-      "title": "Add: ARY Digital",
-      "url": "https://github.com/iptv-org/iptv/issues/64131",
-      "author": "tahirhassaan",
-      "labels": [
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T11:39:25Z",
-      "updatedAt": "2026-12-29T11:40:33Z"
-    },
-    {
-      "number": 64130,
-      "title": "Add: Suno News",
-      "url": "https://github.com/iptv-org/iptv/issues/64130",
-      "author": "tahirhassaan",
-      "labels": [
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T11:38:40Z",
-      "updatedAt": "2026-12-29T11:39:26Z"
-    },
-    {
-      "number": 64129,
-      "title": "Add: Public News",
-      "url": "https://github.com/iptv-org/iptv/issues/64129",
-      "author": "tahirhassaan",
-      "labels": [
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T11:37:52Z",
-      "updatedAt": "2026-12-29T11:38:54Z"
-    },
-    {
-      "number": 64128,
-      "title": "Add: Lahore Rang",
-      "url": "https://github.com/iptv-org/iptv/issues/64128",
-      "author": "tahirhassaan",
-      "labels": [
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T11:36:51Z",
-      "updatedAt": "2026-12-29T11:37:46Z"
-    },
-    {
-      "number": 64127,
-      "title": "Add: HUM News",
-      "url": "https://github.com/iptv-org/iptv/issues/64127",
-      "author": "tahirhassaan",
-      "labels": [
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T11:36:02Z",
-      "updatedAt": "2026-12-29T11:37:08Z"
-    },
-    {
-      "number": 64126,
-      "title": "Add: Express News",
-      "url": "https://github.com/iptv-org/iptv/issues/64126",
-      "author": "tahirhassaan",
-      "labels": [
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T11:35:17Z",
-      "updatedAt": "2026-12-29T11:36:04Z"
-    },
-    {
-      "number": 64125,
-      "title": "Add: City 42",
-      "url": "https://github.com/iptv-org/iptv/issues/64125",
-      "author": "tahirhassaan",
-      "labels": [
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T11:34:29Z",
-      "updatedAt": "2026-12-29T11:35:30Z"
-    },
-    {
-      "number": 64124,
-      "title": "Add: Aaj News",
-      "url": "https://github.com/iptv-org/iptv/issues/64124",
-      "author": "tahirhassaan",
-      "labels": [
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T11:33:21Z",
-      "updatedAt": "2026-12-29T11:34:07Z"
-    },
-    {
-      "number": 64123,
-      "title": "Report: Boom TV",
-      "url": "https://github.com/iptv-org/iptv/issues/64123",
-      "author": "plussages",
-      "labels": [
-        "streams:remove",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T11:26:53Z",
-      "updatedAt": "2026-12-29T11:27:56Z"
-    },
-    {
-      "number": 64113,
-      "title": "Add: HBO Asia SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64113",
-      "author": "sanadeihu",
-      "labels": [
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-29T08:53:52Z",
-      "updatedAt": "2026-12-29T10:42:14Z"
-    },
-    {
-      "number": 64116,
-      "title": "Add: ABC Australia",
-      "url": "https://github.com/iptv-org/iptv/issues/64116",
-      "author": "sanadeihu",
-      "labels": [
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T09:07:52Z",
-      "updatedAt": "2026-12-29T09:08:59Z"
-    },
-    {
-      "number": 64115,
-      "title": "Add: ANC",
-      "url": "https://github.com/iptv-org/iptv/issues/64115",
-      "author": "sanadeihu",
-      "labels": [
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T09:00:59Z",
-      "updatedAt": "2026-12-29T09:02:06Z"
-    },
-    {
-      "number": 64031,
-      "title": "Add: 5Drama SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64031",
-      "author": "RoqueDJ",
-      "labels": [
-        "streams:add",
-        "check:failed"
-      ],
-      "assignees": [],
-      "comments": 3,
-      "createdAt": "2026-12-29T00:03:58Z",
-      "updatedAt": "2026-12-29T00:17:57Z"
     }
   ],
-  "pullRequests": [
-    {
-      "number": 64137,
-      "title": "fix: update vulnerable dependencies and harden the check workflow",
-      "url": "https://github.com/iptv-org/iptv/pull/64137",
-      "author": "alvarosamudio",
-      "draft": false,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-12-29T12:03:22Z",
-      "updatedAt": "2026-12-29T12:21:55Z"
-    }
-  ],
+  "pullRequests": [],
   "assignedCoders": [],
   "contributors": [
     {
@@ -312,7 +468,7 @@
       "login": "iptv-bot[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/117246?v=4",
       "profileUrl": "https://github.com/apps/iptv-bot",
-      "contributions": 3772
+      "contributions": 3774
     },
     {
       "login": "Dum4G",

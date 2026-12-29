@@ -9,13 +9,13 @@
   "githubRepo": "facebook/docusaurus",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T12:34:51.521Z",
+  "syncedAt": "2026-12-29T14:38:15.353Z",
   "stats": {
     "description": "Easy to maintain open source documentation websites.",
     "language": "TypeScript",
     "stars": 67022,
     "forks": 10167,
-    "openIssuesAndPrs": 477,
+    "openIssuesAndPrs": 476,
     "openIssuesSampled": 7,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
@@ -24,8 +24,8 @@
     "license": "MIT",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-29T11:08:52Z",
-    "updatedAt": "2026-12-29T07:45:22Z"
+    "pushedAt": "2026-12-29T13:45:16Z",
+    "updatedAt": "2026-12-29T14:29:35Z"
   },
   "issues": [
     {
@@ -543,7 +543,7 @@
       "login": "slorber",
       "avatarUrl": "https://avatars.githubusercontent.com/u/749374?v=4",
       "profileUrl": "https://github.com/slorber",
-      "contributions": 1655
+      "contributions": 1656
     },
     {
       "login": "lex111",

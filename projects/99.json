@@ -9,14 +9,14 @@
   "githubRepo": "grafana/grafana",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T12:35:00.507Z",
+  "syncedAt": "2026-12-29T14:38:24.130Z",
   "stats": {
     "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
     "language": "Go",
-    "stars": 78639,
-    "forks": 15136,
-    "openIssuesAndPrs": 3146,
-    "openIssuesSampled": 4,
+    "stars": 78640,
+    "forks": 15135,
+    "openIssuesAndPrs": 3139,
+    "openIssuesSampled": 5,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 4,
@@ -24,10 +24,26 @@
     "license": "AGPL-3.0",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-29T12:31:41Z",
-    "updatedAt": "2026-12-29T12:11:26Z"
+    "pushedAt": "2026-12-29T14:37:37Z",
+    "updatedAt": "2026-12-29T13:56:39Z"
   },
   "issues": [
+    {
+      "number": 136813,
+      "title": "Plugins: make run fails to load core plugins when pnpm workspace plugins have node_modules",
+      "url": "https://github.com/grafana/grafana/issues/136813",
+      "author": "jabercrombia",
+      "labels": [
+        "type/bug",
+        "area/plugins",
+        "type/regression",
+        "automated-triage"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-11-03T03:23:19Z",
+      "updatedAt": "2026-12-29T13:15:40Z"
+    },
     {
       "number": 141086,
       "title": "Grafana UI: TimeOfDayPicker popup has no z-index in 12.4 and opens behind modals",
