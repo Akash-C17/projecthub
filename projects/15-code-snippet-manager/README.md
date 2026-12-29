@@ -7,11 +7,51 @@
 
 ---
 
+## Features
+
+- Create, edit, and delete snippets with a title, language tag, and code body.
+- Search snippets by title and filter by language tag (combined live filtering).
+- One-click **Copy** button with inline visual confirmation (`Copied!` / `Copy failed`) and screen-reader status announcement.
+- Exact indentation, tabs, and line break preservation (`white-space: pre`).
+- Safe DOM rendering: all snippet content is inserted with `textContent` (never `innerHTML`).
+- Persistence in browser `localStorage` under `projecthub.code-snippet-manager.v1`:
+  - **Corrupted or invalid data:** Shows a warning banner, does not overwrite the stored key, keeps edits in memory for the session, and overwrites only after you confirm **Reset storage**.
+  - **Quota exceeded or unavailable storage:** Keeps your form contents intact and shows an error explaining the change was not saved.
+- Validation for empty or whitespace-only fields, confirmation modal (`<dialog>`) before deleting or resetting storage, and empty states for both no saved snippets and no search/filter matches.
+- Responsive layout, automatic light and dark color schemes (`color-scheme: light dark`), visible focus indicators, and keyboard accessibility.
+
+---
+
+## How to Run
+
+No dependencies or build step are required.
+
+- **Option 1 (Direct file):** Open `projects/15-code-snippet-manager/index.html` in a browser.
+- **Option 2 (Local static server — recommended for Clipboard API):**
+  ```bash
+  npx serve projects/15-code-snippet-manager
+  ```
+  or with Python:
+  ```bash
+  python -m http.server 8000 --directory projects/15-code-snippet-manager
+  ```
+  Then open `http://localhost:8000`.
+
+---
+
+## Files
+
+- `index.html` — Semantic page structure, form, search/filter bar, and native confirmation `<dialog>`.
+- `styles.css` — Responsive styles with automatic light/dark theme tokens.
+- `app.js` — Vanilla JavaScript state, `localStorage` handling, DOM rendering, and clipboard copy.
+
+---
+
 ## Starter Tasks (Pick One for Your PR)
 
-- [ ] Scaffold a clean starter app inside this folder (HTML/CSS/JS or React/Next.js) with responsive layout.
-- [ ] Implement the core interactive feature and add clear usage instructions to this README.
-- [ ] Add basic input validation, empty states, and accessible keyboard navigation.
+- [x] Scaffold a clean starter app inside this folder (HTML/CSS/JS or React/Next.js) with responsive layout.
+- [x] Implement the core interactive feature and add clear usage instructions to this README.
+- [x] Add basic input validation, empty states, and accessible keyboard navigation.
 
 ---
 
