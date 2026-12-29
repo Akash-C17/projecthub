@@ -13,11 +13,6 @@ on:
       - unassigned
       - labeled
       - unlabeled
-  pull_request_target:
-    types:
-      - opened
-      - closed
-      - reopened
   push:
     branches:
       - main
