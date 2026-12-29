@@ -9,6 +9,7 @@ import { useStudentHubState } from "@/lib/student-store";
 const NAV_LINKS = [
   { href: "/", label: "Home" },
   { href: "/projects", label: "Projects" },
+  { href: "/showcase", label: "Showcase" },
   { href: "/issues", label: "Issues" },
   { href: "/how-it-works", label: "Guide" },
 ];

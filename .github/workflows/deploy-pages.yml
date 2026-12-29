@@ -32,10 +32,23 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Build live contributor showcase & stage static demos
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          HUB_REPO: ${{ github.repository }}
+        run: node scripts/build-showcase.mjs --out public/showcase.json --live-out /tmp/projecthub-live
+
       - name: Build static export for GitHub Pages
         env:
           GITHUB_PAGES: "true"
         run: npm run build
+
+      - name: Publish completed projects under /live/
+        run: |
+          if [ -d /tmp/projecthub-live ]; then
+            mkdir -p out/live
+            cp -r /tmp/projecthub-live/* out/live/ 2>/dev/null || true
+          fi
 
       - name: Add .nojekyll
         run: touch out/.nojekyll

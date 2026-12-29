@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { getShowcaseJsonUrl, type ShowcaseEntry } from "@/components/ShowcaseGallery";
 import {
   fetchDataProjectById,
   type DataBranchProjectDetail,
@@ -35,6 +36,7 @@ export function ProjectDetailClient({
   const [showFullReadme, setShowFullReadme] = useState(false);
   const [copiedShare, setCopiedShare] = useState(false);
   const [snapshot, setSnapshot] = useState<DataBranchProjectDetail | null>(null);
+  const [showcaseEntry, setShowcaseEntry] = useState<ShowcaseEntry | null>(null);
   const [githubData, setGithubData] = useState<GitHubHubResponse>({
     mode: "unconfigured",
     stats: null,
@@ -47,11 +49,18 @@ export function ProjectDetailClient({
     Promise.all([
       fetchDataProjectById(project.id),
       ownerRepo ? fetchGitHubClient(ownerRepo, { includeReadme: true }) : Promise.resolve(null),
+      fetch(getShowcaseJsonUrl())
+        .then((r) => (r.ok ? r.json() : []))
+        .catch(() => []),
     ])
-      .then(([snap, gh]) => {
+      .then(([snap, gh, showcaseList]) => {
         if (cancelled) return;
         if (snap) setSnapshot(snap);
         if (gh) setGithubData(gh);
+        if (Array.isArray(showcaseList)) {
+          const match = (showcaseList as ShowcaseEntry[]).find((s) => s.id === project.id);
+          if (match) setShowcaseEntry(match);
+        }
       })
       .finally(() => {
         if (!cancelled) setLoading(false);
@@ -244,6 +253,44 @@ export function ProjectDetailClient({
             )}
           </div>
         </div>
+
+        {/* Completed & Live Showcase Banner */}
+        {showcaseEntry && (
+          <div className="mt-5 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-lime-300 bg-lime-200/20 px-4 py-3 text-xs dark:border-lime-300/40 dark:bg-lime-300/10">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="rounded-full bg-lime-300 px-2.5 py-0.5 text-[10px] font-extrabold text-zinc-950">
+                Built &amp; Live
+              </span>
+              {showcaseEntry.owner && (
+                <span className="font-semibold text-zinc-800 dark:text-zinc-200">
+                  Owned by{" "}
+                  {showcaseEntry.owner.profileUrl ? (
+                    <a
+                      href={showcaseEntry.owner.profileUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-extrabold text-zinc-950 underline decoration-lime-400 underline-offset-2 dark:text-lime-300"
+                    >
+                      @{showcaseEntry.owner.username}
+                    </a>
+                  ) : (
+                    <span className="font-extrabold">@{showcaseEntry.owner.username}</span>
+                  )}
+                </span>
+              )}
+            </div>
+            {showcaseEntry.liveUrl && (
+              <a
+                href={showcaseEntry.liveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-full bg-zinc-950 px-3.5 py-1.5 font-bold text-white hover:bg-zinc-800 dark:bg-lime-300 dark:text-zinc-950 dark:hover:bg-lime-400 transition-colors"
+              >
+                Open Live App ↗
+              </a>
+            )}
+          </div>
+        )}
 
         {/* Live Stats */}
         <div className="mt-6 grid grid-cols-2 gap-3 border-t border-zinc-100 pt-5 dark:border-zinc-800">

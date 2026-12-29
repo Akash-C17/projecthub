@@ -2,6 +2,19 @@
 
 All **99 projects** live here as starter folders. Pick any project marked **Open to Claim**, check [Open Issues](https://github.com/Akash-C17/projecthub/issues) to make sure no one else is assigned, build inside its folder, and open a Pull Request on [`Akash-C17/projecthub`](https://github.com/Akash-C17/projecthub).
 
+### Go Live on GitHub.io & Get Credited on Showcase
+Once your Pull Request is merged:
+1. **Automatic Live Hosting:** Include an `index.html` (or built `dist/` / `build/` folder) inside `projects/<folder>/` and GitHub Actions will automatically publish it live at `https://akash-c17.github.io/projecthub/live/<folder>/`.
+2. **Ownership & Credit:** Your `@github-username`, avatar, and live link are automatically featured on [MergeForge Showcase](https://akash-c17.github.io/projecthub/showcase) (and on the project's detail page). You can also add an optional `mergeforge.json` in your folder:
+   ```json
+   {
+     "owner": "your-github-username",
+     "summary": "What you built",
+     "stack": ["React", "Tailwind CSS"],
+     "liveUrl": "https://optional-external-demo-url"
+   }
+   ```
+
 | # | Project | Difficulty | Status | Folder | Reference Repo |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | **Online Bookstore** | Beginner | Open to Claim | [`01-online-bookstore`](./01-online-bookstore) | [`DarkSoul26/bookstore-mern`](https://github.com/DarkSoul26/bookstore-mern) |

@@ -32,6 +32,11 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/showcase" className="hover:text-white transition-colors">
+                  Live Showcase
+                </Link>
+              </li>
+              <li>
                 <Link href="/issues" className="hover:text-white transition-colors">
                   Open Issues
                 </Link>
