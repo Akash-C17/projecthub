@@ -9,11 +9,11 @@
   "githubRepo": "uber/kepler.gl",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T05:15:32.433Z",
+  "syncedAt": "2026-12-29T08:57:32.041Z",
   "stats": {
     "description": "Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets.",
     "language": "TypeScript",
-    "stars": 12177,
+    "stars": 12178,
     "forks": 1973,
     "openIssuesAndPrs": 208,
     "openIssuesSampled": 28,
@@ -24,8 +24,8 @@
     "license": "MIT",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-29T05:09:16Z",
-    "updatedAt": "2026-12-28T12:52:38Z"
+    "pushedAt": "2026-12-29T07:47:52Z",
+    "updatedAt": "2026-12-29T07:29:37Z"
   },
   "issues": [
     {
@@ -588,13 +588,15 @@
       "updatedAt": "2026-12-10T08:28:50Z"
     },
     {
-      "number": 5094,
-      "title": "fix(export): use one footer button to export or publish a map",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5094",
+      "number": 5097,
+      "title": "perf(website): split the bundle and load the demo on demand",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5097",
       "author": "igorDykhta",
       "draft": false,
       "labels": [
-        "enhancement"
+        "investigation needed",
+        "perf",
+        "HOLD"
       ],
       "assignees": [
         {
@@ -603,8 +605,8 @@
           "profileUrl": "https://github.com/igorDykhta"
         }
       ],
-      "createdAt": "2026-12-29T04:47:50Z",
-      "updatedAt": "2026-12-29T05:09:18Z"
+      "createdAt": "2026-12-29T05:35:16Z",
+      "updatedAt": "2026-12-29T06:16:48Z"
     }
   ],
   "assignedCoders": [
@@ -634,7 +636,7 @@
       "login": "igorDykhta",
       "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
       "profileUrl": "https://github.com/igorDykhta",
-      "contributions": 1849
+      "contributions": 1858
     },
     {
       "login": "heshan0131",

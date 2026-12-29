@@ -9,11 +9,11 @@
   "githubRepo": "hoppscotch/hoppscotch",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T05:15:37.055Z",
+  "syncedAt": "2026-12-29T08:57:36.012Z",
   "stats": {
     "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
     "language": "TypeScript",
-    "stars": 81239,
+    "stars": 81243,
     "forks": 6358,
     "openIssuesAndPrs": 1037,
     "openIssuesSampled": 6,
@@ -25,9 +25,23 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-28T13:55:09Z",
-    "updatedAt": "2026-12-29T03:52:19Z"
+    "updatedAt": "2026-12-29T08:18:41Z"
   },
   "issues": [
+    {
+      "number": 6973,
+      "title": "[bug]: Trying to login with the same account in the web app just creates a new account in the desktop app on current",
+      "url": "https://github.com/hoppscotch/hoppscotch/issues/6973",
+      "author": "kiteBartlett4810",
+      "labels": [
+        "bug",
+        "need testing"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-28T04:40:54Z",
+      "updatedAt": "2026-12-29T08:42:23Z"
+    },
     {
       "number": 6961,
       "title": "[bug]: CLI signs requests without the Parameters tab entries (AWS Signature, Digest, HAWK)",
@@ -80,20 +94,6 @@
       "comments": 1,
       "createdAt": "2025-11-20T16:05:54Z",
       "updatedAt": "2026-12-28T06:14:59Z"
-    },
-    {
-      "number": 6973,
-      "title": "[bug]: Trying to login with the same account in the web app just creates a new account in the desktop app on current",
-      "url": "https://github.com/hoppscotch/hoppscotch/issues/6973",
-      "author": "kiteBartlett4810",
-      "labels": [
-        "bug",
-        "need testing"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T04:40:54Z",
-      "updatedAt": "2026-12-28T04:40:54Z"
     },
     {
       "number": 6971,

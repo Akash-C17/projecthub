@@ -9,13 +9,13 @@
   "githubRepo": "metabase/metabase",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T05:15:39.857Z",
+  "syncedAt": "2026-12-29T08:57:38.699Z",
   "stats": {
     "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
     "language": "Clojure",
-    "stars": 51174,
-    "forks": 7184,
-    "openIssuesAndPrs": 4797,
+    "stars": 51177,
+    "forks": 7183,
+    "openIssuesAndPrs": 4806,
     "openIssuesSampled": 0,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
@@ -24,8 +24,8 @@
     "license": "NOASSERTION",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-29T05:15:37Z",
-    "updatedAt": "2026-12-29T03:46:07Z"
+    "pushedAt": "2026-12-29T08:56:49Z",
+    "updatedAt": "2026-12-29T08:47:55Z"
   },
   "issues": [],
   "pullRequests": [
@@ -638,13 +638,13 @@
       "login": "crisptrutski",
       "avatarUrl": "https://avatars.githubusercontent.com/u/881351?v=4",
       "profileUrl": "https://github.com/crisptrutski",
-      "contributions": 836
+      "contributions": 839
     },
     {
       "login": "github-automation-metabase",
       "avatarUrl": "https://avatars.githubusercontent.com/u/166700802?v=4",
       "profileUrl": "https://github.com/github-automation-metabase",
-      "contributions": 816
+      "contributions": 817
     },
     {
       "login": "alxnddr",

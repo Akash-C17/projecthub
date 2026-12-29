@@ -9,14 +9,14 @@
   "githubRepo": "calendso/calendso",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T05:15:34.489Z",
+  "syncedAt": "2026-12-29T08:57:33.751Z",
   "stats": {
     "description": "Scheduling infrastructure for absolutely everyone.",
     "language": "TypeScript",
-    "stars": 51175,
+    "stars": 51178,
     "forks": 16041,
     "openIssuesAndPrs": 1791,
-    "openIssuesSampled": 4,
+    "openIssuesSampled": 0,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 3,
@@ -25,61 +25,9 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-25T12:21:41Z",
-    "updatedAt": "2026-12-29T04:59:32Z"
+    "updatedAt": "2026-12-29T07:31:07Z"
   },
-  "issues": [
-    {
-      "number": 30831,
-      "title": "[Proposal] Add CONTRIBUTING.zh-CN — fixed $25 in USDT/USDC",
-      "url": "https://github.com/calcom/cal.diy/issues/30831",
-      "author": "minfengl289-svg",
-      "labels": [],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-28T14:45:37Z",
-      "updatedAt": "2026-12-28T16:12:47Z"
-    },
-    {
-      "number": 28668,
-      "title": "Create a central tracker for flaky automated tests and CI instability",
-      "url": "https://github.com/calcom/cal.diy/issues/28668",
-      "author": "vaibhavkumar-in",
-      "labels": [
-        "✨ feature",
-        "Stale",
-        "🚨 needs approval"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-03-30T06:49:04Z",
-      "updatedAt": "2026-12-28T04:00:29Z"
-    },
-    {
-      "number": 30805,
-      "title": "MCP OAuth metadata at mcp.cal.com omits scopes_supported (OAUTH-003)",
-      "url": "https://github.com/calcom/cal.diy/issues/30805",
-      "author": "epistemedeus",
-      "labels": [],
-      "assignees": [],
-      "comments": 2,
-      "createdAt": "2026-12-24T10:11:22Z",
-      "updatedAt": "2026-12-27T19:26:52Z"
-    },
-    {
-      "number": 24817,
-      "title": "overrides UI for removing time slots is limited",
-      "url": "https://github.com/calcom/cal.diy/issues/24817",
-      "author": "nadworks",
-      "labels": [
-        "✨ feature",
-        "🎨 needs design"
-      ],
-      "assignees": [],
-      "comments": 7,
-      "createdAt": "2025-10-31T10:30:40Z",
-      "updatedAt": "2026-12-27T00:31:29Z"
-    }
-  ],
+  "issues": [],
   "pullRequests": [
     {
       "number": 26630,

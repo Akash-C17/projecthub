@@ -1,11 +1,11 @@
 {
-  "syncedAt": "2026-12-29T05:15:42.179Z",
+  "syncedAt": "2026-12-29T08:57:40.736Z",
   "totalProjects": 99,
   "syncedOk": 48,
   "failed": 51,
-  "totalOpenIssues": 578,
-  "totalOpenPrs": 803,
+  "totalOpenIssues": 572,
+  "totalOpenPrs": 804,
   "totalGoodFirstIssues": 0,
-  "uniqueAssignedCoders": 40,
+  "uniqueAssignedCoders": 41,
   "uniqueContributors": 377
 }

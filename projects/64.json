@@ -9,14 +9,14 @@
   "githubRepo": "apache/superset",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T05:15:37.071Z",
+  "syncedAt": "2026-12-29T08:57:36.025Z",
   "stats": {
     "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
     "language": "Python",
     "stars": 76164,
-    "forks": 18783,
-    "openIssuesAndPrs": 567,
-    "openIssuesSampled": 1,
+    "forks": 18782,
+    "openIssuesAndPrs": 573,
+    "openIssuesSampled": 0,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -24,24 +24,10 @@
     "license": "Apache-2.0",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-29T05:01:10Z",
-    "updatedAt": "2026-12-29T03:24:34Z"
+    "pushedAt": "2026-12-29T08:56:31Z",
+    "updatedAt": "2026-12-29T07:45:16Z"
   },
-  "issues": [
-    {
-      "number": 48908,
-      "title": "fix(sqla): saved metric ending in a line comment silently drops following metrics and HAVING filters",
-      "url": "https://github.com/apache/superset/issues/48908",
-      "author": "Naman-Katiyar",
-      "labels": [
-        "#bug"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T04:43:28Z",
-      "updatedAt": "2026-12-29T04:43:28Z"
-    }
-  ],
+  "issues": [],
   "pullRequests": [
     {
       "number": 35613,
@@ -560,7 +546,7 @@
       "login": "rusackas",
       "avatarUrl": "https://avatars.githubusercontent.com/u/812905?v=4",
       "profileUrl": "https://github.com/rusackas",
-      "contributions": 1759
+      "contributions": 1760
     },
     {
       "login": "villebro",
