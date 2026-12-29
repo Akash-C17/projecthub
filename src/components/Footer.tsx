@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export function Footer() {
   return (
-    <footer className="border-t border-zinc-200 bg-zinc-950 text-zinc-400">
+    <footer className="border-t border-zinc-200 bg-zinc-950 text-zinc-400 dark:border-zinc-800">
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid gap-8 md:grid-cols-3">
           <div>
@@ -51,12 +51,42 @@ export function Footer() {
 
           <div>
             <h3 className="text-xs font-bold uppercase tracking-wider text-zinc-300">
-              Engineering Tracks
+              Community &amp; Tracks
             </h3>
             <ul className="mt-3 space-y-2 text-sm text-zinc-400">
-              <li>Beginner — 30 Starter Repositories</li>
-              <li>Intermediate — 35 Full-Stack Repositories</li>
-              <li>Advanced — 34 Systems &amp; AI Repositories</li>
+              <li>
+                <a
+                  href="https://github.com/Akash-C17/projecthub"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-white transition-colors"
+                >
+                  GitHub Repository ↗
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://github.com/Akash-C17/projecthub/labels/good%20first%20issue"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-white transition-colors"
+                >
+                  Good First Issues ↗
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://github.com/Akash-C17/projecthub/discussions/9"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-white transition-colors"
+                >
+                  Contributor Discussions ↗
+                </a>
+              </li>
+              <li className="pt-1 text-xs text-zinc-500">
+                30 Beginner • 35 Intermediate • 34 Advanced
+              </li>
             </ul>
           </div>
         </div>

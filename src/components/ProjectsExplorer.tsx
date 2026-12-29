@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { fetchDataProjects, type DataBranchProjectDetail } from "@/lib/data-branch";
+import { extractOwnerRepoClient } from "@/lib/github-client";
 import { useStudentHubState } from "@/lib/student-store";
 import type { DifficultyLevel, ProjectItem, StudentProgressStatus } from "@/types/hub";
 
@@ -21,24 +22,16 @@ const DIFFICULTIES: Array<"All" | DifficultyLevel | "Tracked"> = [
 ];
 
 const DIFFICULTY_STYLES: Record<DifficultyLevel, string> = {
-  Beginner: "bg-zinc-100 text-zinc-800 border-zinc-200",
-  Intermediate: "bg-zinc-900 text-white border-zinc-900",
+  Beginner: "bg-zinc-100 text-zinc-800 border-zinc-200 dark:bg-zinc-800 dark:text-zinc-200 dark:border-zinc-700",
+  Intermediate: "bg-zinc-900 text-white border-zinc-900 dark:bg-zinc-100 dark:text-zinc-950 dark:border-zinc-100",
   Advanced: "bg-lime-200 text-zinc-950 border-lime-300",
 };
 
 const STATUS_BADGE: Record<Exclude<StudentProgressStatus, "none">, { label: string; cls: string }> = {
-  saved: { label: "Saved", cls: "bg-zinc-100 text-zinc-700" },
-  in_progress: { label: "In Progress", cls: "bg-zinc-900 text-lime-300" },
+  saved: { label: "Saved", cls: "bg-zinc-100 text-zinc-700 dark:bg-zinc-800 dark:text-zinc-200" },
+  in_progress: { label: "In Progress", cls: "bg-zinc-900 text-lime-300 dark:bg-zinc-800" },
   pr_submitted: { label: "PR Submitted", cls: "bg-lime-300 text-zinc-950" },
 };
-
-function getOwnerRepo(repo: string): string | null {
-  const cleaned = repo.trim().split("#")[0];
-  const parts = cleaned.split("/").filter(Boolean);
-  if (parts.length < 2) return null;
-  if (parts[0].toLowerCase() === "topics") return null;
-  return `${parts[0]}/${parts[1]}`;
-}
 
 export function ProjectsExplorer({
   projects,
@@ -95,6 +88,7 @@ export function ProjectsExplorer({
       return (
         p.name.toLowerCase().includes(q) ||
         p.repo.toLowerCase().includes(q) ||
+        (p.description ?? "").toLowerCase().includes(q) ||
         String(p.id) === q.replace(/^#/, "")
       );
     });
@@ -139,14 +133,14 @@ export function ProjectsExplorer({
           >
             + Submit Repo
           </Link>
-          <div className="flex items-center gap-1 rounded-full border border-zinc-200 bg-zinc-100 p-1">
+          <div className="flex items-center gap-1 rounded-full border border-zinc-200 bg-zinc-100 p-1 dark:border-zinc-800 dark:bg-zinc-900">
             <button
               type="button"
               onClick={() => setViewMode("grid")}
               className={`rounded-full px-3 py-1.5 text-xs font-semibold transition-colors ${
                 viewMode === "grid"
-                  ? "bg-white text-zinc-950 shadow-2xs"
-                  : "text-zinc-600 hover:text-zinc-950"
+                  ? "bg-white text-zinc-950 shadow-2xs dark:bg-zinc-800 dark:text-white"
+                  : "text-zinc-600 hover:text-zinc-950 dark:text-zinc-400 dark:hover:text-white"
               }`}
             >
               Card Grid
@@ -156,8 +150,8 @@ export function ProjectsExplorer({
               onClick={() => setViewMode("table")}
               className={`rounded-full px-3 py-1.5 text-xs font-semibold transition-colors ${
                 viewMode === "table"
-                  ? "bg-white text-zinc-950 shadow-2xs"
-                  : "text-zinc-600 hover:text-zinc-950"
+                  ? "bg-white text-zinc-950 shadow-2xs dark:bg-zinc-800 dark:text-white"
+                  : "text-zinc-600 hover:text-zinc-950 dark:text-zinc-400 dark:hover:text-white"
               }`}
             >
               All-{allProjects.length} Table
@@ -186,8 +180,8 @@ export function ProjectsExplorer({
                     active
                       ? level === "Tracked"
                         ? "bg-lime-300 text-zinc-950"
-                        : "bg-zinc-950 text-white"
-                      : "border border-zinc-200 bg-white text-zinc-700 hover:border-zinc-400 hover:text-zinc-950"
+                        : "bg-zinc-950 text-white dark:bg-white dark:text-zinc-950"
+                      : "border border-zinc-200 bg-white text-zinc-700 hover:border-zinc-400 hover:text-zinc-950 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-300 dark:hover:border-zinc-500 dark:hover:text-white"
                   }`}
                 >
                   {level === "Tracked" ? `My Tracked (${counts.Tracked})` : `${level} (${counts[level]})`}
@@ -204,9 +198,9 @@ export function ProjectsExplorer({
                 setQuery(e.target.value);
                 setVisibleCount(12);
               }}
-              placeholder="Search project name, #number, or repo..."
+              placeholder="Search name, description, #number, or repo..."
               aria-label="Search projects"
-              className="w-full rounded-full border border-zinc-300 bg-white py-2.5 pl-4 pr-10 text-sm text-zinc-950 placeholder:text-zinc-400 focus:border-zinc-950 focus:outline-none focus:ring-2 focus:ring-lime-300"
+              className="w-full rounded-full border border-zinc-300 bg-white py-2.5 pl-4 pr-10 text-sm text-zinc-950 placeholder:text-zinc-400 focus:border-zinc-950 focus:outline-none focus:ring-2 focus:ring-lime-300 dark:border-zinc-700 dark:bg-zinc-900 dark:text-white dark:placeholder:text-zinc-500 dark:focus:border-lime-300"
             />
             <svg
               className="pointer-events-none absolute right-3.5 top-3 h-4 w-4 text-zinc-400"
@@ -222,16 +216,16 @@ export function ProjectsExplorer({
       </div>
 
       {/* Results Count */}
-      <div className="mt-4 flex items-center justify-between text-xs text-zinc-500">
+      <div className="mt-4 flex items-center justify-between text-xs text-zinc-500 dark:text-zinc-400">
         <p>
-          Showing <span className="font-bold text-zinc-950">{displayed.length}</span> of{" "}
-          <span className="font-bold text-zinc-950">{filtered.length}</span> matching projects
+          Showing <span className="font-bold text-zinc-950 dark:text-white">{displayed.length}</span> of{" "}
+          <span className="font-bold text-zinc-950 dark:text-white">{filtered.length}</span> matching projects
         </p>
         {(difficulty !== "All" || query.trim() !== "") && (
           <button
             type="button"
             onClick={resetFilters}
-            className="font-bold text-zinc-950 underline decoration-lime-400 decoration-2 underline-offset-4"
+            className="font-bold text-zinc-950 underline decoration-lime-400 decoration-2 underline-offset-4 dark:text-white"
           >
             Clear filters
           </button>
@@ -240,13 +234,13 @@ export function ProjectsExplorer({
 
       {/* Empty State */}
       {filtered.length === 0 ? (
-        <div className="mt-8 rounded-2xl border border-dashed border-zinc-300 bg-zinc-50 p-10 text-center">
-          <p className="text-base font-bold text-zinc-900">
+        <div className="mt-8 rounded-2xl border border-dashed border-zinc-300 bg-zinc-50 p-10 text-center dark:border-zinc-700 dark:bg-zinc-900/60">
+          <p className="text-base font-bold text-zinc-900 dark:text-white">
             {difficulty === "Tracked" && trackedCount === 0
               ? "You haven't tracked any projects yet"
               : "No projects match your filters"}
           </p>
-          <p className="mt-1 text-sm text-zinc-500">
+          <p className="mt-1 text-sm text-zinc-500 dark:text-zinc-400">
             {difficulty === "Tracked" && trackedCount === 0
               ? "Use the status dropdown on any project card to save or mark it In Progress."
               : "Try clearing your search query or switching difficulty levels."}
@@ -263,7 +257,7 @@ export function ProjectsExplorer({
         <>
           <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {displayed.map((project) => {
-              const ownerRepo = getOwnerRepo(project.repo);
+              const ownerRepo = extractOwnerRepoClient(project.repo);
               const status = progressMap[project.id] ?? "none";
               const isCustom = project.id > 100;
               const folderSlug = `${String(project.id).padStart(2, "0")}-${project.slug}`;
@@ -356,7 +350,7 @@ export function ProjectsExplorer({
                             e.target.value as StudentProgressStatus
                           )
                         }
-                        className="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 text-[11px] font-bold text-zinc-800 focus:border-zinc-950 focus:outline-none"
+                        className="rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1 text-[11px] font-bold text-zinc-800 focus:border-zinc-950 focus:outline-none dark:border-zinc-700 dark:bg-zinc-800 dark:text-zinc-100 dark:focus:border-lime-300"
                       >
                         <option value="none">Not Started</option>
                         <option value="saved">Saved</option>
@@ -369,7 +363,7 @@ export function ProjectsExplorer({
                       {!isCustom && (
                         <Link
                           href={`/projects/${project.id}`}
-                          className="flex-1 rounded-full bg-zinc-950 px-3 py-2 text-center text-xs font-bold text-white hover:bg-zinc-800 transition-colors"
+                          className="flex-1 rounded-full bg-zinc-950 px-3 py-2 text-center text-xs font-bold text-white hover:bg-zinc-800 dark:bg-white dark:text-zinc-950 dark:hover:bg-zinc-200 transition-colors"
                         >
                           Live Details
                         </Link>
@@ -387,7 +381,7 @@ export function ProjectsExplorer({
                           href={hubFolderUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="rounded-full border border-zinc-200 bg-white px-3 py-2 text-center text-xs font-bold text-zinc-700 hover:border-zinc-950 hover:text-zinc-950 transition-colors"
+                          className="rounded-full border border-zinc-200 bg-white px-3 py-2 text-center text-xs font-bold text-zinc-700 hover:border-zinc-950 hover:text-zinc-950 dark:border-zinc-700 dark:bg-zinc-800 dark:text-zinc-200 dark:hover:border-zinc-500 dark:hover:text-white transition-colors"
                           title="Open starter folder in Akash-C17/projecthub"
                         >
                           Folder ↗
@@ -412,7 +406,7 @@ export function ProjectsExplorer({
               <button
                 type="button"
                 onClick={() => setVisibleCount(filtered.length)}
-                className="rounded-full border border-zinc-300 bg-white px-5 py-2.5 text-sm font-bold text-zinc-950 hover:border-zinc-950 transition-colors"
+                className="rounded-full border border-zinc-300 bg-white px-5 py-2.5 text-sm font-bold text-zinc-950 hover:border-zinc-950 dark:border-zinc-700 dark:bg-zinc-900 dark:text-white dark:hover:border-zinc-500 transition-colors"
               >
                 Show All {filtered.length} Projects
               </button>
@@ -420,8 +414,8 @@ export function ProjectsExplorer({
           )}
         </>
       ) : (
-        <div className="mt-6 overflow-x-auto rounded-2xl border border-zinc-200 bg-white">
-          <table className="min-w-full divide-y divide-zinc-200 text-left text-sm">
+        <div className="mt-6 overflow-x-auto rounded-2xl border border-zinc-200 bg-white dark:border-zinc-800 dark:bg-zinc-900">
+          <table className="min-w-full divide-y divide-zinc-200 text-left text-sm dark:divide-zinc-800">
             <thead className="bg-zinc-950 text-xs font-bold uppercase tracking-wider text-white">
               <tr>
                 <th className="px-4 py-3">#</th>
@@ -431,15 +425,15 @@ export function ProjectsExplorer({
                 <th className="px-4 py-3 text-right">Actions</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-zinc-100">
+            <tbody className="divide-y divide-zinc-100 dark:divide-zinc-800">
               {displayed.map((project) => {
-                const ownerRepo = getOwnerRepo(project.repo);
+                const ownerRepo = extractOwnerRepoClient(project.repo);
                 return (
-                  <tr key={project.id} className="hover:bg-zinc-50">
-                    <td className="px-4 py-3 font-mono text-xs font-bold text-zinc-500">
+                  <tr key={project.id} className="hover:bg-zinc-50 dark:hover:bg-zinc-800/60">
+                    <td className="px-4 py-3 font-mono text-xs font-bold text-zinc-500 dark:text-zinc-400">
                       {project.id}
                     </td>
-                    <td className="px-4 py-3 font-semibold text-zinc-950">
+                    <td className="px-4 py-3 font-semibold text-zinc-950 dark:text-white">
                       {project.name}
                     </td>
                     <td className="px-4 py-3">
@@ -451,14 +445,14 @@ export function ProjectsExplorer({
                         {project.difficulty}
                       </span>
                     </td>
-                    <td className="px-4 py-3 font-mono text-xs text-zinc-600">
+                    <td className="px-4 py-3 font-mono text-xs text-zinc-600 dark:text-zinc-400">
                       {project.repo}
                     </td>
                     <td className="px-4 py-3 text-right whitespace-nowrap">
                       {project.id <= 100 && (
                         <Link
                           href={`/projects/${project.id}`}
-                          className="mr-3 text-xs font-bold text-zinc-950 hover:underline"
+                          className="mr-3 text-xs font-bold text-zinc-950 hover:underline dark:text-white"
                         >
                           Details
                         </Link>
@@ -475,7 +469,7 @@ export function ProjectsExplorer({
                         href={project.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-xs font-bold text-zinc-500 hover:text-zinc-950 hover:underline"
+                        className="text-xs font-bold text-zinc-500 hover:text-zinc-950 hover:underline dark:text-zinc-400 dark:hover:text-white"
                       >
                         Repo ↗
                       </a>

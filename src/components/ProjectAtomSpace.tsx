@@ -7,7 +7,7 @@ import {
   fetchDataSummary,
   type DataBranchSummary,
 } from "@/lib/data-branch";
-import { fetchGitHubClient } from "@/lib/github-client";
+import { extractOwnerRepoClient, fetchGitHubClient } from "@/lib/github-client";
 import type { DifficultyLevel, GitHubHubResponse, ProjectItem } from "@/types/hub";
 
 interface ProjectAtomSpaceProps {
@@ -36,13 +36,6 @@ const NODE_COLORS: Record<DifficultyLevel, { core: string; glow: string }> = {
   Intermediate: { core: "#34d399", glow: "rgba(52, 211, 153, 0.55)" },
   Advanced: { core: "#bef264", glow: "rgba(190, 242, 100, 0.65)" },
 };
-
-function getOwnerRepo(repo: string): string | null {
-  const cleaned = repo.trim().split("#")[0];
-  const parts = cleaned.split("/").filter(Boolean);
-  if (parts.length < 2 || parts[0].toLowerCase() === "topics") return null;
-  return `${parts[0]}/${parts[1]}`;
-}
 
 export function ProjectAtomSpace({ projects, heroMode = false }: ProjectAtomSpaceProps) {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
@@ -110,7 +103,7 @@ export function ProjectAtomSpace({ projects, heroMode = false }: ProjectAtomSpac
   }, [zoom]);
 
   const fetchLiveProjectInfo = (project: ProjectItem) => {
-    const ownerRepo = getOwnerRepo(project.repo);
+    const ownerRepo = extractOwnerRepoClient(project.repo);
     setLoadingLiveInfo(true);
     setLiveInfo(null);
 
@@ -559,7 +552,7 @@ export function ProjectAtomSpace({ projects, heroMode = false }: ProjectAtomSpac
     dragRef.current.active = false;
   };
 
-  const selectedOwnerRepo = selectedProject ? getOwnerRepo(selectedProject.repo) : null;
+  const selectedOwnerRepo = selectedProject ? extractOwnerRepoClient(selectedProject.repo) : null;
   const beginnerCount = projects.filter((p) => p.difficulty === "Beginner").length;
   const intermediateCount = projects.filter((p) => p.difficulty === "Intermediate").length;
   const advancedCount = projects.filter((p) => p.difficulty === "Advanced").length;

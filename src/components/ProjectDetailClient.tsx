@@ -13,6 +13,8 @@ import type { GitHubHubResponse, ProjectItem, StudentProgressStatus } from "@/ty
 interface ProjectDetailClientProps {
   project: ProjectItem;
   ownerRepo: string | null;
+  prevId?: number | null;
+  nextId?: number | null;
 }
 
 const STATUS_OPTIONS: Array<{ value: StudentProgressStatus; label: string }> = [
@@ -25,6 +27,8 @@ const STATUS_OPTIONS: Array<{ value: StudentProgressStatus; label: string }> = [
 export function ProjectDetailClient({
   project,
   ownerRepo,
+  prevId = null,
+  nextId = null,
 }: ProjectDetailClientProps) {
   const { progressMap, setProjectStatus } = useStudentHubState();
   const currentStatus = progressMap[project.id] ?? "none";
@@ -115,12 +119,34 @@ export function ProjectDetailClient({
     <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
       {/* Breadcrumb */}
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <Link
-          href="/projects"
-          className="text-xs font-bold text-zinc-950 underline decoration-lime-400 decoration-2 underline-offset-4 dark:text-white"
-        >
-          ← Back to All Projects
-        </Link>
+        <div className="flex items-center gap-3">
+          <Link
+            href="/projects"
+            className="text-xs font-bold text-zinc-950 underline decoration-lime-400 decoration-2 underline-offset-4 dark:text-white"
+          >
+            ← Back to All Projects
+          </Link>
+          <div className="flex items-center gap-1.5">
+            {prevId !== null && (
+              <Link
+                href={`/projects/${prevId}`}
+                className="rounded-full border border-zinc-200 bg-white px-2.5 py-1 text-[11px] font-bold text-zinc-700 hover:border-zinc-950 hover:text-zinc-950 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-300 dark:hover:border-zinc-500 dark:hover:text-white transition-colors"
+                title={`Previous project (#${String(prevId).padStart(2, "0")})`}
+              >
+                ← #{String(prevId).padStart(2, "0")}
+              </Link>
+            )}
+            {nextId !== null && (
+              <Link
+                href={`/projects/${nextId}`}
+                className="rounded-full border border-zinc-200 bg-white px-2.5 py-1 text-[11px] font-bold text-zinc-700 hover:border-zinc-950 hover:text-zinc-950 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-300 dark:hover:border-zinc-500 dark:hover:text-white transition-colors"
+                title={`Next project (#${String(nextId).padStart(2, "0")})`}
+              >
+                #{String(nextId).padStart(2, "0")} →
+              </Link>
+            )}
+          </div>
+        </div>
 
         <div className="flex flex-wrap items-center gap-2">
           <button
