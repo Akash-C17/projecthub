@@ -664,9 +664,12 @@ export function ProjectAtomSpace({ projects, heroMode = false }: ProjectAtomSpac
             </h1>
 
             <p className="mt-5 max-w-md text-sm leading-relaxed text-zinc-300 sm:text-base">
-              Pick from {beginnerCount} Beginner, {intermediateCount} Intermediate, and{" "}
-              {advancedCount} Advanced repositories, inspect live GitHub issues, and share
-              your first pull request with the student community.
+              Pick any of the 99 starter folders inside{" "}
+              <code className="rounded bg-zinc-800 px-1.5 py-0.5 font-mono text-xs text-lime-300">
+                projects/
+              </code>{" "}
+              ({beginnerCount} Beginner, {intermediateCount} Intermediate, {advancedCount} Advanced),
+              claim an open issue, and ship your first Pull Request together.
             </p>
 
             {dataSummary && (
@@ -693,6 +696,14 @@ export function ProjectAtomSpace({ projects, heroMode = false }: ProjectAtomSpac
               >
                 Browse Open Issues →
               </Link>
+              <a
+                href="https://github.com/Akash-C17/projecthub/tree/main/projects"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-full border border-zinc-800 bg-zinc-950 px-4 py-2.5 text-xs font-bold text-zinc-300 hover:border-zinc-600 hover:text-white transition-colors"
+              >
+                projects/ Folder ↗
+              </a>
             </div>
           </div>
         )}
@@ -834,10 +845,20 @@ export function ProjectAtomSpace({ projects, heroMode = false }: ProjectAtomSpac
                     Live Details →
                   </Link>
                 )}
+                {selectedProject.id <= 100 && (
+                  <a
+                    href={`https://github.com/Akash-C17/projecthub/tree/main/projects/${String(selectedProject.id).padStart(2, "0")}-${selectedProject.slug}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="rounded-full border border-zinc-700 bg-zinc-900 px-3 py-1.5 text-center text-[11px] font-bold text-white hover:border-zinc-500 transition-colors"
+                  >
+                    Folder ↗
+                  </a>
+                )}
                 {selectedOwnerRepo && (
                   <Link
                     href={`/issues?repo=${encodeURIComponent(selectedOwnerRepo)}`}
-                    className="flex-1 rounded-full border border-zinc-700 bg-zinc-900 px-3 py-1.5 text-center text-[11px] font-bold text-white hover:border-zinc-500 transition-colors"
+                    className="rounded-full border border-zinc-700 bg-zinc-900 px-3 py-1.5 text-center text-[11px] font-bold text-white hover:border-zinc-500 transition-colors"
                   >
                     Issues
                   </Link>

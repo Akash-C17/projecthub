@@ -1,12 +1,15 @@
 # MergeForge (`Akash-C17/projecthub`)
 
-A student-friendly open-source engineering hub to explore **99 curated web development projects** in an interactive **3D Molecular Space**, inspect live GitHub issues, open PRs, and assigned coders, track contribution progress, and ship your first Pull Request.
+> **Want to build & open a PR right now?**
+> 1. Browse the **99 starter folders** inside [`projects/`](projects/README.md) (`01-online-bookstore` … `99-devops-dashboard`).
+> 2. Pick an open task on [**Issues**](https://github.com/Akash-C17/projecthub/issues) (or claim a folder) and comment to get assigned.
+> 3. Build inside `projects/<id>-<slug>/` and open a Pull Request!
 
-- **Live Website:** [https://akash-c17.github.io/projecthub/](https://akash-c17.github.io/projecthub/)
-- **Projects Workspace (`projects/`):** [projects/README.md](projects/README.md) (all 99 starter folders)
-- **All 99 Projects & Descriptions:** [PROJECTS.md](PROJECTS.md)
-- **Repository:** [https://github.com/Akash-C17/projecthub](https://github.com/Akash-C17/projecthub)
-- **Live Data Branch:** [https://github.com/Akash-C17/projecthub/tree/data](https://github.com/Akash-C17/projecthub/tree/data)
+- **Live 3D Hub:** [https://akash-c17.github.io/projecthub/](https://akash-c17.github.io/projecthub/)
+- **99 Starter Folders (`projects/`):** [projects/README.md](projects/README.md)
+- **Full 99-Project Descriptions:** [PROJECTS.md](PROJECTS.md)
+- **Open Issues to Claim:** [github.com/Akash-C17/projecthub/issues](https://github.com/Akash-C17/projecthub/issues)
+- **Live Data Branch:** [github.com/Akash-C17/projecthub/tree/data](https://github.com/Akash-C17/projecthub/tree/data)
 
 ---
 
