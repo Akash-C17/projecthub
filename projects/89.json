@@ -9,84 +9,234 @@
   "githubRepo": "iptv-org/iptv",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T10:28:32.294Z",
+  "syncedAt": "2026-12-29T12:34:58.826Z",
   "stats": {
     "description": "Collection of publicly available IPTV channels from all over the world",
     "language": "TypeScript",
-    "stars": 147927,
+    "stars": 147934,
     "forks": 8828,
-    "openIssuesAndPrs": 111,
-    "openIssuesSampled": 30,
-    "openPrsSampled": 0,
+    "openIssuesAndPrs": 20,
+    "openIssuesSampled": 18,
+    "openPrsSampled": 1,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
     "contributorsCount": 15,
     "license": "Unlicense",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-29T09:44:40Z",
-    "updatedAt": "2026-12-29T10:17:49Z"
+    "pushedAt": "2026-12-29T12:16:03Z",
+    "updatedAt": "2026-12-29T12:29:35Z"
   },
   "issues": [
     {
-      "number": 64117,
-      "title": "Add: Marosvasarhelyi Radio Romania",
-      "url": "https://github.com/iptv-org/iptv/issues/64117",
-      "author": "ChoPsyer",
+      "number": 64136,
+      "title": "Report: Four broken Pakistan streams",
+      "url": "https://github.com/iptv-org/iptv/issues/64136",
+      "author": "tahirhassaan",
       "labels": [
-        "approved",
+        "streams:remove",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T11:56:52Z",
+      "updatedAt": "2026-12-29T11:57:39Z"
+    },
+    {
+      "number": 64135,
+      "title": "Broken: HarPal Geo",
+      "url": "https://github.com/iptv-org/iptv/issues/64135",
+      "author": "tahirhassaan",
+      "labels": [
+        "streams:remove",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T11:51:15Z",
+      "updatedAt": "2026-12-29T11:52:19Z"
+    },
+    {
+      "number": 64134,
+      "title": "Add: BOL News",
+      "url": "https://github.com/iptv-org/iptv/issues/64134",
+      "author": "tahirhassaan",
+      "labels": [
         "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
-      "createdAt": "2026-12-29T09:12:07Z",
-      "updatedAt": "2026-12-29T09:20:56Z"
+      "createdAt": "2026-12-29T11:46:12Z",
+      "updatedAt": "2026-12-29T11:47:01Z"
     },
     {
-      "number": 64120,
-      "title": "Report: MTV 90s SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64120",
-      "author": "ChoPsyer",
+      "number": 64133,
+      "title": "Add: Dawn News",
+      "url": "https://github.com/iptv-org/iptv/issues/64133",
+      "author": "tahirhassaan",
       "labels": [
-        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T11:45:08Z",
+      "updatedAt": "2026-12-29T11:46:16Z"
+    },
+    {
+      "number": 64132,
+      "title": "Add: IN Plus Pakistan",
+      "url": "https://github.com/iptv-org/iptv/issues/64132",
+      "author": "tahirhassaan",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T11:40:13Z",
+      "updatedAt": "2026-12-29T11:41:13Z"
+    },
+    {
+      "number": 64131,
+      "title": "Add: ARY Digital",
+      "url": "https://github.com/iptv-org/iptv/issues/64131",
+      "author": "tahirhassaan",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T11:39:25Z",
+      "updatedAt": "2026-12-29T11:40:33Z"
+    },
+    {
+      "number": 64130,
+      "title": "Add: Suno News",
+      "url": "https://github.com/iptv-org/iptv/issues/64130",
+      "author": "tahirhassaan",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T11:38:40Z",
+      "updatedAt": "2026-12-29T11:39:26Z"
+    },
+    {
+      "number": 64129,
+      "title": "Add: Public News",
+      "url": "https://github.com/iptv-org/iptv/issues/64129",
+      "author": "tahirhassaan",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T11:37:52Z",
+      "updatedAt": "2026-12-29T11:38:54Z"
+    },
+    {
+      "number": 64128,
+      "title": "Add: Lahore Rang",
+      "url": "https://github.com/iptv-org/iptv/issues/64128",
+      "author": "tahirhassaan",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T11:36:51Z",
+      "updatedAt": "2026-12-29T11:37:46Z"
+    },
+    {
+      "number": 64127,
+      "title": "Add: HUM News",
+      "url": "https://github.com/iptv-org/iptv/issues/64127",
+      "author": "tahirhassaan",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T11:36:02Z",
+      "updatedAt": "2026-12-29T11:37:08Z"
+    },
+    {
+      "number": 64126,
+      "title": "Add: Express News",
+      "url": "https://github.com/iptv-org/iptv/issues/64126",
+      "author": "tahirhassaan",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T11:35:17Z",
+      "updatedAt": "2026-12-29T11:36:04Z"
+    },
+    {
+      "number": 64125,
+      "title": "Add: City 42",
+      "url": "https://github.com/iptv-org/iptv/issues/64125",
+      "author": "tahirhassaan",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T11:34:29Z",
+      "updatedAt": "2026-12-29T11:35:30Z"
+    },
+    {
+      "number": 64124,
+      "title": "Add: Aaj News",
+      "url": "https://github.com/iptv-org/iptv/issues/64124",
+      "author": "tahirhassaan",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T11:33:21Z",
+      "updatedAt": "2026-12-29T11:34:07Z"
+    },
+    {
+      "number": 64123,
+      "title": "Report: Boom TV",
+      "url": "https://github.com/iptv-org/iptv/issues/64123",
+      "author": "plussages",
+      "labels": [
         "streams:remove",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
-      "createdAt": "2026-12-29T09:16:59Z",
-      "updatedAt": "2026-12-29T09:20:30Z"
+      "createdAt": "2026-12-29T11:26:53Z",
+      "updatedAt": "2026-12-29T11:27:56Z"
     },
     {
-      "number": 64119,
-      "title": "Report: MTV 80s SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64119",
-      "author": "ChoPsyer",
+      "number": 64113,
+      "title": "Add: HBO Asia SD",
+      "url": "https://github.com/iptv-org/iptv/issues/64113",
+      "author": "sanadeihu",
       "labels": [
-        "approved",
-        "streams:remove",
+        "streams:add",
         "check:passed"
       ],
       "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T09:16:55Z",
-      "updatedAt": "2026-12-29T09:20:29Z"
-    },
-    {
-      "number": 64118,
-      "title": "Report: MTV 00s SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64118",
-      "author": "ChoPsyer",
-      "labels": [
-        "approved",
-        "streams:remove",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T09:16:52Z",
-      "updatedAt": "2026-12-29T09:20:28Z"
+      "comments": 1,
+      "createdAt": "2026-12-29T08:53:52Z",
+      "updatedAt": "2026-12-29T10:42:14Z"
     },
     {
       "number": 64116,
@@ -117,366 +267,33 @@
       "updatedAt": "2026-12-29T09:02:06Z"
     },
     {
-      "number": 64113,
-      "title": "Add: HBO Asia SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64113",
-      "author": "sanadeihu",
-      "labels": [
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T08:53:52Z",
-      "updatedAt": "2026-12-29T08:54:59Z"
-    },
-    {
-      "number": 64112,
-      "title": "Report: axn spin",
-      "url": "https://github.com/iptv-org/iptv/issues/64112",
-      "author": "natant888",
-      "labels": [
-        "approved",
-        "streams:remove",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T08:47:12Z",
-      "updatedAt": "2026-12-29T08:54:21Z"
-    },
-    {
-      "number": 64111,
-      "title": "Report: AXN Spin (Hungary) Poland",
-      "url": "https://github.com/iptv-org/iptv/issues/64111",
-      "author": "natant888",
-      "labels": [
-        "approved",
-        "streams:remove",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T08:42:15Z",
-      "updatedAt": "2026-12-29T08:54:20Z"
-    },
-    {
-      "number": 64110,
-      "title": "Report: AXN Black bg",
-      "url": "https://github.com/iptv-org/iptv/issues/64110",
-      "author": "natant888",
-      "labels": [
-        "approved",
-        "streams:remove",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T08:35:17Z",
-      "updatedAt": "2026-12-29T08:54:19Z"
-    },
-    {
-      "number": 64109,
-      "title": "Report: axn black ro",
-      "url": "https://github.com/iptv-org/iptv/issues/64109",
-      "author": "natant888",
-      "labels": [
-        "approved",
-        "streams:remove",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T08:34:25Z",
-      "updatedAt": "2026-12-29T08:54:19Z"
-    },
-    {
-      "number": 64108,
-      "title": "Report: axn whitee bg",
-      "url": "https://github.com/iptv-org/iptv/issues/64108",
-      "author": "natant888",
-      "labels": [
-        "approved",
-        "streams:remove",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T08:33:14Z",
-      "updatedAt": "2026-12-29T08:54:18Z"
-    },
-    {
-      "number": 64107,
-      "title": "Report: axn black hu",
-      "url": "https://github.com/iptv-org/iptv/issues/64107",
-      "author": "natant888",
-      "labels": [
-        "approved",
-        "streams:remove",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T08:32:35Z",
-      "updatedAt": "2026-12-29T08:54:18Z"
-    },
-    {
-      "number": 64033,
-      "title": "Add: U&Yesterday SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64033",
+      "number": 64031,
+      "title": "Add: 5Drama SD",
+      "url": "https://github.com/iptv-org/iptv/issues/64031",
       "author": "RoqueDJ",
       "labels": [
-        "approved",
         "streams:add",
-        "check:passed"
+        "check:failed"
       ],
       "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T00:09:16Z",
-      "updatedAt": "2026-12-29T08:29:09Z"
-    },
-    {
-      "number": 64032,
-      "title": "Add: BBC Four UK",
-      "url": "https://github.com/iptv-org/iptv/issues/64032",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T00:07:53Z",
-      "updatedAt": "2026-12-29T08:29:08Z"
-    },
-    {
-      "number": 64030,
-      "title": "Add: 5USA SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64030",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T23:50:22Z",
-      "updatedAt": "2026-12-29T08:29:08Z"
-    },
-    {
-      "number": 64029,
-      "title": "Add: 5STAR SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64029",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T23:44:14Z",
-      "updatedAt": "2026-12-29T08:29:07Z"
-    },
-    {
-      "number": 64028,
-      "title": "Add: U&W SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64028",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T23:41:04Z",
-      "updatedAt": "2026-12-29T08:29:07Z"
-    },
-    {
-      "number": 64027,
-      "title": "Add: 4seven SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64027",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T22:49:09Z",
-      "updatedAt": "2026-12-29T08:29:06Z"
-    },
-    {
-      "number": 64026,
-      "title": "Add: More4 (United Kingdom) SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64026",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T22:47:16Z",
-      "updatedAt": "2026-12-29T08:29:06Z"
-    },
-    {
-      "number": 64025,
-      "title": "Add: E4 (United Kingdom) SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64025",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T22:40:18Z",
-      "updatedAt": "2026-12-29T08:29:05Z"
-    },
-    {
-      "number": 64024,
-      "title": "Add: ITV4 SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64024",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T22:36:35Z",
-      "updatedAt": "2026-12-29T08:29:05Z"
-    },
-    {
-      "number": 64023,
-      "title": "Add: ITV3 SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64023",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T22:35:03Z",
-      "updatedAt": "2026-12-29T08:29:04Z"
-    },
-    {
-      "number": 64022,
-      "title": "Add: ITV2 SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64022",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T22:33:48Z",
-      "updatedAt": "2026-12-29T08:29:03Z"
-    },
-    {
-      "number": 64020,
-      "title": "Add: Sky Arts (United Kingdom) SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64020",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T22:32:41Z",
-      "updatedAt": "2026-12-29T08:29:03Z"
-    },
-    {
-      "number": 64006,
-      "title": "Add: Channel 5 (United Kingdom) SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64006",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T21:50:03Z",
-      "updatedAt": "2026-12-29T08:29:02Z"
-    },
-    {
-      "number": 64005,
-      "title": "Add: Channel 4 (United Kingdom) UK",
-      "url": "https://github.com/iptv-org/iptv/issues/64005",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T21:48:41Z",
-      "updatedAt": "2026-12-29T08:29:02Z"
-    },
-    {
-      "number": 64004,
-      "title": "Add: ITV1 London",
-      "url": "https://github.com/iptv-org/iptv/issues/64004",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T21:41:03Z",
-      "updatedAt": "2026-12-29T08:29:01Z"
-    },
-    {
-      "number": 64003,
-      "title": "Add: ITV1 London",
-      "url": "https://github.com/iptv-org/iptv/issues/64003",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T21:39:25Z",
-      "updatedAt": "2026-12-29T08:29:01Z"
-    },
-    {
-      "number": 64002,
-      "title": "Add: BBC Two HD",
-      "url": "https://github.com/iptv-org/iptv/issues/64002",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T21:28:38Z",
-      "updatedAt": "2026-12-29T08:29:00Z"
+      "comments": 3,
+      "createdAt": "2026-12-29T00:03:58Z",
+      "updatedAt": "2026-12-29T00:17:57Z"
     }
   ],
-  "pullRequests": [],
+  "pullRequests": [
+    {
+      "number": 64137,
+      "title": "fix: update vulnerable dependencies and harden the check workflow",
+      "url": "https://github.com/iptv-org/iptv/pull/64137",
+      "author": "alvarosamudio",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-29T12:03:22Z",
+      "updatedAt": "2026-12-29T12:21:55Z"
+    }
+  ],
   "assignedCoders": [],
   "contributors": [
     {

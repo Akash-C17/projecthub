@@ -9,14 +9,14 @@
   "githubRepo": "facebook/docusaurus",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T10:28:24.887Z",
+  "syncedAt": "2026-12-29T12:34:51.521Z",
   "stats": {
     "description": "Easy to maintain open source documentation websites.",
     "language": "TypeScript",
     "stars": 67022,
-    "forks": 10166,
-    "openIssuesAndPrs": 479,
-    "openIssuesSampled": 6,
+    "forks": 10167,
+    "openIssuesAndPrs": 477,
+    "openIssuesSampled": 7,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -24,7 +24,7 @@
     "license": "MIT",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-29T10:12:04Z",
+    "pushedAt": "2026-12-29T11:08:52Z",
     "updatedAt": "2026-12-29T07:45:22Z"
   },
   "issues": [
@@ -40,7 +40,20 @@
       "assignees": [],
       "comments": 1,
       "createdAt": "2026-12-17T18:09:22Z",
-      "updatedAt": "2026-12-24T17:33:13Z"
+      "updatedAt": "2026-12-29T11:04:08Z"
+    },
+    {
+      "number": 11719,
+      "title": "Docusaurus V4 - Umbrella issue",
+      "url": "https://github.com/meta/docusaurus/issues/11719",
+      "author": "slorber",
+      "labels": [
+        "proposal"
+      ],
+      "assignees": [],
+      "comments": 21,
+      "createdAt": "2026-02-06T16:12:47Z",
+      "updatedAt": "2026-12-29T10:42:37Z"
     },
     {
       "number": 13231,
@@ -530,7 +543,7 @@
       "login": "slorber",
       "avatarUrl": "https://avatars.githubusercontent.com/u/749374?v=4",
       "profileUrl": "https://github.com/slorber",
-      "contributions": 1651
+      "contributions": 1655
     },
     {
       "login": "lex111",
@@ -554,7 +567,7 @@
       "login": "dependabot[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/29110?v=4",
       "profileUrl": "https://github.com/apps/dependabot",
-      "contributions": 427
+      "contributions": 428
     },
     {
       "login": "yangshun",

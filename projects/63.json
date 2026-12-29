@@ -9,14 +9,14 @@
   "githubRepo": "hoppscotch/hoppscotch",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T10:28:29.789Z",
+  "syncedAt": "2026-12-29T12:34:56.395Z",
   "stats": {
     "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
     "language": "TypeScript",
-    "stars": 81246,
+    "stars": 81248,
     "forks": 6358,
     "openIssuesAndPrs": 1037,
-    "openIssuesSampled": 6,
+    "openIssuesSampled": 5,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 4,
@@ -25,7 +25,7 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-28T13:55:09Z",
-    "updatedAt": "2026-12-29T10:13:50Z"
+    "updatedAt": "2026-12-29T11:59:19Z"
   },
   "issues": [
     {
@@ -94,20 +94,6 @@
       "comments": 1,
       "createdAt": "2025-11-20T16:05:54Z",
       "updatedAt": "2026-12-28T06:14:59Z"
-    },
-    {
-      "number": 6971,
-      "title": "[bug]: A team can end up with no owner when two owners leave together",
-      "url": "https://github.com/hoppscotch/hoppscotch/issues/6971",
-      "author": "PerryAlex-hub",
-      "labels": [
-        "bug",
-        "need testing"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T00:34:12Z",
-      "updatedAt": "2026-12-28T00:34:12Z"
     }
   ],
   "pullRequests": [

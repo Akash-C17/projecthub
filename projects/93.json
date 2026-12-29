@@ -9,14 +9,14 @@
   "githubRepo": "metabase/metabase",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T10:28:32.676Z",
+  "syncedAt": "2026-12-29T12:34:59.164Z",
   "stats": {
     "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
     "language": "Clojure",
-    "stars": 51180,
+    "stars": 51183,
     "forks": 7184,
-    "openIssuesAndPrs": 4806,
-    "openIssuesSampled": 0,
+    "openIssuesAndPrs": 4816,
+    "openIssuesSampled": 1,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 9,
@@ -24,10 +24,26 @@
     "license": "NOASSERTION",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-29T10:28:09Z",
-    "updatedAt": "2026-12-29T10:09:51Z"
+    "pushedAt": "2026-12-29T12:34:58Z",
+    "updatedAt": "2026-12-29T12:24:17Z"
   },
-  "issues": [],
+  "issues": [
+    {
+      "number": 91373,
+      "title": "Dashboard downloads lose custom column names in v66 for dashboards imported by serialization in v64 or earlier",
+      "url": "https://github.com/metabase/metabase/issues/91373",
+      "author": "zbodi74",
+      "labels": [
+        "Type:Bug",
+        "Priority:P2",
+        ".Needs Triage"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-29T12:27:43Z",
+      "updatedAt": "2026-12-29T12:28:16Z"
+    }
+  ],
   "pullRequests": [
     {
       "number": 83041,
@@ -638,7 +654,7 @@
       "login": "crisptrutski",
       "avatarUrl": "https://avatars.githubusercontent.com/u/881351?v=4",
       "profileUrl": "https://github.com/crisptrutski",
-      "contributions": 841
+      "contributions": 843
     },
     {
       "login": "github-automation-metabase",
