@@ -51,13 +51,25 @@ async function resolveWebRoot(folderPath) {
   return null;
 }
 
-async function resolveGitHubOwner(folderName) {
+async function resolveGitHubOwners(folderName) {
+  const ownersMap = new Map();
+
+  const addOwner = (username, avatarUrl, profileUrl) => {
+    const clean = String(username || "").trim().replace(/^@/, "");
+    if (!clean || clean.endsWith("[bot]") || ownersMap.has(clean.toLowerCase())) return;
+    ownersMap.set(clean.toLowerCase(), {
+      username: clean,
+      avatarUrl: avatarUrl || `https://github.com/${clean}.png`,
+      profileUrl: profileUrl || `https://github.com/${clean}`,
+    });
+  };
+
   if (TOKEN) {
     try {
       const res = await fetch(
         `https://api.github.com/repos/${HUB_REPO}/commits?path=${encodeURIComponent(
           `projects/${folderName}`
-        )}&per_page=10`,
+        )}&per_page=30`,
         {
           headers: {
             Accept: "application/vnd.github+json",
@@ -69,18 +81,15 @@ async function resolveGitHubOwner(folderName) {
       if (res.ok) {
         const commits = await res.json();
         if (Array.isArray(commits)) {
-          const nonBot = commits.find(
-            (c) =>
+          for (const c of commits) {
+            const msg = String(c.commit?.message || "");
+            if (
               c.author?.login &&
               !c.author.login.endsWith("[bot]") &&
-              !String(c.commit?.message || "").startsWith("Add 99 starter project folders")
-          );
-          if (nonBot?.author?.login) {
-            return {
-              username: nonBot.author.login,
-              avatarUrl: nonBot.author.avatar_url || `https://github.com/${nonBot.author.login}.png`,
-              profileUrl: nonBot.author.html_url || `https://github.com/${nonBot.author.login}`,
-            };
+              !msg.startsWith("Add 99 starter project folders")
+            ) {
+              addOwner(c.author.login, c.author.avatar_url, c.author.html_url);
+            }
           }
         }
       }
@@ -89,39 +98,36 @@ async function resolveGitHubOwner(folderName) {
     }
   }
 
-  try {
-    const out = execFileSync(
-      "git",
-      ["log", "-n", "5", "--format=%an|%s", "--", `projects/${folderName}`],
-      { cwd: ROOT, encoding: "utf8" }
-    );
-    const lines = out
-      .split(/\r?\n/)
-      .map((l) => l.trim())
-      .filter(Boolean);
-    for (const line of lines) {
-      const [author, subject = ""] = line.split("|");
-      if (
-        author &&
-        !author.includes("[bot]") &&
-        !subject.startsWith("Add 99 starter project folders")
-      ) {
-        const clean = author.replace(/^@/, "").trim();
-        if (/^[\w-]+$/.test(clean)) {
-          return {
-            username: clean,
-            avatarUrl: `https://github.com/${clean}.png`,
-            profileUrl: `https://github.com/${clean}`,
-          };
+  if (ownersMap.size === 0) {
+    try {
+      const out = execFileSync(
+        "git",
+        ["log", "-n", "20", "--format=%an|%s", "--", `projects/${folderName}`],
+        { cwd: ROOT, encoding: "utf8" }
+      );
+      const lines = out
+        .split(/\r?\n/)
+        .map((l) => l.trim())
+        .filter(Boolean);
+      for (const line of lines) {
+        const [author, subject = ""] = line.split("|");
+        if (
+          author &&
+          !author.includes("[bot]") &&
+          !subject.startsWith("Add 99 starter project folders")
+        ) {
+          const clean = author.replace(/^@/, "").trim();
+          if (/^[\w-]+$/.test(clean)) {
+            addOwner(clean, `https://github.com/${clean}.png`, `https://github.com/${clean}`);
+          }
         }
-        return { username: author, avatarUrl: null, profileUrl: null };
       }
+    } catch {
+      // Ignore git log failures
     }
-  } catch {
-    // Ignore git log failures
   }
 
-  return null;
+  return Array.from(ownersMap.values());
 }
 
 async function copyDir(src, dest) {
@@ -184,17 +190,28 @@ async function main() {
       await copyDir(webRoot, path.join(LIVE_OUT, folderName));
     }
 
-    let owner = null;
-    if (typeof manifest.owner === "string" && manifest.owner.trim()) {
-      const username = manifest.owner.trim().replace(/^@/, "");
-      owner = {
+    const ownersMap = new Map();
+    const pushOwner = (u) => {
+      const username = String(u?.username ?? u ?? "").trim().replace(/^@/, "");
+      if (!username || ownersMap.has(username.toLowerCase())) return;
+      ownersMap.set(username.toLowerCase(), {
         username,
-        avatarUrl: `https://github.com/${username}.png`,
-        profileUrl: `https://github.com/${username}`,
-      };
-    } else {
-      owner = await resolveGitHubOwner(folderName);
+        avatarUrl: u?.avatarUrl || `https://github.com/${username}.png`,
+        profileUrl: u?.profileUrl || `https://github.com/${username}`,
+      });
+    };
+
+    if (Array.isArray(manifest.owners)) {
+      for (const entry of manifest.owners) pushOwner(entry);
     }
+    if (typeof manifest.owner === "string" && manifest.owner.trim()) {
+      pushOwner(manifest.owner);
+    }
+    const gitOwners = await resolveGitHubOwners(folderName);
+    for (const entry of gitOwners) pushOwner(entry);
+
+    const owners = Array.from(ownersMap.values());
+    const owner = owners[0] ?? null;
 
     const hostedUrl = webRoot ? `${LIVE_BASE_URL}/${folderName}/` : null;
     const liveUrl =
@@ -214,6 +231,7 @@ async function main() {
           : project.description || "",
       stack: Array.isArray(manifest.stack) ? manifest.stack.slice(0, 6) : [],
       owner,
+      owners,
       liveUrl,
       hostedOnPages: Boolean(webRoot && liveUrl === hostedUrl),
       sourceUrl: `https://github.com/${HUB_REPO}/tree/main/projects/${folderName}`,

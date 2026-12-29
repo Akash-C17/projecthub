@@ -1,1 +1,72 @@
-[]
+[
+  {
+    "id": 4,
+    "slug": "portfolio-builder",
+    "folder": "04-portfolio-builder",
+    "name": "Portfolio Builder",
+    "difficulty": "Beginner",
+    "summary": "Developer portfolio generator with customizable sections, project cards, and resume links.",
+    "stack": [],
+    "owner": null,
+    "owners": [],
+    "liveUrl": "https://akash-c17.github.io/projecthub/live/04-portfolio-builder/",
+    "hostedOnPages": true,
+    "sourceUrl": "https://github.com/Akash-C17/projecthub/tree/main/projects/04-portfolio-builder",
+    "updatedAt": "2026-12-29T16:19:51.670Z"
+  },
+  {
+    "id": 15,
+    "slug": "code-snippet-manager",
+    "folder": "15-code-snippet-manager",
+    "name": "Code Snippet Manager",
+    "difficulty": "Beginner",
+    "summary": "Developer code snippet manager with syntax highlighting, folders, and tag organization.",
+    "stack": [],
+    "owner": {
+      "username": "aayush-rajgupta",
+      "avatarUrl": "https://github.com/aayush-rajgupta.png",
+      "profileUrl": "https://github.com/aayush-rajgupta"
+    },
+    "owners": [
+      {
+        "username": "aayush-rajgupta",
+        "avatarUrl": "https://github.com/aayush-rajgupta.png",
+        "profileUrl": "https://github.com/aayush-rajgupta"
+      }
+    ],
+    "liveUrl": "https://akash-c17.github.io/projecthub/live/15-code-snippet-manager/",
+    "hostedOnPages": true,
+    "sourceUrl": "https://github.com/Akash-C17/projecthub/tree/main/projects/15-code-snippet-manager",
+    "updatedAt": "2026-12-29T16:19:51.983Z"
+  },
+  {
+    "id": 38,
+    "slug": "movie-ticket-booking",
+    "folder": "38-movie-ticket-booking",
+    "name": "Movie Ticket Booking",
+    "difficulty": "Intermediate",
+    "summary": "Online movie ticket booking system with showtimes, seat selection, and reservations.",
+    "stack": [],
+    "owner": null,
+    "owners": [],
+    "liveUrl": null,
+    "hostedOnPages": false,
+    "sourceUrl": "https://github.com/Akash-C17/projecthub/tree/main/projects/38-movie-ticket-booking",
+    "updatedAt": "2026-12-29T16:19:52.265Z"
+  },
+  {
+    "id": 92,
+    "slug": "design-collaboration-tool-figma-clone",
+    "folder": "92-design-collaboration-tool-figma-clone",
+    "name": "Design Collaboration Tool (Figma Clone)",
+    "difficulty": "Advanced",
+    "summary": "Collaborative infinite-canvas design and diagramming tool with real-time multiplayer.",
+    "stack": [],
+    "owner": null,
+    "owners": [],
+    "liveUrl": null,
+    "hostedOnPages": false,
+    "sourceUrl": "https://github.com/Akash-C17/projecthub/tree/main/projects/92-design-collaboration-tool-figma-clone",
+    "updatedAt": "2026-12-29T16:19:52.573Z"
+  }
+]

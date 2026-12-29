@@ -255,42 +255,55 @@ export function ProjectDetailClient({
         </div>
 
         {/* Completed & Live Showcase Banner */}
-        {showcaseEntry && (
-          <div className="mt-5 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-lime-300 bg-lime-200/20 px-4 py-3 text-xs dark:border-lime-300/40 dark:bg-lime-300/10">
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="rounded-full bg-lime-300 px-2.5 py-0.5 text-[10px] font-extrabold text-zinc-950">
-                Built &amp; Live
-              </span>
-              {showcaseEntry.owner && (
-                <span className="font-semibold text-zinc-800 dark:text-zinc-200">
-                  Owned by{" "}
-                  {showcaseEntry.owner.profileUrl ? (
-                    <a
-                      href={showcaseEntry.owner.profileUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="font-extrabold text-zinc-950 underline decoration-lime-400 underline-offset-2 dark:text-lime-300"
-                    >
-                      @{showcaseEntry.owner.username}
-                    </a>
-                  ) : (
-                    <span className="font-extrabold">@{showcaseEntry.owner.username}</span>
-                  )}
+        {showcaseEntry && (() => {
+          const owners =
+            showcaseEntry.owners && showcaseEntry.owners.length > 0
+              ? showcaseEntry.owners
+              : showcaseEntry.owner
+                ? [showcaseEntry.owner]
+                : [];
+          return (
+            <div className="mt-5 flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-lime-300 bg-lime-200/20 px-4 py-3 text-xs dark:border-lime-300/40 dark:bg-lime-300/10">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="rounded-full bg-lime-300 px-2.5 py-0.5 text-[10px] font-extrabold text-zinc-950">
+                  Built &amp; Live
                 </span>
+                {owners.length > 0 && (
+                  <span className="font-semibold text-zinc-800 dark:text-zinc-200">
+                    {owners.length > 1 ? "Shared Owners: " : "Owned by "}
+                    {owners.map((o, idx) => (
+                      <span key={o.username}>
+                        {idx > 0 && ", "}
+                        {o.profileUrl ? (
+                          <a
+                            href={o.profileUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="font-extrabold text-zinc-950 underline decoration-lime-400 underline-offset-2 dark:text-lime-300"
+                          >
+                            @{o.username}
+                          </a>
+                        ) : (
+                          <span className="font-extrabold">@{o.username}</span>
+                        )}
+                      </span>
+                    ))}
+                  </span>
+                )}
+              </div>
+              {showcaseEntry.liveUrl && (
+                <a
+                  href={showcaseEntry.liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="rounded-full bg-zinc-950 px-3.5 py-1.5 font-bold text-white hover:bg-zinc-800 dark:bg-lime-300 dark:text-zinc-950 dark:hover:bg-lime-400 transition-colors"
+                >
+                  Open Live App ↗
+                </a>
               )}
             </div>
-            {showcaseEntry.liveUrl && (
-              <a
-                href={showcaseEntry.liveUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-full bg-zinc-950 px-3.5 py-1.5 font-bold text-white hover:bg-zinc-800 dark:bg-lime-300 dark:text-zinc-950 dark:hover:bg-lime-400 transition-colors"
-              >
-                Open Live App ↗
-              </a>
-            )}
-          </div>
-        )}
+          );
+        })()}
 
         {/* Live Stats */}
         <div className="mt-6 grid grid-cols-2 gap-3 border-t border-zinc-100 pt-5 dark:border-zinc-800">

@@ -19,6 +19,7 @@ export interface ShowcaseEntry {
   summary: string;
   stack: string[];
   owner: ShowcaseOwner | null;
+  owners?: ShowcaseOwner[];
   liveUrl: string | null;
   hostedOnPages: boolean;
   sourceUrl: string;
@@ -137,11 +138,18 @@ export function ShowcaseGallery() {
         </div>
       ) : (
         <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {filtered.map((item) => (
-            <article
-              key={item.id}
-              className="flex flex-col justify-between rounded-2xl border border-zinc-200 bg-white p-5 transition-all hover:-translate-y-0.5 hover:border-zinc-950 dark:border-zinc-800 dark:bg-zinc-900 dark:hover:border-lime-300"
-            >
+          {filtered.map((item) => {
+            const owners =
+              item.owners && item.owners.length > 0
+                ? item.owners
+                : item.owner
+                  ? [item.owner]
+                  : [];
+            return (
+              <article
+                key={item.id}
+                className="flex flex-col justify-between rounded-2xl border border-zinc-200 bg-white p-5 transition-all hover:-translate-y-0.5 hover:border-zinc-950 dark:border-zinc-800 dark:bg-zinc-900 dark:hover:border-lime-300"
+              >
               <div>
                 <div className="flex items-center justify-between gap-2">
                   <span className="font-mono text-xs font-bold text-zinc-400">
@@ -181,33 +189,38 @@ export function ShowcaseGallery() {
               </div>
 
               <div className="mt-4 space-y-3 border-t border-zinc-100 pt-3.5 dark:border-zinc-800">
-                {item.owner && (
-                  <div className="flex items-center justify-between text-xs">
+                {owners.length > 0 && (
+                  <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
                     <span className="font-semibold text-zinc-500 dark:text-zinc-400">
-                      Built by
+                      {owners.length > 1 ? `Shared Owners (${owners.length})` : "Built by"}
                     </span>
-                    {item.owner.profileUrl ? (
-                      <a
-                        href={item.owner.profileUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 font-bold text-zinc-950 hover:underline dark:text-lime-300"
-                      >
-                        {item.owner.avatarUrl && (
-                          // eslint-disable-next-line @next/next/no-img-element
-                          <img
-                            src={item.owner.avatarUrl}
-                            alt={item.owner.username}
-                            className="h-5 w-5 rounded-full border border-zinc-200 dark:border-zinc-700"
-                          />
-                        )}
-                        @{item.owner.username}
-                      </a>
-                    ) : (
-                      <span className="font-bold text-zinc-950 dark:text-white">
-                        @{item.owner.username}
-                      </span>
-                    )}
+                    <div className="flex flex-wrap items-center justify-end gap-2">
+                      {owners.map((o) =>
+                        o.profileUrl ? (
+                          <a
+                            key={o.username}
+                            href={o.profileUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-1.5 font-bold text-zinc-950 hover:underline dark:text-lime-300"
+                          >
+                            {o.avatarUrl && (
+                              // eslint-disable-next-line @next/next/no-img-element
+                              <img
+                                src={o.avatarUrl}
+                                alt={o.username}
+                                className="h-5 w-5 rounded-full border border-zinc-200 dark:border-zinc-700"
+                              />
+                            )}
+                            @{o.username}
+                          </a>
+                        ) : (
+                          <span key={o.username} className="font-bold text-zinc-950 dark:text-white">
+                            @{o.username}
+                          </span>
+                        )
+                      )}
+                    </div>
                   </div>
                 )}
 
@@ -239,7 +252,8 @@ export function ShowcaseGallery() {
                 </div>
               </div>
             </article>
-          ))}
+            );
+          })}
         </div>
       )}
     </div>
