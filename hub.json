@@ -1,0 +1,133 @@
+{
+  "repo": "Akash-C17/projecthub",
+  "syncedAt": "2026-12-29T05:14:50.692Z",
+  "stars": 2,
+  "forks": 0,
+  "openIssuesCount": 8,
+  "openPrsCount": 0,
+  "contributorsCount": 1,
+  "issues": [
+    {
+      "number": 8,
+      "title": "[Feature] Add 'good first issue' quick-filter button on /issues",
+      "url": "https://github.com/Akash-C17/projecthub/issues/8",
+      "author": "Akash-C17",
+      "labels": [
+        "enhancement",
+        "good first issue"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T16:29:44Z",
+      "updatedAt": "2026-12-28T16:29:58Z"
+    },
+    {
+      "number": 7,
+      "title": "[Feature] Add 'Has Good First Issues' and 'Active Repo' filter pills on /projects",
+      "url": "https://github.com/Akash-C17/projecthub/issues/7",
+      "author": "Akash-C17",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T16:29:30Z",
+      "updatedAt": "2026-12-28T16:29:30Z"
+    },
+    {
+      "number": 6,
+      "title": "[Bug] Fix dark-mode text contrast on /projects count and /submit active nav link",
+      "url": "https://github.com/Akash-C17/projecthub/issues/6",
+      "author": "Akash-C17",
+      "labels": [
+        "bug",
+        "accessibility",
+        "good first issue"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T16:29:24Z",
+      "updatedAt": "2026-12-29T01:24:03Z"
+    },
+    {
+      "number": 5,
+      "title": "[Docs] Add screenshots and contributor showcase to README.md",
+      "url": "https://github.com/Akash-C17/projecthub/issues/5",
+      "author": "Akash-C17",
+      "labels": [
+        "documentation",
+        "good first issue"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T16:28:58Z",
+      "updatedAt": "2026-12-28T16:28:58Z"
+    },
+    {
+      "number": 4,
+      "title": "[Feature] Export and import Student Progress Tracker JSON",
+      "url": "https://github.com/Akash-C17/projecthub/issues/4",
+      "author": "Akash-C17",
+      "labels": [
+        "enhancement",
+        "good first issue"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T16:28:49Z",
+      "updatedAt": "2026-12-28T16:28:49Z"
+    },
+    {
+      "number": 3,
+      "title": "[Feature] Add node search & jump-to-project in the 3D Molecular Space",
+      "url": "https://github.com/Akash-C17/projecthub/issues/3",
+      "author": "Akash-C17",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T16:28:32Z",
+      "updatedAt": "2026-12-28T16:28:32Z"
+    },
+    {
+      "number": 2,
+      "title": "[Feature] Add programming language filter pills on /projects",
+      "url": "https://github.com/Akash-C17/projecthub/issues/2",
+      "author": "Akash-C17",
+      "labels": [
+        "enhancement",
+        "good first issue"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T16:28:29Z",
+      "updatedAt": "2026-12-28T16:28:29Z"
+    },
+    {
+      "number": 1,
+      "title": "[Catalog] Replace unavailable (404) upstream repositories in src/data/projects.json",
+      "url": "https://github.com/Akash-C17/projecthub/issues/1",
+      "author": "Akash-C17",
+      "labels": [
+        "help wanted",
+        "good first issue"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T16:28:23Z",
+      "updatedAt": "2026-12-29T01:24:00Z"
+    }
+  ],
+  "pullRequests": [],
+  "contributors": [
+    {
+      "login": "Akash-C17",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/187782785?v=4",
+      "profileUrl": "https://github.com/Akash-C17",
+      "contributions": 13
+    }
+  ]
+}

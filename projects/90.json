@@ -9,14 +9,14 @@
   "githubRepo": "lichess-org/lila",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T01:31:29.889Z",
+  "syncedAt": "2026-12-29T05:14:47.117Z",
   "stats": {
     "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
     "language": "Scala",
-    "stars": 19221,
-    "forks": 2885,
-    "openIssuesAndPrs": 1339,
-    "openIssuesSampled": 11,
+    "stars": 19222,
+    "forks": 2886,
+    "openIssuesAndPrs": 1340,
+    "openIssuesSampled": 10,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -25,7 +25,7 @@
     "defaultBranch": "master",
     "archived": false,
     "pushedAt": "2026-12-28T08:04:35Z",
-    "updatedAt": "2026-12-29T01:31:22Z"
+    "updatedAt": "2026-12-29T04:26:58Z"
   },
   "issues": [
     {
@@ -137,17 +137,6 @@
       "comments": 0,
       "createdAt": "2026-12-24T19:01:25Z",
       "updatedAt": "2026-12-24T19:01:25Z"
-    },
-    {
-      "number": 22911,
-      "title": "Allow comments on individual moves directly on the analysis board",
-      "url": "https://github.com/lichess-org/lila/issues/22911",
-      "author": "dnusegi",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-24T17:01:14Z",
-      "updatedAt": "2026-12-24T17:01:14Z"
     }
   ],
   "pullRequests": [

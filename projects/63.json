@@ -9,14 +9,14 @@
   "githubRepo": "hoppscotch/hoppscotch",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T01:31:27.523Z",
+  "syncedAt": "2026-12-29T05:14:44.497Z",
   "stats": {
     "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
     "language": "TypeScript",
-    "stars": 81238,
-    "forks": 6357,
-    "openIssuesAndPrs": 1036,
-    "openIssuesSampled": 8,
+    "stars": 81239,
+    "forks": 6358,
+    "openIssuesAndPrs": 1037,
+    "openIssuesSampled": 6,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 4,
@@ -25,7 +25,7 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-28T13:55:09Z",
-    "updatedAt": "2026-12-29T01:27:50Z"
+    "updatedAt": "2026-12-29T03:52:19Z"
   },
   "issues": [
     {
@@ -108,28 +108,6 @@
       "comments": 0,
       "createdAt": "2026-12-28T00:34:12Z",
       "updatedAt": "2026-12-28T00:34:12Z"
-    },
-    {
-      "number": 6945,
-      "title": "[bug]: Importing multiple HAR files silently skips every file after the first",
-      "url": "https://github.com/hoppscotch/hoppscotch/issues/6945",
-      "author": "Thanatos9404",
-      "labels": [],
-      "assignees": [],
-      "comments": 2,
-      "createdAt": "2026-12-24T11:26:17Z",
-      "updatedAt": "2026-12-27T12:15:14Z"
-    },
-    {
-      "number": 6964,
-      "title": "[feature]: Check translation placeholders in pull requests",
-      "url": "https://github.com/hoppscotch/hoppscotch/issues/6964",
-      "author": "orxanmammadov",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-27T07:58:11Z",
-      "updatedAt": "2026-12-27T07:58:11Z"
     }
   ],
   "pullRequests": [

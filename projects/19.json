@@ -9,14 +9,14 @@
   "githubRepo": "TryGhost/Ghost",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T01:31:22.392Z",
+  "syncedAt": "2026-12-29T05:14:39.464Z",
   "stats": {
     "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
     "language": "TypeScript",
     "stars": 56108,
-    "forks": 12098,
-    "openIssuesAndPrs": 404,
-    "openIssuesSampled": 11,
+    "forks": 12100,
+    "openIssuesAndPrs": 402,
+    "openIssuesSampled": 12,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 2,
@@ -24,8 +24,8 @@
     "license": "MIT",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-29T01:08:18Z",
-    "updatedAt": "2026-12-28T23:58:36Z"
+    "pushedAt": "2026-12-29T04:01:48Z",
+    "updatedAt": "2026-12-29T03:44:47Z"
   },
   "issues": [
     {
@@ -37,7 +37,7 @@
       "assignees": [],
       "comments": 0,
       "createdAt": "2026-05-26T19:16:48Z",
-      "updatedAt": "2026-12-28T23:24:24Z"
+      "updatedAt": "2026-12-29T04:02:44Z"
     },
     {
       "number": 34426,
@@ -168,6 +168,19 @@
       "comments": 0,
       "createdAt": "2026-12-25T12:43:18Z",
       "updatedAt": "2026-12-25T12:43:28Z"
+    },
+    {
+      "number": 34371,
+      "title": "Make Ghost able to use private/local CAs (updated case)",
+      "url": "https://github.com/TryGhost/Ghost/issues/34371",
+      "author": "washeristio",
+      "labels": [
+        "needs:triage"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-25T05:49:58Z",
+      "updatedAt": "2026-12-25T05:50:12Z"
     }
   ],
   "pullRequests": [

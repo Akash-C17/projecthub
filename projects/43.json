@@ -9,14 +9,14 @@
   "githubRepo": "invoiceninja/invoiceninja",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T01:31:25.208Z",
+  "syncedAt": "2026-12-29T05:14:42.098Z",
   "stats": {
     "description": "A source-available invoice, quote, project and time-tracking app built with Laravel",
     "language": "PHP",
-    "stars": 10823,
+    "stars": 10824,
     "forks": 2897,
-    "openIssuesAndPrs": 259,
-    "openIssuesSampled": 6,
+    "openIssuesAndPrs": 251,
+    "openIssuesSampled": 8,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 1,
@@ -24,21 +24,10 @@
     "license": "NOASSERTION",
     "defaultBranch": "v5-stable",
     "archived": false,
-    "pushedAt": "2026-12-28T01:04:52Z",
-    "updatedAt": "2026-12-29T00:08:49Z"
+    "pushedAt": "2026-12-29T03:21:22Z",
+    "updatedAt": "2026-12-29T03:46:37Z"
   },
   "issues": [
-    {
-      "number": 13589,
-      "title": "Number::parseFloat() parses \"7,9\" as 79 instead of 7.9 (single decimal digit, comma locale)",
-      "url": "https://github.com/invoiceninja/invoiceninja/issues/13589",
-      "author": "mdsaifullislam",
-      "labels": [],
-      "assignees": [],
-      "comments": 2,
-      "createdAt": "2026-12-11T06:57:16Z",
-      "updatedAt": "2026-12-27T08:37:43Z"
-    },
     {
       "number": 13621,
       "title": "Refunding a payment on a cancelled invoice reopens it with a balance due",
@@ -60,17 +49,6 @@
       "comments": 1,
       "createdAt": "2026-12-19T20:31:41Z",
       "updatedAt": "2026-12-24T18:47:13Z"
-    },
-    {
-      "number": 13628,
-      "title": "Refunding a deleted payment over the API makes the client's paid to date negative",
-      "url": "https://github.com/invoiceninja/invoiceninja/issues/13628",
-      "author": "spanflux",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-23T08:53:29Z",
-      "updatedAt": "2026-12-23T08:53:29Z"
     },
     {
       "number": 13594,
@@ -104,6 +82,57 @@
       "comments": 8,
       "createdAt": "2026-10-13T17:13:29Z",
       "updatedAt": "2026-12-08T14:28:24Z"
+    },
+    {
+      "number": 2053,
+      "title": "Feature Request: travel costs",
+      "url": "https://github.com/invoiceninja/invoiceninja/issues/2053",
+      "author": "oetti77",
+      "labels": [
+        "feature request",
+        "custom module"
+      ],
+      "assignees": [],
+      "comments": 8,
+      "createdAt": "2018-04-25T13:11:39Z",
+      "updatedAt": "2026-12-08T12:17:25Z"
+    },
+    {
+      "number": 12030,
+      "title": "Ability to subscribe to multiple webhook events for one URL instead of having to create them all individually.",
+      "url": "https://github.com/invoiceninja/invoiceninja/issues/12030",
+      "author": "mrkylegp",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-06-12T00:45:13Z",
+      "updatedAt": "2026-12-08T12:17:02Z"
+    },
+    {
+      "number": 2140,
+      "title": "[Feature Request] Default Expense Category for Vendor",
+      "url": "https://github.com/invoiceninja/invoiceninja/issues/2140",
+      "author": "selabie68",
+      "labels": [
+        "feature request"
+      ],
+      "assignees": [],
+      "comments": 3,
+      "createdAt": "2018-06-02T23:54:01Z",
+      "updatedAt": "2026-12-08T12:16:50Z"
+    },
+    {
+      "number": 13557,
+      "title": "Quote reminder next_send_date adds timezone offset twice (UpdateReminder)",
+      "url": "https://github.com/invoiceninja/invoiceninja/issues/13557",
+      "author": "SgnDvn90",
+      "labels": [
+        "bug"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-04T20:58:11Z",
+      "updatedAt": "2026-12-08T00:21:27Z"
     }
   ],
   "pullRequests": [
@@ -318,20 +347,6 @@
       "updatedAt": "2026-12-18T11:59:34Z"
     },
     {
-      "number": 13627,
-      "title": "Bump hono from 4.13.13 to 4.13.28 in /tools/mcp",
-      "url": "https://github.com/invoiceninja/invoiceninja/pull/13627",
-      "author": "dependabot[bot]",
-      "draft": false,
-      "labels": [
-        "dependencies",
-        "javascript"
-      ],
-      "assignees": [],
-      "createdAt": "2026-12-23T03:49:57Z",
-      "updatedAt": "2026-12-23T03:50:04Z"
-    },
-    {
       "number": 13613,
       "title": "Count quantity and convert currencies in the product sales report",
       "url": "https://github.com/invoiceninja/invoiceninja/pull/13613",
@@ -380,20 +395,6 @@
       "updatedAt": "2026-12-25T05:06:51Z"
     },
     {
-      "number": 13637,
-      "title": "Bump axios",
-      "url": "https://github.com/invoiceninja/invoiceninja/pull/13637",
-      "author": "dependabot[bot]",
-      "draft": false,
-      "labels": [
-        "dependencies",
-        "javascript"
-      ],
-      "assignees": [],
-      "createdAt": "2026-12-25T14:27:32Z",
-      "updatedAt": "2026-12-25T14:27:40Z"
-    },
-    {
       "number": 13638,
       "title": "fix(einvoice): preserve SEPA direct debit (59) and emit BT-89/BT-90/BT-91 in ZUGFeRD/XRechnung CII",
       "url": "https://github.com/invoiceninja/invoiceninja/pull/13638",
@@ -427,28 +428,6 @@
       "updatedAt": "2026-12-28T00:46:58Z"
     },
     {
-      "number": 13650,
-      "title": "Fix endless reminder template resolution key matching for invoices",
-      "url": "https://github.com/invoiceninja/invoiceninja/pull/13650",
-      "author": "kewayne",
-      "draft": false,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-12-28T07:52:53Z",
-      "updatedAt": "2026-12-28T07:54:59Z"
-    },
-    {
-      "number": 13651,
-      "title": "Fix client portal custom fields losing a value of 0",
-      "url": "https://github.com/invoiceninja/invoiceninja/pull/13651",
-      "author": "thefirstjt",
-      "draft": false,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-12-28T09:50:19Z",
-      "updatedAt": "2026-12-28T09:51:20Z"
-    },
-    {
       "number": 13583,
       "title": "[docblock] Remove @var tags that repeat native types",
       "url": "https://github.com/invoiceninja/invoiceninja/pull/13583",
@@ -458,6 +437,56 @@
       "assignees": [],
       "createdAt": "2026-12-10T10:17:22Z",
       "updatedAt": "2026-12-28T10:57:16Z"
+    },
+    {
+      "number": 13581,
+      "title": "[docblock] Remove @param tags that repeat native types",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13581",
+      "author": "TomasVotruba",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-10T10:17:16Z",
+      "updatedAt": "2026-12-28T10:57:17Z"
+    },
+    {
+      "number": 13582,
+      "title": "[docblock] Remove @return tags that repeat native types",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13582",
+      "author": "TomasVotruba",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-10T10:17:19Z",
+      "updatedAt": "2026-12-28T10:57:17Z"
+    },
+    {
+      "number": 13627,
+      "title": "Bump hono from 4.13.23 to 4.13.28 in /tools/mcp",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13627",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-23T03:49:57Z",
+      "updatedAt": "2026-12-29T03:21:15Z"
+    },
+    {
+      "number": 13656,
+      "title": "Bump axios from 0.35.0 to 0.36.0",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13656",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-29T03:21:16Z",
+      "updatedAt": "2026-12-29T03:21:23Z"
     }
   ],
   "assignedCoders": [
@@ -472,19 +501,19 @@
       "login": "turbo124",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5827962?v=4",
       "profileUrl": "https://github.com/turbo124",
-      "contributions": 19832
+      "contributions": 20035
     },
     {
       "login": "hillelcoren",
       "avatarUrl": "https://avatars.githubusercontent.com/u/4629496?v=4",
       "profileUrl": "https://github.com/hillelcoren",
-      "contributions": 3116
+      "contributions": 3183
     },
     {
       "login": "beganovich",
       "avatarUrl": "https://avatars.githubusercontent.com/u/13711415?v=4",
       "profileUrl": "https://github.com/beganovich",
-      "contributions": 2871
+      "contributions": 2910
     },
     {
       "login": "LarsK1",
