@@ -9,14 +9,14 @@
   "githubRepo": "bitwarden/server",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T16:21:05.284Z",
+  "syncedAt": "2026-12-29T23:09:54.502Z",
   "stats": {
     "description": "Bitwarden infrastructure/backend (API, database, Docker, etc).",
     "language": "C#",
-    "stars": 20938,
-    "forks": 1896,
+    "stars": 20932,
+    "forks": 1888,
     "openIssuesAndPrs": 363,
-    "openIssuesSampled": 3,
+    "openIssuesSampled": 4,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -24,10 +24,23 @@
     "license": "NOASSERTION",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-29T16:08:24Z",
-    "updatedAt": "2026-12-29T14:30:38Z"
+    "pushedAt": "2026-12-29T21:55:32Z",
+    "updatedAt": "2026-12-29T18:10:55Z"
   },
   "issues": [
+    {
+      "number": 7276,
+      "title": "Expired family license cannot be renewed",
+      "url": "https://github.com/bitwarden/server/issues/7276",
+      "author": "webmozart",
+      "labels": [
+        "bug"
+      ],
+      "assignees": [],
+      "comments": 14,
+      "createdAt": "2026-03-23T10:10:06Z",
+      "updatedAt": "2026-12-29T19:18:14Z"
+    },
     {
       "number": 8091,
       "title": "Self-host SMTP TLS to Microsoft 365 broken by DigiCert G1 root distrust (Alpine CA bundle); bwdata/ca-certificates silently ignores DER certs",

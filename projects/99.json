@@ -9,108 +9,51 @@
   "githubRepo": "grafana/grafana",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T16:21:06.009Z",
+  "syncedAt": "2026-12-29T23:09:55.277Z",
   "stats": {
     "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
     "language": "Go",
-    "stars": 78643,
-    "forks": 15134,
-    "openIssuesAndPrs": 3127,
-    "openIssuesSampled": 5,
+    "stars": 78633,
+    "forks": 15137,
+    "openIssuesAndPrs": 3111,
+    "openIssuesSampled": 2,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
-    "assignedCodersCount": 5,
+    "assignedCodersCount": 4,
     "contributorsCount": 15,
     "license": "AGPL-3.0",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-29T16:10:15Z",
-    "updatedAt": "2026-12-29T15:26:48Z"
+    "pushedAt": "2026-12-29T23:09:38Z",
+    "updatedAt": "2026-12-29T22:05:27Z"
   },
   "issues": [
     {
-      "number": 141303,
-      "title": "SystemTransformations: Beta in Grafana 14",
-      "url": "https://github.com/grafana/grafana/issues/141303",
+      "number": 141328,
+      "title": "Logs Table: Renaming a column with a field override moves it to the end",
+      "url": "https://github.com/grafana/grafana/issues/141328",
       "author": "gtk-grafana",
       "labels": [
-        "area/plugins",
-        "area/frontend",
-        "type/epic",
-        "area/transformations",
-        "internal",
-        "area/dashboards/panel"
-      ],
-      "assignees": [
-        {
-          "login": "gtk-grafana",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/109082771?v=4",
-          "profileUrl": "https://github.com/gtk-grafana"
-        }
-      ],
-      "comments": 0,
-      "createdAt": "2026-12-29T15:38:04Z",
-      "updatedAt": "2026-12-29T15:40:33Z"
-    },
-    {
-      "number": 112165,
-      "title": "Dependency Dashboard",
-      "url": "https://github.com/grafana/grafana/issues/112165",
-      "author": "renovate-sh-app[bot]",
-      "labels": [
-        "dependencies"
+        "type/bug",
+        "area/panel/logsTable"
       ],
       "assignees": [],
       "comments": 0,
-      "createdAt": "2025-10-08T12:06:10Z",
-      "updatedAt": "2026-12-29T14:39:31Z"
+      "createdAt": "2026-12-29T23:07:45Z",
+      "updatedAt": "2026-12-29T23:07:45Z"
     },
     {
-      "number": 141280,
-      "title": "CSV export: quote cells containing standalone carriage returns",
-      "url": "https://github.com/grafana/grafana/issues/141280",
-      "author": "poplolioi11",
+      "number": 133990,
+      "title": "\"Learn more\" links on Add data source page are broken/misleading — fix `links[0]` selection + stale URLs across data source plugins",
+      "url": "https://github.com/grafana/grafana/issues/133990",
+      "author": "lwandz13",
       "labels": [
-        "type/bug",
-        "area/data/export",
-        "automated-triage"
-      ],
-      "assignees": [],
-      "comments": 2,
-      "createdAt": "2026-12-29T03:48:36Z",
-      "updatedAt": "2026-12-29T14:38:20Z"
-    },
-    {
-      "number": 136813,
-      "title": "Plugins: make run fails to load core plugins when pnpm workspace plugins have node_modules",
-      "url": "https://github.com/grafana/grafana/issues/136813",
-      "author": "jabercrombia",
-      "labels": [
-        "type/bug",
-        "area/plugins",
-        "type/regression",
-        "automated-triage"
+        "internal"
       ],
       "assignees": [],
       "comments": 1,
-      "createdAt": "2026-11-03T03:23:19Z",
-      "updatedAt": "2026-12-29T13:15:40Z"
-    },
-    {
-      "number": 141086,
-      "title": "Grafana UI: TimeOfDayPicker popup has no z-index in 12.4 and opens behind modals",
-      "url": "https://github.com/grafana/grafana/issues/141086",
-      "author": "zibenua",
-      "labels": [
-        "type/bug",
-        "area/plugins",
-        "type/regression",
-        "automated-triage"
-      ],
-      "assignees": [],
-      "comments": 3,
-      "createdAt": "2026-12-23T09:41:57Z",
-      "updatedAt": "2026-12-29T12:33:46Z"
+      "createdAt": "2026-10-01T18:29:05Z",
+      "updatedAt": "2026-12-29T21:16:11Z"
     }
   ],
   "pullRequests": [
@@ -617,11 +560,6 @@
     }
   ],
   "assignedCoders": [
-    {
-      "login": "gtk-grafana",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/109082771?v=4",
-      "profileUrl": "https://github.com/gtk-grafana"
-    },
     {
       "login": "leeoniya",
       "avatarUrl": "https://avatars.githubusercontent.com/u/43234?v=4",

@@ -9,22 +9,22 @@
   "githubRepo": "botpress/botpress",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T16:21:01.386Z",
+  "syncedAt": "2026-12-29T23:09:50.792Z",
   "stats": {
     "description": "Botpress is the AI agent platform for customer support. This repo holds the integrations, SDK, CLI and plugins.",
     "language": "TypeScript",
     "stars": 15042,
     "forks": 2286,
-    "openIssuesAndPrs": 45,
+    "openIssuesAndPrs": 47,
     "openIssuesSampled": 17,
-    "openPrsSampled": 24,
+    "openPrsSampled": 26,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 1,
     "contributorsCount": 15,
     "license": "MIT",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-28T22:16:48Z",
+    "pushedAt": "2026-12-29T22:45:51Z",
     "updatedAt": "2026-12-29T13:14:36Z"
   },
   "issues": [
@@ -456,6 +456,34 @@
       "updatedAt": "2026-12-22T14:16:52Z"
     },
     {
+      "number": 15603,
+      "title": "chore(deps): bump jsonpath-plus from 10.4.0 to 11.0.0",
+      "url": "https://github.com/botpress/botpress/pull/15603",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-17T20:54:02Z",
+      "updatedAt": "2026-12-29T21:54:43Z"
+    },
+    {
+      "number": 15606,
+      "title": "chore(deps): bump hono from 4.13.24 to 4.13.28",
+      "url": "https://github.com/botpress/botpress/pull/15606",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-23T07:34:25Z",
+      "updatedAt": "2026-12-29T21:55:02Z"
+    },
+    {
       "number": 15609,
       "title": "chore(deps-dev): bump glob from 9.3.5 to 14.0.6",
       "url": "https://github.com/botpress/botpress/pull/15609",
@@ -467,7 +495,7 @@
       ],
       "assignees": [],
       "createdAt": "2026-12-28T22:13:16Z",
-      "updatedAt": "2026-12-28T22:13:21Z"
+      "updatedAt": "2026-12-29T21:55:42Z"
     },
     {
       "number": 15602,
@@ -481,35 +509,29 @@
       ],
       "assignees": [],
       "createdAt": "2026-12-17T20:53:18Z",
-      "updatedAt": "2026-12-28T22:14:39Z"
+      "updatedAt": "2026-12-29T21:56:21Z"
     },
     {
-      "number": 15606,
-      "title": "chore(deps): bump hono from 4.13.24 to 4.13.27",
-      "url": "https://github.com/botpress/botpress/pull/15606",
-      "author": "dependabot[bot]",
-      "draft": false,
-      "labels": [
-        "dependencies",
-        "javascript"
-      ],
+      "number": 15612,
+      "title": "feat(cli): give bp dev a new signing secret at each start",
+      "url": "https://github.com/botpress/botpress/pull/15612",
+      "author": "pascal-botpress",
+      "draft": true,
+      "labels": [],
       "assignees": [],
-      "createdAt": "2026-12-23T07:34:25Z",
-      "updatedAt": "2026-12-28T22:15:18Z"
+      "createdAt": "2026-12-29T22:38:41Z",
+      "updatedAt": "2026-12-29T22:38:41Z"
     },
     {
-      "number": 15603,
-      "title": "chore(deps): bump jsonpath-plus from 10.4.0 to 11.0.0",
-      "url": "https://github.com/botpress/botpress/pull/15603",
-      "author": "dependabot[bot]",
-      "draft": false,
-      "labels": [
-        "dependencies",
-        "javascript"
-      ],
+      "number": 15613,
+      "title": "feat(integrations): refuse to start without signing secrets",
+      "url": "https://github.com/botpress/botpress/pull/15613",
+      "author": "pascal-botpress",
+      "draft": true,
+      "labels": [],
       "assignees": [],
-      "createdAt": "2026-12-17T20:54:02Z",
-      "updatedAt": "2026-12-28T22:16:50Z"
+      "createdAt": "2026-12-29T22:47:44Z",
+      "updatedAt": "2026-12-29T22:47:44Z"
     }
   ],
   "assignedCoders": [
@@ -530,7 +552,7 @@
       "login": "pascal-botpress",
       "avatarUrl": "https://avatars.githubusercontent.com/u/179493770?v=4",
       "profileUrl": "https://github.com/pascal-botpress",
-      "contributions": 236
+      "contributions": 238
     },
     {
       "login": "AbrahamLopez10",

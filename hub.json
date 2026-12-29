@@ -1,11 +1,11 @@
 {
   "repo": "Akash-C17/projecthub",
-  "syncedAt": "2026-12-29T16:21:07.513Z",
+  "syncedAt": "2026-12-29T23:09:56.640Z",
   "stars": 2,
-  "forks": 2,
+  "forks": 3,
   "openIssuesCount": 22,
-  "openPrsCount": 0,
-  "contributorsCount": 1,
+  "openPrsCount": 1,
+  "contributorsCount": 3,
   "issues": [
     {
       "number": 27,
@@ -325,13 +325,35 @@
       "updatedAt": "2026-12-29T01:24:00Z"
     }
   ],
-  "pullRequests": [],
+  "pullRequests": [
+    {
+      "number": 28,
+      "title": "[Enhance #92] Add static canvas fallback & undo/redo shortcuts",
+      "url": "https://github.com/Akash-C17/projecthub/pull/28",
+      "author": "flaviomartil",
+      "draft": false,
+      "createdAt": "2026-12-29T18:22:45Z",
+      "updatedAt": "2026-12-29T22:53:11Z"
+    }
+  ],
   "contributors": [
     {
       "login": "Akash-C17",
       "avatarUrl": "https://avatars.githubusercontent.com/u/187782785?v=4",
       "profileUrl": "https://github.com/Akash-C17",
-      "contributions": 18
+      "contributions": 23
+    },
+    {
+      "login": "nkumarnaveen2005-blip",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/233372234?v=4",
+      "profileUrl": "https://github.com/nkumarnaveen2005-blip",
+      "contributions": 3
+    },
+    {
+      "login": "aayush-rajgupta",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/93920835?v=4",
+      "profileUrl": "https://github.com/aayush-rajgupta",
+      "contributions": 2
     }
   ]
 }

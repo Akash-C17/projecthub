@@ -9,14 +9,14 @@
   "githubRepo": "calendso/calendso",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T16:21:00.076Z",
+  "syncedAt": "2026-12-29T23:09:49.446Z",
   "stats": {
     "description": "Scheduling infrastructure for absolutely everyone.",
     "language": "TypeScript",
-    "stars": 51181,
-    "forks": 16042,
+    "stars": 51177,
+    "forks": 16038,
     "openIssuesAndPrs": 1795,
-    "openIssuesSampled": 1,
+    "openIssuesSampled": 2,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 3,
@@ -25,7 +25,7 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-25T12:21:41Z",
-    "updatedAt": "2026-12-29T14:58:36Z"
+    "updatedAt": "2026-12-29T22:27:47Z"
   },
   "issues": [
     {
@@ -38,9 +38,20 @@
         "🚨 needs approval"
       ],
       "assignees": [],
-      "comments": 0,
+      "comments": 1,
       "createdAt": "2026-12-29T11:58:29Z",
-      "updatedAt": "2026-12-29T12:20:59Z"
+      "updatedAt": "2026-12-29T21:43:06Z"
+    },
+    {
+      "number": 30753,
+      "title": "Booker \"Overlay my calendar\" switch has no accessible name",
+      "url": "https://github.com/calcom/cal.diy/issues/30753",
+      "author": "arnavsharma93",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-16T21:37:27Z",
+      "updatedAt": "2026-12-29T17:26:50Z"
     }
   ],
   "pullRequests": [

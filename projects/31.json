@@ -9,11 +9,11 @@
   "githubRepo": "adrianhajdin/project_mern_memories",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T16:20:59.112Z",
+  "syncedAt": "2026-12-29T23:09:48.772Z",
   "stats": {
     "description": "This is a code repository for the corresponding video tutorial. Using React, Node.js, Express & MongoDB you'll learn how to build a Full Stack MERN Application - from start to finish. The App is called \"Memories\" and it is a simple social media app that allows users to post interesting events that happened in their lives.",
     "language": "JavaScript",
-    "stars": 5119,
+    "stars": 5118,
     "forks": 1871,
     "openIssuesAndPrs": 154,
     "openIssuesSampled": 16,
@@ -25,7 +25,7 @@
     "defaultBranch": "PART_1_and_2",
     "archived": false,
     "pushedAt": "2024-10-29T08:38:26Z",
-    "updatedAt": "2026-12-25T18:11:12Z"
+    "updatedAt": "2026-12-29T19:08:40Z"
   },
   "issues": [
     {

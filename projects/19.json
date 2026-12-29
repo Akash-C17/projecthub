@@ -9,14 +9,14 @@
   "githubRepo": "TryGhost/Ghost",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T16:20:57.909Z",
+  "syncedAt": "2026-12-29T23:09:47.701Z",
   "stats": {
     "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
     "language": "TypeScript",
-    "stars": 56109,
-    "forks": 12101,
-    "openIssuesAndPrs": 405,
-    "openIssuesSampled": 9,
+    "stars": 56111,
+    "forks": 12102,
+    "openIssuesAndPrs": 407,
+    "openIssuesSampled": 8,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 2,
@@ -25,9 +25,22 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-29T09:38:55Z",
-    "updatedAt": "2026-12-29T12:51:30Z"
+    "updatedAt": "2026-12-29T19:27:16Z"
   },
   "issues": [
+    {
+      "number": 34436,
+      "title": "Search and Portal stay broken until a restart when the first frontend API key lookup fails",
+      "url": "https://github.com/TryGhost/Ghost/issues/34436",
+      "author": "betschki",
+      "labels": [
+        "needs:triage"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T18:31:02Z",
+      "updatedAt": "2026-12-29T18:31:12Z"
+    },
     {
       "number": 34392,
       "title": "Importing an exported member list removes the end date of complimentary subscriptions",
@@ -116,32 +129,6 @@
       "comments": 1,
       "createdAt": "2026-12-26T15:44:13Z",
       "updatedAt": "2026-12-27T00:47:28Z"
-    },
-    {
-      "number": 34394,
-      "title": "A gift email that the mail server turns away once is never sent, and the buyer is not told",
-      "url": "https://github.com/TryGhost/Ghost/issues/34394",
-      "author": "liywjl",
-      "labels": [
-        "needs:triage"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-26T11:29:09Z",
-      "updatedAt": "2026-12-26T11:29:19Z"
-    },
-    {
-      "number": 34393,
-      "title": "Gift members lose their remaining gift time if they subscribe without the Continue button or change plan",
-      "url": "https://github.com/TryGhost/Ghost/issues/34393",
-      "author": "liywjl",
-      "labels": [
-        "needs:triage"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-26T11:29:03Z",
-      "updatedAt": "2026-12-26T11:29:13Z"
     }
   ],
   "pullRequests": [

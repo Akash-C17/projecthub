@@ -9,11 +9,11 @@
   "githubRepo": "gothinkster/realworld",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T16:20:56.741Z",
+  "syncedAt": "2026-12-29T23:09:46.595Z",
   "stats": {
     "description": "\"The mother of all demo apps\" — Exemplary fullstack Medium.com clone powered by React, Angular, Node, Django, and many more",
     "language": "TypeScript",
-    "stars": 84465,
+    "stars": 84468,
     "forks": 7668,
     "openIssuesAndPrs": 33,
     "openIssuesSampled": 24,
@@ -25,7 +25,7 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-11-20T12:36:08Z",
-    "updatedAt": "2026-12-29T15:38:17Z"
+    "updatedAt": "2026-12-29T22:18:11Z"
   },
   "issues": [
     {
