@@ -1,10 +1,10 @@
 {
   "repo": "Akash-C17/projecthub",
-  "syncedAt": "2026-12-29T16:10:34.461Z",
+  "syncedAt": "2026-12-29T16:12:39.236Z",
   "stars": 2,
   "forks": 2,
   "openIssuesCount": 20,
-  "openPrsCount": 4,
+  "openPrsCount": 0,
   "contributorsCount": 1,
   "issues": [
     {
@@ -295,44 +295,7 @@
       "updatedAt": "2026-12-29T01:24:00Z"
     }
   ],
-  "pullRequests": [
-    {
-      "number": 25,
-      "title": "feat(92): add CanvasFlow Collaborative Design Tool (Figma Clone)",
-      "url": "https://github.com/Akash-C17/projecthub/pull/25",
-      "author": "nkumarnaveen2005-blip",
-      "draft": false,
-      "createdAt": "2026-12-29T15:45:42Z",
-      "updatedAt": "2026-12-29T15:45:42Z"
-    },
-    {
-      "number": 24,
-      "title": "feat(38): add CineCraft Movie Ticket Booking (FastAPI + SQLite)",
-      "url": "https://github.com/Akash-C17/projecthub/pull/24",
-      "author": "nkumarnaveen2005-blip",
-      "draft": false,
-      "createdAt": "2026-12-29T15:45:21Z",
-      "updatedAt": "2026-12-29T15:45:21Z"
-    },
-    {
-      "number": 23,
-      "title": "feat(04): add FolioCraft UI/UX Portfolio Builder",
-      "url": "https://github.com/Akash-C17/projecthub/pull/23",
-      "author": "nkumarnaveen2005-blip",
-      "draft": false,
-      "createdAt": "2026-12-29T15:44:59Z",
-      "updatedAt": "2026-12-29T15:44:59Z"
-    },
-    {
-      "number": 22,
-      "title": "feat: add Code Snippet Manager starter (#15)",
-      "url": "https://github.com/Akash-C17/projecthub/pull/22",
-      "author": "aayush-rajgupta",
-      "draft": false,
-      "createdAt": "2026-12-29T10:50:21Z",
-      "updatedAt": "2026-12-29T15:57:07Z"
-    }
-  ],
+  "pullRequests": [],
   "contributors": [
     {
       "login": "Akash-C17",
