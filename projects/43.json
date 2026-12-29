@@ -9,14 +9,14 @@
   "githubRepo": "invoiceninja/invoiceninja",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T08:57:33.991Z",
+  "syncedAt": "2026-12-29T10:28:27.293Z",
   "stats": {
     "description": "A source-available invoice, quote, project and time-tracking app built with Laravel",
     "language": "PHP",
-    "stars": 10825,
+    "stars": 10826,
     "forks": 2897,
-    "openIssuesAndPrs": 251,
-    "openIssuesSampled": 8,
+    "openIssuesAndPrs": 252,
+    "openIssuesSampled": 9,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 1,
@@ -25,9 +25,22 @@
     "defaultBranch": "v5-stable",
     "archived": false,
     "pushedAt": "2026-12-29T07:22:27Z",
-    "updatedAt": "2026-12-29T08:22:27Z"
+    "updatedAt": "2026-12-29T10:10:46Z"
   },
   "issues": [
+    {
+      "number": 13658,
+      "title": "Release digest missing for v5.14.2",
+      "url": "https://github.com/invoiceninja/invoiceninja/issues/13658",
+      "author": "DrDBanner",
+      "labels": [
+        "triage"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T09:46:28Z",
+      "updatedAt": "2026-12-29T09:46:28Z"
+    },
     {
       "number": 13621,
       "title": "Refunding a payment on a cancelled invoice reopens it with a balance due",
@@ -428,39 +441,6 @@
       "updatedAt": "2026-12-28T00:46:58Z"
     },
     {
-      "number": 13583,
-      "title": "[docblock] Remove @var tags that repeat native types",
-      "url": "https://github.com/invoiceninja/invoiceninja/pull/13583",
-      "author": "TomasVotruba",
-      "draft": false,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-12-10T10:17:22Z",
-      "updatedAt": "2026-12-28T10:57:16Z"
-    },
-    {
-      "number": 13581,
-      "title": "[docblock] Remove @param tags that repeat native types",
-      "url": "https://github.com/invoiceninja/invoiceninja/pull/13581",
-      "author": "TomasVotruba",
-      "draft": false,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-12-10T10:17:16Z",
-      "updatedAt": "2026-12-28T10:57:17Z"
-    },
-    {
-      "number": 13582,
-      "title": "[docblock] Remove @return tags that repeat native types",
-      "url": "https://github.com/invoiceninja/invoiceninja/pull/13582",
-      "author": "TomasVotruba",
-      "draft": false,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-12-10T10:17:19Z",
-      "updatedAt": "2026-12-28T10:57:17Z"
-    },
-    {
       "number": 13627,
       "title": "Bump hono from 4.13.23 to 4.13.28 in /tools/mcp",
       "url": "https://github.com/invoiceninja/invoiceninja/pull/13627",
@@ -487,6 +467,39 @@
       "assignees": [],
       "createdAt": "2026-12-29T03:21:16Z",
       "updatedAt": "2026-12-29T03:21:23Z"
+    },
+    {
+      "number": 13582,
+      "title": "[docblock] Remove @return tags that repeat native types",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13582",
+      "author": "TomasVotruba",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-10T10:17:19Z",
+      "updatedAt": "2026-12-29T09:09:05Z"
+    },
+    {
+      "number": 13583,
+      "title": "[docblock] Remove @var tags that repeat native types",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13583",
+      "author": "TomasVotruba",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-10T10:17:22Z",
+      "updatedAt": "2026-12-29T09:09:05Z"
+    },
+    {
+      "number": 13581,
+      "title": "[docblock] Remove @param tags that repeat native types",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13581",
+      "author": "TomasVotruba",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-10T10:17:16Z",
+      "updatedAt": "2026-12-29T09:09:06Z"
     }
   ],
   "assignedCoders": [

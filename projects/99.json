@@ -9,14 +9,14 @@
   "githubRepo": "grafana/grafana",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T08:57:39.829Z",
+  "syncedAt": "2026-12-29T10:28:33.987Z",
   "stats": {
     "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
     "language": "Go",
-    "stars": 78637,
-    "forks": 15134,
+    "stars": 78638,
+    "forks": 15135,
     "openIssuesAndPrs": 3145,
-    "openIssuesSampled": 9,
+    "openIssuesSampled": 7,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 4,
@@ -24,10 +24,46 @@
     "license": "AGPL-3.0",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-29T03:47:11Z",
-    "updatedAt": "2026-12-29T08:03:55Z"
+    "pushedAt": "2026-12-29T09:55:46Z",
+    "updatedAt": "2026-12-29T09:51:22Z"
   },
   "issues": [
+    {
+      "number": 141289,
+      "title": "Dashboards: Prototype a lightweight read-only viewer with SolidJS and TanStack Charts",
+      "url": "https://github.com/grafana/grafana/issues/141289",
+      "author": "danik-progger",
+      "labels": [
+        "type/feature-request",
+        "type/performance",
+        "type/poc",
+        "area/panel/timeseries",
+        "area/tooltip",
+        "automated-triage",
+        "area/dashboard/kiosk",
+        "area/dashboard/tv"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T09:56:04Z",
+      "updatedAt": "2026-12-29T09:59:10Z"
+    },
+    {
+      "number": 113020,
+      "title": "Dashboards: Heatmap rendering broken if `le` label representation changes",
+      "url": "https://github.com/grafana/grafana/issues/113020",
+      "author": "Ma27",
+      "labels": [
+        "type/bug",
+        "datasource/Prometheus",
+        "area/panel/heatmap",
+        "automated-triage"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2025-10-26T13:51:14Z",
+      "updatedAt": "2026-12-29T09:21:01Z"
+    },
     {
       "number": 112165,
       "title": "Dependency Dashboard",
@@ -101,64 +137,6 @@
       "comments": 4,
       "createdAt": "2025-01-11T19:37:28Z",
       "updatedAt": "2026-12-29T05:14:37Z"
-    },
-    {
-      "number": 141280,
-      "title": "CSV export: quote cells containing standalone carriage returns",
-      "url": "https://github.com/grafana/grafana/issues/141280",
-      "author": "poplolioi11",
-      "labels": [
-        "type/bug",
-        "area/data/export",
-        "automated-triage"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-29T03:48:36Z",
-      "updatedAt": "2026-12-29T04:24:51Z"
-    },
-    {
-      "number": 115413,
-      "title": "InteractiveTable: table with pagination shrinks on last page",
-      "url": "https://github.com/grafana/grafana/issues/115413",
-      "author": "mikkancso",
-      "labels": [
-        "internal"
-      ],
-      "assignees": [],
-      "comments": 3,
-      "createdAt": "2025-12-16T12:57:04Z",
-      "updatedAt": "2026-12-29T01:43:17Z"
-    },
-    {
-      "number": 114741,
-      "title": "Stat Panel: Label is drawn behind sparkline",
-      "url": "https://github.com/grafana/grafana/issues/114741",
-      "author": "jasuchard",
-      "labels": [
-        "type/bug",
-        "area/panel/stat",
-        "automated-triage"
-      ],
-      "assignees": [],
-      "comments": 2,
-      "createdAt": "2025-12-03T00:29:51Z",
-      "updatedAt": "2026-12-29T01:43:08Z"
-    },
-    {
-      "number": 111073,
-      "title": "State Timeline: error if all serries hidden",
-      "url": "https://github.com/grafana/grafana/issues/111073",
-      "author": "DmitrySidorow",
-      "labels": [
-        "type/bug",
-        "area/panel/state-timeline",
-        "automated-triage"
-      ],
-      "assignees": [],
-      "comments": 3,
-      "createdAt": "2025-09-15T08:44:41Z",
-      "updatedAt": "2026-12-29T01:24:00Z"
     }
   ],
   "pullRequests": [
@@ -709,7 +687,7 @@
       "login": "ryantxu",
       "avatarUrl": "https://avatars.githubusercontent.com/u/705951?v=4",
       "profileUrl": "https://github.com/ryantxu",
-      "contributions": 2287
+      "contributions": 2288
     },
     {
       "login": "marefr",

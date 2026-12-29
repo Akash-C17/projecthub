@@ -9,14 +9,14 @@
   "githubRepo": "facebook/docusaurus",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T08:57:31.869Z",
+  "syncedAt": "2026-12-29T10:28:24.887Z",
   "stats": {
     "description": "Easy to maintain open source documentation websites.",
     "language": "TypeScript",
     "stars": 67022,
     "forks": 10166,
-    "openIssuesAndPrs": 486,
-    "openIssuesSampled": 4,
+    "openIssuesAndPrs": 479,
+    "openIssuesSampled": 6,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -24,7 +24,7 @@
     "license": "MIT",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-25T20:38:11Z",
+    "pushedAt": "2026-12-29T10:12:04Z",
     "updatedAt": "2026-12-29T07:45:22Z"
   },
   "issues": [
@@ -81,6 +81,33 @@
       "comments": 0,
       "createdAt": "2026-12-18T18:28:18Z",
       "updatedAt": "2026-12-18T18:43:16Z"
+    },
+    {
+      "number": 8299,
+      "title": "Offline/SSR rendering of Mermaid diagrams",
+      "url": "https://github.com/meta/docusaurus/issues/8299",
+      "author": "matevz",
+      "labels": [
+        "feature"
+      ],
+      "assignees": [],
+      "comments": 5,
+      "createdAt": "2022-11-08T12:01:57Z",
+      "updatedAt": "2026-12-18T13:05:42Z"
+    },
+    {
+      "number": 13324,
+      "title": "Let an Algolia index opt out of contextual search",
+      "url": "https://github.com/meta/docusaurus/issues/13324",
+      "author": "slorber",
+      "labels": [
+        "proposal",
+        "status: needs triage"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-17T17:37:29Z",
+      "updatedAt": "2026-12-17T18:10:06Z"
     }
   ],
   "pullRequests": [
@@ -527,7 +554,7 @@
       "login": "dependabot[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/29110?v=4",
       "profileUrl": "https://github.com/apps/dependabot",
-      "contributions": 420
+      "contributions": 427
     },
     {
       "login": "yangshun",

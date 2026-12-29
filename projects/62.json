@@ -9,14 +9,14 @@
   "githubRepo": "strapi/strapi",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T08:57:36.007Z",
+  "syncedAt": "2026-12-29T10:28:29.720Z",
   "stats": {
     "description": "🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
     "language": "TypeScript",
     "stars": 73670,
     "forks": 9982,
-    "openIssuesAndPrs": 525,
-    "openIssuesSampled": 3,
+    "openIssuesAndPrs": 523,
+    "openIssuesSampled": 4,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 2,
@@ -24,10 +24,28 @@
     "license": "NOASSERTION",
     "defaultBranch": "develop",
     "archived": false,
-    "pushedAt": "2026-12-28T18:55:08Z",
-    "updatedAt": "2026-12-29T08:47:37Z"
+    "pushedAt": "2026-12-29T09:33:18Z",
+    "updatedAt": "2026-12-29T09:50:06Z"
   },
   "issues": [
+    {
+      "number": 27827,
+      "title": "Content-Type Builder saves \"localized\": true for Boolean fields, although the UI has no localization option for them",
+      "url": "https://github.com/strapi/strapi/issues/27827",
+      "author": "teinett",
+      "labels": [
+        "issue: bug",
+        "severity: medium",
+        "source: core:content-type-builder",
+        "status: pending reproduction",
+        "version: 5",
+        "stale"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-09-28T08:35:38Z",
+      "updatedAt": "2026-12-29T09:02:28Z"
+    },
     {
       "number": 29347,
       "title": "Transfer/export progress treats the KB `size` column as bytes; the CLI crashes when a non-local provider's files total under 1 KB",

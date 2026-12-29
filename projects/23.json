@@ -9,23 +9,23 @@
   "githubRepo": "uber/kepler.gl",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T08:57:32.041Z",
+  "syncedAt": "2026-12-29T10:28:25.182Z",
   "stats": {
     "description": "Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets.",
     "language": "TypeScript",
-    "stars": 12178,
-    "forks": 1973,
-    "openIssuesAndPrs": 208,
-    "openIssuesSampled": 28,
-    "openPrsSampled": 7,
+    "stars": 12179,
+    "forks": 1972,
+    "openIssuesAndPrs": 210,
+    "openIssuesSampled": 26,
+    "openPrsSampled": 9,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 4,
     "contributorsCount": 15,
     "license": "MIT",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-29T07:47:52Z",
-    "updatedAt": "2026-12-29T07:29:37Z"
+    "pushedAt": "2026-12-29T09:22:30Z",
+    "updatedAt": "2026-12-29T09:29:17Z"
   },
   "issues": [
     {
@@ -469,40 +469,6 @@
       "comments": 6,
       "createdAt": "2021-09-19T17:22:24Z",
       "updatedAt": "2026-12-04T10:11:38Z"
-    },
-    {
-      "number": 1644,
-      "title": "[Bug][Jupyter Widget] Hexbin fails with EnhancedColumnLayer TypeError",
-      "url": "https://github.com/keplergl/kepler.gl/issues/1644",
-      "author": "miccferr",
-      "labels": [],
-      "assignees": [
-        {
-          "login": "heshan0131",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
-          "profileUrl": "https://github.com/heshan0131"
-        }
-      ],
-      "comments": 22,
-      "createdAt": "2021-10-15T11:29:18Z",
-      "updatedAt": "2026-12-04T10:11:33Z"
-    },
-    {
-      "number": 1655,
-      "title": "Add an option to choose color for dataset",
-      "url": "https://github.com/keplergl/kepler.gl/issues/1655",
-      "author": "Aphanasiy",
-      "labels": [],
-      "assignees": [
-        {
-          "login": "heshan0131",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
-          "profileUrl": "https://github.com/heshan0131"
-        }
-      ],
-      "comments": 0,
-      "createdAt": "2021-11-16T12:54:35Z",
-      "updatedAt": "2026-12-04T10:11:30Z"
     }
   ],
   "pullRequests": [
@@ -575,19 +541,6 @@
       "updatedAt": "2026-12-04T08:13:02Z"
     },
     {
-      "number": 2942,
-      "title": "[chore] DuckDB demo app",
-      "url": "https://github.com/keplergl/kepler.gl/pull/2942",
-      "author": "igorDykhta",
-      "draft": false,
-      "labels": [
-        "DuckDB"
-      ],
-      "assignees": [],
-      "createdAt": "2025-01-27T16:05:52Z",
-      "updatedAt": "2026-12-10T08:28:50Z"
-    },
-    {
       "number": 5097,
       "title": "perf(website): split the bundle and load the demo on demand",
       "url": "https://github.com/keplergl/kepler.gl/pull/5097",
@@ -607,6 +560,59 @@
       ],
       "createdAt": "2026-12-29T05:35:16Z",
       "updatedAt": "2026-12-29T06:16:48Z"
+    },
+    {
+      "number": 5105,
+      "title": "feat(layers): add particle emitter layer",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5105",
+      "author": "igorDykhta",
+      "draft": false,
+      "labels": [
+        "feature",
+        "HOLD"
+      ],
+      "assignees": [
+        {
+          "login": "igorDykhta",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
+          "profileUrl": "https://github.com/igorDykhta"
+        }
+      ],
+      "createdAt": "2026-12-29T09:12:44Z",
+      "updatedAt": "2026-12-29T09:21:48Z"
+    },
+    {
+      "number": 5104,
+      "title": "feat(layers): project layers onto 3D tiles and raster terrain",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5104",
+      "author": "igorDykhta",
+      "draft": false,
+      "labels": [
+        "feature",
+        "HOLD"
+      ],
+      "assignees": [
+        {
+          "login": "igorDykhta",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
+          "profileUrl": "https://github.com/igorDykhta"
+        }
+      ],
+      "createdAt": "2026-12-29T09:11:17Z",
+      "updatedAt": "2026-12-29T09:22:46Z"
+    },
+    {
+      "number": 2942,
+      "title": "[chore] DuckDB demo app",
+      "url": "https://github.com/keplergl/kepler.gl/pull/2942",
+      "author": "igorDykhta",
+      "draft": false,
+      "labels": [
+        "DuckDB"
+      ],
+      "assignees": [],
+      "createdAt": "2025-01-27T16:05:52Z",
+      "updatedAt": "2026-12-29T09:24:19Z"
     }
   ],
   "assignedCoders": [

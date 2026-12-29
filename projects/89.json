@@ -9,25 +9,113 @@
   "githubRepo": "iptv-org/iptv",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T08:57:38.263Z",
+  "syncedAt": "2026-12-29T10:28:32.294Z",
   "stats": {
     "description": "Collection of publicly available IPTV channels from all over the world",
     "language": "TypeScript",
-    "stars": 147922,
+    "stars": 147927,
     "forks": 8828,
-    "openIssuesAndPrs": 106,
-    "openIssuesSampled": 29,
-    "openPrsSampled": 1,
+    "openIssuesAndPrs": 111,
+    "openIssuesSampled": 30,
+    "openPrsSampled": 0,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
     "contributorsCount": 15,
     "license": "Unlicense",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-29T08:57:08Z",
-    "updatedAt": "2026-12-29T08:14:54Z"
+    "pushedAt": "2026-12-29T09:44:40Z",
+    "updatedAt": "2026-12-29T10:17:49Z"
   },
   "issues": [
+    {
+      "number": 64117,
+      "title": "Add: Marosvasarhelyi Radio Romania",
+      "url": "https://github.com/iptv-org/iptv/issues/64117",
+      "author": "ChoPsyer",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T09:12:07Z",
+      "updatedAt": "2026-12-29T09:20:56Z"
+    },
+    {
+      "number": 64120,
+      "title": "Report: MTV 90s SD",
+      "url": "https://github.com/iptv-org/iptv/issues/64120",
+      "author": "ChoPsyer",
+      "labels": [
+        "approved",
+        "streams:remove",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T09:16:59Z",
+      "updatedAt": "2026-12-29T09:20:30Z"
+    },
+    {
+      "number": 64119,
+      "title": "Report: MTV 80s SD",
+      "url": "https://github.com/iptv-org/iptv/issues/64119",
+      "author": "ChoPsyer",
+      "labels": [
+        "approved",
+        "streams:remove",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T09:16:55Z",
+      "updatedAt": "2026-12-29T09:20:29Z"
+    },
+    {
+      "number": 64118,
+      "title": "Report: MTV 00s SD",
+      "url": "https://github.com/iptv-org/iptv/issues/64118",
+      "author": "ChoPsyer",
+      "labels": [
+        "approved",
+        "streams:remove",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T09:16:52Z",
+      "updatedAt": "2026-12-29T09:20:28Z"
+    },
+    {
+      "number": 64116,
+      "title": "Add: ABC Australia",
+      "url": "https://github.com/iptv-org/iptv/issues/64116",
+      "author": "sanadeihu",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T09:07:52Z",
+      "updatedAt": "2026-12-29T09:08:59Z"
+    },
+    {
+      "number": 64115,
+      "title": "Add: ANC",
+      "url": "https://github.com/iptv-org/iptv/issues/64115",
+      "author": "sanadeihu",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T09:00:59Z",
+      "updatedAt": "2026-12-29T09:02:06Z"
+    },
     {
       "number": 64113,
       "title": "Add: HBO Asia SD",
@@ -386,96 +474,9 @@
       "comments": 0,
       "createdAt": "2026-12-28T21:28:38Z",
       "updatedAt": "2026-12-29T08:29:00Z"
-    },
-    {
-      "number": 64001,
-      "title": "Add: BBC One London",
-      "url": "https://github.com/iptv-org/iptv/issues/64001",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T21:24:32Z",
-      "updatedAt": "2026-12-29T08:29:00Z"
-    },
-    {
-      "number": 64000,
-      "title": "Add: BBC Two HD",
-      "url": "https://github.com/iptv-org/iptv/issues/64000",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T21:15:19Z",
-      "updatedAt": "2026-12-29T08:28:59Z"
-    },
-    {
-      "number": 63999,
-      "title": "Add: BBC One London",
-      "url": "https://github.com/iptv-org/iptv/issues/63999",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T21:09:56Z",
-      "updatedAt": "2026-12-29T08:28:58Z"
-    },
-    {
-      "number": 64105,
-      "title": "Report: quang ngai tv",
-      "url": "https://github.com/iptv-org/iptv/issues/64105",
-      "author": "natant888",
-      "labels": [
-        "approved",
-        "streams:remove",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T08:26:16Z",
-      "updatedAt": "2026-12-29T08:28:13Z"
-    },
-    {
-      "number": 64104,
-      "title": "Report: an minh tv",
-      "url": "https://github.com/iptv-org/iptv/issues/64104",
-      "author": "natant888",
-      "labels": [
-        "approved",
-        "streams:remove",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T08:24:52Z",
-      "updatedAt": "2026-12-29T08:28:12Z"
     }
   ],
-  "pullRequests": [
-    {
-      "number": 64114,
-      "title": "Update kw.m3u",
-      "url": "https://github.com/iptv-org/iptv/pull/64114",
-      "author": "CasperMcFadden95",
-      "draft": false,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-12-29T08:57:12Z",
-      "updatedAt": "2026-12-29T08:57:12Z"
-    }
-  ],
+  "pullRequests": [],
   "assignedCoders": [],
   "contributors": [
     {

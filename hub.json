@@ -1,6 +1,6 @@
 {
   "repo": "Akash-C17/projecthub",
-  "syncedAt": "2026-12-29T08:57:41.283Z",
+  "syncedAt": "2026-12-29T10:28:35.598Z",
   "stars": 2,
   "forks": 0,
   "openIssuesCount": 20,
@@ -30,10 +30,16 @@
         "help wanted",
         "good first issue"
       ],
-      "assignees": [],
-      "comments": 0,
+      "assignees": [
+        {
+          "login": "aayush-rajgupta",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/93920835?v=4",
+          "profileUrl": "https://github.com/aayush-rajgupta"
+        }
+      ],
+      "comments": 2,
       "createdAt": "2026-12-29T08:57:13Z",
-      "updatedAt": "2026-12-29T08:57:13Z"
+      "updatedAt": "2026-12-29T10:28:16Z"
     },
     {
       "number": 19,
@@ -295,7 +301,7 @@
       "login": "Akash-C17",
       "avatarUrl": "https://avatars.githubusercontent.com/u/187782785?v=4",
       "profileUrl": "https://github.com/Akash-C17",
-      "contributions": 15
+      "contributions": 16
     }
   ]
 }

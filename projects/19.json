@@ -9,12 +9,12 @@
   "githubRepo": "TryGhost/Ghost",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T08:57:31.733Z",
+  "syncedAt": "2026-12-29T10:28:24.617Z",
   "stats": {
     "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
     "language": "TypeScript",
     "stars": 56108,
-    "forks": 12101,
+    "forks": 12100,
     "openIssuesAndPrs": 403,
     "openIssuesSampled": 10,
     "openPrsSampled": 30,
@@ -24,7 +24,7 @@
     "license": "MIT",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-29T08:27:24Z",
+    "pushedAt": "2026-12-29T09:38:55Z",
     "updatedAt": "2026-12-29T03:44:47Z"
   },
   "issues": [

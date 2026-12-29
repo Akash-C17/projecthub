@@ -9,11 +9,11 @@
   "githubRepo": "tldraw/tldraw",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T08:57:38.488Z",
+  "syncedAt": "2026-12-29T10:28:32.559Z",
   "stats": {
     "description": "Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK.",
     "language": "TypeScript",
-    "stars": 51985,
+    "stars": 51986,
     "forks": 3656,
     "openIssuesAndPrs": 464,
     "openIssuesSampled": 29,
@@ -25,9 +25,20 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-23T17:44:26Z",
-    "updatedAt": "2026-12-29T07:11:26Z"
+    "updatedAt": "2026-12-29T10:12:09Z"
   },
   "issues": [
+    {
+      "number": 11973,
+      "title": "Feature request: make draw stroke smoothing/streamline/thinning configurable via DrawShapeUtil options",
+      "url": "https://github.com/tldraw/tldraw/issues/11973",
+      "author": "imed-ghomari",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-29T09:27:21Z",
+      "updatedAt": "2026-12-29T09:32:55Z"
+    },
     {
       "number": 7893,
       "title": "Add waitForSync method to TLSyncClient",
@@ -389,20 +400,6 @@
       "comments": 0,
       "createdAt": "2026-12-06T18:48:58Z",
       "updatedAt": "2026-12-06T18:48:58Z"
-    },
-    {
-      "number": 11774,
-      "title": "Reduce style and rendering work when zooming large boards",
-      "url": "https://github.com/tldraw/tldraw/issues/11774",
-      "author": "steveruizok",
-      "labels": [
-        "performance",
-        "sdk"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-06T06:24:30Z",
-      "updatedAt": "2026-12-06T06:24:44Z"
     }
   ],
   "pullRequests": [

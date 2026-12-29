@@ -9,14 +9,14 @@
   "githubRepo": "lichess-org/lila",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T08:57:38.309Z",
+  "syncedAt": "2026-12-29T10:28:32.364Z",
   "stats": {
     "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
     "language": "Scala",
-    "stars": 19222,
+    "stars": 19223,
     "forks": 2886,
-    "openIssuesAndPrs": 1337,
-    "openIssuesSampled": 12,
+    "openIssuesAndPrs": 1338,
+    "openIssuesSampled": 9,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -24,10 +24,21 @@
     "license": "AGPL-3.0",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-29T08:52:28Z",
-    "updatedAt": "2026-12-29T04:26:58Z"
+    "pushedAt": "2026-12-29T09:04:39Z",
+    "updatedAt": "2026-12-29T10:12:09Z"
   },
   "issues": [
+    {
+      "number": 22919,
+      "title": "Puzzle Storm results not saving on web-desktop",
+      "url": "https://github.com/lichess-org/lila/issues/22919",
+      "author": "AgnimaGocran",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-25T12:24:57Z",
+      "updatedAt": "2026-12-29T09:47:19Z"
+    },
     {
       "number": 22959,
       "title": "Broadcast database ratings",
@@ -115,50 +126,6 @@
       "comments": 0,
       "createdAt": "2026-12-25T20:44:21Z",
       "updatedAt": "2026-12-25T20:44:21Z"
-    },
-    {
-      "number": 22919,
-      "title": "Puzzle Storm results not saving on web-desktop",
-      "url": "https://github.com/lichess-org/lila/issues/22919",
-      "author": "AgnimaGocran",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-25T12:24:57Z",
-      "updatedAt": "2026-12-25T12:24:57Z"
-    },
-    {
-      "number": 22913,
-      "title": "Stockfish stops working when translating study pages",
-      "url": "https://github.com/lichess-org/lila/issues/22913",
-      "author": "XasevY",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-24T19:01:25Z",
-      "updatedAt": "2026-12-24T19:01:25Z"
-    },
-    {
-      "number": 22911,
-      "title": "Allow comments on individual moves directly on the analysis board",
-      "url": "https://github.com/lichess-org/lila/issues/22911",
-      "author": "dnusegi",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-24T17:01:14Z",
-      "updatedAt": "2026-12-24T17:01:14Z"
-    },
-    {
-      "number": 22854,
-      "title": "Best move arrow persists in Studies across sessions even after analysis is turned off and all annotations is cleared",
-      "url": "https://github.com/lichess-org/lila/issues/22854",
-      "author": "mboedigh",
-      "labels": [],
-      "assignees": [],
-      "comments": 3,
-      "createdAt": "2026-12-17T21:22:43Z",
-      "updatedAt": "2026-12-23T19:35:14Z"
     }
   ],
   "pullRequests": [
@@ -485,30 +452,31 @@
       "updatedAt": "2026-12-14T07:52:08Z"
     },
     {
-      "number": 22816,
-      "title": "Include the entire end date in game search",
-      "url": "https://github.com/lichess-org/lila/pull/22816",
-      "author": "zackmsa777-a11y",
+      "number": 22829,
+      "title": "Add a clickable legend to the profile rating chart",
+      "url": "https://github.com/lichess-org/lila/pull/22829",
+      "author": "aleksakralj",
       "draft": false,
       "labels": [
         "AI"
       ],
       "assignees": [],
-      "createdAt": "2026-12-13T12:51:25Z",
-      "updatedAt": "2026-12-14T07:52:44Z"
+      "createdAt": "2026-12-14T16:50:10Z",
+      "updatedAt": "2026-12-14T21:56:18Z"
     },
     {
-      "number": 22819,
-      "title": "Fix study topic suggestions hidden behind the Manage topics dialog",
-      "url": "https://github.com/lichess-org/lila/pull/22819",
-      "author": "JuanMCanchala",
+      "number": 22805,
+      "title": "Bump mongodb from 6.16.0 to 7.9.0 in /bin",
+      "url": "https://github.com/lichess-org/lila/pull/22805",
+      "author": "dependabot[bot]",
       "draft": false,
       "labels": [
-        "AI"
+        "dependencies",
+        "javascript"
       ],
       "assignees": [],
-      "createdAt": "2026-12-13T16:41:47Z",
-      "updatedAt": "2026-12-14T07:53:12Z"
+      "createdAt": "2026-12-11T20:35:53Z",
+      "updatedAt": "2026-12-15T03:47:12Z"
     }
   ],
   "assignedCoders": [],
@@ -553,7 +521,7 @@
       "login": "Simek",
       "avatarUrl": "https://avatars.githubusercontent.com/u/719641?v=4",
       "profileUrl": "https://github.com/Simek",
-      "contributions": 875
+      "contributions": 877
     },
     {
       "login": "kraktus",
