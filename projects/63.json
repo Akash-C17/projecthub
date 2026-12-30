@@ -9,14 +9,14 @@
   "githubRepo": "hoppscotch/hoppscotch",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T13:56:10.566Z",
+  "syncedAt": "2026-12-30T23:18:54.017Z",
   "stats": {
     "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
     "language": "TypeScript",
-    "stars": 81264,
-    "forks": 6360,
-    "openIssuesAndPrs": 1038,
-    "openIssuesSampled": 3,
+    "stars": 81270,
+    "forks": 6361,
+    "openIssuesAndPrs": 1041,
+    "openIssuesSampled": 6,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 4,
@@ -24,10 +24,49 @@
     "license": "MIT",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-30T09:37:31Z",
-    "updatedAt": "2026-12-30T13:37:26Z"
+    "pushedAt": "2026-12-30T16:53:10Z",
+    "updatedAt": "2026-12-30T21:37:23Z"
   },
   "issues": [
+    {
+      "number": 6989,
+      "title": "[bug]: realtime servers don't work",
+      "url": "https://github.com/hoppscotch/hoppscotch/issues/6989",
+      "author": "JustinWebDev",
+      "labels": [
+        "bug",
+        "need testing"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T15:29:44Z",
+      "updatedAt": "2026-12-30T15:29:44Z"
+    },
+    {
+      "number": 6988,
+      "title": "[bug]: can't create new mock server - disabled",
+      "url": "https://github.com/hoppscotch/hoppscotch/issues/6988",
+      "author": "JustinWebDev",
+      "labels": [
+        "bug",
+        "need testing"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T15:25:29Z",
+      "updatedAt": "2026-12-30T15:25:29Z"
+    },
+    {
+      "number": 6964,
+      "title": "[feature]: Check translation placeholders in pull requests",
+      "url": "https://github.com/hoppscotch/hoppscotch/issues/6964",
+      "author": "orxanmammadov",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-27T07:58:11Z",
+      "updatedAt": "2026-12-30T14:04:53Z"
+    },
     {
       "number": 6985,
       "title": "[bug]: Hawk payload hash is computed over a re-stringified body, so pretty-printed JSON fails validation",

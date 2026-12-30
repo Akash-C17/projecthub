@@ -9,14 +9,14 @@
   "githubRepo": "grafana/grafana",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T13:56:14.379Z",
+  "syncedAt": "2026-12-30T23:18:58.103Z",
   "stats": {
     "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
     "language": "Go",
-    "stars": 78640,
-    "forks": 15137,
-    "openIssuesAndPrs": 3112,
-    "openIssuesSampled": 10,
+    "stars": 78649,
+    "forks": 15144,
+    "openIssuesAndPrs": 3135,
+    "openIssuesSampled": 4,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 4,
@@ -24,71 +24,58 @@
     "license": "AGPL-3.0",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-30T13:55:14Z",
-    "updatedAt": "2026-12-30T13:26:04Z"
+    "pushedAt": "2026-12-30T22:15:26Z",
+    "updatedAt": "2026-12-30T22:46:11Z"
   },
   "issues": [
     {
-      "number": 141360,
-      "title": "Transformations: \"Is between\" leaves out the min and max, but the help says they are included",
-      "url": "https://github.com/grafana/grafana/issues/141360",
-      "author": "CodeGeek04",
+      "number": 141422,
+      "title": "TableNG: Investigate injectable cell renderers to make uPlot optional for embedded tables",
+      "url": "https://github.com/grafana/grafana/issues/141422",
+      "author": "fastfrwrd",
       "labels": [
-        "type/bug",
-        "type/docs",
-        "area/transformations",
-        "automated-triage"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T13:44:22Z",
-      "updatedAt": "2026-12-30T13:47:29Z"
-    },
-    {
-      "number": 141359,
-      "title": "Transformations: \"Sort by\" places empty numbers where 0 would go",
-      "url": "https://github.com/grafana/grafana/issues/141359",
-      "author": "CodeGeek04",
-      "labels": [
-        "type/bug",
-        "area/transformations",
-        "automated-triage"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T13:39:38Z",
-      "updatedAt": "2026-12-30T13:42:43Z"
-    },
-    {
-      "number": 141357,
-      "title": "Table: columns with the same display name all show the last column's values",
-      "url": "https://github.com/grafana/grafana/issues/141357",
-      "author": "CodeGeek04",
-      "labels": [
-        "type/bug",
+        "type/feature-request",
         "area/panel/table",
-        "automated-triage"
+        "needs investigation",
+        "area/grafana/ui",
+        "internal"
       ],
       "assignees": [],
-      "comments": 2,
-      "createdAt": "2026-12-30T12:54:41Z",
-      "updatedAt": "2026-12-30T13:22:26Z"
+      "comments": 0,
+      "createdAt": "2026-12-30T22:27:00Z",
+      "updatedAt": "2026-12-30T22:29:27Z"
     },
     {
-      "number": 132334,
-      "title": "Provisioning Operator loggers cannot be filtered",
-      "url": "https://github.com/grafana/grafana/issues/132334",
-      "author": "tooboredtocode",
+      "number": 141421,
+      "title": "TableNG: Provide lightweight cell inspection and let hosts supply a custom inspector",
+      "url": "https://github.com/grafana/grafana/issues/141421",
+      "author": "fastfrwrd",
       "labels": [
-        "type/bug",
-        "area/provisioning",
-        "area/configuration",
-        "automated-triage"
+        "type/feature-request",
+        "help wanted",
+        "area/panel/table",
+        "area/grafana/ui",
+        "kind/enhancement",
+        "internal"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T22:21:17Z",
+      "updatedAt": "2026-12-30T22:23:45Z"
+    },
+    {
+      "number": 141386,
+      "title": "Dashboards: Increase the pointer target for More save options in dashboard settings",
+      "url": "https://github.com/grafana/grafana/issues/141386",
+      "author": "fastfrwrd",
+      "labels": [
+        "type/accessibility",
+        "internal"
       ],
       "assignees": [],
       "comments": 1,
-      "createdAt": "2026-09-10T22:50:20Z",
-      "updatedAt": "2026-12-30T13:17:55Z"
+      "createdAt": "2026-12-30T17:15:16Z",
+      "updatedAt": "2026-12-30T21:15:50Z"
     },
     {
       "number": 112165,
@@ -101,87 +88,7 @@
       "assignees": [],
       "comments": 0,
       "createdAt": "2025-10-08T12:06:10Z",
-      "updatedAt": "2026-12-30T11:38:26Z"
-    },
-    {
-      "number": 96006,
-      "title": "Alert list panel: Can not select two or more variables",
-      "url": "https://github.com/grafana/grafana/issues/96006",
-      "author": "Damian92666",
-      "labels": [
-        "type/bug",
-        "area/alerting",
-        "area/panel/alertlist",
-        "automated-triage",
-        "area/dashboard/variable"
-      ],
-      "assignees": [],
-      "comments": 5,
-      "createdAt": "2024-11-07T07:21:22Z",
-      "updatedAt": "2026-12-30T08:06:02Z"
-    },
-    {
-      "number": 140454,
-      "title": "Stat refresh: Horizontal rows clip values and units",
-      "url": "https://github.com/grafana/grafana/issues/140454",
-      "author": "fastfrwrd",
-      "labels": [
-        "type/bug",
-        "help wanted",
-        "area/panel/stat",
-        "internal"
-      ],
-      "assignees": [],
-      "comments": 4,
-      "createdAt": "2026-12-14T22:17:01Z",
-      "updatedAt": "2026-12-30T07:00:58Z"
-    },
-    {
-      "number": 141340,
-      "title": "Plugins: Memory at rest nearly doubled since 13.1, because every bundled data source plugin starts with the server",
-      "url": "https://github.com/grafana/grafana/issues/141340",
-      "author": "XJOC",
-      "labels": [
-        "area/plugins",
-        "type/performance",
-        "type/regression",
-        "automated-triage"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T06:54:13Z",
-      "updatedAt": "2026-12-30T06:57:19Z"
-    },
-    {
-      "number": 115724,
-      "title": "Grafana Database password encryption ",
-      "url": "https://github.com/grafana/grafana/issues/115724",
-      "author": "kadiveti",
-      "labels": [
-        "type/feature-request",
-        "area/security",
-        "area/backend/db",
-        "stale",
-        "area/configuration",
-        "automated-triage"
-      ],
-      "assignees": [],
-      "comments": 2,
-      "createdAt": "2025-12-29T12:49:18Z",
-      "updatedAt": "2026-12-30T06:20:58Z"
-    },
-    {
-      "number": 129619,
-      "title": "Query Editor: Tidy-up for the scroll pin — missing tests, dead code, stale docs",
-      "url": "https://github.com/grafana/grafana/issues/129619",
-      "author": "nicwestvold",
-      "labels": [
-        "internal"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-07-29T21:25:48Z",
-      "updatedAt": "2026-12-30T05:20:34Z"
+      "updatedAt": "2026-12-30T20:38:19Z"
     }
   ],
   "pullRequests": [

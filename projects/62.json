@@ -9,14 +9,14 @@
   "githubRepo": "strapi/strapi",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T13:56:10.507Z",
+  "syncedAt": "2026-12-30T23:18:53.948Z",
   "stats": {
     "description": "🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
     "language": "TypeScript",
-    "stars": 73661,
+    "stars": 73660,
     "forks": 9976,
-    "openIssuesAndPrs": 529,
-    "openIssuesSampled": 2,
+    "openIssuesAndPrs": 530,
+    "openIssuesSampled": 3,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 2,
@@ -24,10 +24,29 @@
     "license": "NOASSERTION",
     "defaultBranch": "develop",
     "archived": false,
-    "pushedAt": "2026-12-30T10:12:24Z",
-    "updatedAt": "2026-12-30T13:18:12Z"
+    "pushedAt": "2026-12-30T16:43:32Z",
+    "updatedAt": "2026-12-30T19:02:40Z"
   },
   "issues": [
+    {
+      "number": 27691,
+      "title": "Relation moved to the first visible row is saved at the start of the list when earlier relations are behind \"Load More\"",
+      "url": "https://github.com/strapi/strapi/issues/27691",
+      "author": "raulbalestra",
+      "labels": [
+        "issue: bug",
+        "severity: high",
+        "status: confirmed",
+        "source: core:content-manager",
+        "flag: EE",
+        "version: 5",
+        "scope:relations"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-09-16T18:14:58Z",
+      "updatedAt": "2026-12-30T18:18:38Z"
+    },
     {
       "number": 29361,
       "title": "Data transfer keeps resending after the WebSocket closes",
@@ -382,17 +401,6 @@
       "updatedAt": "2026-12-22T09:47:55Z"
     },
     {
-      "number": 29208,
-      "title": "fix(content-manager): keep the populate of single type lookups",
-      "url": "https://github.com/strapi/strapi/pull/29208",
-      "author": "hood",
-      "draft": false,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-12-16T18:59:29Z",
-      "updatedAt": "2026-12-22T09:47:55Z"
-    },
-    {
       "number": 29209,
       "title": "enhancement(strapi): load cloud commands only when they can run",
       "url": "https://github.com/strapi/strapi/pull/29209",
@@ -460,6 +468,19 @@
       "labels": [],
       "assignees": [],
       "createdAt": "2026-12-17T08:06:47Z",
+      "updatedAt": "2026-12-22T09:47:55Z"
+    },
+    {
+      "number": 29241,
+      "title": "fix(admin): stop /admin/init refetch loop when the server is unreachable",
+      "url": "https://github.com/strapi/strapi/pull/29241",
+      "author": "jb3rndt",
+      "draft": false,
+      "labels": [
+        "community"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-17T22:11:59Z",
       "updatedAt": "2026-12-22T09:47:55Z"
     }
   ],

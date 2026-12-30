@@ -9,14 +9,14 @@
   "githubRepo": "invoiceninja/invoiceninja",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T13:56:08.507Z",
+  "syncedAt": "2026-12-30T23:18:51.771Z",
   "stats": {
     "description": "A source-available invoice, quote, project and time-tracking app built with Laravel",
     "language": "PHP",
-    "stars": 10832,
-    "forks": 2900,
-    "openIssuesAndPrs": 251,
-    "openIssuesSampled": 8,
+    "stars": 10833,
+    "forks": 2899,
+    "openIssuesAndPrs": 253,
+    "openIssuesSampled": 9,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 1,
@@ -25,9 +25,31 @@
     "defaultBranch": "v5-stable",
     "archived": false,
     "pushedAt": "2026-12-29T14:51:35Z",
-    "updatedAt": "2026-12-29T22:10:39Z"
+    "updatedAt": "2026-12-30T19:02:33Z"
   },
   "issues": [
+    {
+      "number": 13671,
+      "title": "snappdf download fails on Linux: https://pdf.invoicing.co/ungoogled.tar returns 404",
+      "url": "https://github.com/invoiceninja/invoiceninja/issues/13671",
+      "author": "Contributolo",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T15:07:08Z",
+      "updatedAt": "2026-12-30T15:07:08Z"
+    },
+    {
+      "number": 13668,
+      "title": "Attachments larger than 3 MB are silently dropped from merged PDFs (quotes/invoices): no error, no warning, no log entry",
+      "url": "https://github.com/invoiceninja/invoiceninja/issues/13668",
+      "author": "rephlex",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T14:02:22Z",
+      "updatedAt": "2026-12-30T14:02:22Z"
+    },
     {
       "number": 13621,
       "title": "Refunding a payment on a cancelled invoice reopens it with a balance due",
@@ -120,19 +142,6 @@
       "comments": 3,
       "createdAt": "2018-06-02T23:54:01Z",
       "updatedAt": "2026-12-08T12:16:50Z"
-    },
-    {
-      "number": 13557,
-      "title": "Quote reminder next_send_date adds timezone offset twice (UpdateReminder)",
-      "url": "https://github.com/invoiceninja/invoiceninja/issues/13557",
-      "author": "SgnDvn90",
-      "labels": [
-        "bug"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-04T20:58:11Z",
-      "updatedAt": "2026-12-08T00:21:27Z"
     }
   ],
   "pullRequests": [

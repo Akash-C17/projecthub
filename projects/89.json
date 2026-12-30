@@ -9,38 +9,296 @@
   "githubRepo": "iptv-org/iptv",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T13:56:12.660Z",
+  "syncedAt": "2026-12-30T23:18:56.409Z",
   "stats": {
     "description": "Collection of publicly available IPTV channels from all over the world",
     "language": "TypeScript",
-    "stars": 148000,
-    "forks": 8832,
-    "openIssuesAndPrs": 6,
-    "openIssuesSampled": 5,
-    "openPrsSampled": 0,
+    "stars": 148047,
+    "forks": 8836,
+    "openIssuesAndPrs": 43,
+    "openIssuesSampled": 28,
+    "openPrsSampled": 2,
     "goodFirstIssueCount": 0,
-    "assignedCodersCount": 0,
+    "assignedCodersCount": 1,
     "contributorsCount": 15,
     "license": "Unlicense",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-30T12:14:02Z",
-    "updatedAt": "2026-12-30T13:49:25Z"
+    "pushedAt": "2026-12-30T14:56:06Z",
+    "updatedAt": "2026-12-30T23:05:34Z"
   },
   "issues": [
     {
-      "number": 64326,
-      "title": "Add: True Crime",
-      "url": "https://github.com/iptv-org/iptv/issues/64326",
-      "author": "sanadeihu",
+      "number": 64380,
+      "title": "Add: beIN 4K UHD",
+      "url": "https://github.com/iptv-org/iptv/issues/64380",
+      "author": "nono90hz-del",
       "labels": [
         "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
+      "createdAt": "2026-12-30T23:06:22Z",
+      "updatedAt": "2026-12-30T23:06:48Z"
+    },
+    {
+      "number": 64379,
+      "title": "Report: Match4 SD",
+      "url": "https://github.com/iptv-org/iptv/issues/64379",
+      "author": "dangermind1-ai",
+      "labels": [
+        "streams:remove",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T22:54:18Z",
+      "updatedAt": "2026-12-30T22:54:52Z"
+    },
+    {
+      "number": 64378,
+      "title": "Report: Match4 SD",
+      "url": "https://github.com/iptv-org/iptv/issues/64378",
+      "author": "dangermind1-ai",
+      "labels": [
+        "streams:remove",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T22:54:03Z",
+      "updatedAt": "2026-12-30T22:54:43Z"
+    },
+    {
+      "number": 64375,
+      "title": "Add: Sky Sports Main Event (Ireland) HD",
+      "url": "https://github.com/iptv-org/iptv/issues/64375",
+      "author": "baxterbev",
+      "labels": [
+        "streams:add",
+        "rejected:broken_link",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T22:14:07Z",
+      "updatedAt": "2026-12-30T22:45:59Z"
+    },
+    {
+      "number": 64369,
+      "title": "Add: NHK BS",
+      "url": "https://github.com/iptv-org/iptv/issues/64369",
+      "author": "sanadeihu",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-30T20:50:36Z",
+      "updatedAt": "2026-12-30T22:42:28Z"
+    },
+    {
+      "number": 64368,
+      "title": "Add: Nicktoons Adria SD",
+      "url": "https://github.com/iptv-org/iptv/issues/64368",
+      "author": "kosinskialex411-debug",
+      "labels": [
+        "streams:add",
+        "rejected:stream_freezes",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T20:49:28Z",
+      "updatedAt": "2026-12-30T22:38:24Z"
+    },
+    {
+      "number": 64367,
+      "title": "Add: Nick Jr. (Serbia) SD",
+      "url": "https://github.com/iptv-org/iptv/issues/64367",
+      "author": "kosinskialex411-debug",
+      "labels": [
+        "streams:add",
+        "rejected:stream_freezes",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T20:48:43Z",
+      "updatedAt": "2026-12-30T22:38:02Z"
+    },
+    {
+      "number": 64366,
+      "title": "Add: Nickelodeon (Serbia) SD",
+      "url": "https://github.com/iptv-org/iptv/issues/64366",
+      "author": "kosinskialex411-debug",
+      "labels": [
+        "streams:add",
+        "rejected:stream_freezes",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T20:47:59Z",
+      "updatedAt": "2026-12-30T22:36:28Z"
+    },
+    {
+      "number": 64365,
+      "title": "Add: JimJam Europe SD",
+      "url": "https://github.com/iptv-org/iptv/issues/64365",
+      "author": "kosinskialex411-debug",
+      "labels": [
+        "streams:add",
+        "rejected:stream_freezes",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T20:47:18Z",
+      "updatedAt": "2026-12-30T22:35:26Z"
+    },
+    {
+      "number": 64359,
+      "title": "Report: CP24 is dead",
+      "url": "https://github.com/iptv-org/iptv/issues/64359",
+      "author": "mahmedjilani",
+      "labels": [
+        "approved",
+        "streams:remove",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T20:24:09Z",
+      "updatedAt": "2026-12-30T22:30:02Z"
+    },
+    {
+      "number": 64355,
+      "title": "Add: Discovery Science Europe UK",
+      "url": "https://github.com/iptv-org/iptv/issues/64355",
+      "author": "kosinskialex411-debug",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T20:16:44Z",
+      "updatedAt": "2026-12-30T22:29:13Z"
+    },
+    {
+      "number": 64354,
+      "title": "Add: LooLoo Kids TV SD",
+      "url": "https://github.com/iptv-org/iptv/issues/64354",
+      "author": "kosinskialex411-debug",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T20:03:08Z",
+      "updatedAt": "2026-12-30T22:27:38Z"
+    },
+    {
+      "number": 64352,
+      "title": "Add: Discovery Science Latin America Brazil",
+      "url": "https://github.com/iptv-org/iptv/issues/64352",
+      "author": "benmoussariadh02-cmyk",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T18:47:46Z",
+      "updatedAt": "2026-12-30T22:27:01Z"
+    },
+    {
+      "number": 64351,
+      "title": "Add: OneFM SD",
+      "url": "https://github.com/iptv-org/iptv/issues/64351",
+      "author": "benmoussariadh02-cmyk",
+      "labels": [
+        "rejected:audio_only",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T18:41:52Z",
+      "updatedAt": "2026-12-30T22:26:26Z"
+    },
+    {
+      "number": 64350,
+      "title": "Add: One TV (Lebanon) SD",
+      "url": "https://github.com/iptv-org/iptv/issues/64350",
+      "author": "benmoussariadh02-cmyk",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T18:41:49Z",
+      "updatedAt": "2026-12-30T22:25:12Z"
+    },
+    {
+      "number": 64349,
+      "title": "Add: mfm HD",
+      "url": "https://github.com/iptv-org/iptv/issues/64349",
+      "author": "benmoussariadh02-cmyk",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T18:41:46Z",
+      "updatedAt": "2026-12-30T22:24:23Z"
+    },
+    {
+      "number": 64348,
+      "title": "Add: Discovery Turbo Latin America Brazil",
+      "url": "https://github.com/iptv-org/iptv/issues/64348",
+      "author": "lilfrankyboy18-rgb",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T18:39:19Z",
+      "updatedAt": "2026-12-30T22:23:36Z"
+    },
+    {
+      "number": 64326,
+      "title": "Add: True Crime",
+      "url": "https://github.com/iptv-org/iptv/issues/64326",
+      "author": "sanadeihu",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [
+        {
+          "login": "Pecaquito",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/130863604?v=4",
+          "profileUrl": "https://github.com/Pecaquito"
+        }
+      ],
+      "comments": 0,
       "createdAt": "2026-12-30T13:46:58Z",
-      "updatedAt": "2026-12-30T13:47:29Z"
+      "updatedAt": "2026-12-30T22:21:59Z"
     },
     {
       "number": 64325,
@@ -48,27 +306,20 @@
       "url": "https://github.com/iptv-org/iptv/issues/64325",
       "author": "sanadeihu",
       "labels": [
+        "approved",
         "streams:add",
         "check:passed"
       ],
-      "assignees": [],
+      "assignees": [
+        {
+          "login": "Pecaquito",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/130863604?v=4",
+          "profileUrl": "https://github.com/Pecaquito"
+        }
+      ],
       "comments": 0,
       "createdAt": "2026-12-30T12:13:24Z",
-      "updatedAt": "2026-12-30T12:13:56Z"
-    },
-    {
-      "number": 64324,
-      "title": "Add: Canal+ Classics",
-      "url": "https://github.com/iptv-org/iptv/issues/64324",
-      "author": "sanadeihu",
-      "labels": [
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T12:11:53Z",
-      "updatedAt": "2026-12-30T12:12:43Z"
+      "updatedAt": "2026-12-30T22:21:48Z"
     },
     {
       "number": 64323,
@@ -76,13 +327,41 @@
       "url": "https://github.com/iptv-org/iptv/issues/64323",
       "author": "sanadeihu",
       "labels": [
+        "approved",
         "streams:add",
         "check:passed"
       ],
-      "assignees": [],
+      "assignees": [
+        {
+          "login": "Pecaquito",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/130863604?v=4",
+          "profileUrl": "https://github.com/Pecaquito"
+        }
+      ],
       "comments": 0,
       "createdAt": "2026-12-30T12:10:17Z",
-      "updatedAt": "2026-12-30T12:10:51Z"
+      "updatedAt": "2026-12-30T22:21:37Z"
+    },
+    {
+      "number": 64324,
+      "title": "Add: Canal+ Classics",
+      "url": "https://github.com/iptv-org/iptv/issues/64324",
+      "author": "sanadeihu",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [
+        {
+          "login": "Pecaquito",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/130863604?v=4",
+          "profileUrl": "https://github.com/Pecaquito"
+        }
+      ],
+      "comments": 0,
+      "createdAt": "2026-12-30T12:11:53Z",
+      "updatedAt": "2026-12-30T22:20:48Z"
     },
     {
       "number": 64322,
@@ -90,17 +369,139 @@
       "url": "https://github.com/iptv-org/iptv/issues/64322",
       "author": "sanadeihu",
       "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [
+        {
+          "login": "Pecaquito",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/130863604?v=4",
+          "profileUrl": "https://github.com/Pecaquito"
+        }
+      ],
+      "comments": 0,
+      "createdAt": "2026-12-30T12:08:10Z",
+      "updatedAt": "2026-12-30T22:20:23Z"
+    },
+    {
+      "number": 64371,
+      "title": "Add: TVEi Asia",
+      "url": "https://github.com/iptv-org/iptv/issues/64371",
+      "author": "sanadeihu",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 7,
+      "createdAt": "2026-12-30T20:53:56Z",
+      "updatedAt": "2026-12-30T21:52:09Z"
+    },
+    {
+      "number": 64370,
+      "title": "Add: CineMo",
+      "url": "https://github.com/iptv-org/iptv/issues/64370",
+      "author": "sanadeihu",
+      "labels": [
         "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
-      "createdAt": "2026-12-30T12:08:10Z",
-      "updatedAt": "2026-12-30T12:08:43Z"
+      "createdAt": "2026-12-30T20:52:44Z",
+      "updatedAt": "2026-12-30T20:53:17Z"
+    },
+    {
+      "number": 64364,
+      "title": "Add: The Morning Show TV",
+      "url": "https://github.com/iptv-org/iptv/issues/64364",
+      "author": "MarkCiliaVincenti",
+      "labels": [
+        "approved",
+        "streams:add"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-30T20:38:57Z",
+      "updatedAt": "2026-12-30T20:40:06Z"
+    },
+    {
+      "number": 64363,
+      "title": "Add: Fuji",
+      "url": "https://github.com/iptv-org/iptv/issues/64363",
+      "author": "sanadeihu",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T20:38:33Z",
+      "updatedAt": "2026-12-30T20:39:01Z"
+    },
+    {
+      "number": 64353,
+      "title": "Report: Film Mania Romania",
+      "url": "https://github.com/iptv-org/iptv/issues/64353",
+      "author": "ChoPsyer",
+      "labels": [
+        "approved",
+        "streams:remove",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T19:16:30Z",
+      "updatedAt": "2026-12-30T20:04:35Z"
+    },
+    {
+      "number": 64346,
+      "title": "Add: ZikaTV",
+      "url": "https://github.com/iptv-org/iptv/issues/64346",
+      "author": "zikamansle",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 7,
+      "createdAt": "2026-12-30T18:13:58Z",
+      "updatedAt": "2026-12-30T19:29:56Z"
     }
   ],
-  "pullRequests": [],
-  "assignedCoders": [],
+  "pullRequests": [
+    {
+      "number": 64361,
+      "title": "Fix 13 misassigned US Big-4 affiliate stream IDs",
+      "url": "https://github.com/iptv-org/iptv/pull/64361",
+      "author": "chhamilton",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-30T20:29:02Z",
+      "updatedAt": "2026-12-30T22:02:06Z"
+    },
+    {
+      "number": 64376,
+      "title": "Update us_firetv.m3u and us_pluto.m3u",
+      "url": "https://github.com/iptv-org/iptv/pull/64376",
+      "author": "chhamilton",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-30T22:19:58Z",
+      "updatedAt": "2026-12-30T22:19:58Z"
+    }
+  ],
+  "assignedCoders": [
+    {
+      "login": "Pecaquito",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/130863604?v=4",
+      "profileUrl": "https://github.com/Pecaquito"
+    }
+  ],
   "contributors": [
     {
       "login": "freearhey",

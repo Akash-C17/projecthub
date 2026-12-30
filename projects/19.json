@@ -9,11 +9,11 @@
   "githubRepo": "TryGhost/Ghost",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T13:56:06.357Z",
+  "syncedAt": "2026-12-30T23:18:49.274Z",
   "stats": {
     "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
     "language": "TypeScript",
-    "stars": 56112,
+    "stars": 56113,
     "forks": 12106,
     "openIssuesAndPrs": 409,
     "openIssuesSampled": 9,
@@ -25,9 +25,46 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-30T06:04:17Z",
-    "updatedAt": "2026-12-30T13:50:30Z"
+    "updatedAt": "2026-12-30T22:06:24Z"
   },
   "issues": [
+    {
+      "number": 32481,
+      "title": "ActivityPub API returns 401 JWKS_MISSING despite valid JWT and accessible JWKS endpoint",
+      "url": "https://github.com/TryGhost/Ghost/issues/32481",
+      "author": "yannickcof",
+      "labels": [
+        "needs:triage"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-11-02T21:07:45Z",
+      "updatedAt": "2026-12-30T22:33:12Z"
+    },
+    {
+      "number": 28155,
+      "title": "Dependency Dashboard",
+      "url": "https://github.com/TryGhost/Ghost/issues/28155",
+      "author": "tryghost-renovate[bot]",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-05-26T19:16:48Z",
+      "updatedAt": "2026-12-30T14:23:47Z"
+    },
+    {
+      "number": 34426,
+      "title": "MySQL group replication - ER_BEFORE_DML_VALIDATION_ERROR",
+      "url": "https://github.com/TryGhost/Ghost/issues/34426",
+      "author": "lejeczek",
+      "labels": [
+        "needs:triage"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-28T09:54:36Z",
+      "updatedAt": "2026-12-30T14:09:26Z"
+    },
     {
       "number": 34441,
       "title": "Portal opening animation can misalign password-manager icons",
@@ -40,17 +77,6 @@
       "comments": 0,
       "createdAt": "2026-12-30T08:53:48Z",
       "updatedAt": "2026-12-30T08:54:02Z"
-    },
-    {
-      "number": 28155,
-      "title": "Dependency Dashboard",
-      "url": "https://github.com/TryGhost/Ghost/issues/28155",
-      "author": "tryghost-renovate[bot]",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-05-26T19:16:48Z",
-      "updatedAt": "2026-12-30T02:53:56Z"
     },
     {
       "number": 34436,
@@ -77,19 +103,6 @@
       "comments": 1,
       "createdAt": "2026-12-26T11:28:57Z",
       "updatedAt": "2026-12-29T15:19:44Z"
-    },
-    {
-      "number": 34426,
-      "title": "MySQL group replication - ER_BEFORE_DML_VALIDATION_ERROR",
-      "url": "https://github.com/TryGhost/Ghost/issues/34426",
-      "author": "lejeczek",
-      "labels": [
-        "needs:triage"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T09:54:36Z",
-      "updatedAt": "2026-12-28T09:55:04Z"
     },
     {
       "number": 34425,
@@ -129,19 +142,6 @@
       "comments": 2,
       "createdAt": "2026-12-26T11:29:15Z",
       "updatedAt": "2026-12-27T12:06:02Z"
-    },
-    {
-      "number": 34397,
-      "title": "Complimentary subscription picked to end on 31 December shows 1 January",
-      "url": "https://github.com/TryGhost/Ghost/issues/34397",
-      "author": "liywjl",
-      "labels": [
-        "needs:triage"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-26T15:44:13Z",
-      "updatedAt": "2026-12-27T00:47:28Z"
     }
   ],
   "pullRequests": [

@@ -9,14 +9,14 @@
   "githubRepo": "facebook/docusaurus",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T13:56:06.495Z",
+  "syncedAt": "2026-12-30T23:18:49.456Z",
   "stats": {
     "description": "Easy to maintain open source documentation websites.",
     "language": "TypeScript",
-    "stars": 67025,
+    "stars": 67029,
     "forks": 10168,
-    "openIssuesAndPrs": 481,
-    "openIssuesSampled": 9,
+    "openIssuesAndPrs": 484,
+    "openIssuesSampled": 7,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -24,8 +24,8 @@
     "license": "MIT",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-30T13:51:19Z",
-    "updatedAt": "2026-12-30T13:45:21Z"
+    "pushedAt": "2026-12-30T20:15:03Z",
+    "updatedAt": "2026-12-30T22:52:03Z"
   },
   "issues": [
     {
@@ -121,32 +121,6 @@
       "comments": 21,
       "createdAt": "2026-02-06T16:12:47Z",
       "updatedAt": "2026-12-29T10:42:37Z"
-    },
-    {
-      "number": 13231,
-      "title": "Update notifier: suggest updates to canary users, add unit tests",
-      "url": "https://github.com/meta/docusaurus/issues/13231",
-      "author": "slorber",
-      "labels": [
-        "proposal"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-04T12:01:30Z",
-      "updatedAt": "2026-12-20T13:26:53Z"
-    },
-    {
-      "number": 13271,
-      "title": "Canary versions: use a pattern that sorts correctly past 10000 commits",
-      "url": "https://github.com/meta/docusaurus/issues/13271",
-      "author": "slorber",
-      "labels": [
-        "proposal"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-10T18:56:35Z",
-      "updatedAt": "2026-12-20T13:26:24Z"
     }
   ],
   "pullRequests": [
@@ -569,7 +543,7 @@
       "login": "slorber",
       "avatarUrl": "https://avatars.githubusercontent.com/u/749374?v=4",
       "profileUrl": "https://github.com/slorber",
-      "contributions": 1678
+      "contributions": 1688
     },
     {
       "login": "lex111",

@@ -9,60 +9,69 @@
   "githubRepo": "metabase/metabase",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T13:56:13.100Z",
+  "syncedAt": "2026-12-30T23:18:56.849Z",
   "stats": {
     "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
     "language": "Clojure",
-    "stars": 51184,
-    "forks": 7180,
-    "openIssuesAndPrs": 4821,
-    "openIssuesSampled": 2,
+    "stars": 51187,
+    "forks": 7181,
+    "openIssuesAndPrs": 4845,
+    "openIssuesSampled": 3,
     "openPrsSampled": 30,
-    "goodFirstIssueCount": 1,
+    "goodFirstIssueCount": 0,
     "assignedCodersCount": 9,
     "contributorsCount": 15,
     "license": "NOASSERTION",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-30T13:44:48Z",
-    "updatedAt": "2026-12-30T12:50:56Z"
+    "pushedAt": "2026-12-30T23:01:43Z",
+    "updatedAt": "2026-12-30T21:33:26Z"
   },
   "issues": [
     {
-      "number": 85210,
-      "title": "Slack channel list dropdown is horizontally scrollable",
-      "url": "https://github.com/metabase/metabase/issues/85210",
-      "author": "kamilmielnik",
+      "number": 91519,
+      "title": "Make steps clear and path easy to add Git integration to an instance that already has content",
+      "url": "https://github.com/metabase/metabase/issues/91519",
+      "author": "likeshumidity",
       "labels": [
-        "Type:Bug",
         "Priority:P3",
-        ".Frontend",
-        ".Needs Triage",
-        "good first issue",
-        ".Team/Gadget",
-        "Claude:Skip"
-      ],
-      "assignees": [],
-      "comments": 2,
-      "createdAt": "2026-10-22T09:31:05Z",
-      "updatedAt": "2026-12-30T12:53:23Z"
-    },
-    {
-      "number": 91373,
-      "title": "Dashboard downloads lose custom column names in v66 for dashboards imported by serialization in v64 or earlier",
-      "url": "https://github.com/metabase/metabase/issues/91373",
-      "author": "zbodi74",
-      "labels": [
-        "Type:Bug",
-        "Priority:P1",
-        ".Needs Triage",
-        ".Escalation",
-        "platform/p1-fix"
+        "Type:New Feature",
+        ".Needs Triage"
       ],
       "assignees": [],
       "comments": 1,
-      "createdAt": "2026-12-29T12:27:43Z",
-      "updatedAt": "2026-12-30T11:11:45Z"
+      "createdAt": "2026-12-30T22:06:16Z",
+      "updatedAt": "2026-12-30T22:09:53Z"
+    },
+    {
+      "number": 91518,
+      "title": "Remote Sync worktrees: switch worktrees from the main app, not only from Data Studio",
+      "url": "https://github.com/metabase/metabase/issues/91518",
+      "author": "likeshumidity",
+      "labels": [
+        "Priority:P3",
+        "Type:New Feature",
+        ".Needs Triage",
+        ".Team/UXWest"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-30T21:36:36Z",
+      "updatedAt": "2026-12-30T21:37:09Z"
+    },
+    {
+      "number": 31168,
+      "title": "Share chart straight from dashboard",
+      "url": "https://github.com/metabase/metabase/issues/31168",
+      "author": "ignacio-mb",
+      "labels": [
+        "Reporting/Dashboards",
+        "Type:New Feature"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2023-05-30T19:10:16Z",
+      "updatedAt": "2026-12-30T21:10:17Z"
     }
   ],
   "pullRequests": [
@@ -705,7 +714,7 @@
       "login": "alxnddr",
       "avatarUrl": "https://avatars.githubusercontent.com/u/14301985?v=4",
       "profileUrl": "https://github.com/alxnddr",
-      "contributions": 801
+      "contributions": 802
     },
     {
       "login": "kulyk",

@@ -9,14 +9,14 @@
   "githubRepo": "apache/superset",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T13:56:10.567Z",
+  "syncedAt": "2026-12-30T23:18:54.052Z",
   "stats": {
     "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
     "language": "Python",
-    "stars": 76156,
+    "stars": 76159,
     "forks": 18777,
-    "openIssuesAndPrs": 590,
-    "openIssuesSampled": 2,
+    "openIssuesAndPrs": 451,
+    "openIssuesSampled": 0,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -24,37 +24,10 @@
     "license": "Apache-2.0",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-30T13:19:05Z",
-    "updatedAt": "2026-12-30T13:41:05Z"
+    "pushedAt": "2026-12-30T23:18:29Z",
+    "updatedAt": "2026-12-30T21:08:03Z"
   },
-  "issues": [
-    {
-      "number": 48996,
-      "title": "fix(dashboard): copied dashboard's annotation layers still point at the original charts when slices are duplicated",
-      "url": "https://github.com/apache/superset/issues/48996",
-      "author": "Naman-Katiyar",
-      "labels": [
-        "#bug"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T13:22:52Z",
-      "updatedAt": "2026-12-30T13:22:52Z"
-    },
-    {
-      "number": 48989,
-      "title": "[Bug] Pivot Table Sample Variance/Standard Deviation exports drop rows whose cell has one value plus NULLs",
-      "url": "https://github.com/apache/superset/issues/48989",
-      "author": "Naman-Katiyar",
-      "labels": [
-        "#bug"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-30T09:46:37Z",
-      "updatedAt": "2026-12-30T13:22:38Z"
-    }
-  ],
+  "issues": [],
   "pullRequests": [
     {
       "number": 35613,
@@ -345,25 +318,6 @@
       "updatedAt": "2026-12-18T23:11:28Z"
     },
     {
-      "number": 39236,
-      "title": "fix(a11y): WCAG 1.4.5 — opt-in SVG rendering for ECharts behind ACCESSIBLE_CHART_RENDERING",
-      "url": "https://github.com/apache/superset/pull/39236",
-      "author": "Aitema-gmbh",
-      "draft": false,
-      "labels": [
-        "size/M",
-        "change:frontend",
-        "design:accessibility",
-        "doc",
-        "plugins",
-        "packages",
-        "hold:audit-config"
-      ],
-      "assignees": [],
-      "createdAt": "2026-04-09T19:02:22Z",
-      "updatedAt": "2026-12-20T18:05:13Z"
-    },
-    {
       "number": 46491,
       "title": "fix(chart-data): roll back db.session after SQLAlchemyError in ChartDataCommand",
       "url": "https://github.com/apache/superset/pull/46491",
@@ -507,21 +461,6 @@
       "updatedAt": "2026-12-22T06:23:03Z"
     },
     {
-      "number": 46047,
-      "title": "fix(security): grant Explore access through dashboard RBAC",
-      "url": "https://github.com/apache/superset/pull/46047",
-      "author": "Raman-Katiyar",
-      "draft": false,
-      "labels": [
-        "size/XXL",
-        "api",
-        "doc"
-      ],
-      "assignees": [],
-      "createdAt": "2026-11-05T22:48:59Z",
-      "updatedAt": "2026-12-22T08:42:28Z"
-    },
-    {
       "number": 46346,
       "title": "feat(ci): read the informational path labels from the wiki",
       "url": "https://github.com/apache/superset/pull/46346",
@@ -553,6 +492,38 @@
       "assignees": [],
       "createdAt": "2026-12-09T02:12:22Z",
       "updatedAt": "2026-12-22T17:46:00Z"
+    },
+    {
+      "number": 47835,
+      "title": "fix(sqllab): don't duplicate persisted tabs from a stale local cache",
+      "url": "https://github.com/apache/superset/pull/47835",
+      "author": "kgabryje",
+      "draft": true,
+      "labels": [
+        "size/L",
+        "packages",
+        "review:draft"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-18T17:42:50Z",
+      "updatedAt": "2026-12-22T18:38:36Z"
+    },
+    {
+      "number": 48317,
+      "title": "chore(ci): drop CODEOWNERS now that hold:audit-* labels gate the same paths",
+      "url": "https://github.com/apache/superset/pull/48317",
+      "author": "rusackas",
+      "draft": true,
+      "labels": [
+        "size/M",
+        "github_actions",
+        "review:draft",
+        "hold:audit-gha",
+        "hold:audit-asf-yaml"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-21T19:17:50Z",
+      "updatedAt": "2026-12-22T18:38:41Z"
     }
   ],
   "assignedCoders": [],
@@ -561,7 +532,7 @@
       "login": "dependabot[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/29110?v=4",
       "profileUrl": "https://github.com/apps/dependabot",
-      "contributions": 3551
+      "contributions": 3558
     },
     {
       "login": "mistercrunch",
@@ -573,7 +544,7 @@
       "login": "rusackas",
       "avatarUrl": "https://avatars.githubusercontent.com/u/812905?v=4",
       "profileUrl": "https://github.com/rusackas",
-      "contributions": 1769
+      "contributions": 1777
     },
     {
       "login": "villebro",
@@ -621,19 +592,19 @@
       "login": "eschutho",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5186919?v=4",
       "profileUrl": "https://github.com/eschutho",
-      "contributions": 508
+      "contributions": 515
     },
     {
       "login": "sadpandajoe",
       "avatarUrl": "https://avatars.githubusercontent.com/u/47334392?v=4",
       "profileUrl": "https://github.com/sadpandajoe",
-      "contributions": 477
+      "contributions": 479
     },
     {
       "login": "aminghadersohi",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5183956?v=4",
       "profileUrl": "https://github.com/aminghadersohi",
-      "contributions": 441
+      "contributions": 447
     },
     {
       "login": "ktmud",
