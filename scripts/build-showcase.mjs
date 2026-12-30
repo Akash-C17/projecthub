@@ -15,6 +15,7 @@ import path from "node:path";
 
 const ROOT = process.cwd();
 const PROJECTS_DIR = path.join(ROOT, "projects");
+const SPECIAL_DIR = path.join(ROOT, "special-projects");
 const CATALOG_PATH = path.join(ROOT, "src", "data", "projects.json");
 const HUB_REPO = process.env.HUB_REPO || "Akash-C17/projecthub";
 const TOKEN = process.env.GITHUB_TOKEN || "";
@@ -28,6 +29,9 @@ function getArg(flag) {
 
 const OUT_JSON = path.resolve(
   getArg("--out") || path.join(ROOT, "public", "showcase.json")
+);
+const SPECIAL_JSON = path.resolve(
+  getArg("--special-out") || path.join(path.dirname(OUT_JSON), "special-showcase.json")
 );
 const LIVE_OUT = getArg("--live-out") ? path.resolve(getArg("--live-out")) : null;
 
@@ -51,7 +55,7 @@ async function resolveWebRoot(folderPath) {
   return null;
 }
 
-async function resolveGitHubOwners(folderName) {
+async function resolveGitHubOwners(repoRelativePath) {
   const ownersMap = new Map();
 
   const addOwner = (username, avatarUrl, profileUrl) => {
@@ -68,7 +72,7 @@ async function resolveGitHubOwners(folderName) {
     try {
       const res = await fetch(
         `https://api.github.com/repos/${HUB_REPO}/commits?path=${encodeURIComponent(
-          `projects/${folderName}`
+          repoRelativePath
         )}&per_page=30`,
         {
           headers: {
@@ -110,7 +114,7 @@ async function resolveGitHubOwners(folderName) {
     try {
       const out = execFileSync(
         "git",
-        ["log", "--no-merges", "-n", "20", "--format=%h|%an|%s", "--", `projects/${folderName}`],
+        ["log", "--no-merges", "-n", "20", "--format=%h|%an|%s", "--", repoRelativePath],
         { cwd: ROOT, encoding: "utf8" }
       );
       const lines = out
@@ -215,7 +219,7 @@ async function main() {
     if (typeof manifest.owner === "string" && manifest.owner.trim()) {
       pushOwner(manifest.owner);
     }
-    const gitOwners = await resolveGitHubOwners(folderName);
+    const gitOwners = await resolveGitHubOwners(`projects/${folderName}`);
     for (const entry of gitOwners) pushOwner(entry);
 
     const owners = Array.from(ownersMap.values());
@@ -251,6 +255,94 @@ async function main() {
   await fs.mkdir(path.dirname(OUT_JSON), { recursive: true });
   await fs.writeFile(OUT_JSON, JSON.stringify(showcase, null, 2) + "\n", "utf8");
   console.log(`Generated ${OUT_JSON} (${showcase.length} showcased projects)`);
+
+  // Build Special & Unique Community Projects from special-projects/
+  const specialShowcase = [];
+  if (await exists(SPECIAL_DIR)) {
+    const specialEntries = await fs.readdir(SPECIAL_DIR, { withFileTypes: true });
+    for (const entry of specialEntries) {
+      if (!entry.isDirectory()) continue;
+      const slug = entry.name;
+      const folderPath = path.join(SPECIAL_DIR, slug);
+      const files = (await fs.readdir(folderPath)).filter(
+        (f) => f !== ".DS_Store" && f !== "README.md"
+      );
+      if (files.length === 0) continue;
+
+      let manifest = {};
+      const manifestPath = path.join(folderPath, "mergeforge.json");
+      if (await exists(manifestPath)) {
+        try {
+          manifest = JSON.parse(await fs.readFile(manifestPath, "utf8"));
+        } catch {
+          manifest = {};
+        }
+      }
+
+      const webRoot = await resolveWebRoot(folderPath);
+      if (webRoot && LIVE_OUT) {
+        await copyDir(webRoot, path.join(LIVE_OUT, "special", slug));
+      }
+
+      const ownersMap = new Map();
+      const pushOwner = (u) => {
+        const username = String(u?.username ?? u ?? "").trim().replace(/^@/, "");
+        if (!username || ownersMap.has(username.toLowerCase())) return;
+        ownersMap.set(username.toLowerCase(), {
+          username,
+          avatarUrl: u?.avatarUrl || `https://github.com/${username}.png`,
+          profileUrl: u?.profileUrl || `https://github.com/${username}`,
+        });
+      };
+      if (Array.isArray(manifest.owners)) {
+        for (const u of manifest.owners) pushOwner(u);
+      }
+      if (typeof manifest.owner === "string" && manifest.owner.trim()) {
+        pushOwner(manifest.owner);
+      }
+      const gitOwners = await resolveGitHubOwners(`special-projects/${slug}`);
+      for (const u of gitOwners) pushOwner(u);
+
+      const owners = Array.from(ownersMap.values());
+      const hostedUrl = webRoot ? `${LIVE_BASE_URL}/special/${slug}/` : null;
+      const liveUrl =
+        typeof manifest.liveUrl === "string" && manifest.liveUrl.trim()
+          ? manifest.liveUrl.trim()
+          : hostedUrl;
+
+      const title =
+        typeof manifest.title === "string" && manifest.title.trim()
+          ? manifest.title.trim()
+          : slug
+              .split("-")
+              .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
+              .join(" ");
+
+      specialShowcase.push({
+        slug,
+        title,
+        category:
+          typeof manifest.category === "string" && manifest.category.trim()
+            ? manifest.category.trim()
+            : "Community Build",
+        summary:
+          typeof manifest.summary === "string" && manifest.summary.trim()
+            ? manifest.summary.trim()
+            : "Original community project submitted via MergeForge.",
+        stack: Array.isArray(manifest.stack) ? manifest.stack.slice(0, 6) : [],
+        owners,
+        liveUrl,
+        hostedOnPages: Boolean(webRoot && liveUrl === hostedUrl),
+        sourceUrl: `https://github.com/${HUB_REPO}/tree/main/special-projects/${slug}`,
+        updatedAt: new Date().toISOString(),
+      });
+    }
+  }
+
+  specialShowcase.sort((a, b) => a.title.localeCompare(b.title));
+  await fs.mkdir(path.dirname(SPECIAL_JSON), { recursive: true });
+  await fs.writeFile(SPECIAL_JSON, JSON.stringify(specialShowcase, null, 2) + "\n", "utf8");
+  console.log(`Generated ${SPECIAL_JSON} (${specialShowcase.length} special projects)`);
 }
 
 main().catch((err) => {

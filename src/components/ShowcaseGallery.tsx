@@ -26,29 +26,92 @@ export interface ShowcaseEntry {
   updatedAt: string;
 }
 
-export function getShowcaseJsonUrl(): string {
+export interface SpecialShowcaseEntry {
+  slug: string;
+  title: string;
+  category: string;
+  summary: string;
+  stack: string[];
+  owners: ShowcaseOwner[];
+  liveUrl: string | null;
+  hostedOnPages: boolean;
+  sourceUrl: string;
+  updatedAt: string;
+}
+
+function getBasePrefix(): string {
   if (typeof window !== "undefined" && window.location.pathname.startsWith("/projecthub")) {
-    return "/projecthub/showcase.json";
+    return "/projecthub";
   }
-  return "/showcase.json";
+  return "";
+}
+
+export function getShowcaseJsonUrl(): string {
+  return `${getBasePrefix()}/showcase.json`;
+}
+
+export function getSpecialShowcaseJsonUrl(): string {
+  return `${getBasePrefix()}/special-showcase.json`;
+}
+
+function OwnerRow({ owners }: { owners: ShowcaseOwner[] }) {
+  if (owners.length === 0) return null;
+  return (
+    <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+      <span className="font-semibold text-zinc-500 dark:text-zinc-400">
+        {owners.length > 1 ? `Shared Owners (${owners.length})` : "Built by"}
+      </span>
+      <div className="flex flex-wrap items-center justify-end gap-2">
+        {owners.map((o) =>
+          o.profileUrl ? (
+            <a
+              key={o.username}
+              href={o.profileUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 font-bold text-zinc-950 hover:underline dark:text-lime-300"
+            >
+              {o.avatarUrl && (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img
+                  src={o.avatarUrl}
+                  alt={o.username}
+                  className="h-5 w-5 rounded-full border border-zinc-200 dark:border-zinc-700"
+                />
+              )}
+              @{o.username}
+            </a>
+          ) : (
+            <span key={o.username} className="font-bold text-zinc-950 dark:text-white">
+              @{o.username}
+            </span>
+          )
+        )}
+      </div>
+    </div>
+  );
 }
 
 export function ShowcaseGallery() {
   const [items, setItems] = useState<ShowcaseEntry[]>([]);
+  const [specialItems, setSpecialItems] = useState<SpecialShowcaseEntry[]>([]);
   const [loading, setLoading] = useState(true);
   const [difficulty, setDifficulty] = useState<"All" | DifficultyLevel>("All");
 
   useEffect(() => {
     let cancelled = false;
-    fetch(getShowcaseJsonUrl())
-      .then((res) => (res.ok ? res.json() : []))
-      .then((data) => {
-        if (!cancelled && Array.isArray(data)) {
-          setItems(data as ShowcaseEntry[]);
-        }
-      })
-      .catch(() => {
-        if (!cancelled) setItems([]);
+    Promise.all([
+      fetch(getShowcaseJsonUrl())
+        .then((res) => (res.ok ? res.json() : []))
+        .catch(() => []),
+      fetch(getSpecialShowcaseJsonUrl())
+        .then((res) => (res.ok ? res.json() : []))
+        .catch(() => []),
+    ])
+      .then(([catalogData, specialData]) => {
+        if (cancelled) return;
+        if (Array.isArray(catalogData)) setItems(catalogData as ShowcaseEntry[]);
+        if (Array.isArray(specialData)) setSpecialItems(specialData as SpecialShowcaseEntry[]);
       })
       .finally(() => {
         if (!cancelled) setLoading(false);
@@ -189,40 +252,7 @@ export function ShowcaseGallery() {
               </div>
 
               <div className="mt-4 space-y-3 border-t border-zinc-100 pt-3.5 dark:border-zinc-800">
-                {owners.length > 0 && (
-                  <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
-                    <span className="font-semibold text-zinc-500 dark:text-zinc-400">
-                      {owners.length > 1 ? `Shared Owners (${owners.length})` : "Built by"}
-                    </span>
-                    <div className="flex flex-wrap items-center justify-end gap-2">
-                      {owners.map((o) =>
-                        o.profileUrl ? (
-                          <a
-                            key={o.username}
-                            href={o.profileUrl}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="inline-flex items-center gap-1.5 font-bold text-zinc-950 hover:underline dark:text-lime-300"
-                          >
-                            {o.avatarUrl && (
-                              // eslint-disable-next-line @next/next/no-img-element
-                              <img
-                                src={o.avatarUrl}
-                                alt={o.username}
-                                className="h-5 w-5 rounded-full border border-zinc-200 dark:border-zinc-700"
-                              />
-                            )}
-                            @{o.username}
-                          </a>
-                        ) : (
-                          <span key={o.username} className="font-bold text-zinc-950 dark:text-white">
-                            @{o.username}
-                          </span>
-                        )
-                      )}
-                    </div>
-                  </div>
-                )}
+                <OwnerRow owners={owners} />
 
                 <div className="flex items-center gap-2">
                   {item.liveUrl && (
@@ -256,6 +286,129 @@ export function ShowcaseGallery() {
           })}
         </div>
       )}
+
+      {/* Separate Area: Special & Unique Community Projects */}
+      <section
+        id="special-projects"
+        className="mt-16 border-t border-zinc-200 pt-12 dark:border-zinc-800"
+      >
+        <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+          <div>
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-zinc-950 px-3 py-1 text-xs font-bold uppercase tracking-wider text-lime-300 dark:bg-zinc-800">
+              Original Ideas • Special Showcase
+            </span>
+            <h2 className="mt-2.5 text-2xl font-extrabold tracking-tight text-zinc-950 dark:text-white sm:text-3xl">
+              Special &amp; Unique Community Projects
+            </h2>
+            <p className="mt-1.5 max-w-2xl text-sm text-zinc-600 dark:text-zinc-400">
+              Have an original app, hackathon build, game, or dev tool outside the 99 catalog
+              projects? Add it to{" "}
+              <code className="font-mono text-xs">special-projects/&lt;slug&gt;/</code> via PR to
+              host it live and showcase it here.
+            </p>
+          </div>
+
+          <div className="flex flex-wrap gap-2">
+            <a
+              href="https://github.com/Akash-C17/projecthub/tree/main/special-projects"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-full border border-zinc-300 bg-white px-4 py-2 text-xs font-bold text-zinc-900 hover:border-zinc-950 dark:border-zinc-700 dark:bg-zinc-900 dark:text-white transition-colors"
+            >
+              special-projects/ ↗
+            </a>
+            <a
+              href="https://github.com/Akash-C17/projecthub/issues/new?template=special_project.md"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-full bg-lime-300 px-4 py-2 text-xs font-bold text-zinc-950 hover:bg-lime-400 transition-colors"
+            >
+              + Submit Special Project ↗
+            </a>
+          </div>
+        </div>
+
+        {!loading && specialItems.length === 0 ? (
+          <div className="mt-8 rounded-3xl border border-dashed border-zinc-300 bg-zinc-50 p-8 text-center dark:border-zinc-700 dark:bg-zinc-900/60">
+            <p className="text-base font-extrabold text-zinc-950 dark:text-white">
+              No special community projects submitted yet
+            </p>
+            <p className="mx-auto mt-1.5 max-w-xl text-xs leading-relaxed text-zinc-600 dark:text-zinc-400">
+              Create <code className="font-mono">special-projects/&lt;your-slug&gt;/</code> with
+              your code (plus <code className="font-mono">index.html</code> or{" "}
+              <code className="font-mono">mergeforge.json</code>) and open a PR — once merged, it
+              goes live at <code className="font-mono">/projecthub/live/special/&lt;slug&gt;/</code>{" "}
+              under your <code className="font-mono">@github-username</code>.
+            </p>
+          </div>
+        ) : (
+          <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {specialItems.map((item) => (
+              <article
+                key={item.slug}
+                className="flex flex-col justify-between rounded-2xl border border-zinc-200 bg-white p-5 transition-all hover:-translate-y-0.5 hover:border-lime-400 dark:border-zinc-800 dark:bg-zinc-900 dark:hover:border-lime-300"
+              >
+                <div>
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="rounded-full bg-zinc-950 px-2.5 py-0.5 text-[10px] font-bold text-lime-300 dark:bg-zinc-800">
+                      {item.category}
+                    </span>
+                    {item.hostedOnPages && (
+                      <span className="rounded-full bg-lime-200 px-2.5 py-0.5 text-[10px] font-bold text-zinc-950">
+                        Live on GitHub.io
+                      </span>
+                    )}
+                  </div>
+
+                  <h3 className="mt-3 text-lg font-extrabold tracking-tight text-zinc-950 dark:text-white">
+                    {item.title}
+                  </h3>
+                  <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-zinc-600 dark:text-zinc-300">
+                    {item.summary}
+                  </p>
+
+                  {item.stack.length > 0 && (
+                    <div className="mt-3 flex flex-wrap gap-1.5">
+                      {item.stack.map((tech) => (
+                        <span
+                          key={tech}
+                          className="rounded-full bg-zinc-100 px-2 py-0.5 text-[10px] font-bold text-zinc-700 dark:bg-zinc-800 dark:text-zinc-300"
+                        >
+                          {tech}
+                        </span>
+                      ))}
+                    </div>
+                  )}
+                </div>
+
+                <div className="mt-4 space-y-3 border-t border-zinc-100 pt-3.5 dark:border-zinc-800">
+                  <OwnerRow owners={item.owners} />
+                  <div className="flex items-center gap-2">
+                    {item.liveUrl && (
+                      <a
+                        href={item.liveUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex-1 rounded-full bg-lime-300 px-3 py-2 text-center text-xs font-bold text-zinc-950 hover:bg-lime-400 transition-colors"
+                      >
+                        Open Live App ↗
+                      </a>
+                    )}
+                    <a
+                      href={item.sourceUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex-1 rounded-full bg-zinc-950 px-3 py-2 text-center text-xs font-bold text-white hover:bg-zinc-800 dark:bg-white dark:text-zinc-950 dark:hover:bg-zinc-200 transition-colors"
+                    >
+                      Source Code ↗
+                    </a>
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
+        )}
+      </section>
     </div>
   );
 }
