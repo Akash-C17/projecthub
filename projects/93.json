@@ -9,25 +9,83 @@
   "githubRepo": "metabase/metabase",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T01:18:29.448Z",
+  "syncedAt": "2026-12-30T05:10:22.927Z",
   "stats": {
     "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
     "language": "Clojure",
-    "stars": 51184,
-    "forks": 7178,
-    "openIssuesAndPrs": 4806,
-    "openIssuesSampled": 0,
+    "stars": 51186,
+    "forks": 7179,
+    "openIssuesAndPrs": 4811,
+    "openIssuesSampled": 3,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
-    "assignedCodersCount": 9,
+    "assignedCodersCount": 10,
     "contributorsCount": 15,
     "license": "NOASSERTION",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-30T01:10:53Z",
-    "updatedAt": "2026-12-30T01:11:47Z"
+    "pushedAt": "2026-12-30T03:56:49Z",
+    "updatedAt": "2026-12-30T02:49:32Z"
   },
-  "issues": [],
+  "issues": [
+    {
+      "number": 91447,
+      "title": "Reference the current user's and the instance's attributes in queries and parameters",
+      "url": "https://github.com/metabase/metabase/issues/91447",
+      "author": "likeshumidity",
+      "labels": [
+        "Priority:P3",
+        "Type:New Feature",
+        ".Needs Triage"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-30T02:30:56Z",
+      "updatedAt": "2026-12-30T02:31:48Z"
+    },
+    {
+      "number": 86453,
+      "title": "Newly detected tables with Can view permissions were not visible to user",
+      "url": "https://github.com/metabase/metabase/issues/86453",
+      "author": "likeshumidity",
+      "labels": [
+        "Type:Bug",
+        "Priority:P2",
+        ".Needs Triage",
+        ".Team/Gadget",
+        ".Run Repro Bot",
+        "platform/p1-fix"
+      ],
+      "assignees": [
+        {
+          "login": "appleby",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/86076?v=4",
+          "profileUrl": "https://github.com/appleby"
+        }
+      ],
+      "comments": 1,
+      "createdAt": "2026-11-05T21:58:55Z",
+      "updatedAt": "2026-12-30T02:22:01Z"
+    },
+    {
+      "number": 91446,
+      "title": "Remote Sync: \"Pulling changes\" modal spins forever at 0% when another sync task starts between polls, and Cancel button does nothing",
+      "url": "https://github.com/metabase/metabase/issues/91446",
+      "author": "likeshumidity",
+      "labels": [
+        "Type:Bug",
+        "Priority:P3",
+        ".Needs Triage",
+        ".Regression",
+        ".Run Repro Bot",
+        ".Team/DataApps"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-30T01:33:52Z",
+      "updatedAt": "2026-12-30T01:34:46Z"
+    }
+  ],
   "pullRequests": [
     {
       "number": 82891,
@@ -540,6 +598,11 @@
   ],
   "assignedCoders": [
     {
+      "login": "appleby",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/86076?v=4",
+      "profileUrl": "https://github.com/appleby"
+    },
+    {
       "login": "dpsutton",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6377293?v=4",
       "profileUrl": "https://github.com/dpsutton"
@@ -662,7 +725,7 @@
       "login": "github-automation-metabase",
       "avatarUrl": "https://avatars.githubusercontent.com/u/166700802?v=4",
       "profileUrl": "https://github.com/github-automation-metabase",
-      "contributions": 817
+      "contributions": 818
     },
     {
       "login": "alxnddr",

@@ -9,15 +9,15 @@
   "githubRepo": "iptv-org/iptv",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T01:18:29.079Z",
+  "syncedAt": "2026-12-30T05:10:22.470Z",
   "stats": {
     "description": "Collection of publicly available IPTV channels from all over the world",
     "language": "TypeScript",
-    "stars": 147970,
-    "forks": 8829,
-    "openIssuesAndPrs": 82,
+    "stars": 147983,
+    "forks": 8831,
+    "openIssuesAndPrs": 83,
     "openIssuesSampled": 29,
-    "openPrsSampled": 3,
+    "openPrsSampled": 2,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
     "contributorsCount": 15,
@@ -25,92 +25,66 @@
     "defaultBranch": "master",
     "archived": false,
     "pushedAt": "2026-12-30T00:22:57Z",
-    "updatedAt": "2026-12-30T01:07:07Z"
+    "updatedAt": "2026-12-30T04:27:12Z"
   },
   "issues": [
     {
-      "number": 64260,
-      "title": "Edit: Circle SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64260",
-      "author": "RoqueDJ",
+      "number": 64263,
+      "title": "Add: TVB pearl",
+      "url": "https://github.com/iptv-org/iptv/issues/64263",
+      "author": "yuanzhe30",
       "labels": [
-        "streams:edit",
+        "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
-      "createdAt": "2026-12-30T00:55:10Z",
-      "updatedAt": "2026-12-30T00:55:39Z"
+      "createdAt": "2026-12-30T03:38:21Z",
+      "updatedAt": "2026-12-30T03:38:51Z"
     },
     {
-      "number": 64259,
-      "title": "Edit: Circle SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64259",
-      "author": "RoqueDJ",
+      "number": 64262,
+      "title": "Add: TVB Jade",
+      "url": "https://github.com/iptv-org/iptv/issues/64262",
+      "author": "yuanzhe30",
       "labels": [
-        "streams:edit",
+        "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
-      "createdAt": "2026-12-30T00:54:41Z",
-      "updatedAt": "2026-12-30T00:55:18Z"
+      "createdAt": "2026-12-30T03:37:48Z",
+      "updatedAt": "2026-12-30T03:38:16Z"
     },
     {
-      "number": 64258,
-      "title": "Edit: Circle SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64258",
+      "number": 64215,
+      "title": "Add: Atrescine SD",
+      "url": "https://github.com/iptv-org/iptv/issues/64215",
       "author": "RoqueDJ",
       "labels": [
-        "streams:edit",
+        "approved",
+        "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
-      "createdAt": "2026-12-30T00:54:25Z",
-      "updatedAt": "2026-12-30T00:54:44Z"
+      "createdAt": "2026-12-29T21:42:37Z",
+      "updatedAt": "2026-12-30T03:26:47Z"
     },
     {
-      "number": 64257,
-      "title": "Edit: Circle SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64257",
-      "author": "RoqueDJ",
+      "number": 64261,
+      "title": "Add: NERY TV",
+      "url": "https://github.com/iptv-org/iptv/issues/64261",
+      "author": "nerydantas11-code",
       "labels": [
-        "streams:edit",
+        "approved",
+        "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
-      "createdAt": "2026-12-30T00:54:10Z",
-      "updatedAt": "2026-12-30T00:54:40Z"
-    },
-    {
-      "number": 64256,
-      "title": "Edit: Circle SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64256",
-      "author": "RoqueDJ",
-      "labels": [
-        "streams:edit",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T00:53:55Z",
-      "updatedAt": "2026-12-30T00:54:22Z"
-    },
-    {
-      "number": 64255,
-      "title": "Edit: Circle SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64255",
-      "author": "RoqueDJ",
-      "labels": [
-        "streams:edit",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T00:53:44Z",
-      "updatedAt": "2026-12-30T00:54:06Z"
+      "createdAt": "2026-12-30T01:28:19Z",
+      "updatedAt": "2026-12-30T03:26:01Z"
     },
     {
       "number": 64254,
@@ -118,13 +92,14 @@
       "url": "https://github.com/iptv-org/iptv/issues/64254",
       "author": "RoqueDJ",
       "labels": [
+        "approved",
         "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
       "createdAt": "2026-12-30T00:40:56Z",
-      "updatedAt": "2026-12-30T00:41:23Z"
+      "updatedAt": "2026-12-30T03:24:37Z"
     },
     {
       "number": 64253,
@@ -132,13 +107,14 @@
       "url": "https://github.com/iptv-org/iptv/issues/64253",
       "author": "RoqueDJ",
       "labels": [
+        "approved",
         "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
       "createdAt": "2026-12-30T00:39:51Z",
-      "updatedAt": "2026-12-30T00:40:11Z"
+      "updatedAt": "2026-12-30T03:24:20Z"
     },
     {
       "number": 64252,
@@ -146,13 +122,14 @@
       "url": "https://github.com/iptv-org/iptv/issues/64252",
       "author": "RoqueDJ",
       "labels": [
+        "approved",
         "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
       "createdAt": "2026-12-30T00:38:30Z",
-      "updatedAt": "2026-12-30T00:39:02Z"
+      "updatedAt": "2026-12-30T03:24:08Z"
     },
     {
       "number": 64251,
@@ -160,13 +137,14 @@
       "url": "https://github.com/iptv-org/iptv/issues/64251",
       "author": "RoqueDJ",
       "labels": [
+        "approved",
         "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
       "createdAt": "2026-12-30T00:36:01Z",
-      "updatedAt": "2026-12-30T00:36:26Z"
+      "updatedAt": "2026-12-30T03:23:53Z"
     },
     {
       "number": 64250,
@@ -174,27 +152,14 @@
       "url": "https://github.com/iptv-org/iptv/issues/64250",
       "author": "RoqueDJ",
       "labels": [
+        "approved",
         "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
       "createdAt": "2026-12-30T00:35:03Z",
-      "updatedAt": "2026-12-30T00:35:26Z"
-    },
-    {
-      "number": 64249,
-      "title": "Add: TD Mas 2 SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64249",
-      "author": "RoqueDJ",
-      "labels": [
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T00:34:38Z",
-      "updatedAt": "2026-12-30T00:35:11Z"
+      "updatedAt": "2026-12-30T03:23:11Z"
     },
     {
       "number": 64248,
@@ -202,13 +167,14 @@
       "url": "https://github.com/iptv-org/iptv/issues/64248",
       "author": "yuanzhe30",
       "labels": [
+        "approved",
         "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
       "createdAt": "2026-12-30T00:34:24Z",
-      "updatedAt": "2026-12-30T00:34:44Z"
+      "updatedAt": "2026-12-30T03:22:33Z"
     },
     {
       "number": 64247,
@@ -216,13 +182,14 @@
       "url": "https://github.com/iptv-org/iptv/issues/64247",
       "author": "yuanzhe30",
       "labels": [
+        "approved",
         "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
       "createdAt": "2026-12-30T00:33:42Z",
-      "updatedAt": "2026-12-30T00:34:06Z"
+      "updatedAt": "2026-12-30T03:20:44Z"
     },
     {
       "number": 64246,
@@ -230,13 +197,14 @@
       "url": "https://github.com/iptv-org/iptv/issues/64246",
       "author": "yuanzhe30",
       "labels": [
+        "approved",
         "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
       "createdAt": "2026-12-30T00:33:06Z",
-      "updatedAt": "2026-12-30T00:33:35Z"
+      "updatedAt": "2026-12-30T03:20:09Z"
     },
     {
       "number": 64245,
@@ -245,12 +213,13 @@
       "author": "yuanzhe30",
       "labels": [
         "streams:add",
+        "rejected:stream_freezes",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
       "createdAt": "2026-12-30T00:31:12Z",
-      "updatedAt": "2026-12-30T00:31:37Z"
+      "updatedAt": "2026-12-30T03:17:44Z"
     },
     {
       "number": 64244,
@@ -259,12 +228,13 @@
       "author": "yuanzhe30",
       "labels": [
         "streams:add",
+        "rejected:stream_freezes",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
       "createdAt": "2026-12-30T00:30:25Z",
-      "updatedAt": "2026-12-30T00:31:14Z"
+      "updatedAt": "2026-12-30T03:16:34Z"
     },
     {
       "number": 64243,
@@ -273,12 +243,13 @@
       "author": "yuanzhe30",
       "labels": [
         "streams:add",
+        "rejected:broken_link",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
       "createdAt": "2026-12-30T00:29:25Z",
-      "updatedAt": "2026-12-30T00:29:47Z"
+      "updatedAt": "2026-12-30T03:14:59Z"
     },
     {
       "number": 64242,
@@ -287,12 +258,13 @@
       "author": "yuanzhe30",
       "labels": [
         "streams:add",
+        "rejected:broken_link",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
       "createdAt": "2026-12-30T00:28:49Z",
-      "updatedAt": "2026-12-30T00:29:17Z"
+      "updatedAt": "2026-12-30T03:13:47Z"
     },
     {
       "number": 64241,
@@ -300,13 +272,14 @@
       "url": "https://github.com/iptv-org/iptv/issues/64241",
       "author": "RoqueDJ",
       "labels": [
+        "approved",
         "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
       "createdAt": "2026-12-30T00:27:57Z",
-      "updatedAt": "2026-12-30T00:28:23Z"
+      "updatedAt": "2026-12-30T03:12:01Z"
     },
     {
       "number": 64240,
@@ -314,13 +287,14 @@
       "url": "https://github.com/iptv-org/iptv/issues/64240",
       "author": "RoqueDJ",
       "labels": [
+        "approved",
         "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
       "createdAt": "2026-12-30T00:26:29Z",
-      "updatedAt": "2026-12-30T00:27:22Z"
+      "updatedAt": "2026-12-30T03:11:50Z"
     },
     {
       "number": 64239,
@@ -328,13 +302,14 @@
       "url": "https://github.com/iptv-org/iptv/issues/64239",
       "author": "RoqueDJ",
       "labels": [
+        "approved",
         "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
       "createdAt": "2026-12-30T00:24:11Z",
-      "updatedAt": "2026-12-30T00:24:40Z"
+      "updatedAt": "2026-12-30T03:11:36Z"
     },
     {
       "number": 64238,
@@ -342,13 +317,14 @@
       "url": "https://github.com/iptv-org/iptv/issues/64238",
       "author": "RoqueDJ",
       "labels": [
+        "approved",
         "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
       "createdAt": "2026-12-30T00:22:44Z",
-      "updatedAt": "2026-12-30T00:23:11Z"
+      "updatedAt": "2026-12-30T03:11:24Z"
     },
     {
       "number": 64237,
@@ -356,13 +332,14 @@
       "url": "https://github.com/iptv-org/iptv/issues/64237",
       "author": "RoqueDJ",
       "labels": [
+        "approved",
         "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
       "createdAt": "2026-12-30T00:21:07Z",
-      "updatedAt": "2026-12-30T00:21:35Z"
+      "updatedAt": "2026-12-30T03:11:12Z"
     },
     {
       "number": 64236,
@@ -370,13 +347,14 @@
       "url": "https://github.com/iptv-org/iptv/issues/64236",
       "author": "RoqueDJ",
       "labels": [
+        "approved",
         "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
       "createdAt": "2026-12-30T00:20:46Z",
-      "updatedAt": "2026-12-30T00:21:08Z"
+      "updatedAt": "2026-12-30T03:10:34Z"
     },
     {
       "number": 64235,
@@ -384,27 +362,14 @@
       "url": "https://github.com/iptv-org/iptv/issues/64235",
       "author": "RoqueDJ",
       "labels": [
+        "approved",
         "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
       "createdAt": "2026-12-30T00:04:38Z",
-      "updatedAt": "2026-12-30T00:05:06Z"
-    },
-    {
-      "number": 64234,
-      "title": "Add: MAZAJ MUSIC TV",
-      "url": "https://github.com/iptv-org/iptv/issues/64234",
-      "author": "mohammedyamout-commits",
-      "labels": [
-        "streams:add",
-        "check:failed"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-30T00:01:58Z",
-      "updatedAt": "2026-12-30T00:02:36Z"
+      "updatedAt": "2026-12-30T03:10:24Z"
     },
     {
       "number": 64233,
@@ -412,13 +377,14 @@
       "url": "https://github.com/iptv-org/iptv/issues/64233",
       "author": "RoqueDJ",
       "labels": [
+        "approved",
         "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
       "createdAt": "2026-12-30T00:01:06Z",
-      "updatedAt": "2026-12-30T00:01:36Z"
+      "updatedAt": "2026-12-30T03:10:14Z"
     },
     {
       "number": 64232,
@@ -426,13 +392,74 @@
       "url": "https://github.com/iptv-org/iptv/issues/64232",
       "author": "RoqueDJ",
       "labels": [
+        "approved",
         "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
       "createdAt": "2026-12-29T23:58:31Z",
-      "updatedAt": "2026-12-29T23:58:58Z"
+      "updatedAt": "2026-12-30T03:10:00Z"
+    },
+    {
+      "number": 64231,
+      "title": "Add: DHE SD",
+      "url": "https://github.com/iptv-org/iptv/issues/64231",
+      "author": "RoqueDJ",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T23:56:22Z",
+      "updatedAt": "2026-12-30T03:09:43Z"
+    },
+    {
+      "number": 64230,
+      "title": "Add: DHE SD",
+      "url": "https://github.com/iptv-org/iptv/issues/64230",
+      "author": "RoqueDJ",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T23:53:45Z",
+      "updatedAt": "2026-12-30T03:09:31Z"
+    },
+    {
+      "number": 64229,
+      "title": "Add: Cine Premium SD",
+      "url": "https://github.com/iptv-org/iptv/issues/64229",
+      "author": "RoqueDJ",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T23:52:17Z",
+      "updatedAt": "2026-12-30T03:09:16Z"
+    },
+    {
+      "number": 64228,
+      "title": "Add: Teletica 7 SD",
+      "url": "https://github.com/iptv-org/iptv/issues/64228",
+      "author": "RoqueDJ",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-29T23:49:54Z",
+      "updatedAt": "2026-12-30T03:09:00Z"
     }
   ],
   "pullRequests": [
@@ -456,18 +483,7 @@
       "labels": [],
       "assignees": [],
       "createdAt": "2026-12-29T23:14:50Z",
-      "updatedAt": "2026-12-29T23:14:50Z"
-    },
-    {
-      "number": 64193,
-      "title": "Add tvg-id for ScreamboxTV",
-      "url": "https://github.com/iptv-org/iptv/pull/64193",
-      "author": "NMinker",
-      "draft": false,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-12-29T16:36:41Z",
-      "updatedAt": "2026-12-30T00:08:13Z"
+      "updatedAt": "2026-12-30T03:31:15Z"
     }
   ],
   "assignedCoders": [],

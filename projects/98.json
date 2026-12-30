@@ -9,7 +9,7 @@
   "githubRepo": "VROOM-Project/vroom",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T01:18:30.571Z",
+  "syncedAt": "2026-12-30T05:10:23.763Z",
   "stats": {
     "description": "Vehicle Routing Open-source Optimization Machine",
     "language": "C++",
@@ -28,6 +28,17 @@
     "updatedAt": "2026-12-28T05:08:08Z"
   },
   "issues": [
+    {
+      "number": 1361,
+      "title": "Feature proposal: Soft skills with configurable matching and cost/distance deviation thresholds",
+      "url": "https://github.com/VROOM-Project/vroom/issues/1361",
+      "author": "deu-dev",
+      "labels": [],
+      "assignees": [],
+      "comments": 5,
+      "createdAt": "2026-10-30T11:57:07Z",
+      "updatedAt": "2026-12-30T03:02:11Z"
+    },
     {
       "number": 1276,
       "title": "Reproducibility problem",
@@ -136,17 +147,6 @@
       "comments": 2,
       "createdAt": "2026-06-03T09:13:34Z",
       "updatedAt": "2026-11-16T11:30:14Z"
-    },
-    {
-      "number": 1361,
-      "title": "Feature proposal: Soft skills with configurable matching and cost/distance deviation thresholds",
-      "url": "https://github.com/VROOM-Project/vroom/issues/1361",
-      "author": "deu-dev",
-      "labels": [],
-      "assignees": [],
-      "comments": 4,
-      "createdAt": "2026-10-30T11:57:07Z",
-      "updatedAt": "2026-11-16T09:35:39Z"
     },
     {
       "number": 1070,

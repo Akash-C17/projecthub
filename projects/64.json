@@ -9,14 +9,14 @@
   "githubRepo": "apache/superset",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T01:18:26.667Z",
+  "syncedAt": "2026-12-30T05:10:20.213Z",
   "stats": {
     "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
     "language": "Python",
-    "stars": 76157,
+    "stars": 76155,
     "forks": 18777,
     "openIssuesAndPrs": 585,
-    "openIssuesSampled": 0,
+    "openIssuesSampled": 1,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -24,10 +24,24 @@
     "license": "Apache-2.0",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-30T00:49:55Z",
-    "updatedAt": "2026-12-29T21:39:39Z"
+    "pushedAt": "2026-12-30T04:59:02Z",
+    "updatedAt": "2026-12-30T05:07:48Z"
   },
-  "issues": [],
+  "issues": [
+    {
+      "number": 48977,
+      "title": "[BUG] Pivot Table exports fail when database-computed rollup metrics contain NULL values",
+      "url": "https://github.com/apache/superset/issues/48977",
+      "author": "rohithmohandas5-max",
+      "labels": [
+        "#bug"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T04:47:51Z",
+      "updatedAt": "2026-12-30T04:47:51Z"
+    }
+  ],
   "pullRequests": [
     {
       "number": 35613,
@@ -546,7 +560,7 @@
       "login": "rusackas",
       "avatarUrl": "https://avatars.githubusercontent.com/u/812905?v=4",
       "profileUrl": "https://github.com/rusackas",
-      "contributions": 1765
+      "contributions": 1769
     },
     {
       "login": "villebro",
@@ -618,7 +632,7 @@
       "login": "mikebridge",
       "avatarUrl": "https://avatars.githubusercontent.com/u/213273?v=4",
       "profileUrl": "https://github.com/mikebridge",
-      "contributions": 388
+      "contributions": 389
     }
   ]
 }

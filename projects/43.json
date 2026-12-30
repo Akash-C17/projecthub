@@ -9,14 +9,14 @@
   "githubRepo": "invoiceninja/invoiceninja",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T01:18:24.376Z",
+  "syncedAt": "2026-12-30T05:10:17.806Z",
   "stats": {
     "description": "A source-available invoice, quote, project and time-tracking app built with Laravel",
     "language": "PHP",
     "stars": 10832,
     "forks": 2900,
-    "openIssuesAndPrs": 251,
-    "openIssuesSampled": 8,
+    "openIssuesAndPrs": 252,
+    "openIssuesSampled": 9,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 1,
@@ -28,6 +28,17 @@
     "updatedAt": "2026-12-29T22:10:39Z"
   },
   "issues": [
+    {
+      "number": 13664,
+      "title": "[Bug] Saving company settings with empty/partial pdf_variables via API wipes defaults and crashes React edit UI",
+      "url": "https://github.com/invoiceninja/invoiceninja/issues/13664",
+      "author": "kewayne",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T03:14:25Z",
+      "updatedAt": "2026-12-30T03:14:25Z"
+    },
     {
       "number": 13621,
       "title": "Refunding a payment on a cancelled invoice reopens it with a balance due",

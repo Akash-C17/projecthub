@@ -9,14 +9,14 @@
   "githubRepo": "calendso/calendso",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T01:18:24.224Z",
+  "syncedAt": "2026-12-30T05:10:17.565Z",
   "stats": {
     "description": "Scheduling infrastructure for absolutely everyone.",
     "language": "TypeScript",
-    "stars": 51179,
-    "forks": 16037,
-    "openIssuesAndPrs": 1795,
-    "openIssuesSampled": 0,
+    "stars": 51181,
+    "forks": 16038,
+    "openIssuesAndPrs": 1794,
+    "openIssuesSampled": 1,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 3,
@@ -25,9 +25,24 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-25T12:21:41Z",
-    "updatedAt": "2026-12-30T00:42:07Z"
+    "updatedAt": "2026-12-30T03:58:46Z"
   },
-  "issues": [],
+  "issues": [
+    {
+      "number": 30838,
+      "title": "[Bounty Proposal][Docs] Simplified Chinese README — US$75",
+      "url": "https://github.com/calcom/cal.diy/issues/30838",
+      "author": "Shengli-052",
+      "labels": [
+        "✨ feature",
+        "🚨 needs approval"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-12-29T11:58:29Z",
+      "updatedAt": "2026-12-30T03:33:10Z"
+    }
+  ],
   "pullRequests": [
     {
       "number": 26630,

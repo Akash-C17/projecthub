@@ -9,14 +9,14 @@
   "githubRepo": "strapi/strapi",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T01:18:26.605Z",
+  "syncedAt": "2026-12-30T05:10:20.118Z",
   "stats": {
     "description": "🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
     "language": "TypeScript",
-    "stars": 73663,
-    "forks": 9977,
+    "stars": 73664,
+    "forks": 9978,
     "openIssuesAndPrs": 527,
-    "openIssuesSampled": 5,
+    "openIssuesSampled": 4,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 2,
@@ -24,8 +24,8 @@
     "license": "NOASSERTION",
     "defaultBranch": "develop",
     "archived": false,
-    "pushedAt": "2026-12-29T16:03:16Z",
-    "updatedAt": "2026-12-30T00:27:17Z"
+    "pushedAt": "2026-12-30T04:17:31Z",
+    "updatedAt": "2026-12-30T03:50:17Z"
   },
   "issues": [
     {
@@ -95,23 +95,6 @@
       "comments": 18,
       "createdAt": "2026-11-09T12:22:56Z",
       "updatedAt": "2026-12-28T16:06:46Z"
-    },
-    {
-      "number": 28993,
-      "title": "`strapi import` fails with \"not a valid Strapi data file\" when `tar` resolves to 8.x (blocks #28955)",
-      "url": "https://github.com/strapi/strapi/issues/28993",
-      "author": "kshreya2k",
-      "labels": [
-        "issue: bug",
-        "severity: low",
-        "status: pending reproduction",
-        "source: core:data-transfer",
-        "version: 5"
-      ],
-      "assignees": [],
-      "comments": 3,
-      "createdAt": "2026-12-03T18:31:37Z",
-      "updatedAt": "2026-12-28T11:00:14Z"
     }
   ],
   "pullRequests": [

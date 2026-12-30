@@ -9,14 +9,14 @@
   "githubRepo": "hoppscotch/hoppscotch",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T01:18:26.654Z",
+  "syncedAt": "2026-12-30T05:10:20.175Z",
   "stats": {
     "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
     "language": "TypeScript",
-    "stars": 81252,
-    "forks": 6358,
+    "stars": 81255,
+    "forks": 6359,
     "openIssuesAndPrs": 1038,
-    "openIssuesSampled": 5,
+    "openIssuesSampled": 4,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 4,
@@ -25,9 +25,20 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-28T13:55:09Z",
-    "updatedAt": "2026-12-30T01:13:00Z"
+    "updatedAt": "2026-12-30T02:49:17Z"
   },
   "issues": [
+    {
+      "number": 6637,
+      "title": "[bug]: Desktop post-request scripts fail when setting environment variables",
+      "url": "https://github.com/hoppscotch/hoppscotch/issues/6637",
+      "author": "Trishadring",
+      "labels": [],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-09-08T19:28:53Z",
+      "updatedAt": "2026-12-30T02:56:08Z"
+    },
     {
       "number": 6973,
       "title": "[bug]: Trying to login with the same account in the web app just creates a new account in the desktop app on current",
@@ -69,31 +80,6 @@
       "comments": 0,
       "createdAt": "2026-12-28T07:21:32Z",
       "updatedAt": "2026-12-28T07:21:32Z"
-    },
-    {
-      "number": 6950,
-      "title": "[bug]: Proxy interceptor changes raw response bytes when plain text parses as JSON",
-      "url": "https://github.com/hoppscotch/hoppscotch/issues/6950",
-      "author": "ritzykey",
-      "labels": [],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-24T21:18:25Z",
-      "updatedAt": "2026-12-28T07:06:04Z"
-    },
-    {
-      "number": 5602,
-      "title": "[bug]: https://hoppscotch.io/oauth does not accept HTTP POST requests - Breaks App",
-      "url": "https://github.com/hoppscotch/hoppscotch/issues/5602",
-      "author": "EmperorArthur",
-      "labels": [
-        "bug",
-        "need testing"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2025-11-20T16:05:54Z",
-      "updatedAt": "2026-12-28T06:14:59Z"
     }
   ],
   "pullRequests": [
