@@ -303,20 +303,19 @@ export function ShowcaseGallery() {
             <p className="mt-1.5 max-w-2xl text-sm text-zinc-600 dark:text-zinc-400">
               Have an original app, hackathon build, game, or dev tool outside the 99 catalog
               projects? Add it to{" "}
-              <code className="font-mono text-xs">special-projects/&lt;slug&gt;/</code> via PR to
-              host it live and showcase it here.
+              <code className="font-mono text-xs">special-projects/&lt;slug&gt;/</code> via PR — it
+              publishes live here once authorized &amp; merged by{" "}
+              <code className="font-mono text-xs">@Akash-C17</code>.
             </p>
           </div>
 
           <div className="flex flex-wrap gap-2">
-            <a
-              href="https://github.com/Akash-C17/projecthub/tree/main/special-projects"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href="/submit#special"
               className="rounded-full border border-zinc-300 bg-white px-4 py-2 text-xs font-bold text-zinc-900 hover:border-zinc-950 dark:border-zinc-700 dark:bg-zinc-900 dark:text-white transition-colors"
             >
-              special-projects/ ↗
-            </a>
+              How to Submit →
+            </Link>
             <a
               href="https://github.com/Akash-C17/projecthub/issues/new?template=special_project.md"
               target="_blank"

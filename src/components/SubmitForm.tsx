@@ -331,6 +331,50 @@ export function SubmitForm({ hubRepo = "", nextId = 100 }: SubmitFormProps) {
           </div>
         </div>
       )}
+
+      {/* Submit Special / Unique Project for Showcase */}
+      <section
+        id="special"
+        className="mt-10 rounded-2xl border border-zinc-200 bg-zinc-50 p-6 dark:border-zinc-800 dark:bg-zinc-900/60"
+      >
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <span className="inline-flex rounded-full bg-zinc-950 px-3 py-0.5 text-[10px] font-bold uppercase tracking-wider text-lime-300 dark:bg-zinc-800">
+              Owner-Approved Showcase
+            </span>
+            <h2 className="mt-2 text-lg font-extrabold text-zinc-950 dark:text-white">
+              Submit a Special or Unique Project
+            </h2>
+            <p className="mt-1 text-xs leading-relaxed text-zinc-600 dark:text-zinc-400">
+              Add your original build under{" "}
+              <code className="font-mono">special-projects/&lt;slug&gt;/</code> with an optional{" "}
+              <code className="font-mono">mergeforge.json</code> and open a Pull Request. It goes
+              live on <code className="font-mono">/showcase</code> &amp;{" "}
+              <code className="font-mono">/live/special/&lt;slug&gt;/</code> only after the
+              repository owner (<code className="font-mono">@Akash-C17</code>) reviews and merges
+              your PR.
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-2 shrink-0">
+            <a
+              href="https://github.com/Akash-C17/projecthub/issues/new?template=special_project.md"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-full bg-lime-300 px-4 py-2 text-xs font-bold text-zinc-950 hover:bg-lime-400 transition-colors"
+            >
+              Open Special Project Request ↗
+            </a>
+            <a
+              href="https://github.com/Akash-C17/projecthub/tree/main/special-projects"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-full border border-zinc-300 bg-white px-4 py-2 text-xs font-bold text-zinc-900 hover:border-zinc-950 dark:border-zinc-700 dark:bg-zinc-900 dark:text-white transition-colors"
+            >
+              special-projects/ Guide ↗
+            </a>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }
