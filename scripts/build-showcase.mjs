@@ -83,10 +83,18 @@ async function resolveGitHubOwners(folderName) {
         if (Array.isArray(commits)) {
           for (const c of commits) {
             const msg = String(c.commit?.message || "");
+            const isMerge =
+              (Array.isArray(c.parents) && c.parents.length > 1) ||
+              msg.startsWith("Merge pull request #");
+            const isStarterSeed =
+              c.sha === "c75357d" ||
+              msg.includes("99 starter project folders") ||
+              msg.startsWith("Add 99 starter project folders");
             if (
               c.author?.login &&
               !c.author.login.endsWith("[bot]") &&
-              !msg.startsWith("Add 99 starter project folders")
+              !isMerge &&
+              !isStarterSeed
             ) {
               addOwner(c.author.login, c.author.avatar_url, c.author.html_url);
             }
@@ -102,7 +110,7 @@ async function resolveGitHubOwners(folderName) {
     try {
       const out = execFileSync(
         "git",
-        ["log", "-n", "20", "--format=%an|%s", "--", `projects/${folderName}`],
+        ["log", "--no-merges", "-n", "20", "--format=%h|%an|%s", "--", `projects/${folderName}`],
         { cwd: ROOT, encoding: "utf8" }
       );
       const lines = out
@@ -110,12 +118,12 @@ async function resolveGitHubOwners(folderName) {
         .map((l) => l.trim())
         .filter(Boolean);
       for (const line of lines) {
-        const [author, subject = ""] = line.split("|");
-        if (
-          author &&
-          !author.includes("[bot]") &&
-          !subject.startsWith("Add 99 starter project folders")
-        ) {
+        const [sha = "", author = "", subject = ""] = line.split("|");
+        const isStarterSeed =
+          sha.startsWith("c75357d") ||
+          subject.includes("99 starter project folders") ||
+          subject.startsWith("Add 99 starter project folders");
+        if (author && !author.includes("[bot]") && !isStarterSeed) {
           const clean = author.replace(/^@/, "").trim();
           if (/^[\w-]+$/.test(clean)) {
             addOwner(clean, `https://github.com/${clean}.png`, `https://github.com/${clean}`);
