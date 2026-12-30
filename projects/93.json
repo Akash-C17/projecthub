@@ -9,14 +9,14 @@
   "githubRepo": "metabase/metabase",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T23:09:54.075Z",
+  "syncedAt": "2026-12-30T01:18:29.448Z",
   "stats": {
     "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
     "language": "Clojure",
-    "stars": 51183,
-    "forks": 7179,
-    "openIssuesAndPrs": 4807,
-    "openIssuesSampled": 2,
+    "stars": 51184,
+    "forks": 7178,
+    "openIssuesAndPrs": 4806,
+    "openIssuesSampled": 0,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 9,
@@ -24,85 +24,11 @@
     "license": "NOASSERTION",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-29T23:07:23Z",
-    "updatedAt": "2026-12-29T21:37:22Z"
+    "pushedAt": "2026-12-30T01:10:53Z",
+    "updatedAt": "2026-12-30T01:11:47Z"
   },
-  "issues": [
-    {
-      "number": 29916,
-      "title": "Move to mariadb 3.x driver",
-      "url": "https://github.com/metabase/metabase/issues/29916",
-      "author": "dragonsahead",
-      "labels": [
-        "Type:Tech Debt",
-        "Database/MySQL",
-        ".Backend",
-        ".Team/Drivers"
-      ],
-      "assignees": [],
-      "comments": 6,
-      "createdAt": "2023-04-09T00:24:30Z",
-      "updatedAt": "2026-12-29T23:07:38Z"
-    },
-    {
-      "number": 91428,
-      "title": "Can't open rows in a new tab with middle-click or Ctrl/Cmd+click in several tables",
-      "url": "https://github.com/metabase/metabase/issues/91428",
-      "author": "iray-tno",
-      "labels": [
-        "Type:Bug",
-        "Priority:P3",
-        ".Needs Triage",
-        ".Team/Gadget"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-29T23:01:14Z",
-      "updatedAt": "2026-12-29T23:01:59Z"
-    }
-  ],
+  "issues": [],
   "pullRequests": [
-    {
-      "number": 83041,
-      "title": "Add a moon task graph",
-      "url": "https://github.com/metabase/metabase/pull/83041",
-      "author": "romeovs",
-      "draft": true,
-      "labels": [
-        ".Team/DevEx"
-      ],
-      "assignees": [
-        {
-          "login": "romeovs",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/1250185?v=4",
-          "profileUrl": "https://github.com/romeovs"
-        }
-      ],
-      "createdAt": "2026-09-25T22:22:25Z",
-      "updatedAt": "2026-09-30T05:45:17Z"
-    },
-    {
-      "number": 82530,
-      "title": "Move the glossary module's app-db queries into a .sql file (HugSQL)",
-      "url": "https://github.com/metabase/metabase/pull/82530",
-      "author": "escherize",
-      "draft": false,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-09-15T21:06:50Z",
-      "updatedAt": "2026-09-30T17:02:12Z"
-    },
-    {
-      "number": 78684,
-      "title": "Bot 1869 measures segments mining",
-      "url": "https://github.com/metabase/metabase/pull/78684",
-      "author": "retro",
-      "draft": false,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-07-27T13:56:09Z",
-      "updatedAt": "2026-09-30T23:36:48Z"
-    },
     {
       "number": 82891,
       "title": "Hackathon jev",
@@ -551,14 +477,68 @@
       ],
       "createdAt": "2026-10-12T16:47:21Z",
       "updatedAt": "2026-10-12T20:52:13Z"
+    },
+    {
+      "number": 84127,
+      "title": "Bump metosin/malli from 0.17.0 to 0.20.3",
+      "url": "https://github.com/metabase/metabase/pull/84127",
+      "author": "github-automation-metabase",
+      "draft": false,
+      "labels": [
+        "no-backport"
+      ],
+      "assignees": [
+        {
+          "login": "github-automation-metabase",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/166700802?v=4",
+          "profileUrl": "https://github.com/github-automation-metabase"
+        }
+      ],
+      "createdAt": "2026-10-12T01:00:08Z",
+      "updatedAt": "2026-10-12T20:54:42Z"
+    },
+    {
+      "number": 84067,
+      "title": "Unfold JSON columns from the fields sync already fetched",
+      "url": "https://github.com/metabase/metabase/pull/84067",
+      "author": "dpsutton",
+      "draft": true,
+      "labels": [
+        "no-backport",
+        ".Team/Graphy",
+        "single-backport"
+      ],
+      "assignees": [
+        {
+          "login": "dpsutton",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6377293?v=4",
+          "profileUrl": "https://github.com/dpsutton"
+        }
+      ],
+      "createdAt": "2026-10-09T17:01:35Z",
+      "updatedAt": "2026-10-12T21:12:38Z"
+    },
+    {
+      "number": 83588,
+      "title": "Block creating queries with snippets you don't have access to",
+      "url": "https://github.com/metabase/metabase/pull/83588",
+      "author": "nvoxland",
+      "draft": true,
+      "labels": [
+        ".Team/UXWest"
+      ],
+      "assignees": [
+        {
+          "login": "nvoxland",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/438312?v=4",
+          "profileUrl": "https://github.com/nvoxland"
+        }
+      ],
+      "createdAt": "2026-10-02T19:46:14Z",
+      "updatedAt": "2026-10-13T15:52:07Z"
     }
   ],
   "assignedCoders": [
-    {
-      "login": "romeovs",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1250185?v=4",
-      "profileUrl": "https://github.com/romeovs"
-    },
     {
       "login": "dpsutton",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6377293?v=4",
@@ -583,6 +563,11 @@
       "login": "nvoxland",
       "avatarUrl": "https://avatars.githubusercontent.com/u/438312?v=4",
       "profileUrl": "https://github.com/nvoxland"
+    },
+    {
+      "login": "romeovs",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1250185?v=4",
+      "profileUrl": "https://github.com/romeovs"
     },
     {
       "login": "bshepherdson",

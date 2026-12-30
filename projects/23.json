@@ -9,22 +9,22 @@
   "githubRepo": "uber/kepler.gl",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T23:09:47.915Z",
+  "syncedAt": "2026-12-30T01:18:22.430Z",
   "stats": {
     "description": "Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets.",
     "language": "TypeScript",
     "stars": 12179,
     "forks": 1972,
-    "openIssuesAndPrs": 212,
-    "openIssuesSampled": 24,
-    "openPrsSampled": 11,
+    "openIssuesAndPrs": 214,
+    "openIssuesSampled": 22,
+    "openPrsSampled": 13,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 4,
     "contributorsCount": 15,
     "license": "MIT",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-29T23:02:16Z",
+    "pushedAt": "2026-12-30T01:00:28Z",
     "updatedAt": "2026-12-29T09:29:17Z"
   },
   "issues": [
@@ -399,40 +399,6 @@
       "comments": 1,
       "createdAt": "2021-07-06T17:33:01Z",
       "updatedAt": "2026-12-04T10:11:49Z"
-    },
-    {
-      "number": 1581,
-      "title": "[Bug][Jupyter Widget] Kepler will not display a map in docker if built non-interactively",
-      "url": "https://github.com/keplergl/kepler.gl/issues/1581",
-      "author": "amerenda",
-      "labels": [],
-      "assignees": [
-        {
-          "login": "heshan0131",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
-          "profileUrl": "https://github.com/heshan0131"
-        }
-      ],
-      "comments": 2,
-      "createdAt": "2021-08-20T14:01:23Z",
-      "updatedAt": "2026-12-04T10:11:46Z"
-    },
-    {
-      "number": 1587,
-      "title": "[Bug][Jupyter Widget] - Unable to Render the Map (Without Data Too) : Jupyter Notebook",
-      "url": "https://github.com/keplergl/kepler.gl/issues/1587",
-      "author": "portofaman",
-      "labels": [],
-      "assignees": [
-        {
-          "login": "heshan0131",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
-          "profileUrl": "https://github.com/heshan0131"
-        }
-      ],
-      "comments": 18,
-      "createdAt": "2021-08-28T10:50:29Z",
-      "updatedAt": "2026-12-04T10:11:43Z"
     }
   ],
   "pullRequests": [
@@ -616,7 +582,35 @@
         }
       ],
       "createdAt": "2026-12-29T23:02:19Z",
-      "updatedAt": "2026-12-29T23:07:45Z"
+      "updatedAt": "2026-12-29T23:31:46Z"
+    },
+    {
+      "number": 5122,
+      "title": "chore(deps): Bump ua-parser-js from 0.7.38 to 0.7.42 in /examples/demo-app",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5122",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-30T00:58:56Z",
+      "updatedAt": "2026-12-30T00:58:56Z"
+    },
+    {
+      "number": 5123,
+      "title": "chore(deps-dev): Bump minimatch from 11.0.10 to 11.0.31 in /bindings/python",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5123",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-30T01:00:29Z",
+      "updatedAt": "2026-12-30T01:00:29Z"
     }
   ],
   "assignedCoders": [

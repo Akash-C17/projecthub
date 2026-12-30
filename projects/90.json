@@ -9,13 +9,13 @@
   "githubRepo": "lichess-org/lila",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T23:09:53.821Z",
+  "syncedAt": "2026-12-30T01:18:29.146Z",
   "stats": {
     "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
     "language": "Scala",
-    "stars": 19227,
+    "stars": 19228,
     "forks": 2885,
-    "openIssuesAndPrs": 1340,
+    "openIssuesAndPrs": 1341,
     "openIssuesSampled": 9,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
@@ -24,8 +24,8 @@
     "license": "AGPL-3.0",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-29T13:46:24Z",
-    "updatedAt": "2026-12-29T21:47:30Z"
+    "pushedAt": "2026-12-29T23:30:34Z",
+    "updatedAt": "2026-12-30T00:29:06Z"
   },
   "issues": [
     {

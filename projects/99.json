@@ -9,25 +9,64 @@
   "githubRepo": "grafana/grafana",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T23:09:55.277Z",
+  "syncedAt": "2026-12-30T01:18:30.872Z",
   "stats": {
     "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
     "language": "Go",
-    "stars": 78633,
+    "stars": 78634,
     "forks": 15137,
-    "openIssuesAndPrs": 3111,
-    "openIssuesSampled": 2,
+    "openIssuesAndPrs": 3112,
+    "openIssuesSampled": 5,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
-    "assignedCodersCount": 4,
+    "assignedCodersCount": 6,
     "contributorsCount": 15,
     "license": "AGPL-3.0",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-29T23:09:38Z",
-    "updatedAt": "2026-12-29T22:05:27Z"
+    "pushedAt": "2026-12-30T00:27:08Z",
+    "updatedAt": "2026-12-30T00:56:59Z"
   },
   "issues": [
+    {
+      "number": 141303,
+      "title": "SystemTransformations: Beta in Grafana 14",
+      "url": "https://github.com/grafana/grafana/issues/141303",
+      "author": "gtk-grafana",
+      "labels": [
+        "area/plugins",
+        "area/frontend",
+        "type/epic",
+        "area/transformations",
+        "internal",
+        "area/dashboards/panel"
+      ],
+      "assignees": [
+        {
+          "login": "gtk-grafana",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/109082771?v=4",
+          "profileUrl": "https://github.com/gtk-grafana"
+        }
+      ],
+      "comments": 0,
+      "createdAt": "2026-12-29T15:38:04Z",
+      "updatedAt": "2026-12-30T00:39:23Z"
+    },
+    {
+      "number": 141330,
+      "title": "Logs Table: Hide internal log fields from field overrides and transformations",
+      "url": "https://github.com/grafana/grafana/issues/141330",
+      "author": "gtk-grafana",
+      "labels": [
+        "type/feature-request",
+        "internal",
+        "area/panel/logsTable"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T00:34:24Z",
+      "updatedAt": "2026-12-30T00:36:51Z"
+    },
     {
       "number": 141328,
       "title": "Logs Table: Renaming a column with a field override moves it to the end",
@@ -35,25 +74,46 @@
       "author": "gtk-grafana",
       "labels": [
         "type/bug",
+        "internal",
         "area/panel/logsTable"
       ],
       "assignees": [],
       "comments": 0,
       "createdAt": "2026-12-29T23:07:45Z",
-      "updatedAt": "2026-12-29T23:07:45Z"
+      "updatedAt": "2026-12-30T00:36:39Z"
     },
     {
-      "number": 133990,
-      "title": "\"Learn more\" links on Add data source page are broken/misleading — fix `links[0]` selection + stale URLs across data source plugins",
-      "url": "https://github.com/grafana/grafana/issues/133990",
-      "author": "lwandz13",
+      "number": 131162,
+      "title": "Logs Table Panel: Dashboards support",
+      "url": "https://github.com/grafana/grafana/issues/131162",
+      "author": "matyax",
       "labels": [
+        "area/ux",
         "internal"
       ],
+      "assignees": [
+        {
+          "login": "matyax",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/1069378?v=4",
+          "profileUrl": "https://github.com/matyax"
+        }
+      ],
+      "comments": 0,
+      "createdAt": "2026-08-20T13:37:23Z",
+      "updatedAt": "2026-12-30T00:35:35Z"
+    },
+    {
+      "number": 112165,
+      "title": "Dependency Dashboard",
+      "url": "https://github.com/grafana/grafana/issues/112165",
+      "author": "renovate-sh-app[bot]",
+      "labels": [
+        "dependencies"
+      ],
       "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-10-01T18:29:05Z",
-      "updatedAt": "2026-12-29T21:16:11Z"
+      "comments": 0,
+      "createdAt": "2025-10-08T12:06:10Z",
+      "updatedAt": "2026-12-29T23:37:35Z"
     }
   ],
   "pullRequests": [
@@ -560,6 +620,16 @@
     }
   ],
   "assignedCoders": [
+    {
+      "login": "gtk-grafana",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/109082771?v=4",
+      "profileUrl": "https://github.com/gtk-grafana"
+    },
+    {
+      "login": "matyax",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1069378?v=4",
+      "profileUrl": "https://github.com/matyax"
+    },
     {
       "login": "leeoniya",
       "avatarUrl": "https://avatars.githubusercontent.com/u/43234?v=4",

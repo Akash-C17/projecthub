@@ -9,13 +9,13 @@
   "githubRepo": "apache/superset",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T23:09:51.636Z",
+  "syncedAt": "2026-12-30T01:18:26.667Z",
   "stats": {
     "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
     "language": "Python",
     "stars": 76157,
     "forks": 18777,
-    "openIssuesAndPrs": 584,
+    "openIssuesAndPrs": 585,
     "openIssuesSampled": 0,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
@@ -24,7 +24,7 @@
     "license": "Apache-2.0",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-29T22:51:30Z",
+    "pushedAt": "2026-12-30T00:49:55Z",
     "updatedAt": "2026-12-29T21:39:39Z"
   },
   "issues": [],
@@ -600,7 +600,7 @@
       "login": "sadpandajoe",
       "avatarUrl": "https://avatars.githubusercontent.com/u/47334392?v=4",
       "profileUrl": "https://github.com/sadpandajoe",
-      "contributions": 474
+      "contributions": 475
     },
     {
       "login": "aminghadersohi",

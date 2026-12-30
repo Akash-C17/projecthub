@@ -1,27 +1,12 @@
 {
   "repo": "Akash-C17/projecthub",
-  "syncedAt": "2026-12-29T23:09:56.640Z",
+  "syncedAt": "2026-12-30T01:18:32.357Z",
   "stars": 2,
   "forks": 3,
-  "openIssuesCount": 22,
-  "openPrsCount": 1,
-  "contributorsCount": 3,
+  "openIssuesCount": 21,
+  "openPrsCount": 0,
+  "contributorsCount": 4,
   "issues": [
-    {
-      "number": 27,
-      "title": "[Enhance #92] Add static canvas fallback & undo/redo shortcuts (CanvasFlow)",
-      "url": "https://github.com/Akash-C17/projecthub/issues/27",
-      "author": "Akash-C17",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "good first issue"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T16:20:43Z",
-      "updatedAt": "2026-12-29T16:20:43Z"
-    },
     {
       "number": 26,
       "title": "[Enhance #38] Add GitHub Pages demo fallback & booking receipt polish (CineCraft)",
@@ -325,23 +310,13 @@
       "updatedAt": "2026-12-29T01:24:00Z"
     }
   ],
-  "pullRequests": [
-    {
-      "number": 28,
-      "title": "[Enhance #92] Add static canvas fallback & undo/redo shortcuts",
-      "url": "https://github.com/Akash-C17/projecthub/pull/28",
-      "author": "flaviomartil",
-      "draft": false,
-      "createdAt": "2026-12-29T18:22:45Z",
-      "updatedAt": "2026-12-29T22:53:11Z"
-    }
-  ],
+  "pullRequests": [],
   "contributors": [
     {
       "login": "Akash-C17",
       "avatarUrl": "https://avatars.githubusercontent.com/u/187782785?v=4",
       "profileUrl": "https://github.com/Akash-C17",
-      "contributions": 23
+      "contributions": 24
     },
     {
       "login": "nkumarnaveen2005-blip",
@@ -354,6 +329,12 @@
       "avatarUrl": "https://avatars.githubusercontent.com/u/93920835?v=4",
       "profileUrl": "https://github.com/aayush-rajgupta",
       "contributions": 2
+    },
+    {
+      "login": "flaviomartil",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/60192455?v=4",
+      "profileUrl": "https://github.com/flaviomartil",
+      "contributions": 1
     }
   ]
 }

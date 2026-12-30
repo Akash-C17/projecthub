@@ -9,12 +9,12 @@
   "githubRepo": "TryGhost/Ghost",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-29T23:09:47.701Z",
+  "syncedAt": "2026-12-30T01:18:22.105Z",
   "stats": {
     "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
     "language": "TypeScript",
     "stars": 56111,
-    "forks": 12102,
+    "forks": 12103,
     "openIssuesAndPrs": 407,
     "openIssuesSampled": 8,
     "openPrsSampled": 30,
@@ -24,10 +24,21 @@
     "license": "MIT",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-29T09:38:55Z",
+    "pushedAt": "2026-12-30T00:56:46Z",
     "updatedAt": "2026-12-29T19:27:16Z"
   },
   "issues": [
+    {
+      "number": 28155,
+      "title": "Dependency Dashboard",
+      "url": "https://github.com/TryGhost/Ghost/issues/28155",
+      "author": "tryghost-renovate[bot]",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-05-26T19:16:48Z",
+      "updatedAt": "2026-12-29T23:22:31Z"
+    },
     {
       "number": 34436,
       "title": "Search and Portal stay broken until a restart when the first frontend API key lookup fails",
@@ -53,17 +64,6 @@
       "comments": 1,
       "createdAt": "2026-12-26T11:28:57Z",
       "updatedAt": "2026-12-29T15:19:44Z"
-    },
-    {
-      "number": 28155,
-      "title": "Dependency Dashboard",
-      "url": "https://github.com/TryGhost/Ghost/issues/28155",
-      "author": "tryghost-renovate[bot]",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-05-26T19:16:48Z",
-      "updatedAt": "2026-12-29T14:21:50Z"
     },
     {
       "number": 34426,
