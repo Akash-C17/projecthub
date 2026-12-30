@@ -9,25 +9,82 @@
   "githubRepo": "grafana/grafana",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T05:10:24.089Z",
+  "syncedAt": "2026-12-30T13:44:33.310Z",
   "stats": {
     "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
     "language": "Go",
-    "stars": 78637,
-    "forks": 15136,
-    "openIssuesAndPrs": 3110,
-    "openIssuesSampled": 10,
+    "stars": 78640,
+    "forks": 15137,
+    "openIssuesAndPrs": 3109,
+    "openIssuesSampled": 12,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
-    "assignedCodersCount": 6,
+    "assignedCodersCount": 4,
     "contributorsCount": 15,
     "license": "AGPL-3.0",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-30T04:48:38Z",
-    "updatedAt": "2026-12-30T04:45:09Z"
+    "pushedAt": "2026-12-30T13:34:54Z",
+    "updatedAt": "2026-12-30T13:26:04Z"
   },
   "issues": [
+    {
+      "number": 141360,
+      "title": "Transformations: \"Is between\" leaves out the min and max, but the help says they are included",
+      "url": "https://github.com/grafana/grafana/issues/141360",
+      "author": "CodeGeek04",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T13:44:22Z",
+      "updatedAt": "2026-12-30T13:44:22Z"
+    },
+    {
+      "number": 141359,
+      "title": "Transformations: \"Sort by\" places empty numbers where 0 would go",
+      "url": "https://github.com/grafana/grafana/issues/141359",
+      "author": "CodeGeek04",
+      "labels": [
+        "type/bug",
+        "area/transformations",
+        "automated-triage"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T13:39:38Z",
+      "updatedAt": "2026-12-30T13:42:43Z"
+    },
+    {
+      "number": 141357,
+      "title": "Table: columns with the same display name all show the last column's values",
+      "url": "https://github.com/grafana/grafana/issues/141357",
+      "author": "CodeGeek04",
+      "labels": [
+        "type/bug",
+        "area/panel/table",
+        "automated-triage"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-12-30T12:54:41Z",
+      "updatedAt": "2026-12-30T13:22:26Z"
+    },
+    {
+      "number": 132334,
+      "title": "Provisioning Operator loggers cannot be filtered",
+      "url": "https://github.com/grafana/grafana/issues/132334",
+      "author": "tooboredtocode",
+      "labels": [
+        "type/bug",
+        "area/provisioning",
+        "area/configuration",
+        "automated-triage"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-09-10T22:50:20Z",
+      "updatedAt": "2026-12-30T13:17:55Z"
+    },
     {
       "number": 112165,
       "title": "Dependency Dashboard",
@@ -39,7 +96,56 @@
       "assignees": [],
       "comments": 0,
       "createdAt": "2025-10-08T12:06:10Z",
-      "updatedAt": "2026-12-30T02:51:56Z"
+      "updatedAt": "2026-12-30T11:38:26Z"
+    },
+    {
+      "number": 96006,
+      "title": "Alert list panel: Can not select two or more variables",
+      "url": "https://github.com/grafana/grafana/issues/96006",
+      "author": "Damian92666",
+      "labels": [
+        "type/bug",
+        "area/alerting",
+        "area/panel/alertlist",
+        "automated-triage",
+        "area/dashboard/variable"
+      ],
+      "assignees": [],
+      "comments": 5,
+      "createdAt": "2024-11-07T07:21:22Z",
+      "updatedAt": "2026-12-30T08:06:02Z"
+    },
+    {
+      "number": 140454,
+      "title": "Stat refresh: Horizontal rows clip values and units",
+      "url": "https://github.com/grafana/grafana/issues/140454",
+      "author": "fastfrwrd",
+      "labels": [
+        "type/bug",
+        "help wanted",
+        "area/panel/stat",
+        "internal"
+      ],
+      "assignees": [],
+      "comments": 4,
+      "createdAt": "2026-12-14T22:17:01Z",
+      "updatedAt": "2026-12-30T07:00:58Z"
+    },
+    {
+      "number": 141340,
+      "title": "Plugins: Memory at rest nearly doubled since 13.1, because every bundled data source plugin starts with the server",
+      "url": "https://github.com/grafana/grafana/issues/141340",
+      "author": "XJOC",
+      "labels": [
+        "area/plugins",
+        "type/performance",
+        "type/regression",
+        "automated-triage"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T06:54:13Z",
+      "updatedAt": "2026-12-30T06:57:19Z"
     },
     {
       "number": 115724,
@@ -55,9 +161,22 @@
         "automated-triage"
       ],
       "assignees": [],
-      "comments": 1,
+      "comments": 2,
       "createdAt": "2025-12-29T12:49:18Z",
-      "updatedAt": "2026-12-30T01:36:04Z"
+      "updatedAt": "2026-12-30T06:20:58Z"
+    },
+    {
+      "number": 129619,
+      "title": "Query Editor: Tidy-up for the scroll pin — missing tests, dead code, stale docs",
+      "url": "https://github.com/grafana/grafana/issues/129619",
+      "author": "nicwestvold",
+      "labels": [
+        "internal"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-07-29T21:25:48Z",
+      "updatedAt": "2026-12-30T05:20:34Z"
     },
     {
       "number": 115719,
@@ -90,111 +209,6 @@
       "comments": 3,
       "createdAt": "2025-12-05T20:47:21Z",
       "updatedAt": "2026-12-30T01:35:54Z"
-    },
-    {
-      "number": 114663,
-      "title": "[auth.jwt]: Configure multiple JWT auth providers (or JWKS URLs)",
-      "url": "https://github.com/grafana/grafana/issues/114663",
-      "author": "taraspos",
-      "labels": [
-        "type/feature-request",
-        "area/auth",
-        "automated-triage"
-      ],
-      "assignees": [],
-      "comments": 2,
-      "createdAt": "2025-12-01T17:55:44Z",
-      "updatedAt": "2026-12-30T01:35:47Z"
-    },
-    {
-      "number": 110791,
-      "title": "Heatmap Visualization: Distorted data when few datapoints/rows present",
-      "url": "https://github.com/grafana/grafana/issues/110791",
-      "author": "1ttric",
-      "labels": [
-        "type/bug",
-        "area/panel/heatmap",
-        "stale",
-        "automated-triage"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2025-09-09T02:51:43Z",
-      "updatedAt": "2026-12-30T01:35:38Z"
-    },
-    {
-      "number": 141303,
-      "title": "SystemTransformations: Beta in Grafana 14",
-      "url": "https://github.com/grafana/grafana/issues/141303",
-      "author": "gtk-grafana",
-      "labels": [
-        "area/plugins",
-        "area/frontend",
-        "type/epic",
-        "area/transformations",
-        "internal",
-        "area/dashboards/panel"
-      ],
-      "assignees": [
-        {
-          "login": "gtk-grafana",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/109082771?v=4",
-          "profileUrl": "https://github.com/gtk-grafana"
-        }
-      ],
-      "comments": 0,
-      "createdAt": "2026-12-29T15:38:04Z",
-      "updatedAt": "2026-12-30T00:39:23Z"
-    },
-    {
-      "number": 141330,
-      "title": "Logs Table: Hide internal log fields from field overrides and transformations",
-      "url": "https://github.com/grafana/grafana/issues/141330",
-      "author": "gtk-grafana",
-      "labels": [
-        "type/feature-request",
-        "internal",
-        "area/panel/logsTable"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T00:34:24Z",
-      "updatedAt": "2026-12-30T00:36:51Z"
-    },
-    {
-      "number": 141328,
-      "title": "Logs Table: Renaming a column with a field override moves it to the end",
-      "url": "https://github.com/grafana/grafana/issues/141328",
-      "author": "gtk-grafana",
-      "labels": [
-        "type/bug",
-        "internal",
-        "area/panel/logsTable"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T23:07:45Z",
-      "updatedAt": "2026-12-30T00:36:39Z"
-    },
-    {
-      "number": 131162,
-      "title": "Logs Table Panel: Dashboards support",
-      "url": "https://github.com/grafana/grafana/issues/131162",
-      "author": "matyax",
-      "labels": [
-        "area/ux",
-        "internal"
-      ],
-      "assignees": [
-        {
-          "login": "matyax",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/1069378?v=4",
-          "profileUrl": "https://github.com/matyax"
-        }
-      ],
-      "comments": 0,
-      "createdAt": "2026-08-20T13:37:23Z",
-      "updatedAt": "2026-12-30T00:35:35Z"
     }
   ],
   "pullRequests": [
@@ -700,16 +714,6 @@
   ],
   "assignedCoders": [
     {
-      "login": "gtk-grafana",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/109082771?v=4",
-      "profileUrl": "https://github.com/gtk-grafana"
-    },
-    {
-      "login": "matyax",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1069378?v=4",
-      "profileUrl": "https://github.com/matyax"
-    },
-    {
       "login": "leeoniya",
       "avatarUrl": "https://avatars.githubusercontent.com/u/43234?v=4",
       "profileUrl": "https://github.com/leeoniya"
@@ -753,7 +757,7 @@
       "login": "ryantxu",
       "avatarUrl": "https://avatars.githubusercontent.com/u/705951?v=4",
       "profileUrl": "https://github.com/ryantxu",
-      "contributions": 2288
+      "contributions": 2289
     },
     {
       "login": "marefr",

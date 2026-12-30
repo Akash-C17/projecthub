@@ -9,13 +9,13 @@
   "githubRepo": "tldraw/tldraw",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T05:10:22.773Z",
+  "syncedAt": "2026-12-30T13:44:31.709Z",
   "stats": {
     "description": "Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK.",
     "language": "TypeScript",
-    "stars": 51990,
-    "forks": 3657,
-    "openIssuesAndPrs": 450,
+    "stars": 51995,
+    "forks": 3659,
+    "openIssuesAndPrs": 462,
     "openIssuesSampled": 29,
     "openPrsSampled": 1,
     "goodFirstIssueCount": 0,
@@ -25,9 +25,78 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-23T17:44:26Z",
-    "updatedAt": "2026-12-29T22:07:53Z"
+    "updatedAt": "2026-12-30T13:24:56Z"
   },
   "issues": [
+    {
+      "number": 10588,
+      "title": "Arrow labels wrap and get cut off in PNG exports",
+      "url": "https://github.com/tldraw/tldraw/issues/10588",
+      "author": "MitjaBezensek",
+      "labels": [
+        "More Info Needed",
+        "sdk"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-08-27T08:19:22Z",
+      "updatedAt": "2026-12-30T10:20:53Z"
+    },
+    {
+      "number": 11979,
+      "title": "Keyboard shortcuts window shows \"E N T E R\" for Tick task item",
+      "url": "https://github.com/tldraw/tldraw/issues/11979",
+      "author": "CodeGeek04",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T10:17:47Z",
+      "updatedAt": "2026-12-30T10:17:47Z"
+    },
+    {
+      "number": 11978,
+      "title": "Pasting table cells from a web page joins them into one word",
+      "url": "https://github.com/tldraw/tldraw/issues/11978",
+      "author": "CodeGeek04",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T09:58:27Z",
+      "updatedAt": "2026-12-30T09:58:27Z"
+    },
+    {
+      "number": 11977,
+      "title": "Centred and right-aligned lists in shapes move to the left in exports and Flatten",
+      "url": "https://github.com/tldraw/tldraw/issues/11977",
+      "author": "CodeGeek04",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T09:55:18Z",
+      "updatedAt": "2026-12-30T09:56:28Z"
+    },
+    {
+      "number": 11976,
+      "title": "Real game 2027",
+      "url": "https://github.com/tldraw/tldraw/issues/11976",
+      "author": "munnamunmun15-bot",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T09:54:41Z",
+      "updatedAt": "2026-12-30T09:54:41Z"
+    },
+    {
+      "number": 11975,
+      "title": "Make a cricket game",
+      "url": "https://github.com/tldraw/tldraw/issues/11975",
+      "author": "munnamunmun15-bot",
+      "labels": [],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-12-30T09:49:31Z",
+      "updatedAt": "2026-12-30T09:51:49Z"
+    },
     {
       "number": 11973,
       "title": "Feature request: make draw stroke smoothing/streamline/thinning configurable via DrawShapeUtil options",
@@ -325,84 +394,6 @@
       "comments": 2,
       "createdAt": "2026-11-24T11:40:49Z",
       "updatedAt": "2026-12-08T10:53:33Z"
-    },
-    {
-      "number": 11818,
-      "title": "Resolve regressions and open behavior questions from the unit test audit",
-      "url": "https://github.com/tldraw/tldraw/issues/11818",
-      "author": "steveruizok",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-07T08:33:38Z",
-      "updatedAt": "2026-12-07T08:33:38Z"
-    },
-    {
-      "number": 11817,
-      "title": "Investigate sharing SVG containers between adjacent draw shapes",
-      "url": "https://github.com/tldraw/tldraw/issues/11817",
-      "author": "steveruizok",
-      "labels": [
-        "performance",
-        "sdk"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-07T08:28:49Z",
-      "updatedAt": "2026-12-07T08:28:49Z"
-    },
-    {
-      "number": 11809,
-      "title": "Reduce the CPU and memory cost of shape geometry",
-      "url": "https://github.com/tldraw/tldraw/issues/11809",
-      "author": "steveruizok",
-      "labels": [
-        "performance",
-        "sdk"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-07T07:17:54Z",
-      "updatedAt": "2026-12-07T07:17:54Z"
-    },
-    {
-      "number": 11808,
-      "title": "Generate freehand ink incrementally while drawing",
-      "url": "https://github.com/tldraw/tldraw/issues/11808",
-      "author": "steveruizok",
-      "labels": [
-        "performance",
-        "sdk"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-07T07:11:19Z",
-      "updatedAt": "2026-12-07T07:11:19Z"
-    },
-    {
-      "number": 11806,
-      "title": "left-hand key for pointer down",
-      "url": "https://github.com/tldraw/tldraw/issues/11806",
-      "author": "jefsal",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-06T18:48:58Z",
-      "updatedAt": "2026-12-06T18:48:58Z"
-    },
-    {
-      "number": 11774,
-      "title": "Reduce style and rendering work when zooming large boards",
-      "url": "https://github.com/tldraw/tldraw/issues/11774",
-      "author": "steveruizok",
-      "labels": [
-        "performance",
-        "sdk"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-06T06:24:30Z",
-      "updatedAt": "2026-12-06T06:24:44Z"
     }
   ],
   "pullRequests": [

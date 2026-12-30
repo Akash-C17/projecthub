@@ -9,7 +9,7 @@
   "githubRepo": "botpress/botpress",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T05:10:19.270Z",
+  "syncedAt": "2026-12-30T13:44:27.869Z",
   "stats": {
     "description": "Botpress is the AI agent platform for customer support. This repo holds the integrations, SDK, CLI and plugins.",
     "language": "TypeScript",

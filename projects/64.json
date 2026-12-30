@@ -9,14 +9,14 @@
   "githubRepo": "apache/superset",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T05:10:20.213Z",
+  "syncedAt": "2026-12-30T13:44:28.860Z",
   "stats": {
     "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
     "language": "Python",
-    "stars": 76155,
-    "forks": 18777,
-    "openIssuesAndPrs": 585,
-    "openIssuesSampled": 1,
+    "stars": 76156,
+    "forks": 18776,
+    "openIssuesAndPrs": 590,
+    "openIssuesSampled": 2,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -24,22 +24,35 @@
     "license": "Apache-2.0",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-30T04:59:02Z",
-    "updatedAt": "2026-12-30T05:07:48Z"
+    "pushedAt": "2026-12-30T13:19:05Z",
+    "updatedAt": "2026-12-30T13:41:05Z"
   },
   "issues": [
     {
-      "number": 48977,
-      "title": "[BUG] Pivot Table exports fail when database-computed rollup metrics contain NULL values",
-      "url": "https://github.com/apache/superset/issues/48977",
-      "author": "rohithmohandas5-max",
+      "number": 48996,
+      "title": "fix(dashboard): copied dashboard's annotation layers still point at the original charts when slices are duplicated",
+      "url": "https://github.com/apache/superset/issues/48996",
+      "author": "Naman-Katiyar",
       "labels": [
         "#bug"
       ],
       "assignees": [],
       "comments": 0,
-      "createdAt": "2026-12-30T04:47:51Z",
-      "updatedAt": "2026-12-30T04:47:51Z"
+      "createdAt": "2026-12-30T13:22:52Z",
+      "updatedAt": "2026-12-30T13:22:52Z"
+    },
+    {
+      "number": 48989,
+      "title": "[Bug] Pivot Table Sample Variance/Standard Deviation exports drop rows whose cell has one value plus NULLs",
+      "url": "https://github.com/apache/superset/issues/48989",
+      "author": "Naman-Katiyar",
+      "labels": [
+        "#bug"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-30T09:46:37Z",
+      "updatedAt": "2026-12-30T13:22:38Z"
     }
   ],
   "pullRequests": [
@@ -608,13 +621,13 @@
       "login": "eschutho",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5186919?v=4",
       "profileUrl": "https://github.com/eschutho",
-      "contributions": 507
+      "contributions": 508
     },
     {
       "login": "sadpandajoe",
       "avatarUrl": "https://avatars.githubusercontent.com/u/47334392?v=4",
       "profileUrl": "https://github.com/sadpandajoe",
-      "contributions": 475
+      "contributions": 477
     },
     {
       "login": "aminghadersohi",
@@ -632,7 +645,7 @@
       "login": "mikebridge",
       "avatarUrl": "https://avatars.githubusercontent.com/u/213273?v=4",
       "profileUrl": "https://github.com/mikebridge",
-      "contributions": 389
+      "contributions": 390
     }
   ]
 }

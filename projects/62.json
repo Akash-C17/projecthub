@@ -9,14 +9,14 @@
   "githubRepo": "strapi/strapi",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T05:10:20.118Z",
+  "syncedAt": "2026-12-30T13:44:28.759Z",
   "stats": {
     "description": "🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
     "language": "TypeScript",
-    "stars": 73664,
-    "forks": 9978,
-    "openIssuesAndPrs": 527,
-    "openIssuesSampled": 4,
+    "stars": 73661,
+    "forks": 9976,
+    "openIssuesAndPrs": 529,
+    "openIssuesSampled": 2,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 2,
@@ -24,10 +24,27 @@
     "license": "NOASSERTION",
     "defaultBranch": "develop",
     "archived": false,
-    "pushedAt": "2026-12-30T04:17:31Z",
-    "updatedAt": "2026-12-30T03:50:17Z"
+    "pushedAt": "2026-12-30T10:12:24Z",
+    "updatedAt": "2026-12-30T13:18:12Z"
   },
   "issues": [
+    {
+      "number": 29361,
+      "title": "Data transfer keeps resending after the WebSocket closes",
+      "url": "https://github.com/strapi/strapi/issues/29361",
+      "author": "Kelpy2004",
+      "labels": [
+        "issue: bug",
+        "severity: medium",
+        "status: pending reproduction",
+        "source: core:data-transfer",
+        "version: 5"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T13:39:07Z",
+      "updatedAt": "2026-12-30T13:39:40Z"
+    },
     {
       "number": 29350,
       "title": "Website is down",
@@ -43,58 +60,6 @@
       "comments": 1,
       "createdAt": "2026-12-29T22:29:14Z",
       "updatedAt": "2026-12-29T22:29:44Z"
-    },
-    {
-      "number": 27827,
-      "title": "Content-Type Builder saves \"localized\": true for Boolean fields, although the UI has no localization option for them",
-      "url": "https://github.com/strapi/strapi/issues/27827",
-      "author": "teinett",
-      "labels": [
-        "issue: bug",
-        "severity: medium",
-        "source: core:content-type-builder",
-        "status: pending reproduction",
-        "version: 5",
-        "stale"
-      ],
-      "assignees": [],
-      "comments": 2,
-      "createdAt": "2026-09-28T08:35:38Z",
-      "updatedAt": "2026-12-29T09:02:28Z"
-    },
-    {
-      "number": 29347,
-      "title": "Transfer/export progress treats the KB `size` column as bytes; the CLI crashes when a non-local provider's files total under 1 KB",
-      "url": "https://github.com/strapi/strapi/issues/29347",
-      "author": "unrevised6419",
-      "labels": [
-        "issue: bug",
-        "severity: medium",
-        "status: pending reproduction",
-        "source: core:data-transfer",
-        "version: 5"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-28T19:18:48Z",
-      "updatedAt": "2026-12-28T19:19:58Z"
-    },
-    {
-      "number": 28531,
-      "title": "Using media library to add or edit image in content entry freezes page",
-      "url": "https://github.com/strapi/strapi/issues/28531",
-      "author": "wokalamps",
-      "labels": [
-        "issue: bug",
-        "severity: medium",
-        "source: core:admin",
-        "status: pending reproduction",
-        "version: 5"
-      ],
-      "assignees": [],
-      "comments": 18,
-      "createdAt": "2026-11-09T12:22:56Z",
-      "updatedAt": "2026-12-28T16:06:46Z"
     }
   ],
   "pullRequests": [

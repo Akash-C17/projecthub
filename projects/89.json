@@ -9,490 +9,90 @@
   "githubRepo": "iptv-org/iptv",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T05:10:22.470Z",
+  "syncedAt": "2026-12-30T13:44:31.427Z",
   "stats": {
     "description": "Collection of publicly available IPTV channels from all over the world",
     "language": "TypeScript",
-    "stars": 147983,
-    "forks": 8831,
-    "openIssuesAndPrs": 83,
-    "openIssuesSampled": 29,
-    "openPrsSampled": 2,
+    "stars": 147999,
+    "forks": 8832,
+    "openIssuesAndPrs": 5,
+    "openIssuesSampled": 4,
+    "openPrsSampled": 0,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
     "contributorsCount": 15,
     "license": "Unlicense",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-30T00:22:57Z",
-    "updatedAt": "2026-12-30T04:27:12Z"
+    "pushedAt": "2026-12-30T12:14:02Z",
+    "updatedAt": "2026-12-30T13:41:39Z"
   },
   "issues": [
     {
-      "number": 64263,
-      "title": "Add: TVB pearl",
-      "url": "https://github.com/iptv-org/iptv/issues/64263",
-      "author": "yuanzhe30",
+      "number": 64325,
+      "title": "Add: Canal+ Drama CZ",
+      "url": "https://github.com/iptv-org/iptv/issues/64325",
+      "author": "sanadeihu",
       "labels": [
         "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
-      "createdAt": "2026-12-30T03:38:21Z",
-      "updatedAt": "2026-12-30T03:38:51Z"
+      "createdAt": "2026-12-30T12:13:24Z",
+      "updatedAt": "2026-12-30T12:13:56Z"
     },
     {
-      "number": 64262,
-      "title": "Add: TVB Jade",
-      "url": "https://github.com/iptv-org/iptv/issues/64262",
-      "author": "yuanzhe30",
+      "number": 64324,
+      "title": "Add: Canal+ Classics",
+      "url": "https://github.com/iptv-org/iptv/issues/64324",
+      "author": "sanadeihu",
       "labels": [
         "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
-      "createdAt": "2026-12-30T03:37:48Z",
-      "updatedAt": "2026-12-30T03:38:16Z"
+      "createdAt": "2026-12-30T12:11:53Z",
+      "updatedAt": "2026-12-30T12:12:43Z"
     },
     {
-      "number": 64215,
-      "title": "Add: Atrescine SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64215",
-      "author": "RoqueDJ",
+      "number": 64323,
+      "title": "Add: Canal+ Action CZ",
+      "url": "https://github.com/iptv-org/iptv/issues/64323",
+      "author": "sanadeihu",
       "labels": [
-        "approved",
         "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
-      "createdAt": "2026-12-29T21:42:37Z",
-      "updatedAt": "2026-12-30T03:26:47Z"
+      "createdAt": "2026-12-30T12:10:17Z",
+      "updatedAt": "2026-12-30T12:10:51Z"
     },
     {
-      "number": 64261,
-      "title": "Add: NERY TV",
-      "url": "https://github.com/iptv-org/iptv/issues/64261",
-      "author": "nerydantas11-code",
+      "number": 64322,
+      "title": "Add: Canal+ CZ",
+      "url": "https://github.com/iptv-org/iptv/issues/64322",
+      "author": "sanadeihu",
       "labels": [
-        "approved",
         "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
-      "createdAt": "2026-12-30T01:28:19Z",
-      "updatedAt": "2026-12-30T03:26:01Z"
-    },
-    {
-      "number": 64254,
-      "title": "Add: Universal Reality SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64254",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T00:40:56Z",
-      "updatedAt": "2026-12-30T03:24:37Z"
-    },
-    {
-      "number": 64253,
-      "title": "Add: Universal Premiere East",
-      "url": "https://github.com/iptv-org/iptv/issues/64253",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T00:39:51Z",
-      "updatedAt": "2026-12-30T03:24:20Z"
-    },
-    {
-      "number": 64252,
-      "title": "Add: Universal Cinema SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64252",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T00:38:30Z",
-      "updatedAt": "2026-12-30T03:24:08Z"
-    },
-    {
-      "number": 64251,
-      "title": "Add: TV Chile SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64251",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T00:36:01Z",
-      "updatedAt": "2026-12-30T03:23:53Z"
-    },
-    {
-      "number": 64250,
-      "title": "Add: TD Mas 2 SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64250",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T00:35:03Z",
-      "updatedAt": "2026-12-30T03:23:11Z"
-    },
-    {
-      "number": 64248,
-      "title": "Add: CHC Action",
-      "url": "https://github.com/iptv-org/iptv/issues/64248",
-      "author": "yuanzhe30",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T00:34:24Z",
-      "updatedAt": "2026-12-30T03:22:33Z"
-    },
-    {
-      "number": 64247,
-      "title": "Add: CHC",
-      "url": "https://github.com/iptv-org/iptv/issues/64247",
-      "author": "yuanzhe30",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T00:33:42Z",
-      "updatedAt": "2026-12-30T03:20:44Z"
-    },
-    {
-      "number": 64246,
-      "title": "Add: Chaozhou TV",
-      "url": "https://github.com/iptv-org/iptv/issues/64246",
-      "author": "yuanzhe30",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T00:33:06Z",
-      "updatedAt": "2026-12-30T03:20:09Z"
-    },
-    {
-      "number": 64245,
-      "title": "Add: Beijing TV",
-      "url": "https://github.com/iptv-org/iptv/issues/64245",
-      "author": "yuanzhe30",
-      "labels": [
-        "streams:add",
-        "rejected:stream_freezes",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T00:31:12Z",
-      "updatedAt": "2026-12-30T03:17:44Z"
-    },
-    {
-      "number": 64244,
-      "title": "Add: Xing Kong China",
-      "url": "https://github.com/iptv-org/iptv/issues/64244",
-      "author": "yuanzhe30",
-      "labels": [
-        "streams:add",
-        "rejected:stream_freezes",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T00:30:25Z",
-      "updatedAt": "2026-12-30T03:16:34Z"
-    },
-    {
-      "number": 64243,
-      "title": "Add: Beijing TV",
-      "url": "https://github.com/iptv-org/iptv/issues/64243",
-      "author": "yuanzhe30",
-      "labels": [
-        "streams:add",
-        "rejected:broken_link",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T00:29:25Z",
-      "updatedAt": "2026-12-30T03:14:59Z"
-    },
-    {
-      "number": 64242,
-      "title": "Add: Celestial Channel",
-      "url": "https://github.com/iptv-org/iptv/issues/64242",
-      "author": "yuanzhe30",
-      "labels": [
-        "streams:add",
-        "rejected:broken_link",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T00:28:49Z",
-      "updatedAt": "2026-12-30T03:13:47Z"
-    },
-    {
-      "number": 64241,
-      "title": "Add: Enlace TBN SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64241",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T00:27:57Z",
-      "updatedAt": "2026-12-30T03:12:01Z"
-    },
-    {
-      "number": 64240,
-      "title": "Add: Sun Channel SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64240",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T00:26:29Z",
-      "updatedAt": "2026-12-30T03:11:50Z"
-    },
-    {
-      "number": 64239,
-      "title": "Add: ESNE TV SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64239",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T00:24:11Z",
-      "updatedAt": "2026-12-30T03:11:36Z"
-    },
-    {
-      "number": 64238,
-      "title": "Add: Star Channel Latin America Central America",
-      "url": "https://github.com/iptv-org/iptv/issues/64238",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T00:22:44Z",
-      "updatedAt": "2026-12-30T03:11:24Z"
-    },
-    {
-      "number": 64237,
-      "title": "Add: Space Panregional",
-      "url": "https://github.com/iptv-org/iptv/issues/64237",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T00:21:07Z",
-      "updatedAt": "2026-12-30T03:11:12Z"
-    },
-    {
-      "number": 64236,
-      "title": "Add: Space Panregional",
-      "url": "https://github.com/iptv-org/iptv/issues/64236",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T00:20:46Z",
-      "updatedAt": "2026-12-30T03:10:34Z"
-    },
-    {
-      "number": 64235,
-      "title": "Add: FOX Central Costa",
-      "url": "https://github.com/iptv-org/iptv/issues/64235",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T00:04:38Z",
-      "updatedAt": "2026-12-30T03:10:24Z"
-    },
-    {
-      "number": 64233,
-      "title": "Add: Eurochannel SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64233",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T00:01:06Z",
-      "updatedAt": "2026-12-30T03:10:14Z"
-    },
-    {
-      "number": 64232,
-      "title": "Add: Discovery Theater Latin America SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64232",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T23:58:31Z",
-      "updatedAt": "2026-12-30T03:10:00Z"
-    },
-    {
-      "number": 64231,
-      "title": "Add: DHE SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64231",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T23:56:22Z",
-      "updatedAt": "2026-12-30T03:09:43Z"
-    },
-    {
-      "number": 64230,
-      "title": "Add: DHE SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64230",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T23:53:45Z",
-      "updatedAt": "2026-12-30T03:09:31Z"
-    },
-    {
-      "number": 64229,
-      "title": "Add: Cine Premium SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64229",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T23:52:17Z",
-      "updatedAt": "2026-12-30T03:09:16Z"
-    },
-    {
-      "number": 64228,
-      "title": "Add: Teletica 7 SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64228",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T23:49:54Z",
-      "updatedAt": "2026-12-30T03:09:00Z"
+      "createdAt": "2026-12-30T12:08:10Z",
+      "updatedAt": "2026-12-30T12:08:43Z"
     }
   ],
-  "pullRequests": [
-    {
-      "number": 64218,
-      "title": "fix: make playlist:test check the video itself",
-      "url": "https://github.com/iptv-org/iptv/pull/64218",
-      "author": "alvarosamudio",
-      "draft": false,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-12-29T22:50:45Z",
-      "updatedAt": "2026-12-29T22:50:45Z"
-    },
-    {
-      "number": 64219,
-      "title": "Patch 2026.12.7",
-      "url": "https://github.com/iptv-org/iptv/pull/64219",
-      "author": "freearhey",
-      "draft": false,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-12-29T23:14:50Z",
-      "updatedAt": "2026-12-30T03:31:15Z"
-    }
-  ],
+  "pullRequests": [],
   "assignedCoders": [],
   "contributors": [
     {
       "login": "freearhey",
       "avatarUrl": "https://avatars.githubusercontent.com/u/7253922?v=4",
       "profileUrl": "https://github.com/freearhey",
-      "contributions": 8584
+      "contributions": 8585
     },
     {
       "login": "BellezaEmporium",
@@ -504,7 +104,7 @@
       "login": "iptv-bot[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/117246?v=4",
       "profileUrl": "https://github.com/apps/iptv-bot",
-      "contributions": 3776
+      "contributions": 3778
     },
     {
       "login": "Dum4G",

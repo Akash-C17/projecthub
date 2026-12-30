@@ -9,14 +9,14 @@
   "githubRepo": "TryGhost/Ghost",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T05:10:15.289Z",
+  "syncedAt": "2026-12-30T13:44:23.602Z",
   "stats": {
     "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
     "language": "TypeScript",
-    "stars": 56112,
-    "forks": 12103,
-    "openIssuesAndPrs": 407,
-    "openIssuesSampled": 8,
+    "stars": 56111,
+    "forks": 12106,
+    "openIssuesAndPrs": 409,
+    "openIssuesSampled": 9,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 2,
@@ -24,10 +24,23 @@
     "license": "MIT",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-30T02:53:03Z",
-    "updatedAt": "2026-12-30T03:49:28Z"
+    "pushedAt": "2026-12-30T06:04:17Z",
+    "updatedAt": "2026-12-30T12:30:32Z"
   },
   "issues": [
+    {
+      "number": 34441,
+      "title": "Portal opening animation can misalign password-manager icons",
+      "url": "https://github.com/TryGhost/Ghost/issues/34441",
+      "author": "scottleechua",
+      "labels": [
+        "needs:triage"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T08:53:48Z",
+      "updatedAt": "2026-12-30T08:54:02Z"
+    },
     {
       "number": 28155,
       "title": "Dependency Dashboard",

@@ -9,14 +9,14 @@
   "githubRepo": "hoppscotch/hoppscotch",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T05:10:20.175Z",
+  "syncedAt": "2026-12-30T13:44:28.809Z",
   "stats": {
     "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
     "language": "TypeScript",
-    "stars": 81255,
-    "forks": 6359,
+    "stars": 81264,
+    "forks": 6360,
     "openIssuesAndPrs": 1038,
-    "openIssuesSampled": 4,
+    "openIssuesSampled": 3,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 4,
@@ -24,10 +24,21 @@
     "license": "MIT",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-28T13:55:09Z",
-    "updatedAt": "2026-12-30T02:49:17Z"
+    "pushedAt": "2026-12-30T09:37:31Z",
+    "updatedAt": "2026-12-30T13:37:26Z"
   },
   "issues": [
+    {
+      "number": 6985,
+      "title": "[bug]: Hawk payload hash is computed over a re-stringified body, so pretty-printed JSON fails validation",
+      "url": "https://github.com/hoppscotch/hoppscotch/issues/6985",
+      "author": "AdityaPagare619",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T10:30:20Z",
+      "updatedAt": "2026-12-30T10:30:20Z"
+    },
     {
       "number": 6637,
       "title": "[bug]: Desktop post-request scripts fail when setting environment variables",
@@ -52,34 +63,6 @@
       "comments": 1,
       "createdAt": "2026-12-28T04:40:54Z",
       "updatedAt": "2026-12-29T08:42:23Z"
-    },
-    {
-      "number": 6961,
-      "title": "[bug]: CLI signs requests without the Parameters tab entries (AWS Signature, Digest, HAWK)",
-      "url": "https://github.com/hoppscotch/hoppscotch/issues/6961",
-      "author": "Aarpit688",
-      "labels": [
-        "bug",
-        "need testing"
-      ],
-      "assignees": [],
-      "comments": 2,
-      "createdAt": "2026-12-26T12:57:42Z",
-      "updatedAt": "2026-12-28T11:34:37Z"
-    },
-    {
-      "number": 6974,
-      "title": "[bug]: CLI drops repeated form fields and sends disabled ones",
-      "url": "https://github.com/hoppscotch/hoppscotch/issues/6974",
-      "author": "Aarpit688",
-      "labels": [
-        "bug",
-        "need testing"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T07:21:32Z",
-      "updatedAt": "2026-12-28T07:21:32Z"
     }
   ],
   "pullRequests": [
@@ -548,7 +531,7 @@
       "login": "mirarifhasan",
       "avatarUrl": "https://avatars.githubusercontent.com/u/30154643?v=4",
       "profileUrl": "https://github.com/mirarifhasan",
-      "contributions": 176
+      "contributions": 177
     },
     {
       "login": "anwarulislam",
@@ -566,7 +549,7 @@
       "login": "CuriousCorrelation",
       "avatarUrl": "https://avatars.githubusercontent.com/u/58817502?v=4",
       "profileUrl": "https://github.com/CuriousCorrelation",
-      "contributions": 139
+      "contributions": 140
     },
     {
       "login": "balub",

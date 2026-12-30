@@ -9,12 +9,12 @@
   "githubRepo": "calendso/calendso",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T05:10:17.565Z",
+  "syncedAt": "2026-12-30T13:44:26.184Z",
   "stats": {
     "description": "Scheduling infrastructure for absolutely everyone.",
     "language": "TypeScript",
-    "stars": 51181,
-    "forks": 16038,
+    "stars": 51180,
+    "forks": 16039,
     "openIssuesAndPrs": 1794,
     "openIssuesSampled": 1,
     "openPrsSampled": 30,
@@ -25,22 +25,22 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-25T12:21:41Z",
-    "updatedAt": "2026-12-30T03:58:46Z"
+    "updatedAt": "2026-12-30T13:07:34Z"
   },
   "issues": [
     {
-      "number": 30838,
-      "title": "[Bounty Proposal][Docs] Simplified Chinese README — US$75",
-      "url": "https://github.com/calcom/cal.diy/issues/30838",
-      "author": "Shengli-052",
+      "number": 30840,
+      "title": "[Bounty Proposal][Docs] Indonesian (id) CONTRIBUTING guide (CONTRIBUTING.id.md)",
+      "url": "https://github.com/calcom/cal.diy/issues/30840",
+      "author": "awan-hitam",
       "labels": [
         "✨ feature",
         "🚨 needs approval"
       ],
       "assignees": [],
-      "comments": 2,
-      "createdAt": "2026-12-29T11:58:29Z",
-      "updatedAt": "2026-12-30T03:33:10Z"
+      "comments": 0,
+      "createdAt": "2026-12-30T13:33:42Z",
+      "updatedAt": "2026-12-30T13:43:34Z"
     }
   ],
   "pullRequests": [

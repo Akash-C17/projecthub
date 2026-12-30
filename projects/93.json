@@ -9,81 +9,60 @@
   "githubRepo": "metabase/metabase",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T05:10:22.927Z",
+  "syncedAt": "2026-12-30T13:44:31.815Z",
   "stats": {
     "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
     "language": "Clojure",
-    "stars": 51186,
-    "forks": 7179,
-    "openIssuesAndPrs": 4811,
-    "openIssuesSampled": 3,
+    "stars": 51184,
+    "forks": 7180,
+    "openIssuesAndPrs": 4819,
+    "openIssuesSampled": 2,
     "openPrsSampled": 30,
-    "goodFirstIssueCount": 0,
-    "assignedCodersCount": 10,
+    "goodFirstIssueCount": 1,
+    "assignedCodersCount": 9,
     "contributorsCount": 15,
     "license": "NOASSERTION",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-30T03:56:49Z",
-    "updatedAt": "2026-12-30T02:49:32Z"
+    "pushedAt": "2026-12-30T13:44:30Z",
+    "updatedAt": "2026-12-30T12:50:56Z"
   },
   "issues": [
     {
-      "number": 91447,
-      "title": "Reference the current user's and the instance's attributes in queries and parameters",
-      "url": "https://github.com/metabase/metabase/issues/91447",
-      "author": "likeshumidity",
-      "labels": [
-        "Priority:P3",
-        "Type:New Feature",
-        ".Needs Triage"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-30T02:30:56Z",
-      "updatedAt": "2026-12-30T02:31:48Z"
-    },
-    {
-      "number": 86453,
-      "title": "Newly detected tables with Can view permissions were not visible to user",
-      "url": "https://github.com/metabase/metabase/issues/86453",
-      "author": "likeshumidity",
+      "number": 85210,
+      "title": "Slack channel list dropdown is horizontally scrollable",
+      "url": "https://github.com/metabase/metabase/issues/85210",
+      "author": "kamilmielnik",
       "labels": [
         "Type:Bug",
-        "Priority:P2",
+        "Priority:P3",
+        ".Frontend",
         ".Needs Triage",
+        "good first issue",
         ".Team/Gadget",
-        ".Run Repro Bot",
+        "Claude:Skip"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-10-22T09:31:05Z",
+      "updatedAt": "2026-12-30T12:53:23Z"
+    },
+    {
+      "number": 91373,
+      "title": "Dashboard downloads lose custom column names in v66 for dashboards imported by serialization in v64 or earlier",
+      "url": "https://github.com/metabase/metabase/issues/91373",
+      "author": "zbodi74",
+      "labels": [
+        "Type:Bug",
+        "Priority:P1",
+        ".Needs Triage",
+        ".Escalation",
         "platform/p1-fix"
       ],
-      "assignees": [
-        {
-          "login": "appleby",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/86076?v=4",
-          "profileUrl": "https://github.com/appleby"
-        }
-      ],
-      "comments": 1,
-      "createdAt": "2026-11-05T21:58:55Z",
-      "updatedAt": "2026-12-30T02:22:01Z"
-    },
-    {
-      "number": 91446,
-      "title": "Remote Sync: \"Pulling changes\" modal spins forever at 0% when another sync task starts between polls, and Cancel button does nothing",
-      "url": "https://github.com/metabase/metabase/issues/91446",
-      "author": "likeshumidity",
-      "labels": [
-        "Type:Bug",
-        "Priority:P3",
-        ".Needs Triage",
-        ".Regression",
-        ".Run Repro Bot",
-        ".Team/DataApps"
-      ],
       "assignees": [],
       "comments": 1,
-      "createdAt": "2026-12-30T01:33:52Z",
-      "updatedAt": "2026-12-30T01:34:46Z"
+      "createdAt": "2026-12-29T12:27:43Z",
+      "updatedAt": "2026-12-30T11:11:45Z"
     }
   ],
   "pullRequests": [
@@ -598,11 +577,6 @@
   ],
   "assignedCoders": [
     {
-      "login": "appleby",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/86076?v=4",
-      "profileUrl": "https://github.com/appleby"
-    },
-    {
       "login": "dpsutton",
       "avatarUrl": "https://avatars.githubusercontent.com/u/6377293?v=4",
       "profileUrl": "https://github.com/dpsutton"
@@ -725,7 +699,7 @@
       "login": "github-automation-metabase",
       "avatarUrl": "https://avatars.githubusercontent.com/u/166700802?v=4",
       "profileUrl": "https://github.com/github-automation-metabase",
-      "contributions": 818
+      "contributions": 819
     },
     {
       "login": "alxnddr",
