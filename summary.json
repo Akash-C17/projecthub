@@ -1,9 +1,9 @@
 {
-  "syncedAt": "2026-12-30T13:44:34.365Z",
+  "syncedAt": "2026-12-30T13:56:15.277Z",
   "totalProjects": 99,
   "syncedOk": 48,
   "failed": 51,
-  "totalOpenIssues": 541,
+  "totalOpenIssues": 540,
   "totalOpenPrs": 818,
   "totalGoodFirstIssues": 1,
   "uniqueAssignedCoders": 40,

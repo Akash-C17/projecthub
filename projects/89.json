@@ -9,14 +9,14 @@
   "githubRepo": "iptv-org/iptv",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T13:44:31.427Z",
+  "syncedAt": "2026-12-30T13:56:12.660Z",
   "stats": {
     "description": "Collection of publicly available IPTV channels from all over the world",
     "language": "TypeScript",
-    "stars": 147999,
+    "stars": 148000,
     "forks": 8832,
-    "openIssuesAndPrs": 5,
-    "openIssuesSampled": 4,
+    "openIssuesAndPrs": 6,
+    "openIssuesSampled": 5,
     "openPrsSampled": 0,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -25,9 +25,23 @@
     "defaultBranch": "master",
     "archived": false,
     "pushedAt": "2026-12-30T12:14:02Z",
-    "updatedAt": "2026-12-30T13:41:39Z"
+    "updatedAt": "2026-12-30T13:49:25Z"
   },
   "issues": [
+    {
+      "number": 64326,
+      "title": "Add: True Crime",
+      "url": "https://github.com/iptv-org/iptv/issues/64326",
+      "author": "sanadeihu",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T13:46:58Z",
+      "updatedAt": "2026-12-30T13:47:29Z"
+    },
     {
       "number": 64325,
       "title": "Add: Canal+ Drama CZ",

@@ -1,9 +1,9 @@
 {
   "repo": "Akash-C17/projecthub",
-  "syncedAt": "2026-12-30T13:44:35.081Z",
+  "syncedAt": "2026-12-30T13:56:15.826Z",
   "stars": 2,
   "forks": 3,
-  "openIssuesCount": 21,
+  "openIssuesCount": 20,
   "openPrsCount": 0,
   "contributorsCount": 4,
   "issues": [
@@ -35,26 +35,6 @@
       "comments": 0,
       "createdAt": "2026-12-29T08:57:15Z",
       "updatedAt": "2026-12-29T08:57:15Z"
-    },
-    {
-      "number": 20,
-      "title": "[Project] Build #15 Code Snippet Manager (projects/15-code-snippet-manager/)",
-      "url": "https://github.com/Akash-C17/projecthub/issues/20",
-      "author": "Akash-C17",
-      "labels": [
-        "help wanted",
-        "good first issue"
-      ],
-      "assignees": [
-        {
-          "login": "aayush-rajgupta",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/93920835?v=4",
-          "profileUrl": "https://github.com/aayush-rajgupta"
-        }
-      ],
-      "comments": 2,
-      "createdAt": "2026-12-29T08:57:13Z",
-      "updatedAt": "2026-12-29T10:28:16Z"
     },
     {
       "number": 19,

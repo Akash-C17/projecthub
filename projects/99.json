@@ -9,14 +9,14 @@
   "githubRepo": "grafana/grafana",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T13:44:33.310Z",
+  "syncedAt": "2026-12-30T13:56:14.379Z",
   "stats": {
     "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
     "language": "Go",
     "stars": 78640,
     "forks": 15137,
-    "openIssuesAndPrs": 3109,
-    "openIssuesSampled": 12,
+    "openIssuesAndPrs": 3112,
+    "openIssuesSampled": 10,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 4,
@@ -24,7 +24,7 @@
     "license": "AGPL-3.0",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-30T13:34:54Z",
+    "pushedAt": "2026-12-30T13:55:14Z",
     "updatedAt": "2026-12-30T13:26:04Z"
   },
   "issues": [
@@ -33,11 +33,16 @@
       "title": "Transformations: \"Is between\" leaves out the min and max, but the help says they are included",
       "url": "https://github.com/grafana/grafana/issues/141360",
       "author": "CodeGeek04",
-      "labels": [],
+      "labels": [
+        "type/bug",
+        "type/docs",
+        "area/transformations",
+        "automated-triage"
+      ],
       "assignees": [],
       "comments": 0,
       "createdAt": "2026-12-30T13:44:22Z",
-      "updatedAt": "2026-12-30T13:44:22Z"
+      "updatedAt": "2026-12-30T13:47:29Z"
     },
     {
       "number": 141359,
@@ -177,38 +182,6 @@
       "comments": 1,
       "createdAt": "2026-07-29T21:25:48Z",
       "updatedAt": "2026-12-30T05:20:34Z"
-    },
-    {
-      "number": 115719,
-      "title": "Consistent colouring for stacked bar charts with unknown number of series and a dynamic display order",
-      "url": "https://github.com/grafana/grafana/issues/115719",
-      "author": "zeroflucs-adam-bishop",
-      "labels": [
-        "type/feature-request",
-        "stale",
-        "area/field/overrides",
-        "area/panel/barchart",
-        "automated-triage"
-      ],
-      "assignees": [],
-      "comments": 2,
-      "createdAt": "2025-12-29T06:10:37Z",
-      "updatedAt": "2026-12-30T01:36:03Z"
-    },
-    {
-      "number": 114936,
-      "title": "Alerting: Template group editor: Alert \".Status\" always \"resolved\" regardless of payload",
-      "url": "https://github.com/grafana/grafana/issues/114936",
-      "author": "rw-jwe",
-      "labels": [
-        "type/bug",
-        "area/alerting",
-        "automated-triage"
-      ],
-      "assignees": [],
-      "comments": 3,
-      "createdAt": "2025-12-05T20:47:21Z",
-      "updatedAt": "2026-12-30T01:35:54Z"
     }
   ],
   "pullRequests": [

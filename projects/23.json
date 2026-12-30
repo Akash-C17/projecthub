@@ -9,7 +9,7 @@
   "githubRepo": "uber/kepler.gl",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T13:44:23.987Z",
+  "syncedAt": "2026-12-30T13:56:06.771Z",
   "stats": {
     "description": "Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets.",
     "language": "TypeScript",
@@ -24,7 +24,7 @@
     "license": "MIT",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-30T09:39:04Z",
+    "pushedAt": "2026-12-30T13:44:24Z",
     "updatedAt": "2026-12-30T08:03:00Z"
   },
   "issues": [
@@ -422,27 +422,6 @@
       "updatedAt": "2026-12-30T05:15:16Z"
     },
     {
-      "number": 5117,
-      "title": "feat(demo-app): add a DuckDB mode flag",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5117",
-      "author": "igorDykhta",
-      "draft": false,
-      "labels": [
-        "feature",
-        "DuckDB",
-        "HOLD"
-      ],
-      "assignees": [
-        {
-          "login": "igorDykhta",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
-          "profileUrl": "https://github.com/igorDykhta"
-        }
-      ],
-      "createdAt": "2026-12-29T19:09:34Z",
-      "updatedAt": "2026-12-30T05:20:14Z"
-    },
-    {
       "number": 5132,
       "title": "chore(deps): Bump echarts from 5.6.0 to 6.1.0 in /examples/demo-app",
       "url": "https://github.com/keplergl/kepler.gl/pull/5132",
@@ -608,6 +587,27 @@
       ],
       "createdAt": "2026-12-30T08:09:50Z",
       "updatedAt": "2026-12-30T09:19:15Z"
+    },
+    {
+      "number": 5117,
+      "title": "feat(demo-app): add a DuckDB mode flag",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5117",
+      "author": "igorDykhta",
+      "draft": false,
+      "labels": [
+        "feature",
+        "DuckDB",
+        "HOLD"
+      ],
+      "assignees": [
+        {
+          "login": "igorDykhta",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
+          "profileUrl": "https://github.com/igorDykhta"
+        }
+      ],
+      "createdAt": "2026-12-29T19:09:34Z",
+      "updatedAt": "2026-12-30T13:44:26Z"
     }
   ],
   "assignedCoders": [
