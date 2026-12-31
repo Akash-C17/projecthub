@@ -9,25 +9,42 @@
   "githubRepo": "Requarks/wiki",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T23:18:49.321Z",
+  "syncedAt": "2026-12-31T05:13:45.717Z",
   "stats": {
     "description": "Wiki.js | Next Generation Open Source Wiki",
     "language": "TypeScript",
-    "stars": 29567,
+    "stars": 29569,
     "forks": 3384,
-    "openIssuesAndPrs": 1,
-    "openIssuesSampled": 1,
+    "openIssuesAndPrs": 2,
+    "openIssuesSampled": 2,
     "openPrsSampled": 0,
     "goodFirstIssueCount": 0,
-    "assignedCodersCount": 0,
+    "assignedCodersCount": 1,
     "contributorsCount": 15,
     "license": "AGPL-3.0",
     "defaultBranch": "scarlett",
     "archived": false,
-    "pushedAt": "2026-12-30T23:03:07Z",
-    "updatedAt": "2026-12-30T22:41:24Z"
+    "pushedAt": "2026-12-30T23:27:12Z",
+    "updatedAt": "2026-12-31T03:57:30Z"
   },
   "issues": [
+    {
+      "number": 8439,
+      "title": "Block include does not include a blog",
+      "url": "https://github.com/requarks/wiki/issues/8439",
+      "author": "dog-rgb",
+      "labels": [],
+      "assignees": [
+        {
+          "login": "NGPixel",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/15522395?v=4",
+          "profileUrl": "https://github.com/NGPixel"
+        }
+      ],
+      "comments": 0,
+      "createdAt": "2026-12-30T23:52:27Z",
+      "updatedAt": "2026-12-30T23:52:27Z"
+    },
     {
       "number": 8292,
       "title": "READ ME FIRST / IMPORTANT",
@@ -41,13 +58,19 @@
     }
   ],
   "pullRequests": [],
-  "assignedCoders": [],
+  "assignedCoders": [
+    {
+      "login": "NGPixel",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/15522395?v=4",
+      "profileUrl": "https://github.com/NGPixel"
+    }
+  ],
   "contributors": [
     {
       "login": "NGPixel",
       "avatarUrl": "https://avatars.githubusercontent.com/u/15522395?v=4",
       "profileUrl": "https://github.com/NGPixel",
-      "contributions": 2572
+      "contributions": 2573
     },
     {
       "login": "regevbr",

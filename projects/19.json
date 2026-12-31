@@ -9,13 +9,13 @@
   "githubRepo": "TryGhost/Ghost",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T23:18:49.274Z",
+  "syncedAt": "2026-12-31T05:13:45.702Z",
   "stats": {
     "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
     "language": "TypeScript",
     "stars": 56113,
-    "forks": 12106,
-    "openIssuesAndPrs": 409,
+    "forks": 12107,
+    "openIssuesAndPrs": 410,
     "openIssuesSampled": 9,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
@@ -24,10 +24,21 @@
     "license": "MIT",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-30T06:04:17Z",
-    "updatedAt": "2026-12-30T22:06:24Z"
+    "pushedAt": "2026-12-31T03:53:21Z",
+    "updatedAt": "2026-12-31T04:50:06Z"
   },
   "issues": [
+    {
+      "number": 28155,
+      "title": "Dependency Dashboard",
+      "url": "https://github.com/TryGhost/Ghost/issues/28155",
+      "author": "tryghost-renovate[bot]",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-05-26T19:16:48Z",
+      "updatedAt": "2026-12-31T03:54:21Z"
+    },
     {
       "number": 32481,
       "title": "ActivityPub API returns 401 JWKS_MISSING despite valid JWT and accessible JWKS endpoint",
@@ -40,17 +51,6 @@
       "comments": 1,
       "createdAt": "2026-11-02T21:07:45Z",
       "updatedAt": "2026-12-30T22:33:12Z"
-    },
-    {
-      "number": 28155,
-      "title": "Dependency Dashboard",
-      "url": "https://github.com/TryGhost/Ghost/issues/28155",
-      "author": "tryghost-renovate[bot]",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-05-26T19:16:48Z",
-      "updatedAt": "2026-12-30T14:23:47Z"
     },
     {
       "number": 34426,

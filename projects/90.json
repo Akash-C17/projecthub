@@ -9,13 +9,13 @@
   "githubRepo": "lichess-org/lila",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T23:18:56.475Z",
+  "syncedAt": "2026-12-31T05:13:52.393Z",
   "stats": {
     "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
     "language": "Scala",
-    "stars": 19237,
+    "stars": 19242,
     "forks": 2891,
-    "openIssuesAndPrs": 1335,
+    "openIssuesAndPrs": 1336,
     "openIssuesSampled": 13,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
@@ -25,9 +25,20 @@
     "defaultBranch": "master",
     "archived": false,
     "pushedAt": "2026-12-30T09:40:36Z",
-    "updatedAt": "2026-12-30T19:23:06Z"
+    "updatedAt": "2026-12-31T04:59:05Z"
   },
   "issues": [
+    {
+      "number": 22980,
+      "title": "Show Material Difference in Post-Puzzle Analysis",
+      "url": "https://github.com/lichess-org/lila/issues/22980",
+      "author": "msculenny",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-31T01:44:33Z",
+      "updatedAt": "2026-12-31T01:44:33Z"
+    },
     {
       "number": 22884,
       "title": "Would it be possible for broadcasts to auto-label any of these endgame scenarios",
@@ -159,17 +170,6 @@
       "comments": 0,
       "createdAt": "2026-12-28T03:59:27Z",
       "updatedAt": "2026-12-28T03:59:27Z"
-    },
-    {
-      "number": 22940,
-      "title": "Add Ctrl + Z for Board Editor",
-      "url": "https://github.com/lichess-org/lila/issues/22940",
-      "author": "NicholasOssine",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-27T21:51:35Z",
-      "updatedAt": "2026-12-27T21:51:35Z"
     }
   ],
   "pullRequests": [

@@ -9,123 +9,26 @@
   "githubRepo": "metabase/metabase",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T23:18:56.849Z",
+  "syncedAt": "2026-12-31T05:13:52.686Z",
   "stats": {
     "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
     "language": "Clojure",
-    "stars": 51187,
+    "stars": 51190,
     "forks": 7181,
-    "openIssuesAndPrs": 4845,
-    "openIssuesSampled": 3,
+    "openIssuesAndPrs": 4837,
+    "openIssuesSampled": 0,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
-    "assignedCodersCount": 9,
+    "assignedCodersCount": 10,
     "contributorsCount": 15,
     "license": "NOASSERTION",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-30T23:01:43Z",
-    "updatedAt": "2026-12-30T21:33:26Z"
+    "pushedAt": "2026-12-31T05:11:10Z",
+    "updatedAt": "2026-12-31T03:27:15Z"
   },
-  "issues": [
-    {
-      "number": 91519,
-      "title": "Make steps clear and path easy to add Git integration to an instance that already has content",
-      "url": "https://github.com/metabase/metabase/issues/91519",
-      "author": "likeshumidity",
-      "labels": [
-        "Priority:P3",
-        "Type:New Feature",
-        ".Needs Triage"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-30T22:06:16Z",
-      "updatedAt": "2026-12-30T22:09:53Z"
-    },
-    {
-      "number": 91518,
-      "title": "Remote Sync worktrees: switch worktrees from the main app, not only from Data Studio",
-      "url": "https://github.com/metabase/metabase/issues/91518",
-      "author": "likeshumidity",
-      "labels": [
-        "Priority:P3",
-        "Type:New Feature",
-        ".Needs Triage",
-        ".Team/UXWest"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-30T21:36:36Z",
-      "updatedAt": "2026-12-30T21:37:09Z"
-    },
-    {
-      "number": 31168,
-      "title": "Share chart straight from dashboard",
-      "url": "https://github.com/metabase/metabase/issues/31168",
-      "author": "ignacio-mb",
-      "labels": [
-        "Reporting/Dashboards",
-        "Type:New Feature"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2023-05-30T19:10:16Z",
-      "updatedAt": "2026-12-30T21:10:17Z"
-    }
-  ],
+  "issues": [],
   "pullRequests": [
-    {
-      "number": 82891,
-      "title": "Hackathon jev",
-      "url": "https://github.com/metabase/metabase/pull/82891",
-      "author": "dpsutton",
-      "draft": true,
-      "labels": [
-        "PR-Env",
-        ".Team/Graphy",
-        "PR-Env-Stats-Dump"
-      ],
-      "assignees": [
-        {
-          "login": "dpsutton",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/6377293?v=4",
-          "profileUrl": "https://github.com/dpsutton"
-        }
-      ],
-      "createdAt": "2026-09-23T04:29:53Z",
-      "updatedAt": "2026-10-01T12:51:52Z"
-    },
-    {
-      "number": 82762,
-      "title": "Add a JVM deadlock watchdog that logs and restarts the process",
-      "url": "https://github.com/metabase/metabase/pull/82762",
-      "author": "johnswanson",
-      "draft": false,
-      "labels": [
-        ".Team/UXWest"
-      ],
-      "assignees": [
-        {
-          "login": "johnswanson",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/2152134?v=4",
-          "profileUrl": "https://github.com/johnswanson"
-        }
-      ],
-      "createdAt": "2026-09-18T17:45:51Z",
-      "updatedAt": "2026-10-01T13:11:30Z"
-    },
-    {
-      "number": 83166,
-      "title": "Capabilities poc",
-      "url": "https://github.com/metabase/metabase/pull/83166",
-      "author": "johnswanson",
-      "draft": true,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-09-28T23:33:17Z",
-      "updatedAt": "2026-10-01T16:10:47Z"
-    },
     {
       "number": 83554,
       "title": "Add border to AuthButton for better visibility in dark theme",
@@ -582,19 +485,58 @@
       ],
       "createdAt": "2026-10-02T19:46:14Z",
       "updatedAt": "2026-10-13T15:52:07Z"
+    },
+    {
+      "number": 81826,
+      "title": "Envelope encryption",
+      "url": "https://github.com/metabase/metabase/pull/81826",
+      "author": "johnswanson",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-09-02T21:51:20Z",
+      "updatedAt": "2026-10-13T17:36:49Z"
+    },
+    {
+      "number": 84316,
+      "title": "Excel like summarization and column creation - prototype 1",
+      "url": "https://github.com/metabase/metabase/pull/84316",
+      "author": "kdoh",
+      "draft": true,
+      "labels": [
+        "PR-Env"
+      ],
+      "assignees": [
+        {
+          "login": "kdoh",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/5248953?v=4",
+          "profileUrl": "https://github.com/kdoh"
+        }
+      ],
+      "createdAt": "2026-10-13T17:35:09Z",
+      "updatedAt": "2026-10-13T17:51:18Z"
+    },
+    {
+      "number": 84341,
+      "title": "Excel like summarization and column creation - prototype 2",
+      "url": "https://github.com/metabase/metabase/pull/84341",
+      "author": "kdoh",
+      "draft": true,
+      "labels": [
+        "PR-Env"
+      ],
+      "assignees": [
+        {
+          "login": "kdoh",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/5248953?v=4",
+          "profileUrl": "https://github.com/kdoh"
+        }
+      ],
+      "createdAt": "2026-10-13T20:49:59Z",
+      "updatedAt": "2026-10-13T21:08:23Z"
     }
   ],
   "assignedCoders": [
-    {
-      "login": "dpsutton",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/6377293?v=4",
-      "profileUrl": "https://github.com/dpsutton"
-    },
-    {
-      "login": "johnswanson",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/2152134?v=4",
-      "profileUrl": "https://github.com/johnswanson"
-    },
     {
       "login": "github-automation-metabase",
       "avatarUrl": "https://avatars.githubusercontent.com/u/166700802?v=4",
@@ -604,6 +546,11 @@
       "login": "fraserdrops",
       "avatarUrl": "https://avatars.githubusercontent.com/u/18131282?v=4",
       "profileUrl": "https://github.com/fraserdrops"
+    },
+    {
+      "login": "johnswanson",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2152134?v=4",
+      "profileUrl": "https://github.com/johnswanson"
     },
     {
       "login": "nvoxland",
@@ -626,9 +573,19 @@
       "profileUrl": "https://github.com/alexander-yakushev"
     },
     {
+      "login": "dpsutton",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/6377293?v=4",
+      "profileUrl": "https://github.com/dpsutton"
+    },
+    {
       "login": "escherize",
       "avatarUrl": "https://avatars.githubusercontent.com/u/343288?v=4",
       "profileUrl": "https://github.com/escherize"
+    },
+    {
+      "login": "kdoh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5248953?v=4",
+      "profileUrl": "https://github.com/kdoh"
     }
   ],
   "contributors": [
@@ -708,7 +665,7 @@
       "login": "github-automation-metabase",
       "avatarUrl": "https://avatars.githubusercontent.com/u/166700802?v=4",
       "profileUrl": "https://github.com/github-automation-metabase",
-      "contributions": 819
+      "contributions": 820
     },
     {
       "login": "alxnddr",

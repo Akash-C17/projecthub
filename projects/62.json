@@ -9,14 +9,14 @@
   "githubRepo": "strapi/strapi",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T23:18:53.948Z",
+  "syncedAt": "2026-12-31T05:13:49.989Z",
   "stats": {
     "description": "🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
     "language": "TypeScript",
-    "stars": 73660,
+    "stars": 73661,
     "forks": 9976,
-    "openIssuesAndPrs": 530,
-    "openIssuesSampled": 3,
+    "openIssuesAndPrs": 529,
+    "openIssuesSampled": 2,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 2,
@@ -25,7 +25,7 @@
     "defaultBranch": "develop",
     "archived": false,
     "pushedAt": "2026-12-30T16:43:32Z",
-    "updatedAt": "2026-12-30T19:02:40Z"
+    "updatedAt": "2026-12-31T04:37:36Z"
   },
   "issues": [
     {
@@ -43,9 +43,9 @@
         "scope:relations"
       ],
       "assignees": [],
-      "comments": 2,
+      "comments": 3,
       "createdAt": "2026-09-16T18:14:58Z",
-      "updatedAt": "2026-12-30T18:18:38Z"
+      "updatedAt": "2026-12-30T23:54:35Z"
     },
     {
       "number": 29361,
@@ -63,22 +63,6 @@
       "comments": 0,
       "createdAt": "2026-12-30T13:39:07Z",
       "updatedAt": "2026-12-30T13:39:40Z"
-    },
-    {
-      "number": 29350,
-      "title": "Website is down",
-      "url": "https://github.com/strapi/strapi/issues/29350",
-      "author": "sirri050",
-      "labels": [
-        "issue: bug",
-        "source: core:admin",
-        "status: pending reproduction",
-        "flag: invalid template"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-29T22:29:14Z",
-      "updatedAt": "2026-12-29T22:29:44Z"
     }
   ],
   "pullRequests": [

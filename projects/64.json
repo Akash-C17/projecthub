@@ -9,13 +9,13 @@
   "githubRepo": "apache/superset",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T23:18:54.052Z",
+  "syncedAt": "2026-12-31T05:13:50.074Z",
   "stats": {
     "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
     "language": "Python",
-    "stars": 76159,
-    "forks": 18777,
-    "openIssuesAndPrs": 451,
+    "stars": 76156,
+    "forks": 18781,
+    "openIssuesAndPrs": 447,
     "openIssuesSampled": 0,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
@@ -24,8 +24,8 @@
     "license": "Apache-2.0",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-30T23:18:29Z",
-    "updatedAt": "2026-12-30T21:08:03Z"
+    "pushedAt": "2026-12-31T05:12:26Z",
+    "updatedAt": "2026-12-31T05:10:51Z"
   },
   "issues": [],
   "pullRequests": [
@@ -195,23 +195,6 @@
       "assignees": [],
       "createdAt": "2026-12-11T04:18:35Z",
       "updatedAt": "2026-12-15T14:44:35Z"
-    },
-    {
-      "number": 47103,
-      "title": "feat(charts): show recent cache usage next to the chart cache timeout",
-      "url": "https://github.com/apache/superset/pull/47103",
-      "author": "seunggabi",
-      "draft": true,
-      "labels": [
-        "i18n",
-        "size/XXL",
-        "api",
-        "doc",
-        "review:draft"
-      ],
-      "assignees": [],
-      "createdAt": "2026-12-07T22:18:46Z",
-      "updatedAt": "2026-12-16T14:39:48Z"
     },
     {
       "number": 47490,
@@ -387,23 +370,6 @@
       "updatedAt": "2026-12-22T00:47:19Z"
     },
     {
-      "number": 47205,
-      "title": "fix(a11y): meet WCAG contrast and focus visibility in default theme",
-      "url": "https://github.com/apache/superset/pull/47205",
-      "author": "sadpandajoe",
-      "draft": false,
-      "labels": [
-        "requires:rebase",
-        "risk:breaking-change",
-        "size/XXL",
-        "merge-if-green",
-        "packages"
-      ],
-      "assignees": [],
-      "createdAt": "2026-12-09T05:53:13Z",
-      "updatedAt": "2026-12-22T01:30:38Z"
-    },
-    {
       "number": 47245,
       "title": "chore: require Python 3.13, drop Python 3.11 and 3.12 support",
       "url": "https://github.com/apache/superset/pull/47245",
@@ -524,6 +490,37 @@
       "assignees": [],
       "createdAt": "2026-12-21T19:17:50Z",
       "updatedAt": "2026-12-22T18:38:41Z"
+    },
+    {
+      "number": 47825,
+      "title": "fix(sqllab): persist extension north-pane view with the tab state",
+      "url": "https://github.com/apache/superset/pull/47825",
+      "author": "kgabryje",
+      "draft": true,
+      "labels": [
+        "size/L",
+        "review:draft"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-18T14:50:40Z",
+      "updatedAt": "2026-12-22T18:39:10Z"
+    },
+    {
+      "number": 45873,
+      "title": "feat(cache): add favorites cache warm-up strategy",
+      "url": "https://github.com/apache/superset/pull/45873",
+      "author": "eschutho",
+      "draft": true,
+      "labels": [
+        "size/XL",
+        "preset-io",
+        "doc",
+        "review:draft",
+        "hold:audit-config"
+      ],
+      "assignees": [],
+      "createdAt": "2026-10-30T03:04:16Z",
+      "updatedAt": "2026-12-22T19:37:32Z"
     }
   ],
   "assignedCoders": [],
@@ -532,7 +529,7 @@
       "login": "dependabot[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/29110?v=4",
       "profileUrl": "https://github.com/apps/dependabot",
-      "contributions": 3558
+      "contributions": 3560
     },
     {
       "login": "mistercrunch",
@@ -544,7 +541,7 @@
       "login": "rusackas",
       "avatarUrl": "https://avatars.githubusercontent.com/u/812905?v=4",
       "profileUrl": "https://github.com/rusackas",
-      "contributions": 1777
+      "contributions": 1781
     },
     {
       "login": "villebro",
@@ -604,7 +601,7 @@
       "login": "aminghadersohi",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5183956?v=4",
       "profileUrl": "https://github.com/aminghadersohi",
-      "contributions": 447
+      "contributions": 449
     },
     {
       "login": "ktmud",

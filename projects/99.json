@@ -9,73 +9,76 @@
   "githubRepo": "grafana/grafana",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-30T23:18:58.103Z",
+  "syncedAt": "2026-12-31T05:13:53.876Z",
   "stats": {
     "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
     "language": "Go",
-    "stars": 78649,
-    "forks": 15144,
-    "openIssuesAndPrs": 3135,
-    "openIssuesSampled": 4,
+    "stars": 78653,
+    "forks": 15148,
+    "openIssuesAndPrs": 3140,
+    "openIssuesSampled": 5,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
-    "assignedCodersCount": 4,
+    "assignedCodersCount": 5,
     "contributorsCount": 15,
     "license": "AGPL-3.0",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-30T22:15:26Z",
-    "updatedAt": "2026-12-30T22:46:11Z"
+    "pushedAt": "2026-12-31T01:22:43Z",
+    "updatedAt": "2026-12-31T04:15:04Z"
   },
   "issues": [
     {
-      "number": 141422,
-      "title": "TableNG: Investigate injectable cell renderers to make uPlot optional for embedded tables",
-      "url": "https://github.com/grafana/grafana/issues/141422",
-      "author": "fastfrwrd",
+      "number": 141428,
+      "title": "Dashboards: Publishing a snapshot does nothing when a table has expandable rows from the data source, for example a Tempo search",
+      "url": "https://github.com/grafana/grafana/issues/141428",
+      "author": "alex-fedotyev",
       "labels": [
-        "type/feature-request",
+        "type/bug",
         "area/panel/table",
-        "needs investigation",
-        "area/grafana/ui",
-        "internal"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T22:27:00Z",
-      "updatedAt": "2026-12-30T22:29:27Z"
-    },
-    {
-      "number": 141421,
-      "title": "TableNG: Provide lightweight cell inspection and let hosts supply a custom inspector",
-      "url": "https://github.com/grafana/grafana/issues/141421",
-      "author": "fastfrwrd",
-      "labels": [
-        "type/feature-request",
-        "help wanted",
-        "area/panel/table",
-        "area/grafana/ui",
-        "kind/enhancement",
-        "internal"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T22:21:17Z",
-      "updatedAt": "2026-12-30T22:23:45Z"
-    },
-    {
-      "number": 141386,
-      "title": "Dashboards: Increase the pointer target for More save options in dashboard settings",
-      "url": "https://github.com/grafana/grafana/issues/141386",
-      "author": "fastfrwrd",
-      "labels": [
-        "type/accessibility",
-        "internal"
+        "area/dashboard/snapshot",
+        "area/field/overrides",
+        "automated-triage",
+        "issue/auto-triaged"
       ],
       "assignees": [],
       "comments": 1,
-      "createdAt": "2026-12-30T17:15:16Z",
-      "updatedAt": "2026-12-30T21:15:50Z"
+      "createdAt": "2026-12-31T03:30:55Z",
+      "updatedAt": "2026-12-31T03:34:36Z"
+    },
+    {
+      "number": 140275,
+      "title": "Dashboards: Export as image always renders the first tab of a Pages panel, not the one selected",
+      "url": "https://github.com/grafana/grafana/issues/140275",
+      "author": "chewrocca",
+      "labels": [
+        "type/bug",
+        "area/image-rendering",
+        "area/dashboards/panel",
+        "automated-triage",
+        "area/grafana-assistant"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-11T13:46:20Z",
+      "updatedAt": "2026-12-31T03:30:27Z"
+    },
+    {
+      "number": 141425,
+      "title": "Explore: Back button gets stuck after switching from a metrics query to a logs query",
+      "url": "https://github.com/grafana/grafana/issues/141425",
+      "author": "alex-fedotyev",
+      "labels": [
+        "type/bug",
+        "area/explore",
+        "type/regression",
+        "automated-triage",
+        "issue/auto-triaged"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-31T03:02:50Z",
+      "updatedAt": "2026-12-31T03:06:22Z"
     },
     {
       "number": 112165,
@@ -88,7 +91,23 @@
       "assignees": [],
       "comments": 0,
       "createdAt": "2025-10-08T12:06:10Z",
-      "updatedAt": "2026-12-30T20:38:19Z"
+      "updatedAt": "2026-12-31T02:48:26Z"
+    },
+    {
+      "number": 141424,
+      "title": "Selecting MongoDB does not open the configuration form",
+      "url": "https://github.com/grafana/grafana/issues/141424",
+      "author": "qa-wolf[bot]",
+      "labels": [
+        "type/bug",
+        "area/plugins",
+        "area/plugins-catalog",
+        "automated-triage"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-31T01:59:56Z",
+      "updatedAt": "2026-12-31T02:03:01Z"
     }
   ],
   "pullRequests": [
@@ -422,174 +441,184 @@
       "updatedAt": "2026-11-13T12:08:10Z"
     },
     {
-      "number": 139018,
-      "title": "[POC] Plugins: Let app plugins declare their kinds in plugin.json",
-      "url": "https://github.com/grafana/grafana/pull/139018",
+      "number": 139303,
+      "title": "Git Sync: Update GitLab token permissions for fine-grained tokens",
+      "url": "https://github.com/grafana/grafana/pull/139303",
       "author": "Clarity-89",
       "draft": true,
       "labels": [
         "type/docs",
+        "area/frontend"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-01T07:54:49Z",
+      "updatedAt": "2026-12-01T07:58:27Z"
+    },
+    {
+      "number": 139213,
+      "title": "PluginDashboards: list the data sources a bundled dashboard needs",
+      "url": "https://github.com/grafana/grafana/pull/139213",
+      "author": "zoltanbedi",
+      "draft": false,
+      "labels": [
+        "area/backend"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-30T12:22:12Z",
+      "updatedAt": "2026-12-01T10:26:36Z"
+    },
+    {
+      "number": 132828,
+      "title": "Navigation: Gate plugin nav items on the user's scoped app access",
+      "url": "https://github.com/grafana/grafana/pull/132828",
+      "author": "tomratcliffe",
+      "draft": false,
+      "labels": [
+        "area/frontend"
+      ],
+      "assignees": [],
+      "createdAt": "2026-09-16T17:48:09Z",
+      "updatedAt": "2026-12-01T11:41:37Z"
+    },
+    {
+      "number": 138067,
+      "title": "Folder picker: Show the full folder path in search results",
+      "url": "https://github.com/grafana/grafana/pull/138067",
+      "author": "tomratcliffe",
+      "draft": true,
+      "labels": [
+        "type/docs",
+        "area/auth",
+        "area/alerting",
+        "type/build-packaging",
         "area/backend",
-        "type/poc",
+        "area/frontend",
+        "deploy-frontend-preview"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-17T14:29:51Z",
+      "updatedAt": "2026-12-01T12:31:21Z"
+    },
+    {
+      "number": 137640,
+      "title": "Alerting: Include rule labels in annotation template data",
+      "url": "https://github.com/grafana/grafana/pull/137640",
+      "author": "syed-irtaza7",
+      "draft": false,
+      "labels": [
+        "type/docs",
+        "area/alerting",
+        "area/backend",
+        "pr/external"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-11T19:33:39Z",
+      "updatedAt": "2026-12-01T15:04:14Z"
+    },
+    {
+      "number": 139173,
+      "title": "Docs: clarify where field configs are set in node graph visualization",
+      "url": "https://github.com/grafana/grafana/pull/139173",
+      "author": "kovan",
+      "draft": false,
+      "labels": [
+        "type/docs",
+        "pr/external"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-29T19:47:59Z",
+      "updatedAt": "2026-12-01T15:35:19Z"
+    },
+    {
+      "number": 139360,
+      "title": "Variables: Move cross-dashboard variables frontend to dashboard.grafana.app/v2",
+      "url": "https://github.com/grafana/grafana/pull/139360",
+      "author": "harisrozajac",
+      "draft": true,
+      "labels": [
         "area/frontend",
         "no-changelog"
       ],
       "assignees": [],
-      "createdAt": "2026-11-26T12:42:38Z",
-      "updatedAt": "2026-11-30T01:37:20Z"
+      "createdAt": "2026-12-01T15:54:58Z",
+      "updatedAt": "2026-12-01T15:58:40Z"
     },
     {
-      "number": 139189,
-      "title": "Dashboard: Let Composer arrange the layout by hand, over Viewing too",
-      "url": "https://github.com/grafana/grafana/pull/139189",
-      "author": "oscarkilhed",
+      "number": 138509,
+      "title": "Alerting docs: GMA only updates (draft)",
+      "url": "https://github.com/grafana/grafana/pull/138509",
+      "author": "JohnnyK-Grafana",
       "draft": true,
       "labels": [
-        "area/frontend"
+        "type/docs"
       ],
-      "assignees": [],
-      "createdAt": "2026-11-30T10:05:09Z",
-      "updatedAt": "2026-11-30T10:05:23Z"
+      "assignees": [
+        {
+          "login": "JohnnyK-Grafana",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/140559259?v=4",
+          "profileUrl": "https://github.com/JohnnyK-Grafana"
+        }
+      ],
+      "createdAt": "2026-11-20T16:42:13Z",
+      "updatedAt": "2026-12-01T16:10:03Z"
     },
     {
-      "number": 139191,
-      "title": "Dashboards: Edit an Assistant plan preview with Composer",
-      "url": "https://github.com/grafana/grafana/pull/139191",
-      "author": "oscarkilhed",
-      "draft": true,
-      "labels": [
-        "area/frontend"
-      ],
-      "assignees": [],
-      "createdAt": "2026-11-30T10:20:29Z",
-      "updatedAt": "2026-11-30T10:20:42Z"
-    },
-    {
-      "number": 139195,
-      "title": "Dashboards: Arrange an Assistant plan preview only in Composer",
-      "url": "https://github.com/grafana/grafana/pull/139195",
-      "author": "oscarkilhed",
-      "draft": true,
-      "labels": [
-        "area/frontend"
-      ],
-      "assignees": [],
-      "createdAt": "2026-11-30T10:31:01Z",
-      "updatedAt": "2026-11-30T10:31:14Z"
-    },
-    {
-      "number": 139197,
-      "title": "Dashboards: Open Composer by itself on an Assistant plan preview",
-      "url": "https://github.com/grafana/grafana/pull/139197",
-      "author": "oscarkilhed",
-      "draft": true,
-      "labels": [
-        "area/frontend"
-      ],
-      "assignees": [],
-      "createdAt": "2026-11-30T10:33:33Z",
-      "updatedAt": "2026-11-30T10:33:45Z"
-    },
-    {
-      "number": 139180,
-      "title": "Alerting: Fix rule list Actions column overflow and alignment in non-English locales",
-      "url": "https://github.com/grafana/grafana/pull/139180",
-      "author": "Zguigo00",
+      "number": 139110,
+      "title": "docs: fix duplicate word 'it it' in playlist documentation",
+      "url": "https://github.com/grafana/grafana/pull/139110",
+      "author": "AnshikaGupta1602",
       "draft": false,
       "labels": [
-        "area/alerting",
-        "area/frontend",
+        "type/docs",
         "pr/external"
       ],
       "assignees": [],
-      "createdAt": "2026-11-30T06:06:16Z",
-      "updatedAt": "2026-11-30T11:35:13Z"
+      "createdAt": "2026-11-27T10:30:20Z",
+      "updatedAt": "2026-12-01T16:26:04Z"
     },
     {
-      "number": 139227,
-      "title": "docs(grafana-ui): Explain loading states and searchable multi-select",
-      "url": "https://github.com/grafana/grafana/pull/139227",
-      "author": "codecapitano",
-      "draft": true,
-      "labels": [
-        "area/frontend"
-      ],
-      "assignees": [],
-      "createdAt": "2026-11-30T13:29:06Z",
-      "updatedAt": "2026-11-30T13:42:48Z"
-    },
-    {
-      "number": 136889,
-      "title": "Dashboards: Show an error when export download fails",
-      "url": "https://github.com/grafana/grafana/pull/136889",
-      "author": "tchowdhury101",
+      "number": 139372,
+      "title": "ServiceAccounts: Don't panic when updating a service account without a name",
+      "url": "https://github.com/grafana/grafana/pull/139372",
+      "author": "sd2k",
       "draft": false,
       "labels": [
-        "type/bug",
-        "area/frontend",
-        "pr/external",
-        "pr/auto-triaged",
-        "size/medium"
+        "area/auth",
+        "area/backend"
       ],
       "assignees": [],
-      "createdAt": "2026-11-03T18:54:00Z",
-      "updatedAt": "2026-11-30T13:53:17Z"
+      "createdAt": "2026-12-01T18:08:11Z",
+      "updatedAt": "2026-12-01T18:08:27Z"
     },
     {
-      "number": 139214,
-      "title": "DataSources: group plugin dashboards by the data sources they need",
-      "url": "https://github.com/grafana/grafana/pull/139214",
-      "author": "zoltanbedi",
-      "draft": false,
-      "labels": [
-        "area/frontend"
-      ],
-      "assignees": [],
-      "createdAt": "2026-11-30T12:22:32Z",
-      "updatedAt": "2026-11-30T14:52:14Z"
-    },
-    {
-      "number": 138367,
-      "title": "Dashboards: Show the managed badge beside the breadcrumbs",
-      "url": "https://github.com/grafana/grafana/pull/138367",
-      "author": "amalavet",
+      "number": 139370,
+      "title": "quota: resolve enablement at check time",
+      "url": "https://github.com/grafana/grafana/pull/139370",
+      "author": "jtroy",
       "draft": true,
       "labels": [
-        "area/frontend"
+        "area/auth",
+        "area/alerting",
+        "area/backend"
       ],
       "assignees": [],
-      "createdAt": "2026-11-19T15:37:30Z",
-      "updatedAt": "2026-11-30T17:31:29Z"
+      "createdAt": "2026-12-01T17:48:42Z",
+      "updatedAt": "2026-12-01T18:43:54Z"
     },
     {
-      "number": 136363,
-      "title": "[2/3] Provisioning: Expose the save resource drawer as a plugin extension component",
-      "url": "https://github.com/grafana/grafana/pull/136363",
-      "author": "amalavet",
-      "draft": true,
-      "labels": [
-        "area/frontend",
-        "add to changelog",
-        "area/grafana/runtime"
-      ],
-      "assignees": [],
-      "createdAt": "2026-10-28T19:27:02Z",
-      "updatedAt": "2026-11-30T17:31:38Z"
-    },
-    {
-      "number": 136358,
-      "title": "[1/3] Provisioning: Report the commit outcome in the save drawer",
-      "url": "https://github.com/grafana/grafana/pull/136358",
-      "author": "amalavet",
+      "number": 139402,
+      "title": "Auth: Fix Entra ID login when client_authentication is workload_identity",
+      "url": "https://github.com/grafana/grafana/pull/139402",
+      "author": "ffailla",
       "draft": false,
       "labels": [
-        "area/frontend",
-        "add to changelog",
-        "area/grafana/runtime"
+        "area/auth",
+        "area/backend",
+        "pr/external"
       ],
       "assignees": [],
-      "createdAt": "2026-10-28T19:24:28Z",
-      "updatedAt": "2026-11-30T17:31:41Z"
+      "createdAt": "2026-12-01T21:41:34Z",
+      "updatedAt": "2026-12-01T22:02:38Z"
     }
   ],
   "assignedCoders": [
@@ -612,6 +641,11 @@
       "login": "wbrowne",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1173299?v=4",
       "profileUrl": "https://github.com/wbrowne"
+    },
+    {
+      "login": "JohnnyK-Grafana",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/140559259?v=4",
+      "profileUrl": "https://github.com/JohnnyK-Grafana"
     }
   ],
   "contributors": [
