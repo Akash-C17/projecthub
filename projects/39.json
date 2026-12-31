@@ -9,12 +9,12 @@
   "githubRepo": "calendso/calendso",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-31T13:57:30.014Z",
+  "syncedAt": "2026-12-31T23:12:46.423Z",
   "stats": {
     "description": "Scheduling infrastructure for absolutely everyone.",
     "language": "TypeScript",
-    "stars": 51192,
-    "forks": 16038,
+    "stars": 51198,
+    "forks": 16039,
     "openIssuesAndPrs": 1798,
     "openIssuesSampled": 3,
     "openPrsSampled": 30,
@@ -25,33 +25,22 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-25T12:21:41Z",
-    "updatedAt": "2026-12-31T13:33:11Z"
+    "updatedAt": "2026-12-31T22:14:42Z"
   },
   "issues": [
     {
-      "number": 30845,
-      "title": "[Bounty Proposal][Docs] Indonesian (id) README (README.id.md) — US$75",
-      "url": "https://github.com/calcom/cal.diy/issues/30845",
-      "author": "kevinyehezkiel123",
+      "number": 29766,
+      "title": "[bug]: round-robin recurring bookings create a split third-party calendar series",
+      "url": "https://github.com/calcom/cal.diy/issues/29766",
+      "author": "shafi-VM",
       "labels": [
-        "✨ feature",
-        "🚨 needs approval"
+        "🐛 bug",
+        "Stale"
       ],
       "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-31T11:17:15Z",
-      "updatedAt": "2026-12-31T12:26:35Z"
-    },
-    {
-      "number": 30746,
-      "title": "Moving a confirmed approval-required booking cancels it before the host decides",
-      "url": "https://github.com/calcom/cal.diy/issues/30746",
-      "author": "arnavsharma93",
-      "labels": [],
-      "assignees": [],
-      "comments": 2,
-      "createdAt": "2026-12-15T20:57:28Z",
-      "updatedAt": "2026-12-31T09:25:05Z"
+      "comments": 1,
+      "createdAt": "2026-07-13T11:26:25Z",
+      "updatedAt": "2026-12-31T16:11:12Z"
     },
     {
       "number": 30819,
@@ -63,9 +52,20 @@
         "🚨 needs approval"
       ],
       "assignees": [],
-      "comments": 1,
+      "comments": 2,
       "createdAt": "2026-12-26T14:02:26Z",
-      "updatedAt": "2026-12-31T08:02:32Z"
+      "updatedAt": "2026-12-31T15:59:29Z"
+    },
+    {
+      "number": 30746,
+      "title": "Moving a confirmed approval-required booking cancels it before the host decides",
+      "url": "https://github.com/calcom/cal.diy/issues/30746",
+      "author": "arnavsharma93",
+      "labels": [],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-12-15T20:57:28Z",
+      "updatedAt": "2026-12-31T09:25:05Z"
     }
   ],
   "pullRequests": [

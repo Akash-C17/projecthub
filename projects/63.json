@@ -9,14 +9,14 @@
   "githubRepo": "hoppscotch/hoppscotch",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-31T13:57:32.664Z",
+  "syncedAt": "2026-12-31T23:12:49.007Z",
   "stats": {
     "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
     "language": "TypeScript",
-    "stars": 81283,
-    "forks": 6365,
-    "openIssuesAndPrs": 1047,
-    "openIssuesSampled": 6,
+    "stars": 81286,
+    "forks": 6367,
+    "openIssuesAndPrs": 1049,
+    "openIssuesSampled": 7,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 4,
@@ -25,9 +25,23 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-30T16:53:10Z",
-    "updatedAt": "2026-12-31T13:55:58Z"
+    "updatedAt": "2026-12-31T21:26:26Z"
   },
   "issues": [
+    {
+      "number": 6956,
+      "title": "[bug]: predefined variable tooltip shows on every second hover only",
+      "url": "https://github.com/hoppscotch/hoppscotch/issues/6956",
+      "author": "Disentinel",
+      "labels": [
+        "bug",
+        "need testing"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-25T12:53:15Z",
+      "updatedAt": "2026-12-31T21:50:13Z"
+    },
     {
       "number": 6994,
       "title": "[bug]: CLI ignores \"Include Payload Hash\" for HAWK auth",

@@ -9,13 +9,13 @@
   "githubRepo": "metabase/metabase",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-31T13:57:35.457Z",
+  "syncedAt": "2026-12-31T23:12:51.756Z",
   "stats": {
     "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
     "language": "Clojure",
-    "stars": 51196,
-    "forks": 7183,
-    "openIssuesAndPrs": 4831,
+    "stars": 51197,
+    "forks": 7182,
+    "openIssuesAndPrs": 4827,
     "openIssuesSampled": 1,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
@@ -24,8 +24,8 @@
     "license": "NOASSERTION",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-31T13:37:50Z",
-    "updatedAt": "2026-12-31T13:46:21Z"
+    "pushedAt": "2026-12-31T21:41:55Z",
+    "updatedAt": "2026-12-31T16:07:55Z"
   },
   "issues": [
     {
@@ -636,7 +636,7 @@
       "login": "ranquild",
       "avatarUrl": "https://avatars.githubusercontent.com/u/8542534?v=4",
       "profileUrl": "https://github.com/ranquild",
-      "contributions": 1797
+      "contributions": 1798
     },
     {
       "login": "kdoh",

@@ -9,11 +9,11 @@
   "githubRepo": "VROOM-Project/vroom",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-31T13:57:36.396Z",
+  "syncedAt": "2026-12-31T23:12:52.676Z",
   "stats": {
     "description": "Vehicle Routing Open-source Optimization Machine",
     "language": "C++",
-    "stars": 1967,
+    "stars": 1968,
     "forks": 473,
     "openIssuesAndPrs": 47,
     "openIssuesSampled": 20,
@@ -25,7 +25,7 @@
     "defaultBranch": "master",
     "archived": false,
     "pushedAt": "2026-12-23T09:06:26Z",
-    "updatedAt": "2026-12-30T22:53:52Z"
+    "updatedAt": "2026-12-31T17:42:29Z"
   },
   "issues": [
     {

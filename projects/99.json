@@ -9,38 +9,68 @@
   "githubRepo": "grafana/grafana",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-31T13:57:36.461Z",
+  "syncedAt": "2026-12-31T23:12:52.953Z",
   "stats": {
     "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
     "language": "Go",
-    "stars": 78660,
+    "stars": 78696,
     "forks": 15154,
-    "openIssuesAndPrs": 3141,
-    "openIssuesSampled": 5,
+    "openIssuesAndPrs": 3137,
+    "openIssuesSampled": 7,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
-    "assignedCodersCount": 5,
+    "assignedCodersCount": 6,
     "contributorsCount": 15,
     "license": "AGPL-3.0",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-31T13:55:45Z",
-    "updatedAt": "2026-12-31T13:41:17Z"
+    "pushedAt": "2026-12-31T23:01:15Z",
+    "updatedAt": "2026-12-31T22:51:22Z"
   },
   "issues": [
     {
-      "number": 141248,
-      "title": "Histogram: keep the override order when importing custom overrides from the previous panel",
-      "url": "https://github.com/grafana/grafana/issues/141248",
-      "author": "gtk-grafana",
+      "number": 141452,
+      "title": "SWRCache: A late reader delays retries after a failed refresh",
+      "url": "https://github.com/grafana/grafana/issues/141452",
+      "author": "rishabhhgit",
       "labels": [
-        "help wanted",
+        "type/bug",
+        "area/backend",
+        "automated-triage"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-31T21:47:19Z",
+      "updatedAt": "2026-12-31T21:50:21Z"
+    },
+    {
+      "number": 141451,
+      "title": "pkg/util.GetRandomString enters an infinite loop when len(alphabets) >= 256",
+      "url": "https://github.com/grafana/grafana/issues/141451",
+      "author": "nakanoh",
+      "labels": [
+        "type/bug",
+        "area/backend",
+        "automated-triage"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-31T21:38:41Z",
+      "updatedAt": "2026-12-31T21:41:45Z"
+    },
+    {
+      "number": 141388,
+      "title": "Provisioning: Improve target size or spacing for repository type controls",
+      "url": "https://github.com/grafana/grafana/issues/141388",
+      "author": "fastfrwrd",
+      "labels": [
+        "type/accessibility",
         "internal"
       ],
       "assignees": [],
       "comments": 1,
-      "createdAt": "2026-12-28T17:49:22Z",
-      "updatedAt": "2026-12-31T12:23:16Z"
+      "createdAt": "2026-12-30T17:15:25Z",
+      "updatedAt": "2026-12-31T21:26:07Z"
     },
     {
       "number": 112165,
@@ -53,56 +83,63 @@
       "assignees": [],
       "comments": 0,
       "createdAt": "2025-10-08T12:06:10Z",
-      "updatedAt": "2026-12-31T11:43:05Z"
+      "updatedAt": "2026-12-31T20:43:17Z"
     },
     {
-      "number": 141381,
-      "title": "Plugins: Honor download URLs supplied by the plugin repository API",
-      "url": "https://github.com/grafana/grafana/issues/141381",
-      "author": "PcInfamy",
-      "labels": [
-        "type/feature-request",
-        "area/plugins",
-        "automated-triage"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-30T16:36:04Z",
-      "updatedAt": "2026-12-31T09:20:23Z"
-    },
-    {
-      "number": 131859,
-      "title": "Goroutine + memory leak in Gziper middleware: gzip writer Close() is skipped on handler panic",
-      "url": "https://github.com/grafana/grafana/issues/131859",
-      "author": "xavren",
+      "number": 110791,
+      "title": "Heatmap Visualization: Distorted data when few datapoints/rows present",
+      "url": "https://github.com/grafana/grafana/issues/110791",
+      "author": "1ttric",
       "labels": [
         "type/bug",
-        "type/performance",
-        "area/backend",
+        "area/panel/heatmap",
+        "stale",
+        "automated-triage"
+      ],
+      "assignees": [
+        {
+          "login": "gelicia",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/1533128?v=4",
+          "profileUrl": "https://github.com/gelicia"
+        }
+      ],
+      "comments": 1,
+      "createdAt": "2025-09-09T02:51:43Z",
+      "updatedAt": "2026-12-31T20:11:58Z"
+    },
+    {
+      "number": 141449,
+      "title": "Auth: Sign-out redirect is cancelled by a page reload in Firefox when Grafana Live is on",
+      "url": "https://github.com/grafana/grafana/issues/141449",
+      "author": "detour0",
+      "labels": [
+        "type/bug",
+        "area/auth",
+        "area/streaming",
+        "type/browser-compatibility",
+        "type/regression",
         "automated-triage"
       ],
       "assignees": [],
-      "comments": 3,
-      "createdAt": "2026-08-31T07:13:38Z",
-      "updatedAt": "2026-12-31T07:41:35Z"
+      "comments": 1,
+      "createdAt": "2026-12-31T16:38:06Z",
+      "updatedAt": "2026-12-31T17:19:38Z"
     },
     {
-      "number": 141421,
-      "title": "TableNG: Provide lightweight cell inspection and let hosts supply a custom inspector",
-      "url": "https://github.com/grafana/grafana/issues/141421",
-      "author": "fastfrwrd",
+      "number": 141177,
+      "title": "Transformations: Transpose shows numbers instead of enum text",
+      "url": "https://github.com/grafana/grafana/issues/141177",
+      "author": "harshhh28",
       "labels": [
-        "type/feature-request",
-        "help wanted",
+        "type/bug",
         "area/panel/table",
-        "area/grafana/ui",
-        "kind/enhancement",
-        "internal"
+        "area/transformations",
+        "automated-triage"
       ],
       "assignees": [],
       "comments": 1,
-      "createdAt": "2026-12-30T22:21:17Z",
-      "updatedAt": "2026-12-31T05:23:01Z"
+      "createdAt": "2026-12-26T13:09:32Z",
+      "updatedAt": "2026-12-31T16:08:21Z"
     }
   ],
   "pullRequests": [
@@ -617,6 +654,11 @@
     }
   ],
   "assignedCoders": [
+    {
+      "login": "gelicia",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1533128?v=4",
+      "profileUrl": "https://github.com/gelicia"
+    },
     {
       "login": "leeoniya",
       "avatarUrl": "https://avatars.githubusercontent.com/u/43234?v=4",

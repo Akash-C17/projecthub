@@ -9,12 +9,12 @@
   "githubRepo": "invoiceninja/invoiceninja",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-31T13:57:30.447Z",
+  "syncedAt": "2026-12-31T23:12:46.795Z",
   "stats": {
     "description": "A source-available invoice, quote, project and time-tracking app built with Laravel",
     "language": "PHP",
-    "stars": 10836,
-    "forks": 2899,
+    "stars": 10837,
+    "forks": 2900,
     "openIssuesAndPrs": 252,
     "openIssuesSampled": 8,
     "openPrsSampled": 30,
@@ -25,9 +25,22 @@
     "defaultBranch": "v5-stable",
     "archived": false,
     "pushedAt": "2026-12-31T07:20:38Z",
-    "updatedAt": "2026-12-31T13:47:28Z"
+    "updatedAt": "2026-12-31T16:38:16Z"
   },
   "issues": [
+    {
+      "number": 10123,
+      "title": "Default Tax Rate for Inclusive Per Line Item",
+      "url": "https://github.com/invoiceninja/invoiceninja/issues/10123",
+      "author": "mrkylegp",
+      "labels": [
+        "feature request"
+      ],
+      "assignees": [],
+      "comments": 3,
+      "createdAt": "2024-10-12T04:46:14Z",
+      "updatedAt": "2026-12-31T15:03:18Z"
+    },
     {
       "number": 13668,
       "title": "Attachments larger than 3 MB are silently dropped from merged PDFs (quotes/invoices): no error, no warning, no log entry",
@@ -120,19 +133,6 @@
       "comments": 1,
       "createdAt": "2026-06-12T00:45:13Z",
       "updatedAt": "2026-12-08T12:17:02Z"
-    },
-    {
-      "number": 2140,
-      "title": "[Feature Request] Default Expense Category for Vendor",
-      "url": "https://github.com/invoiceninja/invoiceninja/issues/2140",
-      "author": "selabie68",
-      "labels": [
-        "feature request"
-      ],
-      "assignees": [],
-      "comments": 3,
-      "createdAt": "2018-06-02T23:54:01Z",
-      "updatedAt": "2026-12-08T12:16:50Z"
     }
   ],
   "pullRequests": [

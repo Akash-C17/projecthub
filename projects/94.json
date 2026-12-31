@@ -9,14 +9,14 @@
   "githubRepo": "bitwarden/server",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-31T13:57:35.594Z",
+  "syncedAt": "2026-12-31T23:12:52.135Z",
   "stats": {
     "description": "Bitwarden infrastructure/backend (API, database, Docker, etc).",
     "language": "C#",
-    "stars": 20938,
-    "forks": 1887,
-    "openIssuesAndPrs": 371,
-    "openIssuesSampled": 4,
+    "stars": 20941,
+    "forks": 1888,
+    "openIssuesAndPrs": 374,
+    "openIssuesSampled": 3,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -24,10 +24,24 @@
     "license": "NOASSERTION",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-31T12:44:53Z",
-    "updatedAt": "2026-12-31T12:35:38Z"
+    "pushedAt": "2026-12-31T22:18:11Z",
+    "updatedAt": "2026-12-31T22:05:53Z"
   },
   "issues": [
+    {
+      "number": 9205,
+      "title": "Argon2id option missing from key algorithms",
+      "url": "https://github.com/bitwarden/server/issues/9205",
+      "author": "DuckThom",
+      "labels": [
+        "bug",
+        "bw-lite-deploy"
+      ],
+      "assignees": [],
+      "comments": 5,
+      "createdAt": "2026-12-15T13:26:59Z",
+      "updatedAt": "2026-12-31T17:13:12Z"
+    },
     {
       "number": 7276,
       "title": "Expired family license cannot be renewed",
@@ -51,30 +65,6 @@
       "comments": 2,
       "createdAt": "2026-07-30T01:47:07Z",
       "updatedAt": "2026-12-28T20:35:22Z"
-    },
-    {
-      "number": 7273,
-      "title": "MSSQL Keeps restarting after upgrading to 2026.3.0",
-      "url": "https://github.com/bitwarden/server/issues/7273",
-      "author": "nickjossy",
-      "labels": [
-        "bug"
-      ],
-      "assignees": [],
-      "comments": 103,
-      "createdAt": "2026-03-22T13:47:31Z",
-      "updatedAt": "2026-12-28T18:58:22Z"
-    },
-    {
-      "number": 9254,
-      "title": "Registering a login passkey silently overwrites the two-step login WebAuthn key on the same authenticator (shared user handle)",
-      "url": "https://github.com/bitwarden/server/issues/9254",
-      "author": "amalg",
-      "labels": [],
-      "assignees": [],
-      "comments": 3,
-      "createdAt": "2026-12-21T00:27:16Z",
-      "updatedAt": "2026-12-28T15:59:04Z"
     }
   ],
   "pullRequests": [
@@ -315,17 +305,6 @@
       "updatedAt": "2026-02-23T14:09:58Z"
     },
     {
-      "number": 7082,
-      "title": "[BW Email Template Training] MJML Template Migration",
-      "url": "https://github.com/bitwarden/server/pull/7082",
-      "author": "sbrown-livefront",
-      "draft": true,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-02-25T20:23:17Z",
-      "updatedAt": "2026-02-25T21:11:27Z"
-    },
-    {
       "number": 7349,
       "title": "Auth/poc/master password service example",
       "url": "https://github.com/bitwarden/server/pull/7349",
@@ -433,6 +412,20 @@
       "assignees": [],
       "createdAt": "2026-06-02T14:11:07Z",
       "updatedAt": "2026-06-06T17:42:28Z"
+    },
+    {
+      "number": 7654,
+      "title": "[PM-37651] Handle SocketException in admin login when mail server DNS fails",
+      "url": "https://github.com/bitwarden/server/pull/7654",
+      "author": "singhvishalkr",
+      "draft": false,
+      "labels": [
+        "community-pr",
+        "needs-qa"
+      ],
+      "assignees": [],
+      "createdAt": "2026-05-16T08:52:34Z",
+      "updatedAt": "2026-06-11T17:08:32Z"
     }
   ],
   "assignedCoders": [],

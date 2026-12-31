@@ -9,22 +9,22 @@
   "githubRepo": "uber/kepler.gl",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-31T13:57:28.370Z",
+  "syncedAt": "2026-12-31T23:12:44.980Z",
   "stats": {
     "description": "Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets.",
     "language": "TypeScript",
     "stars": 12181,
-    "forks": 1972,
-    "openIssuesAndPrs": 224,
-    "openIssuesSampled": 14,
-    "openPrsSampled": 21,
+    "forks": 1973,
+    "openIssuesAndPrs": 221,
+    "openIssuesSampled": 17,
+    "openPrsSampled": 18,
     "goodFirstIssueCount": 0,
-    "assignedCodersCount": 3,
+    "assignedCodersCount": 4,
     "contributorsCount": 15,
     "license": "MIT",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-31T13:38:39Z",
+    "pushedAt": "2026-12-31T23:08:49Z",
     "updatedAt": "2026-12-31T10:51:53Z"
   },
   "issues": [
@@ -241,6 +241,53 @@
       "comments": 1,
       "createdAt": "2019-02-28T01:39:54Z",
       "updatedAt": "2026-12-30T03:18:09Z"
+    },
+    {
+      "number": 4899,
+      "title": "Graphic Annotation for editable, data-driven legends and indicators",
+      "url": "https://github.com/keplergl/kepler.gl/issues/4899",
+      "author": "lixun910",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-20T05:59:08Z",
+      "updatedAt": "2026-12-20T05:59:08Z"
+    },
+    {
+      "number": 4857,
+      "title": "Explore layer-specific elevation thresholds beyond H3",
+      "url": "https://github.com/keplergl/kepler.gl/issues/4857",
+      "author": "lixun910",
+      "labels": [],
+      "assignees": [
+        {
+          "login": "lixun910",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/2423887?v=4",
+          "profileUrl": "https://github.com/lixun910"
+        }
+      ],
+      "comments": 0,
+      "createdAt": "2026-12-17T18:54:47Z",
+      "updatedAt": "2026-12-17T18:58:44Z"
+    },
+    {
+      "number": 4828,
+      "title": "feat(bitmap): infer bitmap bounds from GeoTIFF metadata and world files",
+      "url": "https://github.com/keplergl/kepler.gl/issues/4828",
+      "author": "igorDykhta",
+      "labels": [
+        "enhancement"
+      ],
+      "assignees": [
+        {
+          "login": "igorDykhta",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
+          "profileUrl": "https://github.com/igorDykhta"
+        }
+      ],
+      "comments": 0,
+      "createdAt": "2026-12-17T12:35:51Z",
+      "updatedAt": "2026-12-17T12:35:51Z"
     }
   ],
   "pullRequests": [
@@ -374,34 +421,6 @@
       "updatedAt": "2026-12-30T03:49:25Z"
     },
     {
-      "number": 5131,
-      "title": "chore(deps): Bump echarts from 5.6.0 to 6.1.0 in /examples/demo-app-sqlrooms",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5131",
-      "author": "dependabot[bot]",
-      "draft": false,
-      "labels": [
-        "dependencies",
-        "javascript"
-      ],
-      "assignees": [],
-      "createdAt": "2026-12-30T05:15:16Z",
-      "updatedAt": "2026-12-30T05:15:16Z"
-    },
-    {
-      "number": 5132,
-      "title": "chore(deps): Bump echarts from 5.6.0 to 6.1.0 in /examples/demo-app",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5132",
-      "author": "dependabot[bot]",
-      "draft": false,
-      "labels": [
-        "dependencies",
-        "javascript"
-      ],
-      "assignees": [],
-      "createdAt": "2026-12-30T05:30:29Z",
-      "updatedAt": "2026-12-30T05:30:30Z"
-    },
-    {
       "number": 5134,
       "title": "fix(duckdb): support a different apache-arrow version than DuckDB's",
       "url": "https://github.com/keplergl/kepler.gl/pull/5134",
@@ -459,26 +478,6 @@
       "updatedAt": "2026-12-30T16:02:59Z"
     },
     {
-      "number": 5133,
-      "title": "fix(map): keep one map tool on at a time",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5133",
-      "author": "igorDykhta",
-      "draft": false,
-      "labels": [
-        "bug",
-        "experiment"
-      ],
-      "assignees": [
-        {
-          "login": "igorDykhta",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
-          "profileUrl": "https://github.com/igorDykhta"
-        }
-      ],
-      "createdAt": "2026-12-30T07:47:22Z",
-      "updatedAt": "2026-12-30T16:38:42Z"
-    },
-    {
       "number": 5149,
       "title": "feat(raster-tile): read COGs directly without a tile server",
       "url": "https://github.com/keplergl/kepler.gl/pull/5149",
@@ -499,13 +498,13 @@
       "updatedAt": "2026-12-31T06:58:25Z"
     },
     {
-      "number": 5172,
-      "title": "feat(layers): choose layer geometry from one picker",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5172",
+      "number": 5179,
+      "title": "fix(map): keep maxBounds from crashing the map",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5179",
       "author": "igorDykhta",
       "draft": false,
       "labels": [
-        "enhancement"
+        "ups"
       ],
       "assignees": [
         {
@@ -514,27 +513,8 @@
           "profileUrl": "https://github.com/igorDykhta"
         }
       ],
-      "createdAt": "2026-12-31T07:02:23Z",
-      "updatedAt": "2026-12-31T07:11:57Z"
-    },
-    {
-      "number": 5174,
-      "title": "feat(duckdb): add calculated columns with SQL expressions",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5174",
-      "author": "igorDykhta",
-      "draft": false,
-      "labels": [
-        "DuckDB"
-      ],
-      "assignees": [
-        {
-          "login": "igorDykhta",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
-          "profileUrl": "https://github.com/igorDykhta"
-        }
-      ],
-      "createdAt": "2026-12-31T07:12:34Z",
-      "updatedAt": "2026-12-31T08:05:03Z"
+      "createdAt": "2026-12-31T18:27:16Z",
+      "updatedAt": "2026-12-31T19:05:12Z"
     },
     {
       "number": 5137,
@@ -553,27 +533,17 @@
         }
       ],
       "createdAt": "2026-12-30T08:08:54Z",
-      "updatedAt": "2026-12-31T08:06:19Z"
+      "updatedAt": "2026-12-31T19:11:41Z"
     },
     {
-      "number": 5178,
-      "title": "fix(processors): read CSV columns with S2-like ID tokens as text",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5178",
-      "author": "SwastikTripathi",
-      "draft": false,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-12-31T10:58:15Z",
-      "updatedAt": "2026-12-31T10:58:15Z"
-    },
-    {
-      "number": 5175,
-      "title": "fix(map): credit a basemap that loads before the container is ready",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5175",
+      "number": 5172,
+      "title": "feat(layers): choose layer geometry from one picker",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5172",
       "author": "igorDykhta",
       "draft": false,
       "labels": [
-        "ups"
+        "enhancement",
+        "HOLD"
       ],
       "assignees": [
         {
@@ -582,17 +552,17 @@
           "profileUrl": "https://github.com/igorDykhta"
         }
       ],
-      "createdAt": "2026-12-31T08:24:19Z",
-      "updatedAt": "2026-12-31T13:31:12Z"
+      "createdAt": "2026-12-31T07:02:23Z",
+      "updatedAt": "2026-12-31T22:42:04Z"
     },
     {
-      "number": 5177,
-      "title": "fix(filters): keep the polygon filter when the layer type changes",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5177",
+      "number": 5184,
+      "title": "fix(layers): draw reopened GeoArrow arc, line and heatmap layers",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5184",
       "author": "igorDykhta",
       "draft": false,
       "labels": [
-        "ups"
+        "bug"
       ],
       "assignees": [
         {
@@ -601,8 +571,46 @@
           "profileUrl": "https://github.com/igorDykhta"
         }
       ],
-      "createdAt": "2026-12-31T09:22:10Z",
-      "updatedAt": "2026-12-31T13:45:18Z"
+      "createdAt": "2026-12-31T23:01:40Z",
+      "updatedAt": "2026-12-31T23:05:01Z"
+    },
+    {
+      "number": 5182,
+      "title": "feat(map): open one right panel at a time",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5182",
+      "author": "igorDykhta",
+      "draft": false,
+      "labels": [
+        "enhancement"
+      ],
+      "assignees": [
+        {
+          "login": "igorDykhta",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
+          "profileUrl": "https://github.com/igorDykhta"
+        }
+      ],
+      "createdAt": "2026-12-31T18:53:06Z",
+      "updatedAt": "2026-12-31T23:05:28Z"
+    },
+    {
+      "number": 5183,
+      "title": "fix(map): keep the native attribution control off",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5183",
+      "author": "igorDykhta",
+      "draft": false,
+      "labels": [
+        "bug"
+      ],
+      "assignees": [
+        {
+          "login": "igorDykhta",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
+          "profileUrl": "https://github.com/igorDykhta"
+        }
+      ],
+      "createdAt": "2026-12-31T22:44:58Z",
+      "updatedAt": "2026-12-31T23:09:05Z"
     }
   ],
   "assignedCoders": [
@@ -620,6 +628,11 @@
       "login": "heshan0131",
       "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
       "profileUrl": "https://github.com/heshan0131"
+    },
+    {
+      "login": "lixun910",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2423887?v=4",
+      "profileUrl": "https://github.com/lixun910"
     }
   ],
   "contributors": [
@@ -627,7 +640,7 @@
       "login": "igorDykhta",
       "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
       "profileUrl": "https://github.com/igorDykhta",
-      "contributions": 1911
+      "contributions": 1914
     },
     {
       "login": "heshan0131",
@@ -639,7 +652,7 @@
       "login": "dependabot[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/29110?v=4",
       "profileUrl": "https://github.com/apps/dependabot",
-      "contributions": 200
+      "contributions": 202
     },
     {
       "login": "macrigiuseppe",

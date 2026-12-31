@@ -9,13 +9,13 @@
   "githubRepo": "TryGhost/Ghost",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-31T13:57:27.858Z",
+  "syncedAt": "2026-12-31T23:12:44.395Z",
   "stats": {
     "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
     "language": "TypeScript",
     "stars": 56120,
     "forks": 12108,
-    "openIssuesAndPrs": 413,
+    "openIssuesAndPrs": 415,
     "openIssuesSampled": 9,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
@@ -24,10 +24,21 @@
     "license": "MIT",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-31T07:05:59Z",
-    "updatedAt": "2026-12-31T12:47:57Z"
+    "pushedAt": "2026-12-31T17:47:43Z",
+    "updatedAt": "2026-12-31T19:52:07Z"
   },
   "issues": [
+    {
+      "number": 28155,
+      "title": "Dependency Dashboard",
+      "url": "https://github.com/TryGhost/Ghost/issues/28155",
+      "author": "tryghost-renovate[bot]",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-05-26T19:16:48Z",
+      "updatedAt": "2026-12-31T14:21:58Z"
+    },
     {
       "number": 34454,
       "title": "Undo and redo don't work in the comment box",
@@ -53,17 +64,6 @@
       "comments": 2,
       "createdAt": "2026-11-04T13:18:14Z",
       "updatedAt": "2026-12-31T07:36:35Z"
-    },
-    {
-      "number": 28155,
-      "title": "Dependency Dashboard",
-      "url": "https://github.com/TryGhost/Ghost/issues/28155",
-      "author": "tryghost-renovate[bot]",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-05-26T19:16:48Z",
-      "updatedAt": "2026-12-31T03:54:21Z"
     },
     {
       "number": 32481,

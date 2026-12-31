@@ -9,11 +9,11 @@
   "githubRepo": "tldraw/tldraw",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-31T13:57:35.246Z",
+  "syncedAt": "2026-12-31T23:12:51.601Z",
   "stats": {
     "description": "Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK.",
     "language": "TypeScript",
-    "stars": 52008,
+    "stars": 52010,
     "forks": 3660,
     "openIssuesAndPrs": 461,
     "openIssuesSampled": 29,
@@ -25,7 +25,7 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-31T08:01:17Z",
-    "updatedAt": "2026-12-31T13:50:27Z"
+    "updatedAt": "2026-12-31T21:17:20Z"
   },
   "issues": [
     {

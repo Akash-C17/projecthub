@@ -9,14 +9,14 @@
   "githubRepo": "lichess-org/lila",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-31T13:57:35.018Z",
+  "syncedAt": "2026-12-31T23:12:51.401Z",
   "stats": {
     "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
     "language": "Scala",
-    "stars": 19246,
-    "forks": 2891,
-    "openIssuesAndPrs": 1326,
-    "openIssuesSampled": 15,
+    "stars": 19247,
+    "forks": 2896,
+    "openIssuesAndPrs": 1327,
+    "openIssuesSampled": 16,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -24,10 +24,65 @@
     "license": "AGPL-3.0",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-31T11:50:34Z",
-    "updatedAt": "2026-12-31T13:52:02Z"
+    "pushedAt": "2026-12-31T16:55:56Z",
+    "updatedAt": "2026-12-31T18:24:01Z"
   },
   "issues": [
+    {
+      "number": 22988,
+      "title": "New piece set proposal: ZugCheck",
+      "url": "https://github.com/lichess-org/lila/issues/22988",
+      "author": "Quartzfern",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-31T21:39:24Z",
+      "updatedAt": "2026-12-31T21:39:24Z"
+    },
+    {
+      "number": 22987,
+      "title": "Voice moves in Uzbek",
+      "url": "https://github.com/lichess-org/lila/issues/22987",
+      "author": "DamirXolnazarov",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-31T17:08:54Z",
+      "updatedAt": "2026-12-31T20:37:43Z"
+    },
+    {
+      "number": 22986,
+      "title": "Broadcast API artwork URLs fail for external clients (HTTP 403 / CORP)",
+      "url": "https://github.com/lichess-org/lila/issues/22986",
+      "author": "itshak",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-31T15:34:23Z",
+      "updatedAt": "2026-12-31T20:37:04Z"
+    },
+    {
+      "number": 22984,
+      "title": "Option to show board coordinates in the user's alphabet (e.g. Greek α–θ)",
+      "url": "https://github.com/lichess-org/lila/issues/22984",
+      "author": "tsaklidis",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-31T12:39:21Z",
+      "updatedAt": "2026-12-31T20:36:28Z"
+    },
+    {
+      "number": 22919,
+      "title": "Puzzle Storm results not saving on web-desktop",
+      "url": "https://github.com/lichess-org/lila/issues/22919",
+      "author": "AgnimaGocran",
+      "labels": [],
+      "assignees": [],
+      "comments": 7,
+      "createdAt": "2026-12-25T12:24:57Z",
+      "updatedAt": "2026-12-31T20:11:55Z"
+    },
     {
       "number": 15313,
       "title": "Adding more lines in engine analysis only shows more lines if you go back or forward 1 move but not for current position.",
@@ -40,17 +95,6 @@
       "comments": 3,
       "createdAt": "2024-05-15T22:51:39Z",
       "updatedAt": "2026-12-31T13:48:54Z"
-    },
-    {
-      "number": 22984,
-      "title": "Option to show board coordinates in the user's alphabet (e.g. Greek α–θ)",
-      "url": "https://github.com/lichess-org/lila/issues/22984",
-      "author": "tsaklidis",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-31T12:39:21Z",
-      "updatedAt": "2026-12-31T12:39:21Z"
     },
     {
       "number": 8118,
@@ -122,17 +166,6 @@
       "updatedAt": "2026-12-30T22:24:40Z"
     },
     {
-      "number": 22919,
-      "title": "Puzzle Storm results not saving on web-desktop",
-      "url": "https://github.com/lichess-org/lila/issues/22919",
-      "author": "AgnimaGocran",
-      "labels": [],
-      "assignees": [],
-      "comments": 6,
-      "createdAt": "2026-12-25T12:24:57Z",
-      "updatedAt": "2026-12-30T22:21:45Z"
-    },
-    {
       "number": 22979,
       "title": "Spacing in text with imported games",
       "url": "https://github.com/lichess-org/lila/issues/22979",
@@ -175,28 +208,6 @@
       "comments": 1,
       "createdAt": "2026-12-28T18:52:01Z",
       "updatedAt": "2026-12-29T15:07:19Z"
-    },
-    {
-      "number": 22967,
-      "title": "3D board \"Woodi\": front edge colors are swapped",
-      "url": "https://github.com/lichess-org/lila/issues/22967",
-      "author": "BilgeGates",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T14:16:11Z",
-      "updatedAt": "2026-12-29T14:18:42Z"
-    },
-    {
-      "number": 22959,
-      "title": "Broadcast database ratings",
-      "url": "https://github.com/lichess-org/lila/issues/22959",
-      "author": "Sarconic123",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T08:31:02Z",
-      "updatedAt": "2026-12-29T08:36:14Z"
     }
   ],
   "pullRequests": [
@@ -551,7 +562,7 @@
       "login": "ornicar",
       "avatarUrl": "https://avatars.githubusercontent.com/u/140370?v=4",
       "profileUrl": "https://github.com/ornicar",
-      "contributions": 62239
+      "contributions": 62240
     },
     {
       "login": "niklasf",
@@ -623,7 +634,7 @@
       "login": "yafred",
       "avatarUrl": "https://avatars.githubusercontent.com/u/12477220?v=4",
       "profileUrl": "https://github.com/yafred",
-      "contributions": 544
+      "contributions": 546
     },
     {
       "login": "SergioGlorias",
