@@ -9,14 +9,14 @@
   "githubRepo": "apache/superset",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-31T05:13:50.074Z",
+  "syncedAt": "2026-12-31T13:57:32.708Z",
   "stats": {
     "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
     "language": "Python",
-    "stars": 76156,
+    "stars": 76159,
     "forks": 18781,
-    "openIssuesAndPrs": 447,
-    "openIssuesSampled": 0,
+    "openIssuesAndPrs": 457,
+    "openIssuesSampled": 1,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -24,10 +24,22 @@
     "license": "Apache-2.0",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-31T05:12:26Z",
-    "updatedAt": "2026-12-31T05:10:51Z"
+    "pushedAt": "2026-12-31T13:38:46Z",
+    "updatedAt": "2026-12-31T11:27:06Z"
   },
-  "issues": [],
+  "issues": [
+    {
+      "number": 49061,
+      "title": "[bug] Pivot marginal totals are wrong when any metric contains NULL",
+      "url": "https://github.com/apache/superset/issues/49061",
+      "author": "Naman-Katiyar",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-31T13:36:16Z",
+      "updatedAt": "2026-12-31T13:36:16Z"
+    }
+  ],
   "pullRequests": [
     {
       "number": 35613,
@@ -263,24 +275,6 @@
       "assignees": [],
       "createdAt": "2026-12-14T13:33:02Z",
       "updatedAt": "2026-12-18T12:48:03Z"
-    },
-    {
-      "number": 47286,
-      "title": "feat(native-filters): optional apply-instantly setting for the time range filter",
-      "url": "https://github.com/apache/superset/pull/47286",
-      "author": "lyndagolomb",
-      "draft": true,
-      "labels": [
-        "i18n",
-        "requires:rebase",
-        "size/M",
-        "packages",
-        "review:draft",
-        "risk:chart-metadata"
-      ],
-      "assignees": [],
-      "createdAt": "2026-12-10T10:01:21Z",
-      "updatedAt": "2026-12-18T12:48:49Z"
     },
     {
       "number": 45217,
@@ -521,6 +515,23 @@
       "assignees": [],
       "createdAt": "2026-10-30T03:04:16Z",
       "updatedAt": "2026-12-22T19:37:32Z"
+    },
+    {
+      "number": 47376,
+      "title": "ci(release): publish npm packages when a Superset release is published",
+      "url": "https://github.com/apache/superset/pull/47376",
+      "author": "rusackas",
+      "draft": true,
+      "labels": [
+        "size/L",
+        "preset-io",
+        "github_actions",
+        "review:draft",
+        "hold:audit-gha"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-11T15:57:19Z",
+      "updatedAt": "2026-12-22T21:11:06Z"
     }
   ],
   "assignedCoders": [],
@@ -529,7 +540,7 @@
       "login": "dependabot[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/29110?v=4",
       "profileUrl": "https://github.com/apps/dependabot",
-      "contributions": 3560
+      "contributions": 3561
     },
     {
       "login": "mistercrunch",
@@ -541,7 +552,7 @@
       "login": "rusackas",
       "avatarUrl": "https://avatars.githubusercontent.com/u/812905?v=4",
       "profileUrl": "https://github.com/rusackas",
-      "contributions": 1781
+      "contributions": 1782
     },
     {
       "login": "villebro",
@@ -595,13 +606,13 @@
       "login": "sadpandajoe",
       "avatarUrl": "https://avatars.githubusercontent.com/u/47334392?v=4",
       "profileUrl": "https://github.com/sadpandajoe",
-      "contributions": 479
+      "contributions": 480
     },
     {
       "login": "aminghadersohi",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5183956?v=4",
       "profileUrl": "https://github.com/aminghadersohi",
-      "contributions": 449
+      "contributions": 451
     },
     {
       "login": "ktmud",

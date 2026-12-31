@@ -9,14 +9,14 @@
   "githubRepo": "strapi/strapi",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-31T05:13:49.989Z",
+  "syncedAt": "2026-12-31T13:57:32.663Z",
   "stats": {
     "description": "🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
     "language": "TypeScript",
-    "stars": 73661,
+    "stars": 73663,
     "forks": 9976,
-    "openIssuesAndPrs": 529,
-    "openIssuesSampled": 2,
+    "openIssuesAndPrs": 531,
+    "openIssuesSampled": 3,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 2,
@@ -24,10 +24,27 @@
     "license": "NOASSERTION",
     "defaultBranch": "develop",
     "archived": false,
-    "pushedAt": "2026-12-30T16:43:32Z",
-    "updatedAt": "2026-12-31T04:37:36Z"
+    "pushedAt": "2026-12-31T11:59:28Z",
+    "updatedAt": "2026-12-31T11:27:30Z"
   },
   "issues": [
+    {
+      "number": 29364,
+      "title": "isCamelCase rejects single-letter names",
+      "url": "https://github.com/strapi/strapi/issues/29364",
+      "author": "ydhtma",
+      "labels": [
+        "issue: bug",
+        "severity: low",
+        "status: pending reproduction",
+        "source: core:utils",
+        "flag: invalid template"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-31T05:44:06Z",
+      "updatedAt": "2026-12-31T05:44:43Z"
+    },
     {
       "number": 27691,
       "title": "Relation moved to the first visible row is saved at the start of the list when earlier relations are behind \"Load More\"",

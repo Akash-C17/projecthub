@@ -9,13 +9,13 @@
   "githubRepo": "grafana/grafana",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-31T05:13:53.876Z",
+  "syncedAt": "2026-12-31T13:57:36.461Z",
   "stats": {
     "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
     "language": "Go",
-    "stars": 78653,
-    "forks": 15148,
-    "openIssuesAndPrs": 3140,
+    "stars": 78660,
+    "forks": 15154,
+    "openIssuesAndPrs": 3141,
     "openIssuesSampled": 5,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
@@ -24,61 +24,23 @@
     "license": "AGPL-3.0",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-31T01:22:43Z",
-    "updatedAt": "2026-12-31T04:15:04Z"
+    "pushedAt": "2026-12-31T13:55:45Z",
+    "updatedAt": "2026-12-31T13:41:17Z"
   },
   "issues": [
     {
-      "number": 141428,
-      "title": "Dashboards: Publishing a snapshot does nothing when a table has expandable rows from the data source, for example a Tempo search",
-      "url": "https://github.com/grafana/grafana/issues/141428",
-      "author": "alex-fedotyev",
+      "number": 141248,
+      "title": "Histogram: keep the override order when importing custom overrides from the previous panel",
+      "url": "https://github.com/grafana/grafana/issues/141248",
+      "author": "gtk-grafana",
       "labels": [
-        "type/bug",
-        "area/panel/table",
-        "area/dashboard/snapshot",
-        "area/field/overrides",
-        "automated-triage",
-        "issue/auto-triaged"
+        "help wanted",
+        "internal"
       ],
       "assignees": [],
       "comments": 1,
-      "createdAt": "2026-12-31T03:30:55Z",
-      "updatedAt": "2026-12-31T03:34:36Z"
-    },
-    {
-      "number": 140275,
-      "title": "Dashboards: Export as image always renders the first tab of a Pages panel, not the one selected",
-      "url": "https://github.com/grafana/grafana/issues/140275",
-      "author": "chewrocca",
-      "labels": [
-        "type/bug",
-        "area/image-rendering",
-        "area/dashboards/panel",
-        "automated-triage",
-        "area/grafana-assistant"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-11T13:46:20Z",
-      "updatedAt": "2026-12-31T03:30:27Z"
-    },
-    {
-      "number": 141425,
-      "title": "Explore: Back button gets stuck after switching from a metrics query to a logs query",
-      "url": "https://github.com/grafana/grafana/issues/141425",
-      "author": "alex-fedotyev",
-      "labels": [
-        "type/bug",
-        "area/explore",
-        "type/regression",
-        "automated-triage",
-        "issue/auto-triaged"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-31T03:02:50Z",
-      "updatedAt": "2026-12-31T03:06:22Z"
+      "createdAt": "2026-12-28T17:49:22Z",
+      "updatedAt": "2026-12-31T12:23:16Z"
     },
     {
       "number": 112165,
@@ -91,23 +53,56 @@
       "assignees": [],
       "comments": 0,
       "createdAt": "2025-10-08T12:06:10Z",
-      "updatedAt": "2026-12-31T02:48:26Z"
+      "updatedAt": "2026-12-31T11:43:05Z"
     },
     {
-      "number": 141424,
-      "title": "Selecting MongoDB does not open the configuration form",
-      "url": "https://github.com/grafana/grafana/issues/141424",
-      "author": "qa-wolf[bot]",
+      "number": 141381,
+      "title": "Plugins: Honor download URLs supplied by the plugin repository API",
+      "url": "https://github.com/grafana/grafana/issues/141381",
+      "author": "PcInfamy",
       "labels": [
-        "type/bug",
+        "type/feature-request",
         "area/plugins",
-        "area/plugins-catalog",
         "automated-triage"
       ],
       "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-31T01:59:56Z",
-      "updatedAt": "2026-12-31T02:03:01Z"
+      "comments": 1,
+      "createdAt": "2026-12-30T16:36:04Z",
+      "updatedAt": "2026-12-31T09:20:23Z"
+    },
+    {
+      "number": 131859,
+      "title": "Goroutine + memory leak in Gziper middleware: gzip writer Close() is skipped on handler panic",
+      "url": "https://github.com/grafana/grafana/issues/131859",
+      "author": "xavren",
+      "labels": [
+        "type/bug",
+        "type/performance",
+        "area/backend",
+        "automated-triage"
+      ],
+      "assignees": [],
+      "comments": 3,
+      "createdAt": "2026-08-31T07:13:38Z",
+      "updatedAt": "2026-12-31T07:41:35Z"
+    },
+    {
+      "number": 141421,
+      "title": "TableNG: Provide lightweight cell inspection and let hosts supply a custom inspector",
+      "url": "https://github.com/grafana/grafana/issues/141421",
+      "author": "fastfrwrd",
+      "labels": [
+        "type/feature-request",
+        "help wanted",
+        "area/panel/table",
+        "area/grafana/ui",
+        "kind/enhancement",
+        "internal"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-30T22:21:17Z",
+      "updatedAt": "2026-12-31T05:23:01Z"
     }
   ],
   "pullRequests": [

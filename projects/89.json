@@ -9,195 +9,99 @@
   "githubRepo": "iptv-org/iptv",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-31T05:13:52.378Z",
+  "syncedAt": "2026-12-31T13:57:34.926Z",
   "stats": {
     "description": "Collection of publicly available IPTV channels from all over the world",
     "language": "TypeScript",
-    "stars": 148165,
-    "forks": 8843,
-    "openIssuesAndPrs": 13,
-    "openIssuesSampled": 11,
-    "openPrsSampled": 1,
+    "stars": 148264,
+    "forks": 8849,
+    "openIssuesAndPrs": 6,
+    "openIssuesSampled": 5,
+    "openPrsSampled": 0,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
     "contributorsCount": 15,
     "license": "Unlicense",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-31T01:21:07Z",
-    "updatedAt": "2026-12-31T05:09:05Z"
+    "pushedAt": "2026-12-31T12:14:34Z",
+    "updatedAt": "2026-12-31T13:56:40Z"
   },
   "issues": [
     {
-      "number": 64393,
-      "title": "Add: Showtime Extreme East",
-      "url": "https://github.com/iptv-org/iptv/issues/64393",
-      "author": "JakeTheSnake325",
-      "labels": [
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-31T05:11:34Z",
-      "updatedAt": "2026-12-31T05:12:22Z"
-    },
-    {
-      "number": 64392,
-      "title": "Add: NBC Sports Bay Area SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64392",
-      "author": "wwwcallado-bot",
-      "labels": [
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-31T04:40:47Z",
-      "updatedAt": "2026-12-31T04:41:18Z"
-    },
-    {
-      "number": 64371,
-      "title": "Add: TVEi Asia",
-      "url": "https://github.com/iptv-org/iptv/issues/64371",
-      "author": "sanadeihu",
-      "labels": [
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 9,
-      "createdAt": "2026-12-30T20:53:56Z",
-      "updatedAt": "2026-12-31T04:19:35Z"
-    },
-    {
-      "number": 64389,
-      "title": "Edit: Disney Channel USA",
-      "url": "https://github.com/iptv-org/iptv/issues/64389",
-      "author": "gtvservices5",
-      "labels": [
-        "streams:edit",
-        "check:failed"
-      ],
-      "assignees": [],
-      "comments": 2,
-      "createdAt": "2026-12-31T03:16:09Z",
-      "updatedAt": "2026-12-31T04:06:03Z"
-    },
-    {
-      "number": 64387,
-      "title": "Report: NBC Is Down",
-      "url": "https://github.com/iptv-org/iptv/issues/64387",
-      "author": "ppp28293",
-      "labels": [
-        "approved",
-        "streams:remove",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-31T01:29:37Z",
-      "updatedAt": "2026-12-31T03:41:23Z"
-    },
-    {
-      "number": 64390,
-      "title": "Edit: BS TV (BSTV.ci)",
-      "url": "https://github.com/iptv-org/iptv/issues/64390",
-      "author": "djayao20",
-      "labels": [
-        "streams:edit",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-31T03:38:06Z",
-      "updatedAt": "2026-12-31T03:38:35Z"
-    },
-    {
-      "number": 64384,
-      "title": "Edit: ScreamboxTV.us@SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64384",
-      "author": "Pecaquito",
-      "labels": [
-        "approved",
-        "streams:edit",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-31T01:07:34Z",
-      "updatedAt": "2026-12-31T02:48:29Z"
-    },
-    {
-      "number": 64388,
-      "title": "Report: Broken or unstable links from stream.smashmalta.com",
-      "url": "https://github.com/iptv-org/iptv/issues/64388",
-      "author": "LPhilip1999",
+      "number": 64426,
+      "title": "Report: qa",
+      "url": "https://github.com/iptv-org/iptv/issues/64426",
+      "author": "CasperMcFadden95",
       "labels": [
         "streams:remove",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
-      "createdAt": "2026-12-31T02:15:42Z",
-      "updatedAt": "2026-12-31T02:16:20Z"
+      "createdAt": "2026-12-31T13:26:04Z",
+      "updatedAt": "2026-12-31T13:26:32Z"
     },
     {
-      "number": 64369,
-      "title": "Add: NHK BS",
-      "url": "https://github.com/iptv-org/iptv/issues/64369",
-      "author": "sanadeihu",
+      "number": 64425,
+      "title": "Report: sa",
+      "url": "https://github.com/iptv-org/iptv/issues/64425",
+      "author": "CasperMcFadden95",
       "labels": [
-        "streams:add",
+        "streams:remove",
         "check:passed"
       ],
       "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-30T20:50:36Z",
-      "updatedAt": "2026-12-30T22:42:28Z"
+      "comments": 0,
+      "createdAt": "2026-12-31T13:18:48Z",
+      "updatedAt": "2026-12-31T13:19:12Z"
     },
     {
-      "number": 64370,
-      "title": "Add: CineMo",
-      "url": "https://github.com/iptv-org/iptv/issues/64370",
-      "author": "sanadeihu",
+      "number": 64424,
+      "title": "Add: Rai 3 Toscana",
+      "url": "https://github.com/iptv-org/iptv/issues/64424",
+      "author": "mugantronix",
       "labels": [
         "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
-      "createdAt": "2026-12-30T20:52:44Z",
-      "updatedAt": "2026-12-30T20:53:17Z"
+      "createdAt": "2026-12-31T13:13:55Z",
+      "updatedAt": "2026-12-31T13:14:31Z"
     },
     {
-      "number": 64363,
-      "title": "Add: Fuji",
-      "url": "https://github.com/iptv-org/iptv/issues/64363",
-      "author": "sanadeihu",
+      "number": 64422,
+      "title": "Add: Paramount+ with Showtime East",
+      "url": "https://github.com/iptv-org/iptv/issues/64422",
+      "author": "benmoussariadh02-cmyk",
       "labels": [
+        "approved",
         "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
-      "createdAt": "2026-12-30T20:38:33Z",
-      "updatedAt": "2026-12-30T20:39:01Z"
-    }
-  ],
-  "pullRequests": [
+      "createdAt": "2026-12-31T12:14:10Z",
+      "updatedAt": "2026-12-31T12:25:15Z"
+    },
     {
-      "number": 64376,
-      "title": "Update us_firetv.m3u and us_pluto.m3u",
-      "url": "https://github.com/iptv-org/iptv/pull/64376",
-      "author": "chhamilton",
-      "draft": false,
-      "labels": [],
+      "number": 64421,
+      "title": "Add: Showtime 2 East",
+      "url": "https://github.com/iptv-org/iptv/issues/64421",
+      "author": "benmoussariadh02-cmyk",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
       "assignees": [],
-      "createdAt": "2026-12-30T22:19:58Z",
-      "updatedAt": "2026-12-31T01:21:24Z"
+      "comments": 0,
+      "createdAt": "2026-12-31T12:14:08Z",
+      "updatedAt": "2026-12-31T12:20:45Z"
     }
   ],
+  "pullRequests": [],
   "assignedCoders": [],
   "contributors": [
     {
@@ -216,7 +120,7 @@
       "login": "iptv-bot[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/117246?v=4",
       "profileUrl": "https://github.com/apps/iptv-bot",
-      "contributions": 3780
+      "contributions": 3782
     },
     {
       "login": "Dum4G",

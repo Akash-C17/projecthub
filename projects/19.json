@@ -9,13 +9,13 @@
   "githubRepo": "TryGhost/Ghost",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-31T05:13:45.702Z",
+  "syncedAt": "2026-12-31T13:57:27.858Z",
   "stats": {
     "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
     "language": "TypeScript",
-    "stars": 56113,
-    "forks": 12107,
-    "openIssuesAndPrs": 410,
+    "stars": 56120,
+    "forks": 12108,
+    "openIssuesAndPrs": 413,
     "openIssuesSampled": 9,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
@@ -24,10 +24,36 @@
     "license": "MIT",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-31T03:53:21Z",
-    "updatedAt": "2026-12-31T04:50:06Z"
+    "pushedAt": "2026-12-31T07:05:59Z",
+    "updatedAt": "2026-12-31T12:47:57Z"
   },
   "issues": [
+    {
+      "number": 34454,
+      "title": "Undo and redo don't work in the comment box",
+      "url": "https://github.com/TryGhost/Ghost/issues/34454",
+      "author": "decoded-cipher",
+      "labels": [
+        "needs:triage"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-31T08:29:18Z",
+      "updatedAt": "2026-12-31T08:29:38Z"
+    },
+    {
+      "number": 32555,
+      "title": "Filter for Multiple active subscriptions is incomplete",
+      "url": "https://github.com/TryGhost/Ghost/issues/32555",
+      "author": "scottleechua",
+      "labels": [
+        "needs:triage"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-11-04T13:18:14Z",
+      "updatedAt": "2026-12-31T07:36:35Z"
+    },
     {
       "number": 28155,
       "title": "Dependency Dashboard",
@@ -116,32 +142,6 @@
       "comments": 0,
       "createdAt": "2026-12-28T07:09:28Z",
       "updatedAt": "2026-12-28T07:09:41Z"
-    },
-    {
-      "number": 34414,
-      "title": "Spam complaints from Yahoo, AOL and AT&T are never recorded, because Mailgun joins their tags into one",
-      "url": "https://github.com/TryGhost/Ghost/issues/34414",
-      "author": "betschki",
-      "labels": [
-        "needs:triage"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-27T22:25:37Z",
-      "updatedAt": "2026-12-27T22:25:47Z"
-    },
-    {
-      "number": 34395,
-      "title": "Portal shows \"14 days free\" to paid members who change plan",
-      "url": "https://github.com/TryGhost/Ghost/issues/34395",
-      "author": "liywjl",
-      "labels": [
-        "needs:triage"
-      ],
-      "assignees": [],
-      "comments": 2,
-      "createdAt": "2026-12-26T11:29:15Z",
-      "updatedAt": "2026-12-27T12:06:02Z"
     }
   ],
   "pullRequests": [

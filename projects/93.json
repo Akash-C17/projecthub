@@ -9,14 +9,14 @@
   "githubRepo": "metabase/metabase",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-31T05:13:52.686Z",
+  "syncedAt": "2026-12-31T13:57:35.457Z",
   "stats": {
     "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
     "language": "Clojure",
-    "stars": 51190,
-    "forks": 7181,
-    "openIssuesAndPrs": 4837,
-    "openIssuesSampled": 0,
+    "stars": 51196,
+    "forks": 7183,
+    "openIssuesAndPrs": 4831,
+    "openIssuesSampled": 1,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 10,
@@ -24,10 +24,29 @@
     "license": "NOASSERTION",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-31T05:11:10Z",
-    "updatedAt": "2026-12-31T03:27:15Z"
+    "pushedAt": "2026-12-31T13:37:50Z",
+    "updatedAt": "2026-12-31T13:46:21Z"
   },
-  "issues": [],
+  "issues": [
+    {
+      "number": 88625,
+      "title": "Pivot mode row-limit label incorrectly shows a 2,000-record maximum",
+      "url": "https://github.com/metabase/metabase/issues/88625",
+      "author": "olehk-mb",
+      "labels": [
+        "Type:Bug",
+        "Priority:P3",
+        ".Frontend",
+        ".Needs Triage",
+        ".Team/UXWest",
+        "Claude:Skip"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-12-01T14:51:21Z",
+      "updatedAt": "2026-12-31T06:50:40Z"
+    }
+  ],
   "pullRequests": [
     {
       "number": 83554,
@@ -665,7 +684,7 @@
       "login": "github-automation-metabase",
       "avatarUrl": "https://avatars.githubusercontent.com/u/166700802?v=4",
       "profileUrl": "https://github.com/github-automation-metabase",
-      "contributions": 820
+      "contributions": 821
     },
     {
       "login": "alxnddr",

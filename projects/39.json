@@ -9,14 +9,14 @@
   "githubRepo": "calendso/calendso",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-31T05:13:47.949Z",
+  "syncedAt": "2026-12-31T13:57:30.014Z",
   "stats": {
     "description": "Scheduling infrastructure for absolutely everyone.",
     "language": "TypeScript",
-    "stars": 51185,
-    "forks": 16037,
-    "openIssuesAndPrs": 1795,
-    "openIssuesSampled": 0,
+    "stars": 51192,
+    "forks": 16038,
+    "openIssuesAndPrs": 1798,
+    "openIssuesSampled": 3,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 3,
@@ -25,9 +25,49 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-25T12:21:41Z",
-    "updatedAt": "2026-12-31T02:09:19Z"
+    "updatedAt": "2026-12-31T13:33:11Z"
   },
-  "issues": [],
+  "issues": [
+    {
+      "number": 30845,
+      "title": "[Bounty Proposal][Docs] Indonesian (id) README (README.id.md) — US$75",
+      "url": "https://github.com/calcom/cal.diy/issues/30845",
+      "author": "kevinyehezkiel123",
+      "labels": [
+        "✨ feature",
+        "🚨 needs approval"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-31T11:17:15Z",
+      "updatedAt": "2026-12-31T12:26:35Z"
+    },
+    {
+      "number": 30746,
+      "title": "Moving a confirmed approval-required booking cancels it before the host decides",
+      "url": "https://github.com/calcom/cal.diy/issues/30746",
+      "author": "arnavsharma93",
+      "labels": [],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-12-15T20:57:28Z",
+      "updatedAt": "2026-12-31T09:25:05Z"
+    },
+    {
+      "number": 30819,
+      "title": "Add comprehensive API security guidelines and AI agent instructions",
+      "url": "https://github.com/calcom/cal.diy/issues/30819",
+      "author": "pradeep99909",
+      "labels": [
+        "✨ feature",
+        "🚨 needs approval"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-26T14:02:26Z",
+      "updatedAt": "2026-12-31T08:02:32Z"
+    }
+  ],
   "pullRequests": [
     {
       "number": 26630,

@@ -9,13 +9,13 @@
   "githubRepo": "hoppscotch/hoppscotch",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-31T05:13:50.039Z",
+  "syncedAt": "2026-12-31T13:57:32.664Z",
   "stats": {
     "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
     "language": "TypeScript",
-    "stars": 81273,
-    "forks": 6362,
-    "openIssuesAndPrs": 1042,
+    "stars": 81283,
+    "forks": 6365,
+    "openIssuesAndPrs": 1047,
     "openIssuesSampled": 6,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
@@ -25,9 +25,34 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-30T16:53:10Z",
-    "updatedAt": "2026-12-31T04:11:07Z"
+    "updatedAt": "2026-12-31T13:55:58Z"
   },
   "issues": [
+    {
+      "number": 6994,
+      "title": "[bug]: CLI ignores \"Include Payload Hash\" for HAWK auth",
+      "url": "https://github.com/hoppscotch/hoppscotch/issues/6994",
+      "author": "Aarpit688",
+      "labels": [
+        "bug",
+        "need testing"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-31T10:53:51Z",
+      "updatedAt": "2026-12-31T11:28:05Z"
+    },
+    {
+      "number": 6992,
+      "title": "[feature]: Support certificate credentials for Microsoft login (self-hosted)",
+      "url": "https://github.com/hoppscotch/hoppscotch/issues/6992",
+      "author": "fxgsell",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-31T07:18:19Z",
+      "updatedAt": "2026-12-31T07:45:49Z"
+    },
     {
       "number": 6989,
       "title": "[bug]: realtime servers don't work",
@@ -77,31 +102,6 @@
       "comments": 0,
       "createdAt": "2026-12-30T10:30:20Z",
       "updatedAt": "2026-12-30T10:30:20Z"
-    },
-    {
-      "number": 6637,
-      "title": "[bug]: Desktop post-request scripts fail when setting environment variables",
-      "url": "https://github.com/hoppscotch/hoppscotch/issues/6637",
-      "author": "Trishadring",
-      "labels": [],
-      "assignees": [],
-      "comments": 2,
-      "createdAt": "2026-09-08T19:28:53Z",
-      "updatedAt": "2026-12-30T02:56:08Z"
-    },
-    {
-      "number": 6973,
-      "title": "[bug]: Trying to login with the same account in the web app just creates a new account in the desktop app on current",
-      "url": "https://github.com/hoppscotch/hoppscotch/issues/6973",
-      "author": "kiteBartlett4810",
-      "labels": [
-        "bug",
-        "need testing"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-28T04:40:54Z",
-      "updatedAt": "2026-12-29T08:42:23Z"
     }
   ],
   "pullRequests": [

@@ -9,23 +9,23 @@
   "githubRepo": "uber/kepler.gl",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-31T05:13:46.350Z",
+  "syncedAt": "2026-12-31T13:57:28.370Z",
   "stats": {
     "description": "Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets.",
     "language": "TypeScript",
-    "stars": 12180,
+    "stars": 12181,
     "forks": 1972,
-    "openIssuesAndPrs": 225,
+    "openIssuesAndPrs": 224,
     "openIssuesSampled": 14,
-    "openPrsSampled": 22,
+    "openPrsSampled": 21,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 3,
     "contributorsCount": 15,
     "license": "MIT",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-31T04:48:11Z",
-    "updatedAt": "2026-12-30T18:13:14Z"
+    "pushedAt": "2026-12-31T13:38:39Z",
+    "updatedAt": "2026-12-31T10:51:53Z"
   },
   "issues": [
     {
@@ -459,25 +459,6 @@
       "updatedAt": "2026-12-30T16:02:59Z"
     },
     {
-      "number": 5137,
-      "title": "feat(tooltip): edit dataset values from a pinned tooltip",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5137",
-      "author": "igorDykhta",
-      "draft": false,
-      "labels": [
-        "feature"
-      ],
-      "assignees": [
-        {
-          "login": "igorDykhta",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
-          "profileUrl": "https://github.com/igorDykhta"
-        }
-      ],
-      "createdAt": "2026-12-30T08:08:54Z",
-      "updatedAt": "2026-12-30T16:38:03Z"
-    },
-    {
       "number": 5133,
       "title": "fix(map): keep one map tool on at a time",
       "url": "https://github.com/keplergl/kepler.gl/pull/5133",
@@ -515,16 +496,16 @@
         }
       ],
       "createdAt": "2026-12-30T16:43:49Z",
-      "updatedAt": "2026-12-30T17:05:02Z"
+      "updatedAt": "2026-12-31T06:58:25Z"
     },
     {
-      "number": 5148,
-      "title": "chore(demo-app): remove the CARTO storage provider",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5148",
+      "number": 5172,
+      "title": "feat(layers): choose layer geometry from one picker",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5172",
       "author": "igorDykhta",
       "draft": false,
       "labels": [
-        "chore"
+        "enhancement"
       ],
       "assignees": [
         {
@@ -533,51 +514,13 @@
           "profileUrl": "https://github.com/igorDykhta"
         }
       ],
-      "createdAt": "2026-12-30T16:38:44Z",
-      "updatedAt": "2026-12-30T17:05:05Z"
+      "createdAt": "2026-12-31T07:02:23Z",
+      "updatedAt": "2026-12-31T07:11:57Z"
     },
     {
-      "number": 5165,
-      "title": "fix(layers): rebuild shapes when the column mode changes",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5165",
-      "author": "igorDykhta",
-      "draft": false,
-      "labels": [
-        "bug"
-      ],
-      "assignees": [
-        {
-          "login": "igorDykhta",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
-          "profileUrl": "https://github.com/igorDykhta"
-        }
-      ],
-      "createdAt": "2026-12-30T17:43:56Z",
-      "updatedAt": "2026-12-31T03:06:03Z"
-    },
-    {
-      "number": 5160,
-      "title": "fix(reducers): ignore results from a cancelled file load",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5160",
-      "author": "igorDykhta",
-      "draft": false,
-      "labels": [
-        "bug"
-      ],
-      "assignees": [
-        {
-          "login": "igorDykhta",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
-          "profileUrl": "https://github.com/igorDykhta"
-        }
-      ],
-      "createdAt": "2026-12-30T17:41:53Z",
-      "updatedAt": "2026-12-31T03:07:05Z"
-    },
-    {
-      "number": 5158,
-      "title": "fix(duckdb): support quotes in table names",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5158",
+      "number": 5174,
+      "title": "feat(duckdb): add calculated columns with SQL expressions",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5174",
       "author": "igorDykhta",
       "draft": false,
       "labels": [
@@ -590,13 +533,13 @@
           "profileUrl": "https://github.com/igorDykhta"
         }
       ],
-      "createdAt": "2026-12-30T17:39:11Z",
-      "updatedAt": "2026-12-31T04:26:44Z"
+      "createdAt": "2026-12-31T07:12:34Z",
+      "updatedAt": "2026-12-31T08:05:03Z"
     },
     {
-      "number": 5139,
-      "title": "feat(data): choose column types before adding a file",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5139",
+      "number": 5137,
+      "title": "feat(tooltip): edit dataset values from a pinned tooltip",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5137",
       "author": "igorDykhta",
       "draft": false,
       "labels": [
@@ -609,17 +552,28 @@
           "profileUrl": "https://github.com/igorDykhta"
         }
       ],
-      "createdAt": "2026-12-30T08:10:26Z",
-      "updatedAt": "2026-12-31T04:33:50Z"
+      "createdAt": "2026-12-30T08:08:54Z",
+      "updatedAt": "2026-12-31T08:06:19Z"
     },
     {
-      "number": 5153,
-      "title": "fix(export): protect layer API keys and warn about exposed keys",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5153",
+      "number": 5178,
+      "title": "fix(processors): read CSV columns with S2-like ID tokens as text",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5178",
+      "author": "SwastikTripathi",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-31T10:58:15Z",
+      "updatedAt": "2026-12-31T10:58:15Z"
+    },
+    {
+      "number": 5175,
+      "title": "fix(map): credit a basemap that loads before the container is ready",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5175",
       "author": "igorDykhta",
       "draft": false,
       "labels": [
-        "bug"
+        "ups"
       ],
       "assignees": [
         {
@@ -628,8 +582,27 @@
           "profileUrl": "https://github.com/igorDykhta"
         }
       ],
-      "createdAt": "2026-12-30T17:33:10Z",
-      "updatedAt": "2026-12-31T04:48:14Z"
+      "createdAt": "2026-12-31T08:24:19Z",
+      "updatedAt": "2026-12-31T13:31:12Z"
+    },
+    {
+      "number": 5177,
+      "title": "fix(filters): keep the polygon filter when the layer type changes",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5177",
+      "author": "igorDykhta",
+      "draft": false,
+      "labels": [
+        "ups"
+      ],
+      "assignees": [
+        {
+          "login": "igorDykhta",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
+          "profileUrl": "https://github.com/igorDykhta"
+        }
+      ],
+      "createdAt": "2026-12-31T09:22:10Z",
+      "updatedAt": "2026-12-31T13:45:18Z"
     }
   ],
   "assignedCoders": [
@@ -654,7 +627,7 @@
       "login": "igorDykhta",
       "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
       "profileUrl": "https://github.com/igorDykhta",
-      "contributions": 1901
+      "contributions": 1911
     },
     {
       "login": "heshan0131",

@@ -9,14 +9,14 @@
   "githubRepo": "invoiceninja/invoiceninja",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-31T05:13:48.042Z",
+  "syncedAt": "2026-12-31T13:57:30.447Z",
   "stats": {
     "description": "A source-available invoice, quote, project and time-tracking app built with Laravel",
     "language": "PHP",
-    "stars": 10834,
+    "stars": 10836,
     "forks": 2899,
     "openIssuesAndPrs": 252,
-    "openIssuesSampled": 9,
+    "openIssuesSampled": 8,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 1,
@@ -24,8 +24,8 @@
     "license": "NOASSERTION",
     "defaultBranch": "v5-stable",
     "archived": false,
-    "pushedAt": "2026-12-29T14:51:35Z",
-    "updatedAt": "2026-12-31T02:20:54Z"
+    "pushedAt": "2026-12-31T07:20:38Z",
+    "updatedAt": "2026-12-31T13:47:28Z"
   },
   "issues": [
     {
@@ -133,19 +133,6 @@
       "comments": 3,
       "createdAt": "2018-06-02T23:54:01Z",
       "updatedAt": "2026-12-08T12:16:50Z"
-    },
-    {
-      "number": 13557,
-      "title": "Quote reminder next_send_date adds timezone offset twice (UpdateReminder)",
-      "url": "https://github.com/invoiceninja/invoiceninja/issues/13557",
-      "author": "SgnDvn90",
-      "labels": [
-        "bug"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-04T20:58:11Z",
-      "updatedAt": "2026-12-08T00:21:27Z"
     }
   ],
   "pullRequests": [
@@ -192,17 +179,6 @@
       "assignees": [],
       "createdAt": "2026-10-06T16:11:25Z",
       "updatedAt": "2026-11-19T17:37:27Z"
-    },
-    {
-      "number": 13531,
-      "title": "Add Iranian Rial (IRR) currency",
-      "url": "https://github.com/invoiceninja/invoiceninja/pull/13531",
-      "author": "massomi",
-      "draft": false,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-12-01T06:16:33Z",
-      "updatedAt": "2026-12-01T18:35:04Z"
     },
     {
       "number": 13532,
@@ -282,19 +258,6 @@
       "assignees": [],
       "createdAt": "2026-11-24T12:16:22Z",
       "updatedAt": "2026-12-13T03:04:09Z"
-    },
-    {
-      "number": 13596,
-      "title": "Peppol: net price and line allowance for inclusive taxes",
-      "url": "https://github.com/invoiceninja/invoiceninja/pull/13596",
-      "author": "zealbala",
-      "draft": false,
-      "labels": [
-        "Pending Revision"
-      ],
-      "assignees": [],
-      "createdAt": "2026-12-11T17:47:55Z",
-      "updatedAt": "2026-12-15T05:24:11Z"
     },
     {
       "number": 13605,
@@ -469,6 +432,30 @@
       "updatedAt": "2026-12-29T03:21:23Z"
     },
     {
+      "number": 13531,
+      "title": "Add Iranian Rial (IRR) currency",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13531",
+      "author": "massomi",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-01T06:16:33Z",
+      "updatedAt": "2026-12-31T06:35:05Z"
+    },
+    {
+      "number": 13596,
+      "title": "Peppol: net price and line allowance for inclusive taxes",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13596",
+      "author": "zealbala",
+      "draft": false,
+      "labels": [
+        "Pending Revision"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-11T17:47:55Z",
+      "updatedAt": "2026-12-31T08:37:10Z"
+    },
+    {
       "number": 13583,
       "title": "[docblock] Remove @var tags that repeat native types",
       "url": "https://github.com/invoiceninja/invoiceninja/pull/13583",
@@ -477,7 +464,7 @@
       "labels": [],
       "assignees": [],
       "createdAt": "2026-12-10T10:17:22Z",
-      "updatedAt": "2026-12-29T20:38:26Z"
+      "updatedAt": "2026-12-31T10:45:27Z"
     },
     {
       "number": 13581,
@@ -488,7 +475,7 @@
       "labels": [],
       "assignees": [],
       "createdAt": "2026-12-10T10:17:16Z",
-      "updatedAt": "2026-12-29T20:38:27Z"
+      "updatedAt": "2026-12-31T10:45:28Z"
     },
     {
       "number": 13582,
@@ -499,7 +486,7 @@
       "labels": [],
       "assignees": [],
       "createdAt": "2026-12-10T10:17:19Z",
-      "updatedAt": "2026-12-29T20:38:27Z"
+      "updatedAt": "2026-12-31T10:45:28Z"
     }
   ],
   "assignedCoders": [
