@@ -9,11 +9,11 @@
   "githubRepo": "safak/youtube",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-01T14:35:48.057Z",
+  "syncedAt": "2027-01-01T23:17:40.463Z",
   "stats": {
     "description": null,
     "language": "CSS",
-    "stars": 5240,
+    "stars": 5238,
     "forks": 5421,
     "openIssuesAndPrs": 135,
     "openIssuesSampled": 22,
@@ -25,7 +25,7 @@
     "defaultBranch": "smooth-menu",
     "archived": false,
     "pushedAt": "2024-05-30T23:04:41Z",
-    "updatedAt": "2026-12-31T17:37:23Z"
+    "updatedAt": "2027-01-01T17:28:07Z"
   },
   "issues": [
     {

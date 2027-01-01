@@ -9,14 +9,14 @@
   "githubRepo": "facebook/docusaurus",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-01T14:35:46.983Z",
+  "syncedAt": "2027-01-01T23:17:39.568Z",
   "stats": {
     "description": "Easy to maintain open source documentation websites.",
     "language": "TypeScript",
     "stars": 67036,
-    "forks": 10172,
-    "openIssuesAndPrs": 484,
-    "openIssuesSampled": 7,
+    "forks": 10171,
+    "openIssuesAndPrs": 489,
+    "openIssuesSampled": 5,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -24,8 +24,8 @@
     "license": "MIT",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-30T20:15:03Z",
-    "updatedAt": "2027-01-01T10:50:05Z"
+    "pushedAt": "2027-01-01T20:41:00Z",
+    "updatedAt": "2027-01-01T21:50:09Z"
   },
   "issues": [
     {
@@ -95,32 +95,6 @@
       "comments": 7,
       "createdAt": "2025-01-29T18:58:41Z",
       "updatedAt": "2026-12-29T15:20:05Z"
-    },
-    {
-      "number": 10045,
-      "title": "blogTitle is overridden by site title when at site root",
-      "url": "https://github.com/meta/docusaurus/issues/10045",
-      "author": "root-io",
-      "labels": [
-        "bug"
-      ],
-      "assignees": [],
-      "comments": 7,
-      "createdAt": "2024-04-14T15:22:04Z",
-      "updatedAt": "2026-12-29T15:19:59Z"
-    },
-    {
-      "number": 11719,
-      "title": "Docusaurus V4 - Umbrella issue",
-      "url": "https://github.com/meta/docusaurus/issues/11719",
-      "author": "slorber",
-      "labels": [
-        "proposal"
-      ],
-      "assignees": [],
-      "comments": 21,
-      "createdAt": "2026-02-06T16:12:47Z",
-      "updatedAt": "2026-12-29T10:42:37Z"
     }
   ],
   "pullRequests": [

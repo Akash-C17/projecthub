@@ -9,25 +9,84 @@
   "githubRepo": "grafana/grafana",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-01T14:35:54.984Z",
+  "syncedAt": "2027-01-01T23:17:48.384Z",
   "stats": {
     "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
     "language": "Go",
-    "stars": 78712,
-    "forks": 15156,
-    "openIssuesAndPrs": 3128,
-    "openIssuesSampled": 8,
+    "stars": 78722,
+    "forks": 15159,
+    "openIssuesAndPrs": 3135,
+    "openIssuesSampled": 9,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
-    "assignedCodersCount": 5,
+    "assignedCodersCount": 4,
     "contributorsCount": 15,
     "license": "AGPL-3.0",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-31T23:01:15Z",
-    "updatedAt": "2027-01-01T14:29:47Z"
+    "pushedAt": "2027-01-01T17:42:46Z",
+    "updatedAt": "2027-01-01T23:07:18Z"
   },
   "issues": [
+    {
+      "number": 112165,
+      "title": "Dependency Dashboard",
+      "url": "https://github.com/grafana/grafana/issues/112165",
+      "author": "renovate-sh-app[bot]",
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2025-10-08T12:06:10Z",
+      "updatedAt": "2027-01-01T20:50:13Z"
+    },
+    {
+      "number": 141389,
+      "title": "Table: Improve target size or spacing for header controls and cell links",
+      "url": "https://github.com/grafana/grafana/issues/141389",
+      "author": "fastfrwrd",
+      "labels": [
+        "type/accessibility",
+        "internal"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-30T17:15:28Z",
+      "updatedAt": "2027-01-01T17:20:45Z"
+    },
+    {
+      "number": 134678,
+      "title": "Alerting: Redis Cluster mode not respected for a single address with multiple IP addresses",
+      "url": "https://github.com/grafana/grafana/issues/134678",
+      "author": "Alphadelta14",
+      "labels": [
+        "type/bug",
+        "area/alerting",
+        "area/configuration",
+        "type/regression",
+        "automated-triage"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-10-09T17:55:43Z",
+      "updatedAt": "2027-01-01T17:17:45Z"
+    },
+    {
+      "number": 141462,
+      "title": "Transformations: Transpose fails when a query returns no rows",
+      "url": "https://github.com/grafana/grafana/issues/141462",
+      "author": "RealAdhi",
+      "labels": [
+        "type/bug",
+        "area/transformations",
+        "automated-triage"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2027-01-01T16:00:45Z",
+      "updatedAt": "2027-01-01T16:03:49Z"
+    },
     {
       "number": 141357,
       "title": "Table: columns with the same display name all show the last column's values",
@@ -75,19 +134,6 @@
       "updatedAt": "2027-01-01T13:26:03Z"
     },
     {
-      "number": 112165,
-      "title": "Dependency Dashboard",
-      "url": "https://github.com/grafana/grafana/issues/112165",
-      "author": "renovate-sh-app[bot]",
-      "labels": [
-        "dependencies"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2025-10-08T12:06:10Z",
-      "updatedAt": "2027-01-01T11:53:46Z"
-    },
-    {
       "number": 141228,
       "title": "Grafana UI: Allow TimeRangeSelector to hide copy and paste when clipboard access is blocked",
       "url": "https://github.com/grafana/grafana/issues/141228",
@@ -118,45 +164,6 @@
       "comments": 2,
       "createdAt": "2026-12-26T13:09:32Z",
       "updatedAt": "2027-01-01T08:38:35Z"
-    },
-    {
-      "number": 110791,
-      "title": "Heatmap Visualization: Distorted data when few datapoints/rows present",
-      "url": "https://github.com/grafana/grafana/issues/110791",
-      "author": "1ttric",
-      "labels": [
-        "type/bug",
-        "area/panel/heatmap",
-        "automated-triage"
-      ],
-      "assignees": [
-        {
-          "login": "gelicia",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/1533128?v=4",
-          "profileUrl": "https://github.com/gelicia"
-        }
-      ],
-      "comments": 1,
-      "createdAt": "2025-09-09T02:51:43Z",
-      "updatedAt": "2027-01-01T01:35:45Z"
-    },
-    {
-      "number": 96764,
-      "title": "Status History: Columns overlap if no data at start of time range",
-      "url": "https://github.com/grafana/grafana/issues/96764",
-      "author": "strtgbb",
-      "labels": [
-        "type/bug",
-        "type/browser-compatibility",
-        "stale",
-        "area/panel/status-history",
-        "area/dashboards/panel",
-        "automated-triage"
-      ],
-      "assignees": [],
-      "comments": 4,
-      "createdAt": "2024-11-20T14:55:30Z",
-      "updatedAt": "2027-01-01T01:35:34Z"
     }
   ],
   "pullRequests": [
@@ -655,11 +662,6 @@
     }
   ],
   "assignedCoders": [
-    {
-      "login": "gelicia",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1533128?v=4",
-      "profileUrl": "https://github.com/gelicia"
-    },
     {
       "login": "leeoniya",
       "avatarUrl": "https://avatars.githubusercontent.com/u/43234?v=4",

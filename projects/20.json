@@ -9,14 +9,14 @@
   "githubRepo": "Requarks/wiki",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-01T14:35:46.955Z",
+  "syncedAt": "2027-01-01T23:17:39.411Z",
   "stats": {
     "description": "Wiki.js | Next Generation Open Source Wiki",
     "language": "TypeScript",
-    "stars": 29580,
+    "stars": 29582,
     "forks": 3383,
-    "openIssuesAndPrs": 1,
-    "openIssuesSampled": 1,
+    "openIssuesAndPrs": 2,
+    "openIssuesSampled": 2,
     "openPrsSampled": 0,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -24,10 +24,21 @@
     "license": "AGPL-3.0",
     "defaultBranch": "scarlett",
     "archived": false,
-    "pushedAt": "2026-12-31T22:59:30Z",
-    "updatedAt": "2027-01-01T12:45:32Z"
+    "pushedAt": "2027-01-01T20:58:41Z",
+    "updatedAt": "2027-01-01T20:26:26Z"
   },
   "issues": [
+    {
+      "number": 8443,
+      "title": "Pages.movePage leaves stale authorId in tree.meta (triggers treeEntryStale warning)",
+      "url": "https://github.com/requarks/wiki/issues/8443",
+      "author": "ZYar-er",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2027-01-01T18:09:12Z",
+      "updatedAt": "2027-01-01T20:21:03Z"
+    },
     {
       "number": 8292,
       "title": "READ ME FIRST / IMPORTANT",
@@ -47,7 +58,7 @@
       "login": "NGPixel",
       "avatarUrl": "https://avatars.githubusercontent.com/u/15522395?v=4",
       "profileUrl": "https://github.com/NGPixel",
-      "contributions": 2581
+      "contributions": 2586
     },
     {
       "login": "regevbr",

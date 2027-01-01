@@ -9,13 +9,13 @@
   "githubRepo": "hoppscotch/hoppscotch",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-01T14:35:51.216Z",
+  "syncedAt": "2027-01-01T23:17:44.209Z",
   "stats": {
     "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
     "language": "TypeScript",
-    "stars": 81290,
-    "forks": 6369,
-    "openIssuesAndPrs": 1051,
+    "stars": 81296,
+    "forks": 6371,
+    "openIssuesAndPrs": 1053,
     "openIssuesSampled": 7,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
@@ -25,7 +25,7 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-30T16:53:10Z",
-    "updatedAt": "2027-01-01T14:09:43Z"
+    "updatedAt": "2027-01-01T22:29:40Z"
   },
   "issues": [
     {
@@ -38,9 +38,9 @@
         "need testing"
       ],
       "assignees": [],
-      "comments": 0,
+      "comments": 2,
       "createdAt": "2027-01-01T13:46:57Z",
-      "updatedAt": "2027-01-01T13:54:31Z"
+      "updatedAt": "2027-01-01T15:24:00Z"
     },
     {
       "number": 7001,

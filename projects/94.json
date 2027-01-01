@@ -9,14 +9,14 @@
   "githubRepo": "bitwarden/server",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-01T14:35:54.138Z",
+  "syncedAt": "2027-01-01T23:17:47.430Z",
   "stats": {
     "description": "Bitwarden infrastructure/backend (API, database, Docker, etc).",
     "language": "C#",
-    "stars": 20942,
+    "stars": 20944,
     "forks": 1887,
-    "openIssuesAndPrs": 374,
-    "openIssuesSampled": 3,
+    "openIssuesAndPrs": 376,
+    "openIssuesSampled": 2,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -24,8 +24,8 @@
     "license": "NOASSERTION",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2026-12-31T22:18:11Z",
-    "updatedAt": "2027-01-01T08:03:10Z"
+    "pushedAt": "2027-01-01T19:05:26Z",
+    "updatedAt": "2027-01-01T18:42:34Z"
   },
   "issues": [
     {
@@ -54,17 +54,6 @@
       "comments": 14,
       "createdAt": "2026-03-23T10:10:06Z",
       "updatedAt": "2026-12-29T19:18:14Z"
-    },
-    {
-      "number": 8091,
-      "title": "Self-host SMTP TLS to Microsoft 365 broken by DigiCert G1 root distrust (Alpine CA bundle); bwdata/ca-certificates silently ignores DER certs",
-      "url": "https://github.com/bitwarden/server/issues/8091",
-      "author": "FonduemangVI",
-      "labels": [],
-      "assignees": [],
-      "comments": 2,
-      "createdAt": "2026-07-30T01:47:07Z",
-      "updatedAt": "2026-12-28T20:35:22Z"
     }
   ],
   "pullRequests": [

@@ -9,14 +9,14 @@
   "githubRepo": "apache/superset",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-01T14:35:51.229Z",
+  "syncedAt": "2027-01-01T23:17:44.211Z",
   "stats": {
     "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
     "language": "Python",
-    "stars": 76162,
-    "forks": 18782,
-    "openIssuesAndPrs": 447,
-    "openIssuesSampled": 2,
+    "stars": 76161,
+    "forks": 18784,
+    "openIssuesAndPrs": 434,
+    "openIssuesSampled": 0,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -24,37 +24,10 @@
     "license": "Apache-2.0",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2027-01-01T14:16:59Z",
-    "updatedAt": "2027-01-01T13:06:18Z"
+    "pushedAt": "2027-01-01T23:05:19Z",
+    "updatedAt": "2027-01-01T23:11:14Z"
   },
-  "issues": [
-    {
-      "number": 49109,
-      "title": "[explore] Duplicate color breakpoint IDs can bypass overlap validation after deletion",
-      "url": "https://github.com/apache/superset/issues/49109",
-      "author": "aditya-srivastava010",
-      "labels": [
-        "#bug"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2027-01-01T14:09:10Z",
-      "updatedAt": "2027-01-01T14:09:10Z"
-    },
-    {
-      "number": 49105,
-      "title": "[bug] Alert validators crash when the query returns an array or JSON value",
-      "url": "https://github.com/apache/superset/issues/49105",
-      "author": "Naman-Katiyar",
-      "labels": [
-        "#bug"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2027-01-01T13:22:29Z",
-      "updatedAt": "2027-01-01T13:22:29Z"
-    }
-  ],
+  "issues": [],
   "pullRequests": [
     {
       "number": 35613,
@@ -557,7 +530,7 @@
       "login": "dependabot[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/29110?v=4",
       "profileUrl": "https://github.com/apps/dependabot",
-      "contributions": 3568
+      "contributions": 3569
     },
     {
       "login": "mistercrunch",
@@ -617,7 +590,7 @@
       "login": "eschutho",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5186919?v=4",
       "profileUrl": "https://github.com/eschutho",
-      "contributions": 517
+      "contributions": 519
     },
     {
       "login": "sadpandajoe",

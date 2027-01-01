@@ -9,14 +9,14 @@
   "githubRepo": "strapi/strapi",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-01T14:35:51.138Z",
+  "syncedAt": "2027-01-01T23:17:44.098Z",
   "stats": {
     "description": "🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
     "language": "TypeScript",
-    "stars": 73661,
-    "forks": 9977,
-    "openIssuesAndPrs": 534,
-    "openIssuesSampled": 3,
+    "stars": 73660,
+    "forks": 9975,
+    "openIssuesAndPrs": 536,
+    "openIssuesSampled": 6,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 2,
@@ -25,9 +25,76 @@
     "defaultBranch": "develop",
     "archived": false,
     "pushedAt": "2027-01-01T02:05:10Z",
-    "updatedAt": "2027-01-01T11:25:22Z"
+    "updatedAt": "2027-01-01T21:50:05Z"
   },
   "issues": [
+    {
+      "number": 29370,
+      "title": "Markdown editor: changing a bulleted list to a numbered list deletes the first letter of each line",
+      "url": "https://github.com/strapi/strapi/issues/29370",
+      "author": "CodeGeek04",
+      "labels": [
+        "issue: bug",
+        "severity: medium",
+        "source: core:content-manager",
+        "status: pending reproduction",
+        "version: 5"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2027-01-01T16:07:14Z",
+      "updatedAt": "2027-01-01T16:08:17Z"
+    },
+    {
+      "number": 29364,
+      "title": "isCamelCase rejects single-letter names",
+      "url": "https://github.com/strapi/strapi/issues/29364",
+      "author": "ydhtma",
+      "labels": [
+        "issue: bug",
+        "severity: low",
+        "status: pending reproduction",
+        "source: core:utils"
+      ],
+      "assignees": [],
+      "comments": 4,
+      "createdAt": "2026-12-31T05:44:06Z",
+      "updatedAt": "2027-01-01T15:33:52Z"
+    },
+    {
+      "number": 22164,
+      "title": "json fields in lifecycles are now strings, no longer objects. (v5 breaking change)",
+      "url": "https://github.com/strapi/strapi/issues/22164",
+      "author": "laurenskling",
+      "labels": [
+        "issue: bug",
+        "severity: medium",
+        "status: confirmed",
+        "source: core:database",
+        "version: 5"
+      ],
+      "assignees": [],
+      "comments": 9,
+      "createdAt": "2024-11-14T20:29:13Z",
+      "updatedAt": "2027-01-01T15:22:45Z"
+    },
+    {
+      "number": 22592,
+      "title": "Documentation plugin. Inconsistent behaviour ",
+      "url": "https://github.com/strapi/strapi/issues/22592",
+      "author": "jhoward1994",
+      "labels": [
+        "issue: bug",
+        "severity: medium",
+        "status: confirmed",
+        "source: plugin:documentation",
+        "version: 5"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2025-01-08T16:34:17Z",
+      "updatedAt": "2027-01-01T14:56:53Z"
+    },
     {
       "number": 27691,
       "title": "Relation moved to the first visible row is saved at the start of the list when earlier relations are behind \"Load More\"",
@@ -46,23 +113,6 @@
       "comments": 4,
       "createdAt": "2026-09-16T18:14:58Z",
       "updatedAt": "2027-01-01T07:36:26Z"
-    },
-    {
-      "number": 29364,
-      "title": "isCamelCase rejects single-letter names",
-      "url": "https://github.com/strapi/strapi/issues/29364",
-      "author": "ydhtma",
-      "labels": [
-        "issue: bug",
-        "severity: low",
-        "status: pending reproduction",
-        "source: core:utils",
-        "flag: invalid template"
-      ],
-      "assignees": [],
-      "comments": 2,
-      "createdAt": "2026-12-31T05:44:06Z",
-      "updatedAt": "2027-01-01T00:10:24Z"
     },
     {
       "number": 29361,

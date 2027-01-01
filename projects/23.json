@@ -9,23 +9,23 @@
   "githubRepo": "uber/kepler.gl",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-01T14:35:47.348Z",
+  "syncedAt": "2027-01-01T23:17:39.833Z",
   "stats": {
     "description": "Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets.",
     "language": "TypeScript",
-    "stars": 12183,
+    "stars": 12184,
     "forks": 1973,
-    "openIssuesAndPrs": 220,
-    "openIssuesSampled": 18,
-    "openPrsSampled": 17,
+    "openIssuesAndPrs": 225,
+    "openIssuesSampled": 14,
+    "openPrsSampled": 22,
     "goodFirstIssueCount": 0,
-    "assignedCodersCount": 4,
+    "assignedCodersCount": 3,
     "contributorsCount": 15,
     "license": "MIT",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2027-01-01T07:39:01Z",
-    "updatedAt": "2027-01-01T06:00:39Z"
+    "pushedAt": "2027-01-01T21:29:12Z",
+    "updatedAt": "2027-01-01T15:54:26Z"
   },
   "issues": [
     {
@@ -241,72 +241,6 @@
       "comments": 1,
       "createdAt": "2019-02-28T01:39:54Z",
       "updatedAt": "2026-12-30T03:18:09Z"
-    },
-    {
-      "number": 4899,
-      "title": "Graphic Annotation for editable, data-driven legends and indicators",
-      "url": "https://github.com/keplergl/kepler.gl/issues/4899",
-      "author": "lixun910",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-20T05:59:08Z",
-      "updatedAt": "2026-12-20T05:59:08Z"
-    },
-    {
-      "number": 4857,
-      "title": "Explore layer-specific elevation thresholds beyond H3",
-      "url": "https://github.com/keplergl/kepler.gl/issues/4857",
-      "author": "lixun910",
-      "labels": [],
-      "assignees": [
-        {
-          "login": "lixun910",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/2423887?v=4",
-          "profileUrl": "https://github.com/lixun910"
-        }
-      ],
-      "comments": 0,
-      "createdAt": "2026-12-17T18:54:47Z",
-      "updatedAt": "2026-12-17T18:58:44Z"
-    },
-    {
-      "number": 4828,
-      "title": "feat(bitmap): infer bitmap bounds from GeoTIFF metadata and world files",
-      "url": "https://github.com/keplergl/kepler.gl/issues/4828",
-      "author": "igorDykhta",
-      "labels": [
-        "enhancement"
-      ],
-      "assignees": [
-        {
-          "login": "igorDykhta",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
-          "profileUrl": "https://github.com/igorDykhta"
-        }
-      ],
-      "comments": 0,
-      "createdAt": "2026-12-17T12:35:51Z",
-      "updatedAt": "2026-12-17T12:35:51Z"
-    },
-    {
-      "number": 4825,
-      "title": "perf(timeline): investigate timeline widget slowdown after recent changes",
-      "url": "https://github.com/keplergl/kepler.gl/issues/4825",
-      "author": "igorDykhta",
-      "labels": [
-        "enhancement"
-      ],
-      "assignees": [
-        {
-          "login": "igorDykhta",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
-          "profileUrl": "https://github.com/igorDykhta"
-        }
-      ],
-      "comments": 0,
-      "createdAt": "2026-12-17T11:30:57Z",
-      "updatedAt": "2026-12-17T11:30:58Z"
     }
   ],
   "pullRequests": [
@@ -323,20 +257,6 @@
       "assignees": [],
       "createdAt": "2025-01-30T06:04:26Z",
       "updatedAt": "2026-05-25T10:36:26Z"
-    },
-    {
-      "number": 3186,
-      "title": "Create new Documentation using Docusaurus",
-      "url": "https://github.com/keplergl/kepler.gl/pull/3186",
-      "author": "indranildeveloper",
-      "draft": true,
-      "labels": [
-        "investigation needed",
-        "docs"
-      ],
-      "assignees": [],
-      "createdAt": "2025-08-19T09:48:04Z",
-      "updatedAt": "2026-05-25T10:36:55Z"
     },
     {
       "number": 4032,
@@ -603,6 +523,90 @@
       ],
       "createdAt": "2026-12-31T23:52:57Z",
       "updatedAt": "2027-01-01T00:05:01Z"
+    },
+    {
+      "number": 5192,
+      "title": "chore(deps): Bump http-cache-semantics from 4.2.0 to 4.3.0 in /website-secondary",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5192",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2027-01-01T21:28:49Z",
+      "updatedAt": "2027-01-01T21:28:50Z"
+    },
+    {
+      "number": 5193,
+      "title": "chore(deps): Bump semver from 6.3.1 to 6.3.2 in /website-secondary",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5193",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2027-01-01T21:28:59Z",
+      "updatedAt": "2027-01-01T21:29:00Z"
+    },
+    {
+      "number": 5194,
+      "title": "chore(deps): Bump joi from 17.13.3 to 17.13.9 in /website-secondary",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5194",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2027-01-01T21:29:04Z",
+      "updatedAt": "2027-01-01T21:29:05Z"
+    },
+    {
+      "number": 5195,
+      "title": "chore(deps): Bump js-yaml from 4.1.0 to 4.4.0 in /website-secondary",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5195",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2027-01-01T21:29:05Z",
+      "updatedAt": "2027-01-01T21:29:06Z"
+    },
+    {
+      "number": 5196,
+      "title": "chore(deps): Bump postcss-selector-parser from 6.1.2 to 6.1.6 in /website-secondary",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5196",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2027-01-01T21:29:12Z",
+      "updatedAt": "2027-01-01T21:29:12Z"
+    },
+    {
+      "number": 5197,
+      "title": "chore(deps): Bump ws from 7.5.10 to 7.5.16 in /website-secondary",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5197",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2027-01-01T21:29:13Z",
+      "updatedAt": "2027-01-01T21:29:13Z"
     }
   ],
   "assignedCoders": [
@@ -620,11 +624,6 @@
       "login": "heshan0131",
       "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
       "profileUrl": "https://github.com/heshan0131"
-    },
-    {
-      "login": "lixun910",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/2423887?v=4",
-      "profileUrl": "https://github.com/lixun910"
     }
   ],
   "contributors": [
@@ -632,7 +631,7 @@
       "login": "igorDykhta",
       "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
       "profileUrl": "https://github.com/igorDykhta",
-      "contributions": 1922
+      "contributions": 1925
     },
     {
       "login": "heshan0131",
@@ -674,18 +673,18 @@
       "login": "indranildeveloper",
       "avatarUrl": "https://avatars.githubusercontent.com/u/73965619?v=4",
       "profileUrl": "https://github.com/indranildeveloper",
+      "contributions": 16
+    },
+    {
+      "login": "ilyabo",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/351828?v=4",
+      "profileUrl": "https://github.com/ilyabo",
       "contributions": 15
     },
     {
       "login": "javandres",
       "avatarUrl": "https://avatars.githubusercontent.com/u/2380626?v=4",
       "profileUrl": "https://github.com/javandres",
-      "contributions": 15
-    },
-    {
-      "login": "ilyabo",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/351828?v=4",
-      "profileUrl": "https://github.com/ilyabo",
       "contributions": 15
     },
     {

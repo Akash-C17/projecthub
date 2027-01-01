@@ -9,14 +9,14 @@
   "githubRepo": "lichess-org/lila",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-01T14:35:53.432Z",
+  "syncedAt": "2027-01-01T23:17:46.701Z",
   "stats": {
     "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
     "language": "Scala",
     "stars": 19252,
     "forks": 2895,
-    "openIssuesAndPrs": 1313,
-    "openIssuesSampled": 23,
+    "openIssuesAndPrs": 1316,
+    "openIssuesSampled": 20,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -25,9 +25,31 @@
     "defaultBranch": "master",
     "archived": false,
     "pushedAt": "2027-01-01T11:46:44Z",
-    "updatedAt": "2027-01-01T11:24:10Z"
+    "updatedAt": "2027-01-01T19:58:44Z"
   },
   "issues": [
+    {
+      "number": 22904,
+      "title": "Recalculate Arena tournament scores when cheaters are banned after the tournament ends",
+      "url": "https://github.com/lichess-org/lila/issues/22904",
+      "author": "DincerTasdogen",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-23T14:07:09Z",
+      "updatedAt": "2027-01-01T18:58:51Z"
+    },
+    {
+      "number": 15365,
+      "title": "Proposal for default piece set",
+      "url": "https://github.com/lichess-org/lila/issues/15365",
+      "author": "Sadsnake1",
+      "labels": [],
+      "assignees": [],
+      "comments": 9,
+      "createdAt": "2024-05-24T11:43:17Z",
+      "updatedAt": "2027-01-01T17:14:09Z"
+    },
     {
       "number": 22990,
       "title": "Swiss ended before the last game was completed",
@@ -230,61 +252,6 @@
       "comments": 0,
       "createdAt": "2026-12-28T03:59:27Z",
       "updatedAt": "2026-12-28T03:59:27Z"
-    },
-    {
-      "number": 22940,
-      "title": "Add Ctrl + Z for Board Editor",
-      "url": "https://github.com/lichess-org/lila/issues/22940",
-      "author": "NicholasOssine",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-27T21:51:35Z",
-      "updatedAt": "2026-12-27T21:51:35Z"
-    },
-    {
-      "number": 22702,
-      "title": "User reported: when playing in Zen mode, there is no way to realize the other player left",
-      "url": "https://github.com/lichess-org/lila/issues/22702",
-      "author": "Siderite",
-      "labels": [],
-      "assignees": [],
-      "comments": 5,
-      "createdAt": "2026-11-30T01:25:10Z",
-      "updatedAt": "2026-12-26T21:48:11Z"
-    },
-    {
-      "number": 22913,
-      "title": "Stockfish stops working when translating study pages",
-      "url": "https://github.com/lichess-org/lila/issues/22913",
-      "author": "XasevY",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-24T19:01:25Z",
-      "updatedAt": "2026-12-24T19:01:25Z"
-    },
-    {
-      "number": 22911,
-      "title": "Allow comments on individual moves directly on the analysis board",
-      "url": "https://github.com/lichess-org/lila/issues/22911",
-      "author": "dnusegi",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-24T17:01:14Z",
-      "updatedAt": "2026-12-24T17:01:14Z"
-    },
-    {
-      "number": 22904,
-      "title": "Recalculate Arena tournament scores when cheaters are banned after the tournament ends",
-      "url": "https://github.com/lichess-org/lila/issues/22904",
-      "author": "DincerTasdogen",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-23T14:07:09Z",
-      "updatedAt": "2026-12-23T14:07:09Z"
     }
   ],
   "pullRequests": [
