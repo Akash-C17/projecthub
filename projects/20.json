@@ -9,11 +9,11 @@
   "githubRepo": "Requarks/wiki",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-01T05:37:51.224Z",
+  "syncedAt": "2027-01-01T14:35:46.955Z",
   "stats": {
     "description": "Wiki.js | Next Generation Open Source Wiki",
     "language": "TypeScript",
-    "stars": 29576,
+    "stars": 29580,
     "forks": 3383,
     "openIssuesAndPrs": 1,
     "openIssuesSampled": 1,
@@ -25,7 +25,7 @@
     "defaultBranch": "scarlett",
     "archived": false,
     "pushedAt": "2026-12-31T22:59:30Z",
-    "updatedAt": "2026-12-31T22:49:46Z"
+    "updatedAt": "2027-01-01T12:45:32Z"
   },
   "issues": [
     {

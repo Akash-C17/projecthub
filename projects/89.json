@@ -9,312 +9,136 @@
   "githubRepo": "iptv-org/iptv",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-01T05:37:58.627Z",
+  "syncedAt": "2027-01-01T14:35:53.423Z",
   "stats": {
     "description": "Collection of publicly available IPTV channels from all over the world",
     "language": "TypeScript",
-    "stars": 148424,
-    "forks": 8860,
-    "openIssuesAndPrs": 24,
-    "openIssuesSampled": 22,
-    "openPrsSampled": 1,
+    "stars": 148455,
+    "forks": 8863,
+    "openIssuesAndPrs": 25,
+    "openIssuesSampled": 24,
+    "openPrsSampled": 0,
     "goodFirstIssueCount": 0,
-    "assignedCodersCount": 0,
+    "assignedCodersCount": 1,
     "contributorsCount": 15,
     "license": "Unlicense",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2027-01-01T01:50:44Z",
-    "updatedAt": "2027-01-01T05:30:45Z"
+    "pushedAt": "2027-01-01T12:13:29Z",
+    "updatedAt": "2027-01-01T14:30:13Z"
   },
   "issues": [
     {
-      "number": 64514,
-      "title": "Report: Willow SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64514",
-      "author": "akshit22209",
-      "labels": [
-        "streams:remove",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2027-01-01T05:33:13Z",
-      "updatedAt": "2027-01-01T05:33:37Z"
-    },
-    {
-      "number": 64513,
-      "title": "Report: Willow SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64513",
-      "author": "akshit22209",
-      "labels": [
-        "streams:remove",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2027-01-01T05:32:05Z",
-      "updatedAt": "2027-01-01T05:32:34Z"
-    },
-    {
-      "number": 64511,
-      "title": "Tagalized Movie Channel",
-      "url": "https://github.com/iptv-org/iptv/issues/64511",
-      "author": "ongmacmac27-web",
-      "labels": [
-        "streams:edit",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2027-01-01T04:43:08Z",
-      "updatedAt": "2027-01-01T05:23:28Z"
-    },
-    {
-      "number": 64510,
-      "title": "Edit: zenith.fr HD",
-      "url": "https://github.com/iptv-org/iptv/issues/64510",
-      "author": "thatsacrylic",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2027-01-01T04:25:27Z",
-      "updatedAt": "2027-01-01T04:25:27Z"
-    },
-    {
-      "number": 64509,
-      "title": "Edit: zenith.fr HD",
-      "url": "https://github.com/iptv-org/iptv/issues/64509",
-      "author": "thatsacrylic",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2027-01-01T04:25:26Z",
-      "updatedAt": "2027-01-01T04:25:26Z"
-    },
-    {
-      "number": 64508,
-      "title": "Edit: TNT East",
-      "url": "https://github.com/iptv-org/iptv/issues/64508",
-      "author": "ppp28293",
-      "labels": [
-        "streams:edit",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2027-01-01T04:18:32Z",
-      "updatedAt": "2027-01-01T04:18:58Z"
-    },
-    {
-      "number": 64507,
-      "title": "Report: ATV Sur SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64507",
-      "author": "DYLANVIDEOSGH",
-      "labels": [
-        "streams:remove",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2027-01-01T01:58:33Z",
-      "updatedAt": "2027-01-01T01:59:20Z"
-    },
-    {
-      "number": 64506,
-      "title": "Report: ATV Sur SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64506",
-      "author": "DYLANVIDEOSGH",
-      "labels": [
-        "streams:remove",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2027-01-01T01:58:16Z",
-      "updatedAt": "2027-01-01T01:59:08Z"
-    },
-    {
-      "number": 64505,
-      "title": "Report: ATV+ SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64505",
-      "author": "DYLANVIDEOSGH",
-      "labels": [
-        "streams:remove",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2027-01-01T01:57:47Z",
-      "updatedAt": "2027-01-01T01:58:12Z"
-    },
-    {
-      "number": 64504,
-      "title": "Report: America Television SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64504",
-      "author": "DYLANVIDEOSGH",
-      "labels": [
-        "streams:remove",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2027-01-01T01:57:31Z",
-      "updatedAt": "2027-01-01T01:57:58Z"
-    },
-    {
-      "number": 64503,
-      "title": "Report: TV Peru Noticias SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64503",
-      "author": "DYLANVIDEOSGH",
-      "labels": [
-        "streams:remove",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2027-01-01T01:57:08Z",
-      "updatedAt": "2027-01-01T01:57:34Z"
-    },
-    {
-      "number": 64500,
-      "title": "Add: RTVE Cocina SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64500",
-      "author": "iptvonlinetv",
+      "number": 64544,
+      "title": "Add: Insula non stop",
+      "url": "https://github.com/iptv-org/iptv/issues/64544",
+      "author": "manutdfan11",
       "labels": [
         "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
-      "createdAt": "2027-01-01T00:43:56Z",
-      "updatedAt": "2027-01-01T00:44:16Z"
+      "createdAt": "2027-01-01T14:25:20Z",
+      "updatedAt": "2027-01-01T14:25:45Z"
     },
     {
-      "number": 64499,
-      "title": "Add: RTVE La Promesa SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64499",
-      "author": "iptvonlinetv",
-      "labels": [
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2027-01-01T00:40:52Z",
-      "updatedAt": "2027-01-01T00:41:18Z"
-    },
-    {
-      "number": 64498,
-      "title": "Add: RTVE La Moderna SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64498",
-      "author": "iptvonlinetv",
-      "labels": [
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2027-01-01T00:38:31Z",
-      "updatedAt": "2027-01-01T00:38:52Z"
-    },
-    {
-      "number": 64497,
-      "title": "Add: RTVE Somos Cine SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64497",
-      "author": "iptvonlinetv",
-      "labels": [
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2027-01-01T00:34:42Z",
-      "updatedAt": "2027-01-01T00:35:09Z"
-    },
-    {
-      "number": 64496,
-      "title": "Add: RTVE Saber y Ganar SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64496",
-      "author": "iptvonlinetv",
-      "labels": [
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2027-01-01T00:31:26Z",
-      "updatedAt": "2027-01-01T00:31:46Z"
-    },
-    {
-      "number": 64495,
-      "title": "Add: HKSTV",
-      "url": "https://github.com/iptv-org/iptv/issues/64495",
-      "author": "yuanzhe30",
-      "labels": [
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-31T23:55:32Z",
-      "updatedAt": "2026-12-31T23:56:17Z"
-    },
-    {
-      "number": 64488,
-      "title": "Add: MTV Polska",
-      "url": "https://github.com/iptv-org/iptv/issues/64488",
-      "author": "sanadeihu",
-      "labels": [
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-31T21:50:30Z",
-      "updatedAt": "2026-12-31T21:56:49Z"
-    },
-    {
-      "number": 64487,
-      "title": "Report: 4P.INFO",
-      "url": "https://github.com/iptv-org/iptv/issues/64487",
-      "author": "sanadeihu",
+      "number": 64543,
+      "title": "Report: Insula non stop",
+      "url": "https://github.com/iptv-org/iptv/issues/64543",
+      "author": "manutdfan11",
       "labels": [
         "streams:remove",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
-      "createdAt": "2026-12-31T21:48:13Z",
-      "updatedAt": "2026-12-31T21:48:40Z"
+      "createdAt": "2027-01-01T14:24:53Z",
+      "updatedAt": "2027-01-01T14:25:37Z"
     },
     {
-      "number": 64485,
-      "title": "Report: dtv.vol.net.ua",
-      "url": "https://github.com/iptv-org/iptv/issues/64485",
-      "author": "sanadeihu",
+      "number": 64541,
+      "title": "Add: TNT Sports 3",
+      "url": "https://github.com/iptv-org/iptv/issues/64541",
+      "author": "benmoussariadh02-cmyk",
       "labels": [
-        "streams:remove",
+        "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
-      "createdAt": "2026-12-31T21:45:03Z",
-      "updatedAt": "2026-12-31T21:45:30Z"
+      "createdAt": "2027-01-01T14:09:47Z",
+      "updatedAt": "2027-01-01T14:10:33Z"
+    },
+    {
+      "number": 64542,
+      "title": "Add: TNT Sports 4",
+      "url": "https://github.com/iptv-org/iptv/issues/64542",
+      "author": "benmoussariadh02-cmyk",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2027-01-01T14:09:48Z",
+      "updatedAt": "2027-01-01T14:10:15Z"
+    },
+    {
+      "number": 64540,
+      "title": "Add: TNT Sports 2",
+      "url": "https://github.com/iptv-org/iptv/issues/64540",
+      "author": "benmoussariadh02-cmyk",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2027-01-01T14:09:45Z",
+      "updatedAt": "2027-01-01T14:10:09Z"
     },
     {
       "number": 64484,
-      "title": "Add: KBS",
+      "title": "Add: TNT Sports 1",
       "url": "https://github.com/iptv-org/iptv/issues/64484",
       "author": "sanadeihu",
       "labels": [
+        "approved",
         "streams:add",
         "check:passed"
       ],
-      "assignees": [],
-      "comments": 0,
+      "assignees": [
+        {
+          "login": "ChoPsyer",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/150528754?v=4",
+          "profileUrl": "https://github.com/ChoPsyer"
+        }
+      ],
+      "comments": 1,
       "createdAt": "2026-12-31T21:37:55Z",
-      "updatedAt": "2026-12-31T21:38:45Z"
+      "updatedAt": "2027-01-01T13:47:30Z"
+    },
+    {
+      "number": 64488,
+      "title": "Add: Sky Sports Golf UK",
+      "url": "https://github.com/iptv-org/iptv/issues/64488",
+      "author": "sanadeihu",
+      "labels": [
+        "approved",
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [
+        {
+          "login": "ChoPsyer",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/150528754?v=4",
+          "profileUrl": "https://github.com/ChoPsyer"
+        }
+      ],
+      "comments": 4,
+      "createdAt": "2026-12-31T21:50:30Z",
+      "updatedAt": "2027-01-01T13:47:25Z"
     },
     {
       "number": 64483,
@@ -322,29 +146,274 @@
       "url": "https://github.com/iptv-org/iptv/issues/64483",
       "author": "sanadeihu",
       "labels": [
+        "approved",
+        "streams:remove",
+        "check:passed"
+      ],
+      "assignees": [
+        {
+          "login": "ChoPsyer",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/150528754?v=4",
+          "profileUrl": "https://github.com/ChoPsyer"
+        }
+      ],
+      "comments": 1,
+      "createdAt": "2026-12-31T21:32:10Z",
+      "updatedAt": "2027-01-01T13:28:44Z"
+    },
+    {
+      "number": 64538,
+      "title": "Report: Warner TV Czechia",
+      "url": "https://github.com/iptv-org/iptv/issues/64538",
+      "author": "BlueyFan306",
+      "labels": [
+        "approved",
         "streams:remove",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
-      "createdAt": "2026-12-31T21:32:10Z",
-      "updatedAt": "2026-12-31T21:32:36Z"
-    }
-  ],
-  "pullRequests": [
+      "createdAt": "2027-01-01T13:10:21Z",
+      "updatedAt": "2027-01-01T13:28:33Z"
+    },
     {
-      "number": 64501,
-      "title": "Add RAINPORT (US)",
-      "url": "https://github.com/iptv-org/iptv/pull/64501",
-      "author": "R7lab",
-      "draft": false,
-      "labels": [],
+      "number": 64537,
+      "title": "Report: TVP Stream Reports Poland.",
+      "url": "https://github.com/iptv-org/iptv/issues/64537",
+      "author": "BlueyFan306",
+      "labels": [
+        "approved",
+        "streams:remove",
+        "check:passed"
+      ],
       "assignees": [],
-      "createdAt": "2027-01-01T01:12:59Z",
-      "updatedAt": "2027-01-01T01:12:59Z"
+      "comments": 0,
+      "createdAt": "2027-01-01T13:05:49Z",
+      "updatedAt": "2027-01-01T13:28:02Z"
+    },
+    {
+      "number": 64539,
+      "title": "Report: Germany Stream Reports.",
+      "url": "https://github.com/iptv-org/iptv/issues/64539",
+      "author": "BlueyFan306",
+      "labels": [
+        "approved",
+        "streams:remove",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2027-01-01T13:16:56Z",
+      "updatedAt": "2027-01-01T13:27:27Z"
+    },
+    {
+      "number": 64536,
+      "title": "Add: Inspiranime (720p)",
+      "url": "https://github.com/iptv-org/iptv/issues/64536",
+      "author": "abstractosiss",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2027-01-01T13:04:49Z",
+      "updatedAt": "2027-01-01T13:05:14Z"
+    },
+    {
+      "number": 64532,
+      "title": "Report: ranapkz.site",
+      "url": "https://github.com/iptv-org/iptv/issues/64532",
+      "author": "brokenstream",
+      "labels": [
+        "approved",
+        "streams:remove",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2027-01-01T12:36:22Z",
+      "updatedAt": "2027-01-01T13:03:20Z"
+    },
+    {
+      "number": 64535,
+      "title": "Add: PNC Food SD",
+      "url": "https://github.com/iptv-org/iptv/issues/64535",
+      "author": "benmoussariadh02-cmyk",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2027-01-01T12:56:46Z",
+      "updatedAt": "2027-01-01T12:57:11Z"
+    },
+    {
+      "number": 64534,
+      "title": "Add: NDTV LANKA (1080p)",
+      "url": "https://github.com/iptv-org/iptv/issues/64534",
+      "author": "livendtv19-dot",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2027-01-01T12:54:18Z",
+      "updatedAt": "2027-01-01T12:54:43Z"
+    },
+    {
+      "number": 64526,
+      "title": "Report: Skyshowtime 1 & 2",
+      "url": "https://github.com/iptv-org/iptv/issues/64526",
+      "author": "plussages",
+      "labels": [
+        "approved",
+        "streams:remove",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2027-01-01T11:28:17Z",
+      "updatedAt": "2027-01-01T12:43:06Z"
+    },
+    {
+      "number": 64525,
+      "title": "Report: Telestar1",
+      "url": "https://github.com/iptv-org/iptv/issues/64525",
+      "author": "plussages",
+      "labels": [
+        "approved",
+        "streams:remove",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2027-01-01T11:18:13Z",
+      "updatedAt": "2027-01-01T12:43:01Z"
+    },
+    {
+      "number": 64533,
+      "title": "Add: beIN Sports MENA",
+      "url": "https://github.com/iptv-org/iptv/issues/64533",
+      "author": "benmoussariadh02-cmyk",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2027-01-01T12:40:03Z",
+      "updatedAt": "2027-01-01T12:40:28Z"
+    },
+    {
+      "number": 64487,
+      "title": "Report: 4P.INFO",
+      "url": "https://github.com/iptv-org/iptv/issues/64487",
+      "author": "sanadeihu",
+      "labels": [
+        "approved",
+        "streams:remove",
+        "check:passed"
+      ],
+      "assignees": [
+        {
+          "login": "ChoPsyer",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/150528754?v=4",
+          "profileUrl": "https://github.com/ChoPsyer"
+        }
+      ],
+      "comments": 0,
+      "createdAt": "2026-12-31T21:48:13Z",
+      "updatedAt": "2027-01-01T12:39:29Z"
+    },
+    {
+      "number": 64485,
+      "title": "Report: dtv.vol.net.ua",
+      "url": "https://github.com/iptv-org/iptv/issues/64485",
+      "author": "sanadeihu",
+      "labels": [
+        "approved",
+        "streams:remove",
+        "check:passed"
+      ],
+      "assignees": [
+        {
+          "login": "ChoPsyer",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/150528754?v=4",
+          "profileUrl": "https://github.com/ChoPsyer"
+        }
+      ],
+      "comments": 0,
+      "createdAt": "2026-12-31T21:45:03Z",
+      "updatedAt": "2027-01-01T12:39:07Z"
+    },
+    {
+      "number": 64531,
+      "title": "Add: Cartoon Network (United States) East",
+      "url": "https://github.com/iptv-org/iptv/issues/64531",
+      "author": "nina1990ap-design",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2027-01-01T11:56:19Z",
+      "updatedAt": "2027-01-01T11:56:38Z"
+    },
+    {
+      "number": 64530,
+      "title": "Add: Disney XD USA (East Coast)",
+      "url": "https://github.com/iptv-org/iptv/issues/64530",
+      "author": "gtvservices5",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2027-01-01T11:47:18Z",
+      "updatedAt": "2027-01-01T11:47:43Z"
+    },
+    {
+      "number": 64529,
+      "title": "Add: Disney Junior USA (East Coast)",
+      "url": "https://github.com/iptv-org/iptv/issues/64529",
+      "author": "gtvservices5",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2027-01-01T11:46:16Z",
+      "updatedAt": "2027-01-01T11:47:05Z"
+    },
+    {
+      "number": 64528,
+      "title": "Add: Disney Channel USA (East Coast)",
+      "url": "https://github.com/iptv-org/iptv/issues/64528",
+      "author": "gtvservices5",
+      "labels": [
+        "streams:add",
+        "check:passed"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2027-01-01T11:44:53Z",
+      "updatedAt": "2027-01-01T11:45:19Z"
     }
   ],
-  "assignedCoders": [],
+  "pullRequests": [],
+  "assignedCoders": [
+    {
+      "login": "ChoPsyer",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/150528754?v=4",
+      "profileUrl": "https://github.com/ChoPsyer"
+    }
+  ],
   "contributors": [
     {
       "login": "freearhey",
@@ -362,7 +431,7 @@
       "login": "iptv-bot[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/117246?v=4",
       "profileUrl": "https://github.com/apps/iptv-bot",
-      "contributions": 3784
+      "contributions": 3786
     },
     {
       "login": "Dum4G",

@@ -9,15 +9,15 @@
   "githubRepo": "invoiceninja/invoiceninja",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-01T05:37:53.748Z",
+  "syncedAt": "2027-01-01T14:35:49.134Z",
   "stats": {
     "description": "A source-available invoice, quote, project and time-tracking app built with Laravel",
     "language": "PHP",
-    "stars": 10840,
-    "forks": 2900,
-    "openIssuesAndPrs": 250,
-    "openIssuesSampled": 10,
-    "openPrsSampled": 28,
+    "stars": 10842,
+    "forks": 2901,
+    "openIssuesAndPrs": 252,
+    "openIssuesSampled": 9,
+    "openPrsSampled": 29,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 1,
     "contributorsCount": 15,
@@ -25,9 +25,41 @@
     "defaultBranch": "v5-stable",
     "archived": false,
     "pushedAt": "2027-01-01T03:24:27Z",
-    "updatedAt": "2027-01-01T03:56:27Z"
+    "updatedAt": "2027-01-01T09:43:59Z"
   },
   "issues": [
+    {
+      "number": 13677,
+      "title": "5.14.3 breaks chart graphing?",
+      "url": "https://github.com/invoiceninja/invoiceninja/issues/13677",
+      "author": "nmincone",
+      "labels": [
+        "triage"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2027-01-01T13:37:20Z",
+      "updatedAt": "2027-01-01T13:37:20Z"
+    },
+    {
+      "number": 13347,
+      "title": "XRechnung/ZUGFeRD: configured SEPA direct debit (59) silently becomes payment means 68",
+      "url": "https://github.com/invoiceninja/invoiceninja/issues/13347",
+      "author": "juergen-schadek",
+      "labels": [
+        "feature request"
+      ],
+      "assignees": [
+        {
+          "login": "turbo124",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/5827962?v=4",
+          "profileUrl": "https://github.com/turbo124"
+        }
+      ],
+      "comments": 9,
+      "createdAt": "2026-10-13T17:13:29Z",
+      "updatedAt": "2027-01-01T08:59:20Z"
+    },
     {
       "number": 10123,
       "title": "Default Tax Rate for Inclusive Per Line Item",
@@ -91,25 +123,6 @@
       "updatedAt": "2026-12-17T03:30:50Z"
     },
     {
-      "number": 13347,
-      "title": "XRechnung/ZUGFeRD: configured SEPA direct debit (59) silently becomes payment means 68",
-      "url": "https://github.com/invoiceninja/invoiceninja/issues/13347",
-      "author": "juergen-schadek",
-      "labels": [
-        "feature request"
-      ],
-      "assignees": [
-        {
-          "login": "turbo124",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/5827962?v=4",
-          "profileUrl": "https://github.com/turbo124"
-        }
-      ],
-      "comments": 8,
-      "createdAt": "2026-10-13T17:13:29Z",
-      "updatedAt": "2026-12-08T14:28:24Z"
-    },
-    {
       "number": 2053,
       "title": "Feature Request: travel costs",
       "url": "https://github.com/invoiceninja/invoiceninja/issues/2053",
@@ -133,32 +146,6 @@
       "comments": 1,
       "createdAt": "2026-06-12T00:45:13Z",
       "updatedAt": "2026-12-08T12:17:02Z"
-    },
-    {
-      "number": 2140,
-      "title": "[Feature Request] Default Expense Category for Vendor",
-      "url": "https://github.com/invoiceninja/invoiceninja/issues/2140",
-      "author": "selabie68",
-      "labels": [
-        "feature request"
-      ],
-      "assignees": [],
-      "comments": 3,
-      "createdAt": "2018-06-02T23:54:01Z",
-      "updatedAt": "2026-12-08T12:16:50Z"
-    },
-    {
-      "number": 13557,
-      "title": "Quote reminder next_send_date adds timezone offset twice (UpdateReminder)",
-      "url": "https://github.com/invoiceninja/invoiceninja/issues/13557",
-      "author": "SgnDvn90",
-      "labels": [
-        "bug"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-04T20:58:11Z",
-      "updatedAt": "2026-12-08T00:21:27Z"
     }
   ],
   "pullRequests": [
@@ -485,6 +472,17 @@
       "assignees": [],
       "createdAt": "2026-12-10T10:17:19Z",
       "updatedAt": "2026-12-31T10:45:28Z"
+    },
+    {
+      "number": 13676,
+      "title": "Import from Xero and Harvest, and fixes for the other importers",
+      "url": "https://github.com/invoiceninja/invoiceninja/pull/13676",
+      "author": "hillelcoren",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2027-01-01T09:22:45Z",
+      "updatedAt": "2027-01-01T09:22:45Z"
     }
   ],
   "assignedCoders": [

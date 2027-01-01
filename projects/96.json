@@ -9,11 +9,11 @@
   "githubRepo": "tensorflow/tfjs-examples",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-01T05:37:59.760Z",
+  "syncedAt": "2027-01-01T14:35:54.378Z",
   "stats": {
     "description": "Examples built with TensorFlow.js",
     "language": "JavaScript",
-    "stars": 6776,
+    "stars": 6775,
     "forks": 2315,
     "openIssuesAndPrs": 208,
     "openIssuesSampled": 0,
@@ -25,7 +25,7 @@
     "defaultBranch": "master",
     "archived": false,
     "pushedAt": "2026-09-22T17:21:45Z",
-    "updatedAt": "2026-12-27T15:05:33Z"
+    "updatedAt": "2027-01-01T07:12:16Z"
   },
   "issues": [],
   "pullRequests": [

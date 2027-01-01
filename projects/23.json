@@ -9,23 +9,23 @@
   "githubRepo": "uber/kepler.gl",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-01T05:37:51.612Z",
+  "syncedAt": "2027-01-01T14:35:47.348Z",
   "stats": {
     "description": "Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets.",
     "language": "TypeScript",
-    "stars": 12182,
+    "stars": 12183,
     "forks": 1973,
-    "openIssuesAndPrs": 224,
-    "openIssuesSampled": 14,
-    "openPrsSampled": 21,
+    "openIssuesAndPrs": 220,
+    "openIssuesSampled": 18,
+    "openPrsSampled": 17,
     "goodFirstIssueCount": 0,
-    "assignedCodersCount": 3,
+    "assignedCodersCount": 4,
     "contributorsCount": 15,
     "license": "MIT",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2027-01-01T05:32:21Z",
-    "updatedAt": "2027-01-01T00:38:15Z"
+    "pushedAt": "2027-01-01T07:39:01Z",
+    "updatedAt": "2027-01-01T06:00:39Z"
   },
   "issues": [
     {
@@ -241,6 +241,72 @@
       "comments": 1,
       "createdAt": "2019-02-28T01:39:54Z",
       "updatedAt": "2026-12-30T03:18:09Z"
+    },
+    {
+      "number": 4899,
+      "title": "Graphic Annotation for editable, data-driven legends and indicators",
+      "url": "https://github.com/keplergl/kepler.gl/issues/4899",
+      "author": "lixun910",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-20T05:59:08Z",
+      "updatedAt": "2026-12-20T05:59:08Z"
+    },
+    {
+      "number": 4857,
+      "title": "Explore layer-specific elevation thresholds beyond H3",
+      "url": "https://github.com/keplergl/kepler.gl/issues/4857",
+      "author": "lixun910",
+      "labels": [],
+      "assignees": [
+        {
+          "login": "lixun910",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/2423887?v=4",
+          "profileUrl": "https://github.com/lixun910"
+        }
+      ],
+      "comments": 0,
+      "createdAt": "2026-12-17T18:54:47Z",
+      "updatedAt": "2026-12-17T18:58:44Z"
+    },
+    {
+      "number": 4828,
+      "title": "feat(bitmap): infer bitmap bounds from GeoTIFF metadata and world files",
+      "url": "https://github.com/keplergl/kepler.gl/issues/4828",
+      "author": "igorDykhta",
+      "labels": [
+        "enhancement"
+      ],
+      "assignees": [
+        {
+          "login": "igorDykhta",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
+          "profileUrl": "https://github.com/igorDykhta"
+        }
+      ],
+      "comments": 0,
+      "createdAt": "2026-12-17T12:35:51Z",
+      "updatedAt": "2026-12-17T12:35:51Z"
+    },
+    {
+      "number": 4825,
+      "title": "perf(timeline): investigate timeline widget slowdown after recent changes",
+      "url": "https://github.com/keplergl/kepler.gl/issues/4825",
+      "author": "igorDykhta",
+      "labels": [
+        "enhancement"
+      ],
+      "assignees": [
+        {
+          "login": "igorDykhta",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
+          "profileUrl": "https://github.com/igorDykhta"
+        }
+      ],
+      "comments": 0,
+      "createdAt": "2026-12-17T11:30:57Z",
+      "updatedAt": "2026-12-17T11:30:58Z"
     }
   ],
   "pullRequests": [
@@ -509,44 +575,6 @@
       "updatedAt": "2026-12-31T23:05:28Z"
     },
     {
-      "number": 5183,
-      "title": "fix(map): keep the native attribution control off",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5183",
-      "author": "igorDykhta",
-      "draft": false,
-      "labels": [
-        "bug"
-      ],
-      "assignees": [
-        {
-          "login": "igorDykhta",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
-          "profileUrl": "https://github.com/igorDykhta"
-        }
-      ],
-      "createdAt": "2026-12-31T22:44:58Z",
-      "updatedAt": "2026-12-31T23:09:05Z"
-    },
-    {
-      "number": 5179,
-      "title": "fix(map): keep maxBounds from crashing the map",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5179",
-      "author": "igorDykhta",
-      "draft": false,
-      "labels": [
-        "ups"
-      ],
-      "assignees": [
-        {
-          "login": "igorDykhta",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
-          "profileUrl": "https://github.com/igorDykhta"
-        }
-      ],
-      "createdAt": "2026-12-31T18:27:16Z",
-      "updatedAt": "2026-12-31T23:13:39Z"
-    },
-    {
       "number": 5185,
       "title": "fix(duckdb): preserve GeoJSON polygons in spatial join results",
       "url": "https://github.com/keplergl/kepler.gl/pull/5185",
@@ -556,25 +584,6 @@
       "assignees": [],
       "createdAt": "2026-12-31T23:42:45Z",
       "updatedAt": "2026-12-31T23:42:45Z"
-    },
-    {
-      "number": 5137,
-      "title": "feat(tooltip): edit dataset values from a pinned tooltip",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5137",
-      "author": "igorDykhta",
-      "draft": false,
-      "labels": [
-        "feature"
-      ],
-      "assignees": [
-        {
-          "login": "igorDykhta",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
-          "profileUrl": "https://github.com/igorDykhta"
-        }
-      ],
-      "createdAt": "2026-12-30T08:08:54Z",
-      "updatedAt": "2026-12-31T23:52:30Z"
     },
     {
       "number": 5186,
@@ -594,25 +603,6 @@
       ],
       "createdAt": "2026-12-31T23:52:57Z",
       "updatedAt": "2027-01-01T00:05:01Z"
-    },
-    {
-      "number": 5187,
-      "title": "feat(effects): make the water surface look more realistic",
-      "url": "https://github.com/keplergl/kepler.gl/pull/5187",
-      "author": "igorDykhta",
-      "draft": false,
-      "labels": [
-        "enhancement"
-      ],
-      "assignees": [
-        {
-          "login": "igorDykhta",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
-          "profileUrl": "https://github.com/igorDykhta"
-        }
-      ],
-      "createdAt": "2027-01-01T00:13:08Z",
-      "updatedAt": "2027-01-01T05:32:48Z"
     }
   ],
   "assignedCoders": [
@@ -630,6 +620,11 @@
       "login": "heshan0131",
       "avatarUrl": "https://avatars.githubusercontent.com/u/3605556?v=4",
       "profileUrl": "https://github.com/heshan0131"
+    },
+    {
+      "login": "lixun910",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2423887?v=4",
+      "profileUrl": "https://github.com/lixun910"
     }
   ],
   "contributors": [
@@ -637,7 +632,7 @@
       "login": "igorDykhta",
       "avatarUrl": "https://avatars.githubusercontent.com/u/8210766?v=4",
       "profileUrl": "https://github.com/igorDykhta",
-      "contributions": 1917
+      "contributions": 1922
     },
     {
       "login": "heshan0131",

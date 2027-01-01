@@ -9,14 +9,14 @@
   "githubRepo": "grafana/grafana",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-01T05:38:00.365Z",
+  "syncedAt": "2027-01-01T14:35:54.984Z",
   "stats": {
     "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
     "language": "Go",
-    "stars": 78704,
-    "forks": 15155,
-    "openIssuesAndPrs": 3127,
-    "openIssuesSampled": 5,
+    "stars": 78712,
+    "forks": 15156,
+    "openIssuesAndPrs": 3128,
+    "openIssuesSampled": 8,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 5,
@@ -25,9 +25,55 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-31T23:01:15Z",
-    "updatedAt": "2027-01-01T05:27:13Z"
+    "updatedAt": "2027-01-01T14:29:47Z"
   },
   "issues": [
+    {
+      "number": 141357,
+      "title": "Table: columns with the same display name all show the last column's values",
+      "url": "https://github.com/grafana/grafana/issues/141357",
+      "author": "CodeGeek04",
+      "labels": [
+        "type/bug",
+        "area/panel/table",
+        "automated-triage"
+      ],
+      "assignees": [],
+      "comments": 3,
+      "createdAt": "2026-12-30T12:54:41Z",
+      "updatedAt": "2027-01-01T14:28:52Z"
+    },
+    {
+      "number": 141460,
+      "title": "Alerting: rule list shows \"You haven't created any rules yet\" when only data source-managed rules exist",
+      "url": "https://github.com/grafana/grafana/issues/141460",
+      "author": "ascheman",
+      "labels": [
+        "type/bug",
+        "type/ux",
+        "area/alerting",
+        "automated-triage"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2027-01-01T13:35:13Z",
+      "updatedAt": "2027-01-01T13:43:23Z"
+    },
+    {
+      "number": 141374,
+      "title": "Grafana UI: Time range calendar opens behind the picker in standalone apps after upgrading from 13.2.2 to 13.4.1",
+      "url": "https://github.com/grafana/grafana/issues/141374",
+      "author": "fastfrwrd",
+      "labels": [
+        "needs investigation",
+        "area/grafana/ui",
+        "internal"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-30T15:17:28Z",
+      "updatedAt": "2027-01-01T13:26:03Z"
+    },
     {
       "number": 112165,
       "title": "Dependency Dashboard",
@@ -39,7 +85,39 @@
       "assignees": [],
       "comments": 0,
       "createdAt": "2025-10-08T12:06:10Z",
-      "updatedAt": "2027-01-01T02:53:35Z"
+      "updatedAt": "2027-01-01T11:53:46Z"
+    },
+    {
+      "number": 141228,
+      "title": "Grafana UI: Allow TimeRangeSelector to hide copy and paste when clipboard access is blocked",
+      "url": "https://github.com/grafana/grafana/issues/141228",
+      "author": "fastfrwrd",
+      "labels": [
+        "type/feature-request",
+        "help wanted",
+        "area/grafana/ui",
+        "internal"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-28T15:01:18Z",
+      "updatedAt": "2027-01-01T11:37:23Z"
+    },
+    {
+      "number": 141177,
+      "title": "Transformations: Transpose shows numbers instead of enum text",
+      "url": "https://github.com/grafana/grafana/issues/141177",
+      "author": "harshhh28",
+      "labels": [
+        "type/bug",
+        "area/panel/table",
+        "area/transformations",
+        "automated-triage"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-12-26T13:09:32Z",
+      "updatedAt": "2027-01-01T08:38:35Z"
     },
     {
       "number": 110791,
@@ -79,36 +157,6 @@
       "comments": 4,
       "createdAt": "2024-11-20T14:55:30Z",
       "updatedAt": "2027-01-01T01:35:34Z"
-    },
-    {
-      "number": 141452,
-      "title": "SWRCache: A late reader delays retries after a failed refresh",
-      "url": "https://github.com/grafana/grafana/issues/141452",
-      "author": "rishabhhgit",
-      "labels": [
-        "type/bug",
-        "area/backend",
-        "automated-triage"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-31T21:47:19Z",
-      "updatedAt": "2026-12-31T21:50:21Z"
-    },
-    {
-      "number": 141451,
-      "title": "pkg/util.GetRandomString enters an infinite loop when len(alphabets) >= 256",
-      "url": "https://github.com/grafana/grafana/issues/141451",
-      "author": "nakanoh",
-      "labels": [
-        "type/bug",
-        "area/backend",
-        "automated-triage"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-31T21:38:41Z",
-      "updatedAt": "2026-12-31T21:41:45Z"
     }
   ],
   "pullRequests": [

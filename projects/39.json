@@ -9,14 +9,14 @@
   "githubRepo": "calendso/calendso",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-01T05:37:53.449Z",
+  "syncedAt": "2027-01-01T14:35:48.981Z",
   "stats": {
     "description": "Scheduling infrastructure for absolutely everyone.",
     "language": "TypeScript",
-    "stars": 51200,
-    "forks": 16040,
-    "openIssuesAndPrs": 1793,
-    "openIssuesSampled": 0,
+    "stars": 51209,
+    "forks": 16042,
+    "openIssuesAndPrs": 1794,
+    "openIssuesSampled": 1,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 3,
@@ -25,9 +25,24 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-25T12:21:41Z",
-    "updatedAt": "2027-01-01T03:57:36Z"
+    "updatedAt": "2027-01-01T14:20:12Z"
   },
-  "issues": [],
+  "issues": [
+    {
+      "number": 29403,
+      "title": "Google Business Profile, Bookings/Reserve Integration / Partner with Google",
+      "url": "https://github.com/calcom/cal.diy/issues/29403",
+      "author": "mrhut10",
+      "labels": [
+        "✨ feature",
+        "🚨 needs approval"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-05-18T12:23:59Z",
+      "updatedAt": "2027-01-01T12:42:24Z"
+    }
+  ],
   "pullRequests": [
     {
       "number": 26630,

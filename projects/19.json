@@ -9,13 +9,13 @@
   "githubRepo": "TryGhost/Ghost",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-01T05:37:51.196Z",
+  "syncedAt": "2027-01-01T14:35:46.918Z",
   "stats": {
     "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
     "language": "TypeScript",
-    "stars": 56123,
+    "stars": 56124,
     "forks": 12109,
-    "openIssuesAndPrs": 416,
+    "openIssuesAndPrs": 418,
     "openIssuesSampled": 9,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
@@ -24,10 +24,23 @@
     "license": "MIT",
     "defaultBranch": "main",
     "archived": false,
-    "pushedAt": "2027-01-01T02:56:57Z",
-    "updatedAt": "2027-01-01T04:53:05Z"
+    "pushedAt": "2027-01-01T07:07:20Z",
+    "updatedAt": "2027-01-01T09:04:22Z"
   },
   "issues": [
+    {
+      "number": 34441,
+      "title": "Portal opening animation can misalign password-manager icons",
+      "url": "https://github.com/TryGhost/Ghost/issues/34441",
+      "author": "scottleechua",
+      "labels": [
+        "needs:triage"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-30T08:53:48Z",
+      "updatedAt": "2027-01-01T14:28:40Z"
+    },
     {
       "number": 28155,
       "title": "Dependency Dashboard",
@@ -37,7 +50,20 @@
       "assignees": [],
       "comments": 0,
       "createdAt": "2026-05-26T19:16:48Z",
-      "updatedAt": "2027-01-01T03:53:30Z"
+      "updatedAt": "2027-01-01T14:22:25Z"
+    },
+    {
+      "number": 34464,
+      "title": "🐛 Enter to confirm Japanese IME conversion selects a result in the editor's @ internal link search",
+      "url": "https://github.com/TryGhost/Ghost/issues/34464",
+      "author": "mtane0412",
+      "labels": [
+        "needs:triage"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2027-01-01T08:34:52Z",
+      "updatedAt": "2027-01-01T08:35:05Z"
     },
     {
       "number": 34454,
@@ -92,19 +118,6 @@
       "updatedAt": "2026-12-30T14:09:26Z"
     },
     {
-      "number": 34441,
-      "title": "Portal opening animation can misalign password-manager icons",
-      "url": "https://github.com/TryGhost/Ghost/issues/34441",
-      "author": "scottleechua",
-      "labels": [
-        "needs:triage"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T08:53:48Z",
-      "updatedAt": "2026-12-30T08:54:02Z"
-    },
-    {
       "number": 34436,
       "title": "Search and Portal stay broken until a restart when the first frontend API key lookup fails",
       "url": "https://github.com/TryGhost/Ghost/issues/34436",
@@ -129,19 +142,6 @@
       "comments": 1,
       "createdAt": "2026-12-26T11:28:57Z",
       "updatedAt": "2026-12-29T15:19:44Z"
-    },
-    {
-      "number": 34425,
-      "title": "Announcement bar causes cumulative layout shift",
-      "url": "https://github.com/TryGhost/Ghost/issues/34425",
-      "author": "scottleechua",
-      "labels": [
-        "needs:triage"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T07:09:28Z",
-      "updatedAt": "2026-12-28T07:09:41Z"
     }
   ],
   "pullRequests": [

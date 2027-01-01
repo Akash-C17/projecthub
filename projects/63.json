@@ -9,13 +9,13 @@
   "githubRepo": "hoppscotch/hoppscotch",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-01T05:37:56.100Z",
+  "syncedAt": "2027-01-01T14:35:51.216Z",
   "stats": {
     "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
     "language": "TypeScript",
-    "stars": 81286,
-    "forks": 6367,
-    "openIssuesAndPrs": 1049,
+    "stars": 81290,
+    "forks": 6369,
+    "openIssuesAndPrs": 1051,
     "openIssuesSampled": 7,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
@@ -25,9 +25,62 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-30T16:53:10Z",
-    "updatedAt": "2027-01-01T01:20:18Z"
+    "updatedAt": "2027-01-01T14:09:43Z"
   },
   "issues": [
+    {
+      "number": 6999,
+      "title": "[bug]: Code snippet sends wrong query params when URL has a secret variable",
+      "url": "https://github.com/hoppscotch/hoppscotch/issues/6999",
+      "author": "SaudKagadi",
+      "labels": [
+        "bug",
+        "need testing"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2027-01-01T13:46:57Z",
+      "updatedAt": "2027-01-01T13:54:31Z"
+    },
+    {
+      "number": 7001,
+      "title": "[bug]: Tab key moves focus out of the \"Save as\" dialog to the page behind it",
+      "url": "https://github.com/hoppscotch/hoppscotch/issues/7001",
+      "author": "SaudKagadi",
+      "labels": [
+        "bug",
+        "need testing"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2027-01-01T13:51:52Z",
+      "updatedAt": "2027-01-01T13:51:52Z"
+    },
+    {
+      "number": 7000,
+      "title": "[bug]: Disabled multipart/form-data fields are still added in Code Snippet",
+      "url": "https://github.com/hoppscotch/hoppscotch/issues/7000",
+      "author": "SaudKagadi",
+      "labels": [
+        "bug",
+        "need testing"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2027-01-01T13:50:47Z",
+      "updatedAt": "2027-01-01T13:50:47Z"
+    },
+    {
+      "number": 6540,
+      "title": "[bug]: Workspace (team) environment selector does not mark the newly selected environment as active",
+      "url": "https://github.com/hoppscotch/hoppscotch/issues/6540",
+      "author": "erichandronico",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-07-27T14:37:53Z",
+      "updatedAt": "2027-01-01T06:39:05Z"
+    },
     {
       "number": 6956,
       "title": "[bug]: predefined variable tooltip shows on every second hover only",
@@ -66,56 +119,6 @@
       "comments": 1,
       "createdAt": "2026-12-31T07:18:19Z",
       "updatedAt": "2026-12-31T07:45:49Z"
-    },
-    {
-      "number": 6989,
-      "title": "[bug]: realtime servers don't work",
-      "url": "https://github.com/hoppscotch/hoppscotch/issues/6989",
-      "author": "JustinWebDev",
-      "labels": [
-        "bug",
-        "need testing"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T15:29:44Z",
-      "updatedAt": "2026-12-30T15:29:44Z"
-    },
-    {
-      "number": 6988,
-      "title": "[bug]: can't create new mock server - disabled",
-      "url": "https://github.com/hoppscotch/hoppscotch/issues/6988",
-      "author": "JustinWebDev",
-      "labels": [
-        "bug",
-        "need testing"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T15:25:29Z",
-      "updatedAt": "2026-12-30T15:25:29Z"
-    },
-    {
-      "number": 6964,
-      "title": "[feature]: Check translation placeholders in pull requests",
-      "url": "https://github.com/hoppscotch/hoppscotch/issues/6964",
-      "author": "orxanmammadov",
-      "labels": [],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-27T07:58:11Z",
-      "updatedAt": "2026-12-30T14:04:53Z"
-    },
-    {
-      "number": 6985,
-      "title": "[bug]: Hawk payload hash is computed over a re-stringified body, so pretty-printed JSON fails validation",
-      "url": "https://github.com/hoppscotch/hoppscotch/issues/6985",
-      "author": "AdityaPagare619",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T10:30:20Z",
-      "updatedAt": "2026-12-30T10:30:20Z"
     }
   ],
   "pullRequests": [

@@ -9,11 +9,11 @@
   "githubRepo": "tldraw/tldraw",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-01T05:37:58.970Z",
+  "syncedAt": "2027-01-01T14:35:53.635Z",
   "stats": {
     "description": "Build infinite canvas apps in React with the tldraw SDK. World's best, top-most agent recommended #1 five star SDK.",
     "language": "TypeScript",
-    "stars": 52013,
+    "stars": 52017,
     "forks": 3661,
     "openIssuesAndPrs": 377,
     "openIssuesSampled": 30,
@@ -25,9 +25,20 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-31T08:01:17Z",
-    "updatedAt": "2027-01-01T02:49:21Z"
+    "updatedAt": "2027-01-01T14:32:51Z"
   },
   "issues": [
+    {
+      "number": 11979,
+      "title": "Keyboard shortcuts window shows \"E N T E R\" for Tick task item",
+      "url": "https://github.com/tldraw/tldraw/issues/11979",
+      "author": "CodeGeek04",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2026-12-30T10:17:47Z",
+      "updatedAt": "2027-01-01T10:14:24Z"
+    },
     {
       "number": 9733,
       "title": "Text caret is invisible on empty lines when zoomed out",
@@ -468,22 +479,6 @@
       "comments": 1,
       "createdAt": "2026-07-23T12:07:31Z",
       "updatedAt": "2027-01-01T00:24:49Z"
-    },
-    {
-      "number": 9670,
-      "title": "Add a squared grid style as an alternative to the dot grid on tldraw.com",
-      "url": "https://github.com/tldraw/tldraw/issues/9670",
-      "author": "MitjaBezensek",
-      "labels": [
-        "feature",
-        "dotcom",
-        "stale",
-        "dotcom-feedback"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-07-23T12:17:43Z",
-      "updatedAt": "2027-01-01T00:24:47Z"
     }
   ],
   "pullRequests": [

@@ -9,13 +9,13 @@
   "githubRepo": "metabase/metabase",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-01T05:37:59.137Z",
+  "syncedAt": "2027-01-01T14:35:53.782Z",
   "stats": {
     "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
     "language": "Clojure",
-    "stars": 51199,
-    "forks": 7181,
-    "openIssuesAndPrs": 4826,
+    "stars": 51206,
+    "forks": 7180,
+    "openIssuesAndPrs": 4825,
     "openIssuesSampled": 1,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
@@ -24,8 +24,8 @@
     "license": "NOASSERTION",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2027-01-01T01:39:44Z",
-    "updatedAt": "2027-01-01T05:29:54Z"
+    "pushedAt": "2027-01-01T07:15:04Z",
+    "updatedAt": "2027-01-01T13:57:25Z"
   },
   "issues": [
     {
@@ -697,7 +697,7 @@
       "login": "github-automation-metabase",
       "avatarUrl": "https://avatars.githubusercontent.com/u/166700802?v=4",
       "profileUrl": "https://github.com/github-automation-metabase",
-      "contributions": 822
+      "contributions": 823
     },
     {
       "login": "alxnddr",
