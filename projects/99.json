@@ -9,25 +9,77 @@
   "githubRepo": "grafana/grafana",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-31T23:12:52.953Z",
+  "syncedAt": "2027-01-01T05:38:00.365Z",
   "stats": {
     "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
     "language": "Go",
-    "stars": 78696,
-    "forks": 15154,
-    "openIssuesAndPrs": 3137,
-    "openIssuesSampled": 7,
+    "stars": 78704,
+    "forks": 15155,
+    "openIssuesAndPrs": 3127,
+    "openIssuesSampled": 5,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
-    "assignedCodersCount": 6,
+    "assignedCodersCount": 5,
     "contributorsCount": 15,
     "license": "AGPL-3.0",
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-31T23:01:15Z",
-    "updatedAt": "2026-12-31T22:51:22Z"
+    "updatedAt": "2027-01-01T05:27:13Z"
   },
   "issues": [
+    {
+      "number": 112165,
+      "title": "Dependency Dashboard",
+      "url": "https://github.com/grafana/grafana/issues/112165",
+      "author": "renovate-sh-app[bot]",
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2025-10-08T12:06:10Z",
+      "updatedAt": "2027-01-01T02:53:35Z"
+    },
+    {
+      "number": 110791,
+      "title": "Heatmap Visualization: Distorted data when few datapoints/rows present",
+      "url": "https://github.com/grafana/grafana/issues/110791",
+      "author": "1ttric",
+      "labels": [
+        "type/bug",
+        "area/panel/heatmap",
+        "automated-triage"
+      ],
+      "assignees": [
+        {
+          "login": "gelicia",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/1533128?v=4",
+          "profileUrl": "https://github.com/gelicia"
+        }
+      ],
+      "comments": 1,
+      "createdAt": "2025-09-09T02:51:43Z",
+      "updatedAt": "2027-01-01T01:35:45Z"
+    },
+    {
+      "number": 96764,
+      "title": "Status History: Columns overlap if no data at start of time range",
+      "url": "https://github.com/grafana/grafana/issues/96764",
+      "author": "strtgbb",
+      "labels": [
+        "type/bug",
+        "type/browser-compatibility",
+        "stale",
+        "area/panel/status-history",
+        "area/dashboards/panel",
+        "automated-triage"
+      ],
+      "assignees": [],
+      "comments": 4,
+      "createdAt": "2024-11-20T14:55:30Z",
+      "updatedAt": "2027-01-01T01:35:34Z"
+    },
     {
       "number": 141452,
       "title": "SWRCache: A late reader delays retries after a failed refresh",
@@ -57,89 +109,6 @@
       "comments": 1,
       "createdAt": "2026-12-31T21:38:41Z",
       "updatedAt": "2026-12-31T21:41:45Z"
-    },
-    {
-      "number": 141388,
-      "title": "Provisioning: Improve target size or spacing for repository type controls",
-      "url": "https://github.com/grafana/grafana/issues/141388",
-      "author": "fastfrwrd",
-      "labels": [
-        "type/accessibility",
-        "internal"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-30T17:15:25Z",
-      "updatedAt": "2026-12-31T21:26:07Z"
-    },
-    {
-      "number": 112165,
-      "title": "Dependency Dashboard",
-      "url": "https://github.com/grafana/grafana/issues/112165",
-      "author": "renovate-sh-app[bot]",
-      "labels": [
-        "dependencies"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2025-10-08T12:06:10Z",
-      "updatedAt": "2026-12-31T20:43:17Z"
-    },
-    {
-      "number": 110791,
-      "title": "Heatmap Visualization: Distorted data when few datapoints/rows present",
-      "url": "https://github.com/grafana/grafana/issues/110791",
-      "author": "1ttric",
-      "labels": [
-        "type/bug",
-        "area/panel/heatmap",
-        "stale",
-        "automated-triage"
-      ],
-      "assignees": [
-        {
-          "login": "gelicia",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/1533128?v=4",
-          "profileUrl": "https://github.com/gelicia"
-        }
-      ],
-      "comments": 1,
-      "createdAt": "2025-09-09T02:51:43Z",
-      "updatedAt": "2026-12-31T20:11:58Z"
-    },
-    {
-      "number": 141449,
-      "title": "Auth: Sign-out redirect is cancelled by a page reload in Firefox when Grafana Live is on",
-      "url": "https://github.com/grafana/grafana/issues/141449",
-      "author": "detour0",
-      "labels": [
-        "type/bug",
-        "area/auth",
-        "area/streaming",
-        "type/browser-compatibility",
-        "type/regression",
-        "automated-triage"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-31T16:38:06Z",
-      "updatedAt": "2026-12-31T17:19:38Z"
-    },
-    {
-      "number": 141177,
-      "title": "Transformations: Transpose shows numbers instead of enum text",
-      "url": "https://github.com/grafana/grafana/issues/141177",
-      "author": "harshhh28",
-      "labels": [
-        "type/bug",
-        "area/panel/table",
-        "area/transformations",
-        "automated-triage"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-26T13:09:32Z",
-      "updatedAt": "2026-12-31T16:08:21Z"
     }
   ],
   "pullRequests": [
@@ -473,184 +442,168 @@
       "updatedAt": "2026-11-13T12:08:10Z"
     },
     {
-      "number": 139303,
-      "title": "Git Sync: Update GitLab token permissions for fine-grained tokens",
-      "url": "https://github.com/grafana/grafana/pull/139303",
-      "author": "Clarity-89",
+      "number": 139446,
+      "title": "Live: Finite streams shared by several subscribers are re-run or missed",
+      "url": "https://github.com/grafana/grafana/pull/139446",
+      "author": "ryantxu",
       "draft": true,
-      "labels": [
-        "type/docs",
-        "area/frontend"
-      ],
-      "assignees": [],
-      "createdAt": "2026-12-01T07:54:49Z",
-      "updatedAt": "2026-12-01T07:58:27Z"
-    },
-    {
-      "number": 139213,
-      "title": "PluginDashboards: list the data sources a bundled dashboard needs",
-      "url": "https://github.com/grafana/grafana/pull/139213",
-      "author": "zoltanbedi",
-      "draft": false,
       "labels": [
         "area/backend"
       ],
       "assignees": [],
-      "createdAt": "2026-11-30T12:22:12Z",
-      "updatedAt": "2026-12-01T10:26:36Z"
+      "createdAt": "2026-12-02T05:17:15Z",
+      "updatedAt": "2026-12-02T07:08:52Z"
     },
     {
-      "number": 132828,
-      "title": "Navigation: Gate plugin nav items on the user's scoped app access",
-      "url": "https://github.com/grafana/grafana/pull/132828",
-      "author": "tomratcliffe",
+      "number": 139464,
+      "title": "Router: Serve namespaced API groups from an owner plugin's manifests",
+      "url": "https://github.com/grafana/grafana/pull/139464",
+      "author": "stevesg",
+      "draft": true,
+      "labels": [
+        "area/backend"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-02T10:39:12Z",
+      "updatedAt": "2026-12-02T10:39:28Z"
+    },
+    {
+      "number": 139484,
+      "title": "Plugins: CDN: Redact access token from bootdata",
+      "url": "https://github.com/grafana/grafana/pull/139484",
+      "author": "xnyo",
+      "draft": true,
+      "labels": [
+        "area/backend",
+        "area/frontend"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-02T13:42:07Z",
+      "updatedAt": "2026-12-02T13:43:20Z"
+    },
+    {
+      "number": 139483,
+      "title": "Plugins: CDN: Add support for private assets",
+      "url": "https://github.com/grafana/grafana/pull/139483",
+      "author": "xnyo",
+      "draft": true,
+      "labels": [
+        "area/backend",
+        "area/frontend",
+        "no-check-mt-service-compatibility"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-02T13:41:15Z",
+      "updatedAt": "2026-12-02T13:54:27Z"
+    },
+    {
+      "number": 137815,
+      "title": "QueryCoauthoring: Add the Core session engine",
+      "url": "https://github.com/grafana/grafana/pull/137815",
+      "author": "NWRichmond",
       "draft": false,
       "labels": [
         "area/frontend"
       ],
       "assignees": [],
-      "createdAt": "2026-09-16T17:48:09Z",
-      "updatedAt": "2026-12-01T11:41:37Z"
+      "createdAt": "2026-11-13T11:27:14Z",
+      "updatedAt": "2026-12-02T15:32:14Z"
     },
     {
-      "number": 138067,
-      "title": "Folder picker: Show the full folder path in search results",
-      "url": "https://github.com/grafana/grafana/pull/138067",
-      "author": "tomratcliffe",
+      "number": 135759,
+      "title": "fix(geomap): improve dark Protomaps city label contrast",
+      "url": "https://github.com/grafana/grafana/pull/135759",
+      "author": "somiljain2006",
       "draft": true,
       "labels": [
-        "type/docs",
-        "area/auth",
-        "area/alerting",
-        "type/build-packaging",
-        "area/backend",
+        "type/bug",
         "area/frontend",
-        "deploy-frontend-preview"
+        "pr/external",
+        "no stalebot",
+        "area/panel/geomap",
+        "pr/auto-triaged",
+        "size/medium"
       ],
       "assignees": [],
-      "createdAt": "2026-11-17T14:29:51Z",
-      "updatedAt": "2026-12-01T12:31:21Z"
+      "createdAt": "2026-10-22T18:42:07Z",
+      "updatedAt": "2026-12-02T15:41:15Z"
     },
     {
-      "number": 137640,
-      "title": "Alerting: Include rule labels in annotation template data",
-      "url": "https://github.com/grafana/grafana/pull/137640",
-      "author": "syed-irtaza7",
+      "number": 139521,
+      "title": "Explore: Fix legend isolation also hiding or showing boolean and enum series",
+      "url": "https://github.com/grafana/grafana/pull/139521",
+      "author": "sAchin-680",
       "draft": false,
-      "labels": [
-        "type/docs",
-        "area/alerting",
-        "area/backend",
-        "pr/external"
-      ],
+      "labels": [],
       "assignees": [],
-      "createdAt": "2026-11-11T19:33:39Z",
-      "updatedAt": "2026-12-01T15:04:14Z"
+      "createdAt": "2026-12-02T16:54:22Z",
+      "updatedAt": "2026-12-02T16:54:23Z"
     },
     {
-      "number": 139173,
-      "title": "Docs: clarify where field configs are set in node graph visualization",
-      "url": "https://github.com/grafana/grafana/pull/139173",
-      "author": "kovan",
-      "draft": false,
-      "labels": [
-        "type/docs",
-        "pr/external"
-      ],
-      "assignees": [],
-      "createdAt": "2026-11-29T19:47:59Z",
-      "updatedAt": "2026-12-01T15:35:19Z"
-    },
-    {
-      "number": 139360,
-      "title": "Variables: Move cross-dashboard variables frontend to dashboard.grafana.app/v2",
-      "url": "https://github.com/grafana/grafana/pull/139360",
-      "author": "harisrozajac",
+      "number": 139534,
+      "title": "Dashboards: Start the Assistant from a template's draft without opening the template",
+      "url": "https://github.com/grafana/grafana/pull/139534",
+      "author": "ivanortegaalba",
       "draft": true,
       "labels": [
         "area/frontend",
         "no-changelog"
       ],
       "assignees": [],
-      "createdAt": "2026-12-01T15:54:58Z",
-      "updatedAt": "2026-12-01T15:58:40Z"
+      "createdAt": "2026-12-02T19:17:32Z",
+      "updatedAt": "2026-12-03T08:13:54Z"
     },
     {
-      "number": 138509,
-      "title": "Alerting docs: GMA only updates (draft)",
-      "url": "https://github.com/grafana/grafana/pull/138509",
-      "author": "JohnnyK-Grafana",
+      "number": 137078,
+      "title": "Datasources: add a common read-only listing across types",
+      "url": "https://github.com/grafana/grafana/pull/137078",
+      "author": "MissingRoberto",
       "draft": true,
       "labels": [
-        "type/docs"
-      ],
-      "assignees": [
-        {
-          "login": "JohnnyK-Grafana",
-          "avatarUrl": "https://avatars.githubusercontent.com/u/140559259?v=4",
-          "profileUrl": "https://github.com/JohnnyK-Grafana"
-        }
-      ],
-      "createdAt": "2026-11-20T16:42:13Z",
-      "updatedAt": "2026-12-01T16:10:03Z"
-    },
-    {
-      "number": 139110,
-      "title": "docs: fix duplicate word 'it it' in playlist documentation",
-      "url": "https://github.com/grafana/grafana/pull/139110",
-      "author": "AnshikaGupta1602",
-      "draft": false,
-      "labels": [
-        "type/docs",
-        "pr/external"
-      ],
-      "assignees": [],
-      "createdAt": "2026-11-27T10:30:20Z",
-      "updatedAt": "2026-12-01T16:26:04Z"
-    },
-    {
-      "number": 139372,
-      "title": "ServiceAccounts: Don't panic when updating a service account without a name",
-      "url": "https://github.com/grafana/grafana/pull/139372",
-      "author": "sd2k",
-      "draft": false,
-      "labels": [
-        "area/auth",
-        "area/backend"
-      ],
-      "assignees": [],
-      "createdAt": "2026-12-01T18:08:11Z",
-      "updatedAt": "2026-12-01T18:08:27Z"
-    },
-    {
-      "number": 139370,
-      "title": "quota: resolve enablement at check time",
-      "url": "https://github.com/grafana/grafana/pull/139370",
-      "author": "jtroy",
-      "draft": true,
-      "labels": [
-        "area/auth",
-        "area/alerting",
-        "area/backend"
-      ],
-      "assignees": [],
-      "createdAt": "2026-12-01T17:48:42Z",
-      "updatedAt": "2026-12-01T18:43:54Z"
-    },
-    {
-      "number": 139402,
-      "title": "Auth: Fix Entra ID login when client_authentication is workload_identity",
-      "url": "https://github.com/grafana/grafana/pull/139402",
-      "author": "ffailla",
-      "draft": false,
-      "labels": [
-        "area/auth",
         "area/backend",
-        "pr/external"
+        "area/frontend"
       ],
       "assignees": [],
-      "createdAt": "2026-12-01T21:41:34Z",
-      "updatedAt": "2026-12-01T22:02:38Z"
+      "createdAt": "2026-11-05T08:53:06Z",
+      "updatedAt": "2026-12-03T09:11:32Z"
+    },
+    {
+      "number": 139608,
+      "title": "Alerting: Virtualize the alert activity list",
+      "url": "https://github.com/grafana/grafana/pull/139608",
+      "author": "konrad147",
+      "draft": true,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-12-03T10:56:41Z",
+      "updatedAt": "2026-12-03T10:56:53Z"
+    },
+    {
+      "number": 138252,
+      "title": "PoC: Dev/worktree frontend tooling",
+      "url": "https://github.com/grafana/grafana/pull/138252",
+      "author": "tomratcliffe",
+      "draft": true,
+      "labels": [
+        "area/backend",
+        "area/frontend"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-18T17:38:25Z",
+      "updatedAt": "2026-12-03T13:23:05Z"
+    },
+    {
+      "number": 139069,
+      "title": "Provisioning: Generate v1beta2 kinds from CUE",
+      "url": "https://github.com/grafana/grafana/pull/139069",
+      "author": "MissingRoberto",
+      "draft": true,
+      "labels": [
+        "area/backend"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-27T00:01:02Z",
+      "updatedAt": "2026-12-03T16:01:43Z"
     }
   ],
   "assignedCoders": [
@@ -678,11 +631,6 @@
       "login": "wbrowne",
       "avatarUrl": "https://avatars.githubusercontent.com/u/1173299?v=4",
       "profileUrl": "https://github.com/wbrowne"
-    },
-    {
-      "login": "JohnnyK-Grafana",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/140559259?v=4",
-      "profileUrl": "https://github.com/JohnnyK-Grafana"
     }
   ],
   "contributors": [

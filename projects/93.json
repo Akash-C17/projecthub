@@ -9,23 +9,23 @@
   "githubRepo": "metabase/metabase",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-31T23:12:51.756Z",
+  "syncedAt": "2027-01-01T05:37:59.137Z",
   "stats": {
     "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
     "language": "Clojure",
-    "stars": 51197,
-    "forks": 7182,
-    "openIssuesAndPrs": 4827,
+    "stars": 51199,
+    "forks": 7181,
+    "openIssuesAndPrs": 4826,
     "openIssuesSampled": 1,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
-    "assignedCodersCount": 10,
+    "assignedCodersCount": 11,
     "contributorsCount": 15,
     "license": "NOASSERTION",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-31T21:41:55Z",
-    "updatedAt": "2026-12-31T16:07:55Z"
+    "pushedAt": "2027-01-01T01:39:44Z",
+    "updatedAt": "2027-01-01T05:29:54Z"
   },
   "issues": [
     {
@@ -48,17 +48,6 @@
     }
   ],
   "pullRequests": [
-    {
-      "number": 83554,
-      "title": "Add border to AuthButton for better visibility in dark theme",
-      "url": "https://github.com/metabase/metabase/pull/83554",
-      "author": "ghoti143",
-      "draft": false,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-10-02T15:08:11Z",
-      "updatedAt": "2026-10-02T15:08:34Z"
-    },
     {
       "number": 78933,
       "title": "Clean up metabot logic for reference propagation",
@@ -553,6 +542,25 @@
       ],
       "createdAt": "2026-10-13T20:49:59Z",
       "updatedAt": "2026-10-13T21:08:23Z"
+    },
+    {
+      "number": 77690,
+      "title": "[WIP] Add a CLJS-to-TypeScript declaration compiler",
+      "url": "https://github.com/metabase/metabase/pull/77690",
+      "author": "stasgavrylov",
+      "draft": true,
+      "labels": [
+        ".Team/Gadget"
+      ],
+      "assignees": [
+        {
+          "login": "stasgavrylov",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/9000614?v=4",
+          "profileUrl": "https://github.com/stasgavrylov"
+        }
+      ],
+      "createdAt": "2026-07-14T08:22:56Z",
+      "updatedAt": "2026-10-15T13:36:42Z"
     }
   ],
   "assignedCoders": [
@@ -605,6 +613,11 @@
       "login": "kdoh",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5248953?v=4",
       "profileUrl": "https://github.com/kdoh"
+    },
+    {
+      "login": "stasgavrylov",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/9000614?v=4",
+      "profileUrl": "https://github.com/stasgavrylov"
     }
   ],
   "contributors": [
@@ -684,7 +697,7 @@
       "login": "github-automation-metabase",
       "avatarUrl": "https://avatars.githubusercontent.com/u/166700802?v=4",
       "profileUrl": "https://github.com/github-automation-metabase",
-      "contributions": 821
+      "contributions": 822
     },
     {
       "login": "alxnddr",

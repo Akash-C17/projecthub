@@ -9,7 +9,7 @@
   "githubRepo": "cortezaproject/corteza-server",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-31T23:12:47.877Z",
+  "syncedAt": "2027-01-01T05:37:54.800Z",
   "stats": {
     "description": "Low-code platform",
     "language": "Go",
@@ -29,6 +29,123 @@
   },
   "issues": [
     {
+      "number": 1598,
+      "title": "Add option to make and use global blocks",
+      "url": "https://github.com/cortezaproject/corteza/issues/1598",
+      "author": "Fajfa",
+      "labels": [
+        "enhancement",
+        "backend",
+        "frontend",
+        "no-issue-activity",
+        "triaged"
+      ],
+      "assignees": [],
+      "comments": 5,
+      "createdAt": "2024-01-03T07:53:02Z",
+      "updatedAt": "2027-01-01T00:02:54Z"
+    },
+    {
+      "number": 2278,
+      "title": "Add 'Group' block for organizational purpose",
+      "url": "https://github.com/cortezaproject/corteza/issues/2278",
+      "author": "Toocky",
+      "labels": [
+        "frontend",
+        "no-issue-activity",
+        "triaged"
+      ],
+      "assignees": [],
+      "comments": 9,
+      "createdAt": "2026-01-20T16:35:06Z",
+      "updatedAt": "2027-01-01T00:02:48Z"
+    },
+    {
+      "number": 2302,
+      "title": "Feature - Global Fields",
+      "url": "https://github.com/cortezaproject/corteza/issues/2302",
+      "author": "Toocky",
+      "labels": [
+        "no-issue-activity",
+        "triaged"
+      ],
+      "assignees": [],
+      "comments": 4,
+      "createdAt": "2026-03-17T00:17:25Z",
+      "updatedAt": "2027-01-01T00:02:46Z"
+    },
+    {
+      "number": 2304,
+      "title": "Feature - Universal Link Input",
+      "url": "https://github.com/cortezaproject/corteza/issues/2304",
+      "author": "Toocky",
+      "labels": [
+        "no-issue-activity",
+        "triaged"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-03-17T17:49:17Z",
+      "updatedAt": "2027-01-01T00:02:43Z"
+    },
+    {
+      "number": 2310,
+      "title": "Feature - New Automation Functions",
+      "url": "https://github.com/cortezaproject/corteza/issues/2310",
+      "author": "Toocky",
+      "labels": [
+        "no-issue-activity",
+        "triaged"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-03-25T01:17:16Z",
+      "updatedAt": "2027-01-01T00:02:38Z"
+    },
+    {
+      "number": 2312,
+      "title": "Feature - Record / Record list block improvements",
+      "url": "https://github.com/cortezaproject/corteza/issues/2312",
+      "author": "Toocky",
+      "labels": [
+        "no-issue-activity",
+        "triaged"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-04-08T04:29:43Z",
+      "updatedAt": "2027-01-01T00:02:36Z"
+    },
+    {
+      "number": 2314,
+      "title": "Feature - File Uniqueness Checks",
+      "url": "https://github.com/cortezaproject/corteza/issues/2314",
+      "author": "Toocky",
+      "labels": [
+        "no-issue-activity",
+        "triaged"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2026-04-09T02:12:41Z",
+      "updatedAt": "2027-01-01T00:02:33Z"
+    },
+    {
+      "number": 2361,
+      "title": "Record sorted by drag & drop from the Inline options of a Record list aren't saved properly",
+      "url": "https://github.com/cortezaproject/corteza/issues/2361",
+      "author": "French-Asgeir",
+      "labels": [
+        "frontend",
+        "no-issue-activity",
+        "triaged"
+      ],
+      "assignees": [],
+      "comments": 3,
+      "createdAt": "2026-10-09T08:53:26Z",
+      "updatedAt": "2027-01-01T00:02:28Z"
+    },
+    {
       "number": 2370,
       "title": "Password reset is silently discarded when MFA is enforced/pending",
       "url": "https://github.com/cortezaproject/corteza/issues/2370",
@@ -44,115 +161,6 @@
       "comments": 1,
       "createdAt": "2026-12-21T08:13:14Z",
       "updatedAt": "2026-12-21T11:27:18Z"
-    },
-    {
-      "number": 2361,
-      "title": "Record sorted by drag & drop from the Inline options of a Record list aren't saved properly",
-      "url": "https://github.com/cortezaproject/corteza/issues/2361",
-      "author": "French-Asgeir",
-      "labels": [
-        "frontend",
-        "triaged"
-      ],
-      "assignees": [],
-      "comments": 2,
-      "createdAt": "2026-10-09T08:53:26Z",
-      "updatedAt": "2026-10-09T10:48:50Z"
-    },
-    {
-      "number": 1598,
-      "title": "Add option to make and use global blocks",
-      "url": "https://github.com/cortezaproject/corteza/issues/1598",
-      "author": "Fajfa",
-      "labels": [
-        "enhancement",
-        "backend",
-        "frontend",
-        "triaged"
-      ],
-      "assignees": [],
-      "comments": 4,
-      "createdAt": "2024-01-03T07:53:02Z",
-      "updatedAt": "2026-10-02T14:35:14Z"
-    },
-    {
-      "number": 2314,
-      "title": "Feature - File Uniqueness Checks",
-      "url": "https://github.com/cortezaproject/corteza/issues/2314",
-      "author": "Toocky",
-      "labels": [
-        "triaged"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-04-09T02:12:41Z",
-      "updatedAt": "2026-10-02T14:34:50Z"
-    },
-    {
-      "number": 2278,
-      "title": "Add 'Group' block for organizational purpose",
-      "url": "https://github.com/cortezaproject/corteza/issues/2278",
-      "author": "Toocky",
-      "labels": [
-        "frontend",
-        "triaged"
-      ],
-      "assignees": [],
-      "comments": 8,
-      "createdAt": "2026-01-20T16:35:06Z",
-      "updatedAt": "2026-10-02T14:34:15Z"
-    },
-    {
-      "number": 2312,
-      "title": "Feature - Record / Record list block improvements",
-      "url": "https://github.com/cortezaproject/corteza/issues/2312",
-      "author": "Toocky",
-      "labels": [
-        "triaged"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-04-08T04:29:43Z",
-      "updatedAt": "2026-10-02T10:18:44Z"
-    },
-    {
-      "number": 2310,
-      "title": "Feature - New Automation Functions",
-      "url": "https://github.com/cortezaproject/corteza/issues/2310",
-      "author": "Toocky",
-      "labels": [
-        "triaged"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-03-25T01:17:16Z",
-      "updatedAt": "2026-10-02T10:18:41Z"
-    },
-    {
-      "number": 2304,
-      "title": "Feature - Universal Link Input",
-      "url": "https://github.com/cortezaproject/corteza/issues/2304",
-      "author": "Toocky",
-      "labels": [
-        "triaged"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-03-17T17:49:17Z",
-      "updatedAt": "2026-10-02T10:18:35Z"
-    },
-    {
-      "number": 2302,
-      "title": "Feature - Global Fields",
-      "url": "https://github.com/cortezaproject/corteza/issues/2302",
-      "author": "Toocky",
-      "labels": [
-        "triaged"
-      ],
-      "assignees": [],
-      "comments": 3,
-      "createdAt": "2026-03-17T00:17:25Z",
-      "updatedAt": "2026-10-02T10:18:32Z"
     }
   ],
   "pullRequests": [

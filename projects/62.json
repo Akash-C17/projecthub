@@ -9,12 +9,12 @@
   "githubRepo": "strapi/strapi",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-31T23:12:48.951Z",
+  "syncedAt": "2027-01-01T05:37:56.014Z",
   "stats": {
     "description": "🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
     "language": "TypeScript",
     "stars": 73663,
-    "forks": 9977,
+    "forks": 9978,
     "openIssuesAndPrs": 533,
     "openIssuesSampled": 3,
     "openPrsSampled": 30,
@@ -24,7 +24,7 @@
     "license": "NOASSERTION",
     "defaultBranch": "develop",
     "archived": false,
-    "pushedAt": "2026-12-31T19:57:32Z",
+    "pushedAt": "2027-01-01T02:05:10Z",
     "updatedAt": "2026-12-31T11:27:30Z"
   },
   "issues": [
@@ -41,9 +41,9 @@
         "flag: invalid template"
       ],
       "assignees": [],
-      "comments": 1,
+      "comments": 2,
       "createdAt": "2026-12-31T05:44:06Z",
-      "updatedAt": "2026-12-31T05:44:43Z"
+      "updatedAt": "2027-01-01T00:10:24Z"
     },
     {
       "number": 27691,
@@ -138,20 +138,6 @@
       ],
       "createdAt": "2026-10-20T15:35:17Z",
       "updatedAt": "2026-11-05T16:44:07Z"
-    },
-    {
-      "number": 28924,
-      "title": "chore(deps): update Browserslist db",
-      "url": "https://github.com/strapi/strapi/pull/28924",
-      "author": "github-actions[bot]",
-      "draft": false,
-      "labels": [
-        "source: dependencies",
-        "pr: chore"
-      ],
-      "assignees": [],
-      "createdAt": "2026-12-01T02:06:54Z",
-      "updatedAt": "2026-12-15T02:06:19Z"
     },
     {
       "number": 29192,
@@ -482,6 +468,19 @@
       ],
       "assignees": [],
       "createdAt": "2026-12-17T22:11:59Z",
+      "updatedAt": "2026-12-22T09:47:55Z"
+    },
+    {
+      "number": 29244,
+      "title": "fix(graphql): delete mutation ignores the locale argument",
+      "url": "https://github.com/strapi/strapi/pull/29244",
+      "author": "h-zahar",
+      "draft": false,
+      "labels": [
+        "community"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-18T04:56:37Z",
       "updatedAt": "2026-12-22T09:47:55Z"
     }
   ],

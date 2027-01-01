@@ -9,13 +9,13 @@
   "githubRepo": "apache/superset",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-31T23:12:49.055Z",
+  "syncedAt": "2027-01-01T05:37:56.118Z",
   "stats": {
     "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
     "language": "Python",
     "stars": 76160,
-    "forks": 18783,
-    "openIssuesAndPrs": 443,
+    "forks": 18781,
+    "openIssuesAndPrs": 441,
     "openIssuesSampled": 1,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
@@ -24,20 +24,22 @@
     "license": "Apache-2.0",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-31T22:55:16Z",
-    "updatedAt": "2026-12-31T23:00:22Z"
+    "pushedAt": "2027-01-01T04:57:03Z",
+    "updatedAt": "2027-01-01T05:21:30Z"
   },
   "issues": [
     {
-      "number": 49077,
-      "title": "fix(reports): EmailNotification._get_content drops header_data on non-retry error emails",
-      "url": "https://github.com/apache/superset/issues/49077",
-      "author": "ayushbuilds-code",
-      "labels": [],
+      "number": 49082,
+      "title": "[bug] Rolling sum reports 0 for windows with no observations",
+      "url": "https://github.com/apache/superset/issues/49082",
+      "author": "Naman-Katiyar",
+      "labels": [
+        "#bug"
+      ],
       "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-31T23:11:30Z",
-      "updatedAt": "2026-12-31T23:12:17Z"
+      "comments": 0,
+      "createdAt": "2027-01-01T04:32:13Z",
+      "updatedAt": "2027-01-01T04:32:47Z"
     }
   ],
   "pullRequests": [
@@ -308,21 +310,6 @@
       "updatedAt": "2026-12-21T05:30:58Z"
     },
     {
-      "number": 47830,
-      "title": "fix(api): use handle_api_exception instead of FAB's safe in filter-state endpoints",
-      "url": "https://github.com/apache/superset/pull/47830",
-      "author": "eschutho",
-      "draft": false,
-      "labels": [
-        "size/S",
-        "preset-io",
-        "api"
-      ],
-      "assignees": [],
-      "createdAt": "2026-12-18T15:52:45Z",
-      "updatedAt": "2026-12-21T17:31:41Z"
-    },
-    {
       "number": 47824,
       "title": "fix(datasource): return 400 instead of 500 when engine rejects column-values SQL",
       "url": "https://github.com/apache/superset/pull/47824",
@@ -532,6 +519,23 @@
       "assignees": [],
       "createdAt": "2026-12-11T15:57:19Z",
       "updatedAt": "2026-12-22T21:11:06Z"
+    },
+    {
+      "number": 47953,
+      "title": "docs(mcp): install the fastmcp extra in the lean-image example",
+      "url": "https://github.com/apache/superset/pull/47953",
+      "author": "rusackas",
+      "draft": false,
+      "labels": [
+        "size/M",
+        "preset-io",
+        "doc",
+        "merge-if-green",
+        "docker"
+      ],
+      "assignees": [],
+      "createdAt": "2026-12-20T17:51:12Z",
+      "updatedAt": "2026-12-23T06:56:02Z"
     }
   ],
   "assignedCoders": [],
@@ -540,7 +544,7 @@
       "login": "dependabot[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/29110?v=4",
       "profileUrl": "https://github.com/apps/dependabot",
-      "contributions": 3563
+      "contributions": 3564
     },
     {
       "login": "mistercrunch",
@@ -552,7 +556,7 @@
       "login": "rusackas",
       "avatarUrl": "https://avatars.githubusercontent.com/u/812905?v=4",
       "profileUrl": "https://github.com/rusackas",
-      "contributions": 1786
+      "contributions": 1787
     },
     {
       "login": "villebro",
@@ -612,7 +616,7 @@
       "login": "aminghadersohi",
       "avatarUrl": "https://avatars.githubusercontent.com/u/5183956?v=4",
       "profileUrl": "https://github.com/aminghadersohi",
-      "contributions": 451
+      "contributions": 453
     },
     {
       "login": "ktmud",

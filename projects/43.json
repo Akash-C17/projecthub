@@ -9,23 +9,23 @@
   "githubRepo": "invoiceninja/invoiceninja",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-31T23:12:46.795Z",
+  "syncedAt": "2027-01-01T05:37:53.748Z",
   "stats": {
     "description": "A source-available invoice, quote, project and time-tracking app built with Laravel",
     "language": "PHP",
-    "stars": 10837,
+    "stars": 10840,
     "forks": 2900,
-    "openIssuesAndPrs": 252,
-    "openIssuesSampled": 8,
-    "openPrsSampled": 30,
+    "openIssuesAndPrs": 250,
+    "openIssuesSampled": 10,
+    "openPrsSampled": 28,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 1,
     "contributorsCount": 15,
     "license": "NOASSERTION",
     "defaultBranch": "v5-stable",
     "archived": false,
-    "pushedAt": "2026-12-31T07:20:38Z",
-    "updatedAt": "2026-12-31T16:38:16Z"
+    "pushedAt": "2027-01-01T03:24:27Z",
+    "updatedAt": "2027-01-01T03:56:27Z"
   },
   "issues": [
     {
@@ -133,6 +133,32 @@
       "comments": 1,
       "createdAt": "2026-06-12T00:45:13Z",
       "updatedAt": "2026-12-08T12:17:02Z"
+    },
+    {
+      "number": 2140,
+      "title": "[Feature Request] Default Expense Category for Vendor",
+      "url": "https://github.com/invoiceninja/invoiceninja/issues/2140",
+      "author": "selabie68",
+      "labels": [
+        "feature request"
+      ],
+      "assignees": [],
+      "comments": 3,
+      "createdAt": "2018-06-02T23:54:01Z",
+      "updatedAt": "2026-12-08T12:16:50Z"
+    },
+    {
+      "number": 13557,
+      "title": "Quote reminder next_send_date adds timezone offset twice (UpdateReminder)",
+      "url": "https://github.com/invoiceninja/invoiceninja/issues/13557",
+      "author": "SgnDvn90",
+      "labels": [
+        "bug"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-04T20:58:11Z",
+      "updatedAt": "2026-12-08T00:21:27Z"
     }
   ],
   "pullRequests": [
@@ -402,34 +428,6 @@
       "assignees": [],
       "createdAt": "2026-12-04T04:15:59Z",
       "updatedAt": "2026-12-28T00:46:58Z"
-    },
-    {
-      "number": 13627,
-      "title": "Bump hono from 4.13.23 to 4.13.28 in /tools/mcp",
-      "url": "https://github.com/invoiceninja/invoiceninja/pull/13627",
-      "author": "dependabot[bot]",
-      "draft": false,
-      "labels": [
-        "dependencies",
-        "javascript"
-      ],
-      "assignees": [],
-      "createdAt": "2026-12-23T03:49:57Z",
-      "updatedAt": "2026-12-29T03:21:15Z"
-    },
-    {
-      "number": 13656,
-      "title": "Bump axios from 0.35.0 to 0.36.0",
-      "url": "https://github.com/invoiceninja/invoiceninja/pull/13656",
-      "author": "dependabot[bot]",
-      "draft": false,
-      "labels": [
-        "dependencies",
-        "javascript"
-      ],
-      "assignees": [],
-      "createdAt": "2026-12-29T03:21:16Z",
-      "updatedAt": "2026-12-29T03:21:23Z"
     },
     {
       "number": 13531,

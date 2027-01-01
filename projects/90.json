@@ -9,14 +9,14 @@
   "githubRepo": "lichess-org/lila",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-31T23:12:51.401Z",
+  "syncedAt": "2027-01-01T05:37:58.651Z",
   "stats": {
     "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
     "language": "Scala",
-    "stars": 19247,
-    "forks": 2896,
-    "openIssuesAndPrs": 1327,
-    "openIssuesSampled": 16,
+    "stars": 19250,
+    "forks": 2894,
+    "openIssuesAndPrs": 1329,
+    "openIssuesSampled": 15,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -25,9 +25,20 @@
     "defaultBranch": "master",
     "archived": false,
     "pushedAt": "2026-12-31T16:55:56Z",
-    "updatedAt": "2026-12-31T18:24:01Z"
+    "updatedAt": "2027-01-01T05:14:14Z"
   },
   "issues": [
+    {
+      "number": 22990,
+      "title": "Swiss ended before the last game was completed",
+      "url": "https://github.com/lichess-org/lila/issues/22990",
+      "author": "theslothbear",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2027-01-01T00:39:57Z",
+      "updatedAt": "2027-01-01T00:39:57Z"
+    },
     {
       "number": 22988,
       "title": "New piece set proposal: ZugCheck",
@@ -186,28 +197,6 @@
       "comments": 0,
       "createdAt": "2026-12-30T15:14:23Z",
       "updatedAt": "2026-12-30T15:14:23Z"
-    },
-    {
-      "number": 20338,
-      "title": "Feature Request: Puzzle reset button",
-      "url": "https://github.com/lichess-org/lila/issues/20338",
-      "author": "cakiki",
-      "labels": [],
-      "assignees": [],
-      "comments": 3,
-      "createdAt": "2026-04-27T11:40:40Z",
-      "updatedAt": "2026-12-29T22:40:01Z"
-    },
-    {
-      "number": 22950,
-      "title": "Unable to get paired after threefold repetition draw in the Winter Marathon",
-      "url": "https://github.com/lichess-org/lila/issues/22950",
-      "author": "Mizer0",
-      "labels": [],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-28T18:52:01Z",
-      "updatedAt": "2026-12-29T15:07:19Z"
     }
   ],
   "pullRequests": [

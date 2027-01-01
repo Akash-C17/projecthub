@@ -1,10 +1,10 @@
 {
-  "syncedAt": "2026-12-31T23:12:53.842Z",
+  "syncedAt": "2027-01-01T05:38:01.325Z",
   "totalProjects": 99,
   "syncedOk": 48,
   "failed": 51,
-  "totalOpenIssues": 570,
-  "totalOpenPrs": 817,
+  "totalOpenIssues": 557,
+  "totalOpenPrs": 818,
   "totalGoodFirstIssues": 0,
   "uniqueAssignedCoders": 43,
   "uniqueContributors": 377

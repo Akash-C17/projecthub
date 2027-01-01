@@ -9,7 +9,7 @@
   "githubRepo": "hoppscotch/hoppscotch",
   "status": "ok",
   "error": null,
-  "syncedAt": "2026-12-31T23:12:49.007Z",
+  "syncedAt": "2027-01-01T05:37:56.100Z",
   "stats": {
     "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
     "language": "TypeScript",
@@ -25,7 +25,7 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-30T16:53:10Z",
-    "updatedAt": "2026-12-31T21:26:26Z"
+    "updatedAt": "2027-01-01T01:20:18Z"
   },
   "issues": [
     {
