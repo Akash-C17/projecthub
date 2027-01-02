@@ -1,0 +1,5 @@
+{
+  "owner": "nkumarnaveen2005-blip",
+  "summary": "VisionLens AI: Browser & API computer vision studio with TensorFlow.js MobileNet inference, deterministic CV feature extraction fallback, Sobel edge maps, RGB histograms, webcam capture, and SQLite history.",
+  "stack": ["FastAPI", "TensorFlow.js", "Pillow", "HTML5 Canvas", "SQLite", "Pytest"]
+}
