@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VisionLens AI — Browser &amp; API Image Recognition Studio</title>
+  <link rel="stylesheet" href="static/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-studio">Skip to Vision Studio</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">👁️</div>
+        <div>
+          <span class="brand-title">VisionLens AI</span>
+          <span class="brand-sub">Computer Vision &amp; TensorFlow.js Studio</span>
+        </div>
+      </div>
+
+      <div class="toolbar-actions">
+        <span id="api-badge" class="pill-badge">Checking Backend...</span>
+        <button id="tfjs-btn" class="btn btn-secondary" type="button">Load TF.js MobileNet</button>
+        <button id="webcam-btn" class="btn btn-secondary" type="button">Start Webcam</button>
+        <button id="export-btn" class="btn btn-primary" type="button">Export JSON</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-studio" class="studio-layout">
+    <!-- Left Column: Input & Canvas Viewport -->
+    <section class="panel viewport-panel" aria-label="Image input and inspection canvas">
+      <div class="panel-head">
+        <h2>Inspection Viewport</h2>
+        <div class="view-modes" role="tablist" aria-label="Canvas filter mode">
+          <button class="mode-tab active" type="button" data-view="original">Original</button>
+          <button class="mode-tab" type="button" data-view="sobel">Sobel Edges</button>
+          <button class="mode-tab" type="button" data-view="luminance">Luminance</button>
+          <button id="grid-toggle" class="mode-tab" type="button" aria-pressed="false">Grid</button>
+        </div>
+      </div>
+
+      <div id="dropzone" class="dropzone" tabindex="0" role="region" aria-label="Image upload dropzone">
+        <canvas id="preview-canvas" width="640" height="400"></canvas>
+        <video id="webcam-video" class="hidden" autoplay playsinline muted></video>
+        <div id="webcam-controls" class="webcam-controls hidden">
+          <button id="capture-btn" class="btn btn-primary" type="button">Capture &amp; Classify</button>
+          <button id="stop-webcam-btn" class="btn btn-secondary" type="button">Stop Camera</button>
+        </div>
+      </div>
+
+      <div class="upload-bar">
+        <label class="btn btn-primary" for="file-input">Upload Image</label>
+        <input id="file-input" type="file" accept="image/*" class="hidden" />
+        <span class="muted">Drag &amp; drop PNG/JPG/WebP or pick a built-in scene:</span>
+      </div>
+
+      <div id="sample-strip" class="sample-strip" aria-label="Built-in sample scenes"></div>
+    </section>
+
+    <!-- Right Column: Predictions, Metrics & Histogram -->
+    <aside class="sidebar-stack">
+      <section class="panel" aria-live="polite">
+        <div class="panel-head">
+          <h2>Classification Results</h2>
+          <span id="inference-meta" class="muted">Ready</span>
+        </div>
+        <div id="predictions-list" class="predictions-list"></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Telemetry &amp; Color Space</h2>
+          <span id="dim-label" class="muted">--</span>
+        </div>
+        <div id="metrics-grid" class="metrics-grid"></div>
+        <h3 class="subhead">Dominant Palette (click to copy)</h3>
+        <div id="palette-row" class="palette-row"></div>
+        <h3 class="subhead">16-Bin RGB Histogram</h3>
+        <canvas id="histogram-canvas" width="360" height="110"></canvas>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Classification History</h2>
+          <button id="clear-history-btn" class="btn btn-ghost btn-xs" type="button">Clear</button>
+        </div>
+        <div id="history-list" class="history-list"></div>
+      </section>
+    </aside>
+  </main>
+
+  <div id="toast-host" class="toast-host" aria-live="polite"></div>
+
+  <script type="module" src="static/js/app.js"></script>
+</body>
+</html>

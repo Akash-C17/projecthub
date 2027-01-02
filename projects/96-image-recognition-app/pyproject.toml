@@ -1,0 +1,23 @@
+[project]
+name = "visionlens-image-recognition"
+version = "1.0.0"
+description = "Browser and FastAPI computer vision studio with TensorFlow.js MobileNet, Sobel edge inspection, RGB histograms, and SQLite classification history."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "pydantic>=2.9.0",
+    "pillow>=11.0.0",
+    "python-multipart>=0.0.12",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+    "httpx>=0.27.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
