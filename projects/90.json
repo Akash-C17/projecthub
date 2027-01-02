@@ -9,14 +9,14 @@
   "githubRepo": "lichess-org/lila",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-02T05:00:48.644Z",
+  "syncedAt": "2027-01-02T13:07:21.979Z",
   "stats": {
     "description": "♞ lichess.org: the forever free, adless and open source chess server ♞",
     "language": "Scala",
-    "stars": 19253,
-    "forks": 2894,
-    "openIssuesAndPrs": 1316,
-    "openIssuesSampled": 20,
+    "stars": 19255,
+    "forks": 2895,
+    "openIssuesAndPrs": 1318,
+    "openIssuesSampled": 18,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -24,10 +24,43 @@
     "license": "AGPL-3.0",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2027-01-01T11:46:44Z",
-    "updatedAt": "2027-01-02T04:11:01Z"
+    "pushedAt": "2027-01-02T09:20:09Z",
+    "updatedAt": "2027-01-02T06:38:03Z"
   },
   "issues": [
+    {
+      "number": 23005,
+      "title": "All caps bug",
+      "url": "https://github.com/lichess-org/lila/issues/23005",
+      "author": "ApsoTime",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2027-01-02T10:25:57Z",
+      "updatedAt": "2027-01-02T10:25:57Z"
+    },
+    {
+      "number": 21696,
+      "title": "Feature request: Multilingual AI-generated game analysis (open to help build)",
+      "url": "https://github.com/lichess-org/lila/issues/21696",
+      "author": "brolydas",
+      "labels": [],
+      "assignees": [],
+      "comments": 6,
+      "createdAt": "2026-09-16T04:08:08Z",
+      "updatedAt": "2027-01-02T09:40:00Z"
+    },
+    {
+      "number": 23004,
+      "title": "Activity feed widget displays wrong daily rating delta by mixing live ratings with frozen tournament snapshot ratings",
+      "url": "https://github.com/lichess-org/lila/issues/23004",
+      "author": "nesstyx",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2027-01-02T07:14:31Z",
+      "updatedAt": "2027-01-02T07:14:31Z"
+    },
     {
       "number": 22904,
       "title": "Recalculate Arena tournament scores when cheaters are banned after the tournament ends",
@@ -38,17 +71,6 @@
       "comments": 1,
       "createdAt": "2026-12-23T14:07:09Z",
       "updatedAt": "2027-01-01T18:58:51Z"
-    },
-    {
-      "number": 15365,
-      "title": "Proposal for default piece set",
-      "url": "https://github.com/lichess-org/lila/issues/15365",
-      "author": "Sadsnake1",
-      "labels": [],
-      "assignees": [],
-      "comments": 9,
-      "createdAt": "2024-05-24T11:43:17Z",
-      "updatedAt": "2027-01-01T17:14:09Z"
     },
     {
       "number": 22990,
@@ -208,50 +230,6 @@
       "comments": 3,
       "createdAt": "2026-04-27T11:40:40Z",
       "updatedAt": "2026-12-29T22:40:01Z"
-    },
-    {
-      "number": 22950,
-      "title": "Unable to get paired after threefold repetition draw in the Winter Marathon",
-      "url": "https://github.com/lichess-org/lila/issues/22950",
-      "author": "Mizer0",
-      "labels": [],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-28T18:52:01Z",
-      "updatedAt": "2026-12-29T15:07:19Z"
-    },
-    {
-      "number": 22959,
-      "title": "Broadcast database ratings",
-      "url": "https://github.com/lichess-org/lila/issues/22959",
-      "author": "Sarconic123",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-29T08:31:02Z",
-      "updatedAt": "2026-12-29T08:36:14Z"
-    },
-    {
-      "number": 22941,
-      "title": "Game did not let me make any legal moves, treated them as premoves.",
-      "url": "https://github.com/lichess-org/lila/issues/22941",
-      "author": "Matt-Hoy",
-      "labels": [],
-      "assignees": [],
-      "comments": 2,
-      "createdAt": "2026-12-27T22:53:20Z",
-      "updatedAt": "2026-12-28T07:55:55Z"
-    },
-    {
-      "number": 22945,
-      "title": "Add retry only the ones you missed option to Learn from Your Mistakes tool",
-      "url": "https://github.com/lichess-org/lila/issues/22945",
-      "author": "NicholasOssine",
-      "labels": [],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-28T03:59:27Z",
-      "updatedAt": "2026-12-28T03:59:27Z"
     }
   ],
   "pullRequests": [
@@ -565,19 +543,6 @@
       "updatedAt": "2026-12-20T16:34:45Z"
     },
     {
-      "number": 22875,
-      "title": "round, puzzle, analysis: game controller support (Gamepad API)",
-      "url": "https://github.com/lichess-org/lila/pull/22875",
-      "author": "Kinglord1090",
-      "draft": true,
-      "labels": [
-        "AI"
-      ],
-      "assignees": [],
-      "createdAt": "2026-12-20T01:11:55Z",
-      "updatedAt": "2026-12-20T20:19:07Z"
-    },
-    {
       "number": 22885,
       "title": "Clearly distinguish closed accounts from missing users",
       "url": "https://github.com/lichess-org/lila/pull/22885",
@@ -598,6 +563,17 @@
       "assignees": [],
       "createdAt": "2026-11-14T12:00:22Z",
       "updatedAt": "2026-12-22T10:08:17Z"
+    },
+    {
+      "number": 20261,
+      "title": "Add a mode to practice lines.",
+      "url": "https://github.com/lichess-org/lila/pull/20261",
+      "author": "johndoknjas",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-04-16T06:47:23Z",
+      "updatedAt": "2026-12-22T22:52:43Z"
     }
   ],
   "assignedCoders": [],
@@ -606,7 +582,7 @@
       "login": "ornicar",
       "avatarUrl": "https://avatars.githubusercontent.com/u/140370?v=4",
       "profileUrl": "https://github.com/ornicar",
-      "contributions": 62250
+      "contributions": 62254
     },
     {
       "login": "niklasf",

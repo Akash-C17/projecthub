@@ -9,13 +9,13 @@
   "githubRepo": "apache/superset",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-02T05:00:46.058Z",
+  "syncedAt": "2027-01-02T13:07:19.786Z",
   "stats": {
     "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
     "language": "Python",
-    "stars": 76161,
-    "forks": 18784,
-    "openIssuesAndPrs": 434,
+    "stars": 76165,
+    "forks": 18786,
+    "openIssuesAndPrs": 441,
     "openIssuesSampled": 2,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
@@ -24,33 +24,33 @@
     "license": "Apache-2.0",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2027-01-02T03:50:24Z",
-    "updatedAt": "2027-01-01T23:11:14Z"
+    "pushedAt": "2027-01-02T12:31:53Z",
+    "updatedAt": "2027-01-02T12:48:46Z"
   },
   "issues": [
     {
-      "number": 49125,
-      "title": "[Bug] Histogram chart fails entirely when the column contains an infinite value",
-      "url": "https://github.com/apache/superset/issues/49125",
+      "number": 49143,
+      "title": "[Bug] Time comparison difference/percentage wraps for unsigned metrics that decline",
+      "url": "https://github.com/apache/superset/issues/49143",
       "author": "Naman-Katiyar",
       "labels": [
         "#bug"
       ],
       "assignees": [],
-      "comments": 1,
-      "createdAt": "2027-01-02T04:33:32Z",
-      "updatedAt": "2027-01-02T04:52:23Z"
+      "comments": 0,
+      "createdAt": "2027-01-02T09:11:16Z",
+      "updatedAt": "2027-01-02T09:11:16Z"
     },
     {
-      "number": 48957,
-      "title": "Turning off multi-catalog while changing the connection's database moves every dataset to the new database",
-      "url": "https://github.com/apache/superset/issues/48957",
-      "author": "Ujjwaljain16",
+      "number": 49139,
+      "title": "[bug] Resample with fill_time_range is skipped when the query returns zero rows",
+      "url": "https://github.com/apache/superset/issues/49139",
+      "author": "Tanuj-Rana",
       "labels": [],
       "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-29T16:31:07Z",
-      "updatedAt": "2027-01-02T04:29:19Z"
+      "comments": 0,
+      "createdAt": "2027-01-02T08:18:54Z",
+      "updatedAt": "2027-01-02T08:18:54Z"
     }
   ],
   "pullRequests": [
@@ -555,7 +555,7 @@
       "login": "dependabot[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/29110?v=4",
       "profileUrl": "https://github.com/apps/dependabot",
-      "contributions": 3569
+      "contributions": 3570
     },
     {
       "login": "mistercrunch",

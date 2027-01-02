@@ -9,35 +9,41 @@
   "githubRepo": "Requarks/wiki",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-02T05:00:41.172Z",
+  "syncedAt": "2027-01-02T13:07:15.395Z",
   "stats": {
     "description": "Wiki.js | Next Generation Open Source Wiki",
     "language": "TypeScript",
-    "stars": 29585,
-    "forks": 3383,
+    "stars": 29589,
+    "forks": 3382,
     "openIssuesAndPrs": 2,
     "openIssuesSampled": 2,
     "openPrsSampled": 0,
     "goodFirstIssueCount": 0,
-    "assignedCodersCount": 0,
+    "assignedCodersCount": 1,
     "contributorsCount": 15,
     "license": "AGPL-3.0",
     "defaultBranch": "scarlett",
     "archived": false,
     "pushedAt": "2027-01-02T02:12:18Z",
-    "updatedAt": "2027-01-02T02:58:30Z"
+    "updatedAt": "2027-01-02T12:24:16Z"
   },
   "issues": [
     {
-      "number": 8443,
+      "number": 8444,
       "title": "Pages.movePage leaves stale authorId in tree.meta (triggers treeEntryStale warning)",
-      "url": "https://github.com/requarks/wiki/issues/8443",
+      "url": "https://github.com/requarks/wiki/issues/8444",
       "author": "ZYar-er",
       "labels": [],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2027-01-01T18:09:12Z",
-      "updatedAt": "2027-01-01T20:21:03Z"
+      "assignees": [
+        {
+          "login": "NGPixel",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/15522395?v=4",
+          "profileUrl": "https://github.com/NGPixel"
+        }
+      ],
+      "comments": 0,
+      "createdAt": "2027-01-02T08:08:21Z",
+      "updatedAt": "2027-01-02T08:10:53Z"
     },
     {
       "number": 8292,
@@ -52,7 +58,13 @@
     }
   ],
   "pullRequests": [],
-  "assignedCoders": [],
+  "assignedCoders": [
+    {
+      "login": "NGPixel",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/15522395?v=4",
+      "profileUrl": "https://github.com/NGPixel"
+    }
+  ],
   "contributors": [
     {
       "login": "NGPixel",

@@ -9,11 +9,11 @@
   "githubRepo": "NicolasHug/Surprise",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-02T05:00:49.761Z",
+  "syncedAt": "2027-01-02T13:07:22.876Z",
   "stats": {
     "description": "A Python scikit for building and analyzing recommender systems",
     "language": "Python",
-    "stars": 6823,
+    "stars": 6822,
     "forks": 1054,
     "openIssuesAndPrs": 86,
     "openIssuesSampled": 22,
@@ -25,7 +25,7 @@
     "defaultBranch": "master",
     "archived": false,
     "pushedAt": "2026-05-30T17:11:41Z",
-    "updatedAt": "2026-12-31T05:09:42Z"
+    "updatedAt": "2027-01-02T09:44:04Z"
   },
   "issues": [
     {

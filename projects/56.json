@@ -9,7 +9,7 @@
   "githubRepo": "botpress/botpress",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-02T05:00:45.157Z",
+  "syncedAt": "2027-01-02T13:07:18.989Z",
   "stats": {
     "description": "Botpress is the AI agent platform for customer support. This repo holds the integrations, SDK, CLI and plugins.",
     "language": "TypeScript",
@@ -24,7 +24,7 @@
     "license": "MIT",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2026-12-29T22:45:51Z",
+    "pushedAt": "2027-01-02T10:17:16Z",
     "updatedAt": "2027-01-01T21:50:08Z"
   },
   "issues": [
@@ -484,20 +484,6 @@
       "updatedAt": "2026-12-29T21:55:02Z"
     },
     {
-      "number": 15609,
-      "title": "chore(deps-dev): bump glob from 9.3.5 to 14.0.6",
-      "url": "https://github.com/botpress/botpress/pull/15609",
-      "author": "dependabot[bot]",
-      "draft": false,
-      "labels": [
-        "dependencies",
-        "javascript"
-      ],
-      "assignees": [],
-      "createdAt": "2026-12-28T22:13:16Z",
-      "updatedAt": "2026-12-29T21:55:42Z"
-    },
-    {
       "number": 15602,
       "title": "chore(deps): bump ajv from 8.20.0 to 8.21.0",
       "url": "https://github.com/botpress/botpress/pull/15602",
@@ -532,6 +518,20 @@
       "assignees": [],
       "createdAt": "2026-12-29T22:47:44Z",
       "updatedAt": "2026-12-29T22:47:44Z"
+    },
+    {
+      "number": 15614,
+      "title": "chore(deps-dev): bump glob from 9.3.5 to 15.0.14",
+      "url": "https://github.com/botpress/botpress/pull/15614",
+      "author": "dependabot[bot]",
+      "draft": false,
+      "labels": [
+        "dependencies",
+        "javascript"
+      ],
+      "assignees": [],
+      "createdAt": "2027-01-02T10:17:12Z",
+      "updatedAt": "2027-01-02T10:17:16Z"
     }
   ],
   "assignedCoders": [

@@ -9,11 +9,11 @@
   "githubRepo": "muhammederdem/mini-player",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-02T05:00:47.131Z",
+  "syncedAt": "2027-01-02T13:07:20.695Z",
   "stats": {
     "description": null,
     "language": "HTML",
-    "stars": 955,
+    "stars": 954,
     "forks": 290,
     "openIssuesAndPrs": 12,
     "openIssuesSampled": 10,
@@ -25,7 +25,7 @@
     "defaultBranch": "master",
     "archived": false,
     "pushedAt": "2024-03-11T03:34:10Z",
-    "updatedAt": "2026-12-18T07:00:57Z"
+    "updatedAt": "2027-01-02T10:10:18Z"
   },
   "issues": [
     {

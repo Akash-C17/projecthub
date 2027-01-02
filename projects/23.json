@@ -9,15 +9,15 @@
   "githubRepo": "uber/kepler.gl",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-02T05:00:41.422Z",
+  "syncedAt": "2027-01-02T13:07:15.745Z",
   "stats": {
     "description": "Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets.",
     "language": "TypeScript",
-    "stars": 12184,
-    "forks": 1974,
-    "openIssuesAndPrs": 224,
-    "openIssuesSampled": 14,
-    "openPrsSampled": 21,
+    "stars": 12185,
+    "forks": 1975,
+    "openIssuesAndPrs": 225,
+    "openIssuesSampled": 13,
+    "openPrsSampled": 22,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 3,
     "contributorsCount": 15,
@@ -25,7 +25,7 @@
     "defaultBranch": "master",
     "archived": false,
     "pushedAt": "2027-01-01T21:29:12Z",
-    "updatedAt": "2027-01-01T15:54:26Z"
+    "updatedAt": "2027-01-02T11:40:14Z"
   },
   "issues": [
     {
@@ -227,20 +227,6 @@
       "comments": 0,
       "createdAt": "2019-02-28T01:40:08Z",
       "updatedAt": "2026-12-30T03:18:12Z"
-    },
-    {
-      "number": 383,
-      "title": "Share directly to social media",
-      "url": "https://github.com/keplergl/kepler.gl/issues/383",
-      "author": "heshan0131",
-      "labels": [
-        "roadmap item",
-        "rfc"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2019-02-28T01:39:54Z",
-      "updatedAt": "2026-12-30T03:18:09Z"
     }
   ],
   "pullRequests": [
@@ -593,6 +579,17 @@
       "assignees": [],
       "createdAt": "2027-01-01T21:29:13Z",
       "updatedAt": "2027-01-01T21:29:13Z"
+    },
+    {
+      "number": 5198,
+      "title": "fix(processors): preserve S2 tokens when importing CSV files",
+      "url": "https://github.com/keplergl/kepler.gl/pull/5198",
+      "author": "kami-io",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2027-01-02T08:27:15Z",
+      "updatedAt": "2027-01-02T08:27:15Z"
     }
   ],
   "assignedCoders": [

@@ -9,212 +9,183 @@
   "githubRepo": "iptv-org/iptv",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-02T05:00:48.593Z",
+  "syncedAt": "2027-01-02T13:07:21.921Z",
   "stats": {
     "description": "Collection of publicly available IPTV channels from all over the world",
     "language": "TypeScript",
-    "stars": 148521,
-    "forks": 8871,
-    "openIssuesAndPrs": 17,
-    "openIssuesSampled": 14,
-    "openPrsSampled": 2,
+    "stars": 148563,
+    "forks": 8872,
+    "openIssuesAndPrs": 15,
+    "openIssuesSampled": 10,
+    "openPrsSampled": 4,
     "goodFirstIssueCount": 0,
-    "assignedCodersCount": 0,
+    "assignedCodersCount": 1,
     "contributorsCount": 15,
     "license": "Unlicense",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2027-01-02T00:21:57Z",
-    "updatedAt": "2027-01-02T04:49:01Z"
+    "pushedAt": "2027-01-02T12:12:45Z",
+    "updatedAt": "2027-01-02T12:54:33Z"
   },
   "issues": [
     {
-      "number": 64637,
-      "title": "Add: TVB News",
-      "url": "https://github.com/iptv-org/iptv/issues/64637",
-      "author": "yuanzhe30",
+      "number": 64705,
+      "title": "Add: RTV (Indonesia) SD",
+      "url": "https://github.com/iptv-org/iptv/issues/64705",
+      "author": "tatsugakira-dev",
+      "labels": [
+        "streams:add",
+        "check:failed"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2027-01-02T12:56:13Z",
+      "updatedAt": "2027-01-02T13:06:06Z"
+    },
+    {
+      "number": 64706,
+      "title": "I have read Contributing Guide",
+      "url": "https://github.com/iptv-org/iptv/issues/64706",
+      "author": "tatsugakira-dev",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2027-01-02T13:05:42Z",
+      "updatedAt": "2027-01-02T13:05:42Z"
+    },
+    {
+      "number": 64700,
+      "title": "Add: Phoenix Info News",
+      "url": "https://github.com/iptv-org/iptv/issues/64700",
+      "author": "sanadeihu",
       "labels": [
         "streams:add",
         "check:passed"
       ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2027-01-02T02:29:58Z",
-      "updatedAt": "2027-01-02T02:35:03Z"
+      "assignees": [
+        {
+          "login": "ChoPsyer",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/150528754?v=4",
+          "profileUrl": "https://github.com/ChoPsyer"
+        }
+      ],
+      "comments": 2,
+      "createdAt": "2027-01-02T12:04:19Z",
+      "updatedAt": "2027-01-02T12:36:52Z"
     },
     {
-      "number": 64636,
-      "title": "Add: Phoenix TV Hong Kong Channel",
-      "url": "https://github.com/iptv-org/iptv/issues/64636",
-      "author": "yuanzhe30",
+      "number": 64703,
+      "title": "Add: Qazaqstan International SD",
+      "url": "https://github.com/iptv-org/iptv/issues/64703",
+      "author": "LPhilip1999",
       "labels": [
         "streams:add",
         "check:passed"
       ],
       "assignees": [],
       "comments": 0,
-      "createdAt": "2027-01-02T02:29:14Z",
-      "updatedAt": "2027-01-02T02:29:36Z"
+      "createdAt": "2027-01-02T12:33:41Z",
+      "updatedAt": "2027-01-02T12:34:04Z"
     },
     {
-      "number": 64635,
-      "title": "Add: TVB Paerl",
-      "url": "https://github.com/iptv-org/iptv/issues/64635",
-      "author": "yuanzhe30",
+      "number": 64702,
+      "title": "Add: TLC DE",
+      "url": "https://github.com/iptv-org/iptv/issues/64702",
+      "author": "sanadeihu",
       "labels": [
         "streams:add",
         "check:passed"
       ],
-      "assignees": [],
+      "assignees": [
+        {
+          "login": "ChoPsyer",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/150528754?v=4",
+          "profileUrl": "https://github.com/ChoPsyer"
+        }
+      ],
       "comments": 0,
-      "createdAt": "2027-01-02T02:28:05Z",
-      "updatedAt": "2027-01-02T02:28:27Z"
+      "createdAt": "2027-01-02T12:08:18Z",
+      "updatedAt": "2027-01-02T12:08:42Z"
     },
     {
-      "number": 64634,
-      "title": "Add: TVB Plus",
-      "url": "https://github.com/iptv-org/iptv/issues/64634",
-      "author": "yuanzhe30",
+      "number": 64701,
+      "title": "Add: Discovery DE",
+      "url": "https://github.com/iptv-org/iptv/issues/64701",
+      "author": "sanadeihu",
       "labels": [
         "streams:add",
         "check:passed"
       ],
-      "assignees": [],
+      "assignees": [
+        {
+          "login": "ChoPsyer",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/150528754?v=4",
+          "profileUrl": "https://github.com/ChoPsyer"
+        }
+      ],
       "comments": 0,
-      "createdAt": "2027-01-02T02:26:00Z",
-      "updatedAt": "2027-01-02T02:26:22Z"
+      "createdAt": "2027-01-02T12:07:03Z",
+      "updatedAt": "2027-01-02T12:08:41Z"
     },
     {
-      "number": 64633,
-      "title": "Add: ViuTV6",
-      "url": "https://github.com/iptv-org/iptv/issues/64633",
-      "author": "yuanzhe30",
+      "number": 64699,
+      "title": "Add: Kapamilya",
+      "url": "https://github.com/iptv-org/iptv/issues/64699",
+      "author": "sanadeihu",
       "labels": [
         "streams:add",
         "check:passed"
       ],
-      "assignees": [],
+      "assignees": [
+        {
+          "login": "ChoPsyer",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/150528754?v=4",
+          "profileUrl": "https://github.com/ChoPsyer"
+        }
+      ],
       "comments": 0,
-      "createdAt": "2027-01-02T02:22:41Z",
-      "updatedAt": "2027-01-02T02:23:07Z"
+      "createdAt": "2027-01-02T12:02:03Z",
+      "updatedAt": "2027-01-02T12:08:40Z"
     },
     {
-      "number": 64632,
-      "title": "Add: ViuTV",
-      "url": "https://github.com/iptv-org/iptv/issues/64632",
-      "author": "yuanzhe30",
+      "number": 64698,
+      "title": "Add: A2Z",
+      "url": "https://github.com/iptv-org/iptv/issues/64698",
+      "author": "sanadeihu",
       "labels": [
         "streams:add",
         "check:passed"
       ],
-      "assignees": [],
+      "assignees": [
+        {
+          "login": "ChoPsyer",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/150528754?v=4",
+          "profileUrl": "https://github.com/ChoPsyer"
+        }
+      ],
       "comments": 0,
-      "createdAt": "2027-01-02T02:22:22Z",
-      "updatedAt": "2027-01-02T02:22:52Z"
+      "createdAt": "2027-01-02T12:00:51Z",
+      "updatedAt": "2027-01-02T12:08:39Z"
     },
     {
-      "number": 64631,
-      "title": "Add: TVB jAde",
-      "url": "https://github.com/iptv-org/iptv/issues/64631",
-      "author": "yuanzhe30",
+      "number": 64697,
+      "title": "Add: Hallypop",
+      "url": "https://github.com/iptv-org/iptv/issues/64697",
+      "author": "sanadeihu",
       "labels": [
         "streams:add",
         "check:passed"
       ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2027-01-02T02:21:30Z",
-      "updatedAt": "2027-01-02T02:21:56Z"
-    },
-    {
-      "number": 64630,
-      "title": "Add: Disney XD (United States) East",
-      "url": "https://github.com/iptv-org/iptv/issues/64630",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
+      "assignees": [
+        {
+          "login": "ChoPsyer",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/150528754?v=4",
+          "profileUrl": "https://github.com/ChoPsyer"
+        }
       ],
-      "assignees": [],
       "comments": 0,
-      "createdAt": "2027-01-02T00:14:05Z",
-      "updatedAt": "2027-01-02T00:58:21Z"
-    },
-    {
-      "number": 64629,
-      "title": "Add: Nick Jr. (United States) East",
-      "url": "https://github.com/iptv-org/iptv/issues/64629",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2027-01-02T00:05:20Z",
-      "updatedAt": "2027-01-02T00:58:10Z"
-    },
-    {
-      "number": 64628,
-      "title": "Add: BabyFirst US",
-      "url": "https://github.com/iptv-org/iptv/issues/64628",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2027-01-02T00:02:08Z",
-      "updatedAt": "2027-01-02T00:57:59Z"
-    },
-    {
-      "number": 64625,
-      "title": "Add: Nickelodeon (United States) East",
-      "url": "https://github.com/iptv-org/iptv/issues/64625",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2027-01-01T23:58:43Z",
-      "updatedAt": "2027-01-02T00:57:47Z"
-    },
-    {
-      "number": 64624,
-      "title": "Add: Boomerang (United States) SD",
-      "url": "https://github.com/iptv-org/iptv/issues/64624",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2027-01-01T23:51:21Z",
-      "updatedAt": "2027-01-02T00:57:37Z"
-    },
-    {
-      "number": 64623,
-      "title": "Add: Disney Channel (United States) East",
-      "url": "https://github.com/iptv-org/iptv/issues/64623",
-      "author": "RoqueDJ",
-      "labels": [
-        "approved",
-        "streams:add",
-        "check:passed"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2027-01-01T23:49:47Z",
-      "updatedAt": "2027-01-02T00:57:26Z"
+      "createdAt": "2027-01-02T11:58:36Z",
+      "updatedAt": "2027-01-02T12:08:39Z"
     },
     {
       "number": 64622,
@@ -227,22 +198,22 @@
         "check:passed"
       ],
       "assignees": [],
-      "comments": 1,
+      "comments": 2,
       "createdAt": "2027-01-01T23:46:18Z",
-      "updatedAt": "2027-01-02T00:56:19Z"
+      "updatedAt": "2027-01-02T10:47:32Z"
     }
   ],
   "pullRequests": [
     {
-      "number": 64548,
-      "title": "Update sa.m3u",
-      "url": "https://github.com/iptv-org/iptv/pull/64548",
-      "author": "CasperMcFadden95",
+      "number": 64640,
+      "title": "Update vn.m3u",
+      "url": "https://github.com/iptv-org/iptv/pull/64640",
+      "author": "toanmr175",
       "draft": false,
       "labels": [],
       "assignees": [],
-      "createdAt": "2027-01-01T14:40:34Z",
-      "updatedAt": "2027-01-01T14:40:34Z"
+      "createdAt": "2027-01-02T06:40:58Z",
+      "updatedAt": "2027-01-02T08:22:35Z"
     },
     {
       "number": 64614,
@@ -253,10 +224,38 @@
       "labels": [],
       "assignees": [],
       "createdAt": "2027-01-01T21:40:26Z",
-      "updatedAt": "2027-01-01T21:40:26Z"
+      "updatedAt": "2027-01-02T09:19:18Z"
+    },
+    {
+      "number": 64548,
+      "title": "Update sa.m3u",
+      "url": "https://github.com/iptv-org/iptv/pull/64548",
+      "author": "CasperMcFadden95",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2027-01-01T14:40:34Z",
+      "updatedAt": "2027-01-02T09:19:27Z"
+    },
+    {
+      "number": 64643,
+      "title": "Group cities and subdivisions once when building the countries list",
+      "url": "https://github.com/iptv-org/iptv/pull/64643",
+      "author": "gibkim",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2027-01-02T09:30:43Z",
+      "updatedAt": "2027-01-02T09:30:43Z"
     }
   ],
-  "assignedCoders": [],
+  "assignedCoders": [
+    {
+      "login": "ChoPsyer",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/150528754?v=4",
+      "profileUrl": "https://github.com/ChoPsyer"
+    }
+  ],
   "contributors": [
     {
       "login": "freearhey",
@@ -274,7 +273,7 @@
       "login": "iptv-bot[bot]",
       "avatarUrl": "https://avatars.githubusercontent.com/in/117246?v=4",
       "profileUrl": "https://github.com/apps/iptv-bot",
-      "contributions": 3788
+      "contributions": 3790
     },
     {
       "login": "Dum4G",

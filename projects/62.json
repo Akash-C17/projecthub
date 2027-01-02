@@ -9,14 +9,14 @@
   "githubRepo": "strapi/strapi",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-02T05:00:46.020Z",
+  "syncedAt": "2027-01-02T13:07:19.755Z",
   "stats": {
     "description": "🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
     "language": "TypeScript",
-    "stars": 73660,
-    "forks": 9975,
-    "openIssuesAndPrs": 538,
-    "openIssuesSampled": 7,
+    "stars": 73659,
+    "forks": 9979,
+    "openIssuesAndPrs": 536,
+    "openIssuesSampled": 8,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 2,
@@ -25,9 +25,44 @@
     "defaultBranch": "develop",
     "archived": false,
     "pushedAt": "2027-01-01T02:05:10Z",
-    "updatedAt": "2027-01-02T01:55:36Z"
+    "updatedAt": "2027-01-02T12:55:07Z"
   },
   "issues": [
+    {
+      "number": 20800,
+      "title": "[Design] Hovering a anchor/button, the cursor doesn’t become a pointer",
+      "url": "https://github.com/strapi/strapi/issues/20800",
+      "author": "MarionLemaire",
+      "labels": [
+        "issue: bug",
+        "severity: low",
+        "status: confirmed",
+        "source: core:admin",
+        "version: 5"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2024-07-16T20:10:50Z",
+      "updatedAt": "2027-01-02T11:08:31Z"
+    },
+    {
+      "number": 27911,
+      "title": "Server code requires the types-only @strapi/types package at runtime, keeping it and typedoc in every production install",
+      "url": "https://github.com/strapi/strapi/issues/27911",
+      "author": "unrevised6419",
+      "labels": [
+        "issue: bug",
+        "severity: medium",
+        "source: dependencies",
+        "status: pending reproduction",
+        "version: 5",
+        "stale"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-10-04T05:29:39Z",
+      "updatedAt": "2027-01-02T09:01:56Z"
+    },
     {
       "number": 29372,
       "title": "[MCP] Import finished Errors: 2",
@@ -39,9 +74,9 @@
         "source: core:core"
       ],
       "assignees": [],
-      "comments": 0,
+      "comments": 1,
       "createdAt": "2027-01-02T00:20:54Z",
-      "updatedAt": "2027-01-02T00:21:37Z"
+      "updatedAt": "2027-01-02T05:14:34Z"
     },
     {
       "number": 29370,
@@ -128,23 +163,6 @@
       "comments": 4,
       "createdAt": "2026-09-16T18:14:58Z",
       "updatedAt": "2027-01-01T07:36:26Z"
-    },
-    {
-      "number": 29361,
-      "title": "Data transfer keeps resending after the WebSocket closes",
-      "url": "https://github.com/strapi/strapi/issues/29361",
-      "author": "Kelpy2004",
-      "labels": [
-        "issue: bug",
-        "severity: medium",
-        "status: pending reproduction",
-        "source: core:data-transfer",
-        "version: 5"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2026-12-30T13:39:07Z",
-      "updatedAt": "2026-12-30T13:39:40Z"
     }
   ],
   "pullRequests": [

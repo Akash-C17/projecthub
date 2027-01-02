@@ -9,13 +9,13 @@
   "githubRepo": "invoiceninja/invoiceninja",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-02T05:00:43.754Z",
+  "syncedAt": "2027-01-02T13:07:17.662Z",
   "stats": {
     "description": "A source-available invoice, quote, project and time-tracking app built with Laravel",
     "language": "PHP",
-    "stars": 10850,
+    "stars": 10853,
     "forks": 2905,
-    "openIssuesAndPrs": 251,
+    "openIssuesAndPrs": 252,
     "openIssuesSampled": 10,
     "openPrsSampled": 28,
     "goodFirstIssueCount": 0,
@@ -25,9 +25,20 @@
     "defaultBranch": "v5-stable",
     "archived": false,
     "pushedAt": "2027-01-02T03:54:07Z",
-    "updatedAt": "2027-01-02T02:35:42Z"
+    "updatedAt": "2027-01-02T12:48:48Z"
   },
   "issues": [
+    {
+      "number": 13680,
+      "title": "E-invoice (ZUGFeRD/Factur-X): PDF silently produced without the embedded XML when an outside-scope client has no classification (v5.14)",
+      "url": "https://github.com/invoiceninja/invoiceninja/issues/13680",
+      "author": "simon-potter",
+      "labels": [],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2027-01-02T08:39:14Z",
+      "updatedAt": "2027-01-02T08:39:14Z"
+    },
     {
       "number": 13679,
       "title": "Weekly endless reminder can remain stuck after an invoice is emailed again",
@@ -148,17 +159,6 @@
       "comments": 8,
       "createdAt": "2018-04-25T13:11:39Z",
       "updatedAt": "2026-12-08T12:17:25Z"
-    },
-    {
-      "number": 12030,
-      "title": "Ability to subscribe to multiple webhook events for one URL instead of having to create them all individually.",
-      "url": "https://github.com/invoiceninja/invoiceninja/issues/12030",
-      "author": "mrkylegp",
-      "labels": [],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-06-12T00:45:13Z",
-      "updatedAt": "2026-12-08T12:17:02Z"
     }
   ],
   "pullRequests": [

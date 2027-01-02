@@ -9,14 +9,14 @@
   "githubRepo": "grafana/grafana",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-02T05:00:50.286Z",
+  "syncedAt": "2027-01-02T13:07:23.415Z",
   "stats": {
     "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
     "language": "Go",
-    "stars": 78724,
-    "forks": 15159,
-    "openIssuesAndPrs": 3126,
-    "openIssuesSampled": 9,
+    "stars": 78728,
+    "forks": 15163,
+    "openIssuesAndPrs": 3132,
+    "openIssuesSampled": 7,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 4,
@@ -25,9 +25,69 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2027-01-01T17:42:46Z",
-    "updatedAt": "2027-01-02T02:46:59Z"
+    "updatedAt": "2027-01-02T12:13:01Z"
   },
   "issues": [
+    {
+      "number": 141468,
+      "title": "[Bounty Proposal][Docs] Simplified Chinese (zh-CN) README translation — US$75",
+      "url": "https://github.com/grafana/grafana/issues/141468",
+      "author": "lyxxl123-ops",
+      "labels": [
+        "type/docs",
+        "type/proposal",
+        "area/internationalization",
+        "automated-triage",
+        "issue/auto-triaged"
+      ],
+      "assignees": [],
+      "comments": 2,
+      "createdAt": "2027-01-02T08:46:50Z",
+      "updatedAt": "2027-01-02T12:00:55Z"
+    },
+    {
+      "number": 140726,
+      "title": "Stat refresh: Dark threshold fills can hide the value and label",
+      "url": "https://github.com/grafana/grafana/issues/140726",
+      "author": "fastfrwrd",
+      "labels": [
+        "internal"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-16T21:07:43Z",
+      "updatedAt": "2027-01-02T09:18:01Z"
+    },
+    {
+      "number": 112165,
+      "title": "Dependency Dashboard",
+      "url": "https://github.com/grafana/grafana/issues/112165",
+      "author": "renovate-sh-app[bot]",
+      "labels": [
+        "dependencies"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2025-10-08T12:06:10Z",
+      "updatedAt": "2027-01-02T08:48:07Z"
+    },
+    {
+      "number": 132897,
+      "title": "Dashboards: Panel legend hover incorrectly scoped & is always captured by pie / donut chart",
+      "url": "https://github.com/grafana/grafana/issues/132897",
+      "author": "cf-nhatfield",
+      "labels": [
+        "type/bug",
+        "area/panel/barchart",
+        "area/panel/piechart",
+        "area/legend",
+        "automated-triage"
+      ],
+      "assignees": [],
+      "comments": 5,
+      "createdAt": "2026-09-17T14:43:35Z",
+      "updatedAt": "2027-01-02T07:33:08Z"
+    },
     {
       "number": 141385,
       "title": "Grafana Data: Raise the published DOMPurify minimum when applying security updates",
@@ -44,19 +104,6 @@
       "comments": 1,
       "createdAt": "2026-12-30T17:14:45Z",
       "updatedAt": "2027-01-02T01:19:06Z"
-    },
-    {
-      "number": 112165,
-      "title": "Dependency Dashboard",
-      "url": "https://github.com/grafana/grafana/issues/112165",
-      "author": "renovate-sh-app[bot]",
-      "labels": [
-        "dependencies"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2025-10-08T12:06:10Z",
-      "updatedAt": "2027-01-01T23:52:49Z"
     },
     {
       "number": 141389,
@@ -88,83 +135,6 @@
       "comments": 2,
       "createdAt": "2026-10-09T17:55:43Z",
       "updatedAt": "2027-01-01T17:17:45Z"
-    },
-    {
-      "number": 141462,
-      "title": "Transformations: Transpose fails when a query returns no rows",
-      "url": "https://github.com/grafana/grafana/issues/141462",
-      "author": "RealAdhi",
-      "labels": [
-        "type/bug",
-        "area/transformations",
-        "automated-triage"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2027-01-01T16:00:45Z",
-      "updatedAt": "2027-01-01T16:03:49Z"
-    },
-    {
-      "number": 141357,
-      "title": "Table: columns with the same display name all show the last column's values",
-      "url": "https://github.com/grafana/grafana/issues/141357",
-      "author": "CodeGeek04",
-      "labels": [
-        "type/bug",
-        "area/panel/table",
-        "automated-triage"
-      ],
-      "assignees": [],
-      "comments": 3,
-      "createdAt": "2026-12-30T12:54:41Z",
-      "updatedAt": "2027-01-01T14:28:52Z"
-    },
-    {
-      "number": 141460,
-      "title": "Alerting: rule list shows \"You haven't created any rules yet\" when only data source-managed rules exist",
-      "url": "https://github.com/grafana/grafana/issues/141460",
-      "author": "ascheman",
-      "labels": [
-        "type/bug",
-        "type/ux",
-        "area/alerting",
-        "automated-triage"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2027-01-01T13:35:13Z",
-      "updatedAt": "2027-01-01T13:43:23Z"
-    },
-    {
-      "number": 141374,
-      "title": "Grafana UI: Time range calendar opens behind the picker in standalone apps after upgrading from 13.2.2 to 13.4.1",
-      "url": "https://github.com/grafana/grafana/issues/141374",
-      "author": "fastfrwrd",
-      "labels": [
-        "needs investigation",
-        "area/grafana/ui",
-        "internal"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-30T15:17:28Z",
-      "updatedAt": "2027-01-01T13:26:03Z"
-    },
-    {
-      "number": 141228,
-      "title": "Grafana UI: Allow TimeRangeSelector to hide copy and paste when clipboard access is blocked",
-      "url": "https://github.com/grafana/grafana/issues/141228",
-      "author": "fastfrwrd",
-      "labels": [
-        "type/feature-request",
-        "help wanted",
-        "area/grafana/ui",
-        "internal"
-      ],
-      "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-12-28T15:01:18Z",
-      "updatedAt": "2027-01-01T11:37:23Z"
     }
   ],
   "pullRequests": [
