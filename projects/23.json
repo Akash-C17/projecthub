@@ -9,15 +9,15 @@
   "githubRepo": "uber/kepler.gl",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-01T23:17:39.833Z",
+  "syncedAt": "2027-01-02T05:00:41.422Z",
   "stats": {
     "description": "Kepler.gl is a powerful open source geospatial analysis tool for large-scale data sets.",
     "language": "TypeScript",
     "stars": 12184,
-    "forks": 1973,
-    "openIssuesAndPrs": 225,
+    "forks": 1974,
+    "openIssuesAndPrs": 224,
     "openIssuesSampled": 14,
-    "openPrsSampled": 22,
+    "openPrsSampled": 21,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 3,
     "contributorsCount": 15,
@@ -244,20 +244,6 @@
     }
   ],
   "pullRequests": [
-    {
-      "number": 2965,
-      "title": "[Docs] New documentation site with vitepress",
-      "url": "https://github.com/keplergl/kepler.gl/pull/2965",
-      "author": "distefanodevinj",
-      "draft": true,
-      "labels": [
-        "investigation needed",
-        "docs"
-      ],
-      "assignees": [],
-      "createdAt": "2025-01-30T06:04:26Z",
-      "updatedAt": "2026-05-25T10:36:26Z"
-    },
     {
       "number": 4032,
       "title": "feat(schemas): migrate saved-map definitions to Zod",

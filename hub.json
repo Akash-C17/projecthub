@@ -1,10 +1,10 @@
 {
   "repo": "Akash-C17/projecthub",
-  "syncedAt": "2027-01-01T23:17:50.135Z",
+  "syncedAt": "2027-01-02T05:00:51.945Z",
   "stars": 2,
   "forks": 3,
   "openIssuesCount": 20,
-  "openPrsCount": 0,
+  "openPrsCount": 3,
   "contributorsCount": 4,
   "issues": [
     {
@@ -290,7 +290,35 @@
       "updatedAt": "2026-12-29T01:24:00Z"
     }
   ],
-  "pullRequests": [],
+  "pullRequests": [
+    {
+      "number": 31,
+      "title": "feat(99): add PulseOps DevOps Observability Dashboard (FastAPI + SSE + SQLite)",
+      "url": "https://github.com/Akash-C17/projecthub/pull/31",
+      "author": "nkumarnaveen2005-blip",
+      "draft": false,
+      "createdAt": "2027-01-02T03:25:38Z",
+      "updatedAt": "2027-01-02T03:25:38Z"
+    },
+    {
+      "number": 30,
+      "title": "feat(96): add VisionLens AI Image Recognition App (TensorFlow.js + FastAPI)",
+      "url": "https://github.com/Akash-C17/projecthub/pull/30",
+      "author": "nkumarnaveen2005-blip",
+      "draft": false,
+      "createdAt": "2027-01-02T03:10:53Z",
+      "updatedAt": "2027-01-02T03:10:53Z"
+    },
+    {
+      "number": 29,
+      "title": "feat(59): add BiteDash Food Delivery App (FastAPI + SQLite + Static Demo)",
+      "url": "https://github.com/Akash-C17/projecthub/pull/29",
+      "author": "nkumarnaveen2005-blip",
+      "draft": false,
+      "createdAt": "2027-01-02T03:07:24Z",
+      "updatedAt": "2027-01-02T03:07:24Z"
+    }
+  ],
   "contributors": [
     {
       "login": "Akash-C17",

@@ -9,14 +9,14 @@
   "githubRepo": "strapi/strapi",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-01T23:17:44.098Z",
+  "syncedAt": "2027-01-02T05:00:46.020Z",
   "stats": {
     "description": "🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
     "language": "TypeScript",
     "stars": 73660,
     "forks": 9975,
-    "openIssuesAndPrs": 536,
-    "openIssuesSampled": 6,
+    "openIssuesAndPrs": 538,
+    "openIssuesSampled": 7,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 2,
@@ -25,9 +25,24 @@
     "defaultBranch": "develop",
     "archived": false,
     "pushedAt": "2027-01-01T02:05:10Z",
-    "updatedAt": "2027-01-01T21:50:05Z"
+    "updatedAt": "2027-01-02T01:55:36Z"
   },
   "issues": [
+    {
+      "number": 29372,
+      "title": "[MCP] Import finished Errors: 2",
+      "url": "https://github.com/strapi/strapi/issues/29372",
+      "author": "AKasem1",
+      "labels": [
+        "issue: bug",
+        "version: 5",
+        "source: core:core"
+      ],
+      "assignees": [],
+      "comments": 0,
+      "createdAt": "2027-01-02T00:20:54Z",
+      "updatedAt": "2027-01-02T00:21:37Z"
+    },
     {
       "number": 29370,
       "title": "Markdown editor: changing a bulleted list to a numbered list deletes the first letter of each line",

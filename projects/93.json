@@ -9,12 +9,12 @@
   "githubRepo": "metabase/metabase",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-01T23:17:46.974Z",
+  "syncedAt": "2027-01-02T05:00:49.051Z",
   "stats": {
     "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
     "language": "Clojure",
-    "stars": 51207,
-    "forks": 7181,
+    "stars": 51212,
+    "forks": 7183,
     "openIssuesAndPrs": 4833,
     "openIssuesSampled": 4,
     "openPrsSampled": 30,
@@ -24,8 +24,8 @@
     "license": "NOASSERTION",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2027-01-01T21:31:53Z",
-    "updatedAt": "2027-01-01T22:38:00Z"
+    "pushedAt": "2027-01-01T23:33:09Z",
+    "updatedAt": "2027-01-02T04:49:12Z"
   },
   "issues": [
     {
@@ -84,17 +84,6 @@
     }
   ],
   "pullRequests": [
-    {
-      "number": 78933,
-      "title": "Clean up metabot logic for reference propagation",
-      "url": "https://github.com/metabase/metabase/pull/78933",
-      "author": "lbrdnk",
-      "draft": false,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-07-29T15:04:20Z",
-      "updatedAt": "2026-10-03T01:15:51Z"
-    },
     {
       "number": 77046,
       "title": "feat: show nulls last when ordering temporal fields",
@@ -597,6 +586,17 @@
       ],
       "createdAt": "2026-07-14T08:22:56Z",
       "updatedAt": "2026-10-15T13:36:42Z"
+    },
+    {
+      "number": 84620,
+      "title": "Fix sandboxed-user-native-query-test assertion",
+      "url": "https://github.com/metabase/metabase/pull/84620",
+      "author": "enthym-aa",
+      "draft": false,
+      "labels": [],
+      "assignees": [],
+      "createdAt": "2026-10-16T06:58:22Z",
+      "updatedAt": "2026-10-16T07:05:57Z"
     }
   ],
   "assignedCoders": [

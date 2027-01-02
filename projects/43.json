@@ -9,23 +9,23 @@
   "githubRepo": "invoiceninja/invoiceninja",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-01T23:17:41.846Z",
+  "syncedAt": "2027-01-02T05:00:43.754Z",
   "stats": {
     "description": "A source-available invoice, quote, project and time-tracking app built with Laravel",
     "language": "PHP",
-    "stars": 10848,
-    "forks": 2903,
-    "openIssuesAndPrs": 253,
-    "openIssuesSampled": 9,
-    "openPrsSampled": 29,
+    "stars": 10850,
+    "forks": 2905,
+    "openIssuesAndPrs": 251,
+    "openIssuesSampled": 10,
+    "openPrsSampled": 28,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 1,
     "contributorsCount": 15,
     "license": "NOASSERTION",
     "defaultBranch": "v5-stable",
     "archived": false,
-    "pushedAt": "2027-01-01T03:24:27Z",
-    "updatedAt": "2027-01-01T21:29:04Z"
+    "pushedAt": "2027-01-02T03:54:07Z",
+    "updatedAt": "2027-01-02T02:35:42Z"
   },
   "issues": [
     {
@@ -53,19 +53,6 @@
       "comments": 0,
       "createdAt": "2027-01-01T23:02:21Z",
       "updatedAt": "2027-01-01T23:02:21Z"
-    },
-    {
-      "number": 13677,
-      "title": "5.14.3 breaks chart graphing?",
-      "url": "https://github.com/invoiceninja/invoiceninja/issues/13677",
-      "author": "nmincone",
-      "labels": [
-        "triage"
-      ],
-      "assignees": [],
-      "comments": 0,
-      "createdAt": "2027-01-01T13:37:20Z",
-      "updatedAt": "2027-01-01T13:37:20Z"
     },
     {
       "number": 13347,
@@ -147,6 +134,31 @@
       "comments": 3,
       "createdAt": "2026-12-11T13:31:22Z",
       "updatedAt": "2026-12-17T03:30:50Z"
+    },
+    {
+      "number": 2053,
+      "title": "Feature Request: travel costs",
+      "url": "https://github.com/invoiceninja/invoiceninja/issues/2053",
+      "author": "oetti77",
+      "labels": [
+        "feature request",
+        "custom module"
+      ],
+      "assignees": [],
+      "comments": 8,
+      "createdAt": "2018-04-25T13:11:39Z",
+      "updatedAt": "2026-12-08T12:17:25Z"
+    },
+    {
+      "number": 12030,
+      "title": "Ability to subscribe to multiple webhook events for one URL instead of having to create them all individually.",
+      "url": "https://github.com/invoiceninja/invoiceninja/issues/12030",
+      "author": "mrkylegp",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-06-12T00:45:13Z",
+      "updatedAt": "2026-12-08T12:17:02Z"
     }
   ],
   "pullRequests": [
@@ -462,17 +474,6 @@
       "updatedAt": "2026-12-31T10:45:28Z"
     },
     {
-      "number": 13676,
-      "title": "Import from Xero and Harvest, and fixes for the other importers",
-      "url": "https://github.com/invoiceninja/invoiceninja/pull/13676",
-      "author": "hillelcoren",
-      "draft": false,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2027-01-01T09:22:45Z",
-      "updatedAt": "2027-01-01T09:22:45Z"
-    },
-    {
       "number": 13596,
       "title": "Peppol: net price and line allowance for inclusive taxes",
       "url": "https://github.com/invoiceninja/invoiceninja/pull/13596",
@@ -483,7 +484,7 @@
       ],
       "assignees": [],
       "createdAt": "2026-12-11T17:47:55Z",
-      "updatedAt": "2027-01-01T17:58:18Z"
+      "updatedAt": "2027-01-02T03:23:13Z"
     }
   ],
   "assignedCoders": [

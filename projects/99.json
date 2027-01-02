@@ -9,13 +9,13 @@
   "githubRepo": "grafana/grafana",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-01T23:17:48.384Z",
+  "syncedAt": "2027-01-02T05:00:50.286Z",
   "stats": {
     "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
     "language": "Go",
-    "stars": 78722,
+    "stars": 78724,
     "forks": 15159,
-    "openIssuesAndPrs": 3135,
+    "openIssuesAndPrs": 3126,
     "openIssuesSampled": 9,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
@@ -25,9 +25,26 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2027-01-01T17:42:46Z",
-    "updatedAt": "2027-01-01T23:07:18Z"
+    "updatedAt": "2027-01-02T02:46:59Z"
   },
   "issues": [
+    {
+      "number": 141385,
+      "title": "Grafana Data: Raise the published DOMPurify minimum when applying security updates",
+      "url": "https://github.com/grafana/grafana/issues/141385",
+      "author": "fastfrwrd",
+      "labels": [
+        "type/tech",
+        "area/frontend",
+        "dependencies",
+        "area/grafana/data",
+        "internal"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-30T17:14:45Z",
+      "updatedAt": "2027-01-02T01:19:06Z"
+    },
     {
       "number": 112165,
       "title": "Dependency Dashboard",
@@ -39,7 +56,7 @@
       "assignees": [],
       "comments": 0,
       "createdAt": "2025-10-08T12:06:10Z",
-      "updatedAt": "2027-01-01T20:50:13Z"
+      "updatedAt": "2027-01-01T23:52:49Z"
     },
     {
       "number": 141389,
@@ -148,22 +165,6 @@
       "comments": 1,
       "createdAt": "2026-12-28T15:01:18Z",
       "updatedAt": "2027-01-01T11:37:23Z"
-    },
-    {
-      "number": 141177,
-      "title": "Transformations: Transpose shows numbers instead of enum text",
-      "url": "https://github.com/grafana/grafana/issues/141177",
-      "author": "harshhh28",
-      "labels": [
-        "type/bug",
-        "area/panel/table",
-        "area/transformations",
-        "automated-triage"
-      ],
-      "assignees": [],
-      "comments": 2,
-      "createdAt": "2026-12-26T13:09:32Z",
-      "updatedAt": "2027-01-01T08:38:35Z"
     }
   ],
   "pullRequests": [
@@ -497,74 +498,6 @@
       "updatedAt": "2026-11-13T12:08:10Z"
     },
     {
-      "number": 139446,
-      "title": "Live: Finite streams shared by several subscribers are re-run or missed",
-      "url": "https://github.com/grafana/grafana/pull/139446",
-      "author": "ryantxu",
-      "draft": true,
-      "labels": [
-        "area/backend"
-      ],
-      "assignees": [],
-      "createdAt": "2026-12-02T05:17:15Z",
-      "updatedAt": "2026-12-02T07:08:52Z"
-    },
-    {
-      "number": 139464,
-      "title": "Router: Serve namespaced API groups from an owner plugin's manifests",
-      "url": "https://github.com/grafana/grafana/pull/139464",
-      "author": "stevesg",
-      "draft": true,
-      "labels": [
-        "area/backend"
-      ],
-      "assignees": [],
-      "createdAt": "2026-12-02T10:39:12Z",
-      "updatedAt": "2026-12-02T10:39:28Z"
-    },
-    {
-      "number": 139484,
-      "title": "Plugins: CDN: Redact access token from bootdata",
-      "url": "https://github.com/grafana/grafana/pull/139484",
-      "author": "xnyo",
-      "draft": true,
-      "labels": [
-        "area/backend",
-        "area/frontend"
-      ],
-      "assignees": [],
-      "createdAt": "2026-12-02T13:42:07Z",
-      "updatedAt": "2026-12-02T13:43:20Z"
-    },
-    {
-      "number": 139483,
-      "title": "Plugins: CDN: Add support for private assets",
-      "url": "https://github.com/grafana/grafana/pull/139483",
-      "author": "xnyo",
-      "draft": true,
-      "labels": [
-        "area/backend",
-        "area/frontend",
-        "no-check-mt-service-compatibility"
-      ],
-      "assignees": [],
-      "createdAt": "2026-12-02T13:41:15Z",
-      "updatedAt": "2026-12-02T13:54:27Z"
-    },
-    {
-      "number": 137815,
-      "title": "QueryCoauthoring: Add the Core session engine",
-      "url": "https://github.com/grafana/grafana/pull/137815",
-      "author": "NWRichmond",
-      "draft": false,
-      "labels": [
-        "area/frontend"
-      ],
-      "assignees": [],
-      "createdAt": "2026-11-13T11:27:14Z",
-      "updatedAt": "2026-12-02T15:32:14Z"
-    },
-    {
       "number": 135759,
       "title": "fix(geomap): improve dark Protomaps city label contrast",
       "url": "https://github.com/grafana/grafana/pull/135759",
@@ -582,17 +515,6 @@
       "assignees": [],
       "createdAt": "2026-10-22T18:42:07Z",
       "updatedAt": "2026-12-02T15:41:15Z"
-    },
-    {
-      "number": 139521,
-      "title": "Explore: Fix legend isolation also hiding or showing boolean and enum series",
-      "url": "https://github.com/grafana/grafana/pull/139521",
-      "author": "sAchin-680",
-      "draft": false,
-      "labels": [],
-      "assignees": [],
-      "createdAt": "2026-12-02T16:54:22Z",
-      "updatedAt": "2026-12-02T16:54:23Z"
     },
     {
       "number": 139534,
@@ -659,6 +581,85 @@
       "assignees": [],
       "createdAt": "2026-11-27T00:01:02Z",
       "updatedAt": "2026-12-03T16:01:43Z"
+    },
+    {
+      "number": 139071,
+      "title": "Provisioning: add v1beta2 Connection converters and condition helpers",
+      "url": "https://github.com/grafana/grafana/pull/139071",
+      "author": "MissingRoberto",
+      "draft": true,
+      "labels": [
+        "area/backend"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-27T00:09:28Z",
+      "updatedAt": "2026-12-03T16:03:18Z"
+    },
+    {
+      "number": 139072,
+      "title": "Provisioning: Repository v0alpha1<->v1beta2 converters",
+      "url": "https://github.com/grafana/grafana/pull/139072",
+      "author": "MissingRoberto",
+      "draft": true,
+      "labels": [
+        "area/backend"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-27T00:11:29Z",
+      "updatedAt": "2026-12-03T16:03:50Z"
+    },
+    {
+      "number": 139070,
+      "title": "Provisioning: convert Job and HistoricJob between v0alpha1 and v1beta2",
+      "url": "https://github.com/grafana/grafana/pull/139070",
+      "author": "MissingRoberto",
+      "draft": true,
+      "labels": [
+        "area/backend"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-27T00:08:31Z",
+      "updatedAt": "2026-12-03T16:04:16Z"
+    },
+    {
+      "number": 139073,
+      "title": "Provisioning: add v1beta2 subresource and route types with converters",
+      "url": "https://github.com/grafana/grafana/pull/139073",
+      "author": "MissingRoberto",
+      "draft": true,
+      "labels": [
+        "area/backend"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-27T00:14:42Z",
+      "updatedAt": "2026-12-03T16:05:17Z"
+    },
+    {
+      "number": 139065,
+      "title": "Unified storage: Test that updating an object with itself keeps secure values",
+      "url": "https://github.com/grafana/grafana/pull/139065",
+      "author": "MissingRoberto",
+      "draft": true,
+      "labels": [
+        "area/backend"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-26T23:31:45Z",
+      "updatedAt": "2026-12-03T16:07:20Z"
+    },
+    {
+      "number": 139075,
+      "title": "Provisioning: serve v1beta2 behind a feature toggle, stored as v0alpha1",
+      "url": "https://github.com/grafana/grafana/pull/139075",
+      "author": "MissingRoberto",
+      "draft": true,
+      "labels": [
+        "area/backend",
+        "area/frontend"
+      ],
+      "assignees": [],
+      "createdAt": "2026-11-27T00:39:22Z",
+      "updatedAt": "2026-12-03T16:18:14Z"
     }
   ],
   "assignedCoders": [

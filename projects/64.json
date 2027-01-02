@@ -9,14 +9,14 @@
   "githubRepo": "apache/superset",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-01T23:17:44.211Z",
+  "syncedAt": "2027-01-02T05:00:46.058Z",
   "stats": {
     "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
     "language": "Python",
     "stars": 76161,
     "forks": 18784,
     "openIssuesAndPrs": 434,
-    "openIssuesSampled": 0,
+    "openIssuesSampled": 2,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
     "assignedCodersCount": 0,
@@ -24,10 +24,35 @@
     "license": "Apache-2.0",
     "defaultBranch": "master",
     "archived": false,
-    "pushedAt": "2027-01-01T23:05:19Z",
+    "pushedAt": "2027-01-02T03:50:24Z",
     "updatedAt": "2027-01-01T23:11:14Z"
   },
-  "issues": [],
+  "issues": [
+    {
+      "number": 49125,
+      "title": "[Bug] Histogram chart fails entirely when the column contains an infinite value",
+      "url": "https://github.com/apache/superset/issues/49125",
+      "author": "Naman-Katiyar",
+      "labels": [
+        "#bug"
+      ],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2027-01-02T04:33:32Z",
+      "updatedAt": "2027-01-02T04:52:23Z"
+    },
+    {
+      "number": 48957,
+      "title": "Turning off multi-catalog while changing the connection's database moves every dataset to the new database",
+      "url": "https://github.com/apache/superset/issues/48957",
+      "author": "Ujjwaljain16",
+      "labels": [],
+      "assignees": [],
+      "comments": 1,
+      "createdAt": "2026-12-29T16:31:07Z",
+      "updatedAt": "2027-01-02T04:29:19Z"
+    }
+  ],
   "pullRequests": [
     {
       "number": 35613,
@@ -542,7 +567,7 @@
       "login": "rusackas",
       "avatarUrl": "https://avatars.githubusercontent.com/u/812905?v=4",
       "profileUrl": "https://github.com/rusackas",
-      "contributions": 1791
+      "contributions": 1792
     },
     {
       "login": "villebro",

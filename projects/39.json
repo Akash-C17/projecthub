@@ -9,13 +9,13 @@
   "githubRepo": "calendso/calendso",
   "status": "ok",
   "error": null,
-  "syncedAt": "2027-01-01T23:17:41.566Z",
+  "syncedAt": "2027-01-02T05:00:43.360Z",
   "stats": {
     "description": "Scheduling infrastructure for absolutely everyone.",
     "language": "TypeScript",
-    "stars": 51221,
-    "forks": 16044,
-    "openIssuesAndPrs": 1794,
+    "stars": 51224,
+    "forks": 16046,
+    "openIssuesAndPrs": 1792,
     "openIssuesSampled": 1,
     "openPrsSampled": 30,
     "goodFirstIssueCount": 0,
@@ -25,22 +25,21 @@
     "defaultBranch": "main",
     "archived": false,
     "pushedAt": "2026-12-25T12:21:41Z",
-    "updatedAt": "2027-01-01T21:52:40Z"
+    "updatedAt": "2027-01-02T04:38:11Z"
   },
   "issues": [
     {
-      "number": 29403,
-      "title": "Google Business Profile, Bookings/Reserve Integration / Partner with Google",
-      "url": "https://github.com/calcom/cal.diy/issues/29403",
-      "author": "mrhut10",
+      "number": 30550,
+      "title": "README instructs `nvm use`, but the repo has no `.nvmrc` file",
+      "url": "https://github.com/calcom/cal.diy/issues/30550",
+      "author": "enxtur",
       "labels": [
-        "✨ feature",
-        "🚨 needs approval"
+        "🐛 bug"
       ],
       "assignees": [],
-      "comments": 1,
-      "createdAt": "2026-05-18T12:23:59Z",
-      "updatedAt": "2027-01-01T12:42:24Z"
+      "comments": 2,
+      "createdAt": "2026-11-10T13:51:08Z",
+      "updatedAt": "2027-01-02T00:19:12Z"
     }
   ],
   "pullRequests": [
