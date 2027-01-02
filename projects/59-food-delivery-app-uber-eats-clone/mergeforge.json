@@ -1,0 +1,5 @@
+{
+  "owner": "nkumarnaveen2005-blip",
+  "summary": "BiteDash: Full-stack food delivery marketplace with restaurant filtering, customizable menu modifiers, promo-code checkout, SQLite order persistence, and live SVG courier route tracking.",
+  "stack": ["FastAPI", "SQLite", "HTML5", "CSS3", "Vanilla JS", "Pytest"]
+}
