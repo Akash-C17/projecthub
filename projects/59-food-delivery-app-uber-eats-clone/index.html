@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BiteDash — Food Delivery & Live Order Tracking</title>
+  <link rel="stylesheet" href="static/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-group">
+        <div class="brand-mark" aria-hidden="true">🛵</div>
+        <div>
+          <span class="brand-name">BiteDash</span>
+          <span class="brand-sub">Curated Local Kitchens</span>
+        </div>
+      </div>
+
+      <div class="address-pill" title="Delivery Location">
+        <span aria-hidden="true">📍</span>
+        <input id="header-address" type="text" value="420 Market St, Suite 4B" aria-label="Delivery address" />
+      </div>
+
+      <div class="search-box">
+        <span class="search-icon" aria-hidden="true">🔍</span>
+        <input id="search-input" type="search" placeholder="Search restaurants, sushi, ramen, burgers..." aria-label="Search restaurants or dishes" />
+      </div>
+
+      <div class="topbar-actions">
+        <span id="mode-badge" class="mode-badge" title="Runtime connection mode">Checking API...</span>
+        <button id="orders-btn" class="btn btn-ghost" type="button">
+          Orders <span id="orders-count" class="pill-count">0</span>
+        </button>
+        <button id="cart-btn" class="btn btn-primary" type="button">
+          Cart <span id="cart-count" class="pill-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="hero-banner" aria-label="Featured promotions">
+      <div class="hero-copy">
+        <span class="hero-eyebrow">Live Dispatch &bull; 14–34 min ETA</span>
+        <h1>Craving something crafted fresh?</h1>
+        <p>Explore top-rated neighborhood kitchens, customize every dish, apply promo codes like <code>WELCOME20</code>, <code>FREEDEL</code>, or <code>SAVE10</code>, and track your courier live.</p>
+        <div class="hero-promos">
+          <button class="promo-chip" type="button" data-promo="WELCOME20">Use <strong>WELCOME20</strong> (20% off)</button>
+          <button class="promo-chip" type="button" data-promo="FREEDEL">Use <strong>FREEDEL</strong> ($0 delivery)</button>
+          <button class="promo-chip" type="button" data-promo="SAVE10">Use <strong>SAVE10</strong> ($10 off $30+)</button>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-card">
+          <span class="stat-value">6</span>
+          <span class="stat-label">Partner Kitchens</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">4.8★</span>
+          <span class="stat-label">Avg Rating</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-value">Live</span>
+          <span class="stat-label">SVG Route Map</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="filters-bar" aria-label="Filter restaurants">
+      <div id="cuisine-pills" class="pill-row" role="tablist" aria-label="Cuisine filter"></div>
+      <div class="filter-controls">
+        <label class="select-wrap">
+          <span>Dietary</span>
+          <select id="dietary-select" aria-label="Dietary filter">
+            <option value="all">All Dietary</option>
+            <option value="vegetarian">Vegetarian</option>
+            <option value="vegan">Vegan</option>
+            <option value="gluten-free">Gluten-Free</option>
+            <option value="high protein">High Protein</option>
+          </select>
+        </label>
+        <label class="select-wrap">
+          <span>Sort</span>
+          <select id="sort-select" aria-label="Sort restaurants">
+            <option value="recommended">Recommended</option>
+            <option value="rating">Top Rated</option>
+            <option value="fastest">Fastest ETA</option>
+            <option value="fee">Lowest Delivery Fee</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <section aria-live="polite">
+      <div class="section-head">
+        <h2 id="results-heading">All Kitchens</h2>
+        <span id="results-count" class="muted"></span>
+      </div>
+      <div id="restaurant-grid" class="restaurant-grid"></div>
+    </section>
+  </main>
+
+  <!-- Restaurant Menu Modal -->
+  <div id="menu-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="menu-modal-title">
+    <div class="modal-panel menu-panel">
+      <div id="menu-hero" class="menu-hero">
+        <button id="close-menu-btn" class="icon-close" type="button" aria-label="Close menu">&times;</button>
+        <div class="menu-hero-content">
+          <span id="menu-emoji" class="menu-emoji" aria-hidden="true"></span>
+          <div>
+            <h2 id="menu-modal-title"></h2>
+            <p id="menu-meta" class="menu-meta"></p>
+          </div>
+        </div>
+      </div>
+      <div id="menu-body" class="menu-body"></div>
+    </div>
+  </div>
+
+  <!-- Dish Customizer Sub-Modal -->
+  <div id="dish-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="dish-modal-title">
+    <div class="modal-panel dish-panel">
+      <div class="modal-header">
+        <h3 id="dish-modal-title">Customize Dish</h3>
+        <button id="close-dish-btn" class="icon-close-dark" type="button" aria-label="Close item customizer">&times;</button>
+      </div>
+      <div id="dish-modal-body" class="dish-body"></div>
+    </div>
+  </div>
+
+  <!-- Cart Drawer -->
+  <aside id="cart-drawer" class="drawer hidden" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title">
+    <div class="drawer-backdrop" id="cart-backdrop"></div>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <h2 id="cart-drawer-title">Your Order</h2>
+        <button id="close-cart-btn" class="icon-close-dark" type="button" aria-label="Close cart">&times;</button>
+      </div>
+      <div id="cart-content" class="drawer-body"></div>
+    </div>
+  </aside>
+
+  <!-- Orders & Live Tracker Modal -->
+  <div id="orders-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="orders-modal-title">
+    <div class="modal-panel orders-panel">
+      <div class="modal-header">
+        <h2 id="orders-modal-title">Live Order Tracking &amp; History</h2>
+        <button id="close-orders-btn" class="icon-close-dark" type="button" aria-label="Close orders modal">&times;</button>
+      </div>
+      <div id="orders-body" class="orders-body"></div>
+    </div>
+  </div>
+
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="static/js/app.js"></script>
+</body>
+</html>
