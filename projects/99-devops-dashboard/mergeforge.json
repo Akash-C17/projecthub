@@ -1,0 +1,5 @@
+{
+  "owner": "nkumarnaveen2005-blip",
+  "summary": "PulseOps: Real-time DevOps observability dashboard with FastAPI SSE streaming, service health monitoring, latency/error charts, deployment timeline, structured log explorer, and threshold alerting.",
+  "stack": ["FastAPI", "SQLite", "Server-Sent Events", "HTML5 Canvas", "JavaScript", "Pytest"]
+}

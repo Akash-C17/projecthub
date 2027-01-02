@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PulseOps — DevOps Observability &amp; Monitoring Dashboard</title>
+  <link rel="stylesheet" href="./static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-group">
+        <div class="brand-mark" aria-hidden="true">PO</div>
+        <div>
+          <div class="brand-title">PulseOps Observability</div>
+          <div class="brand-subtitle">Metrics · Deployments · Logs · Alerting</div>
+        </div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="pill-group" role="group" aria-label="Time Window">
+          <button class="window-btn" data-window="15m">15m</button>
+          <button class="window-btn active" data-window="1h">1h</button>
+          <button class="window-btn" data-window="6h">6h</button>
+          <button class="window-btn" data-window="24h">24h</button>
+        </div>
+
+        <button id="streamToggleBtn" class="btn btn-ghost" type="button">
+          <span class="live-dot" id="liveDot"></span>
+          <span id="streamLabel">Live SSE</span>
+        </button>
+
+        <button id="tickNowBtn" class="btn btn-secondary" type="button">Sample Tick</button>
+
+        <span id="modeBadge" class="mode-badge">Connecting…</span>
+      </div>
+    </header>
+
+    <main class="dashboard-main">
+      <!-- KPI Strip -->
+      <section class="kpi-grid" aria-label="Fleet Overview">
+        <article class="kpi-card">
+          <span class="kpi-label">Fleet Uptime</span>
+          <strong class="kpi-value" id="kpiUptime">--%</strong>
+          <span class="kpi-meta" id="kpiServiceSummary">0 healthy · 0 degraded · 0 critical</span>
+        </article>
+        <article class="kpi-card">
+          <span class="kpi-label">Avg p95 Latency</span>
+          <strong class="kpi-value" id="kpiLatency">-- ms</strong>
+          <span class="kpi-meta" id="kpiScopeMeta">Scope: All services</span>
+        </article>
+        <article class="kpi-card">
+          <span class="kpi-label">Throughput</span>
+          <strong class="kpi-value" id="kpiRps">-- req/s</strong>
+          <span class="kpi-meta" id="kpiUpdated">Last sample: --</span>
+        </article>
+        <article class="kpi-card">
+          <span class="kpi-label">Avg Error Rate</span>
+          <strong class="kpi-value" id="kpiError">--%</strong>
+          <span class="kpi-meta">5xx &amp; timeout ratio</span>
+        </article>
+        <article class="kpi-card">
+          <span class="kpi-label">Active Alerts</span>
+          <strong class="kpi-value" id="kpiAlerts">0</strong>
+          <span class="kpi-meta" id="kpiAlertAck">0 acknowledged</span>
+        </article>
+      </section>
+
+      <!-- Service Health Cards -->
+      <section class="panel">
+        <div class="panel-header">
+          <div>
+            <h2>Service Health Matrix</h2>
+            <p class="panel-subtitle">Click a service card to scope charts, logs, and deployments</p>
+          </div>
+          <div class="panel-actions">
+            <button id="clearScopeBtn" class="btn btn-ghost hidden" type="button">All Services</button>
+            <div class="chaos-bar">
+              <select id="chaosServiceSelect" aria-label="Chaos Target Service"></select>
+              <select id="chaosScenarioSelect" aria-label="Chaos Scenario">
+                <option value="latency_spike">Inject Latency Spike</option>
+                <option value="error_burst">Inject 5xx Error Burst</option>
+                <option value="cpu_saturation">Inject CPU Saturation</option>
+                <option value="normal">Recover to Healthy</option>
+              </select>
+              <button id="chaosApplyBtn" class="btn btn-warn" type="button">Run Chaos</button>
+            </div>
+          </div>
+        </div>
+        <div id="servicesGrid" class="services-grid"></div>
+      </section>
+
+      <!-- Telemetry Charts -->
+      <section class="charts-grid">
+        <article class="panel chart-panel">
+          <div class="panel-header">
+            <div>
+              <h2>Latency Percentiles (ms)</h2>
+              <p class="panel-subtitle">p50 median · p95 SLA · p99 tail latency</p>
+            </div>
+            <div class="legend">
+              <span class="legend-item"><i class="swatch swatch-p50"></i>p50</span>
+              <span class="legend-item"><i class="swatch swatch-p95"></i>p95</span>
+              <span class="legend-item"><i class="swatch swatch-p99"></i>p99</span>
+            </div>
+          </div>
+          <div class="canvas-wrap">
+            <canvas id="latencyChart" height="220"></canvas>
+            <div id="latencyTooltip" class="chart-tooltip hidden"></div>
+          </div>
+        </article>
+
+        <article class="panel chart-panel">
+          <div class="panel-header">
+            <div>
+              <h2>Error Rate &amp; Throughput</h2>
+              <p class="panel-subtitle">Error percentage vs requests/sec</p>
+            </div>
+            <div class="legend">
+              <span class="legend-item"><i class="swatch swatch-err"></i>Error %</span>
+              <span class="legend-item"><i class="swatch swatch-rps"></i>RPS</span>
+            </div>
+          </div>
+          <div class="canvas-wrap">
+            <canvas id="errorChart" height="220"></canvas>
+            <div id="errorTooltip" class="chart-tooltip hidden"></div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Alerting & Deployment Timeline -->
+      <section class="split-grid">
+        <article class="panel">
+          <div class="panel-header">
+            <div>
+              <h2>Alerting Status</h2>
+              <p class="panel-subtitle">Live threshold evaluation &amp; incident lifecycle</p>
+            </div>
+            <button id="toggleRuleFormBtn" class="btn btn-secondary" type="button">+ New Rule</button>
+          </div>
+
+          <form id="ruleForm" class="inline-form hidden">
+            <input type="text" id="ruleName" placeholder="Rule name (e.g. Gateway Tail SLA)" required />
+            <select id="ruleService"></select>
+            <select id="ruleMetric">
+              <option value="p95_latency_ms">p95 Latency (ms)</option>
+              <option value="error_rate_pct">Error Rate (%)</option>
+              <option value="cpu_pct">CPU (%)</option>
+              <option value="memory_pct">Memory (%)</option>
+            </select>
+            <input type="number" id="ruleThreshold" step="0.1" min="0.1" value="120" required />
+            <select id="ruleSeverity">
+              <option value="warning">Warning</option>
+              <option value="critical">Critical</option>
+            </select>
+            <button class="btn btn-primary" type="submit">Save Rule</button>
+          </form>
+
+          <div class="filter-tabs" id="alertFilterTabs">
+            <button class="tab-btn active" data-alert-filter="all">All</button>
+            <button class="tab-btn" data-alert-filter="firing">Firing</button>
+            <button class="tab-btn" data-alert-filter="acknowledged">Acknowledged</button>
+            <button class="tab-btn" data-alert-filter="resolved">Resolved</button>
+          </div>
+          <div id="alertsList" class="stack-list"></div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-header">
+            <div>
+              <h2>Deployment Timeline</h2>
+              <p class="panel-subtitle">Release history, commit SHAs, and one-click rollbacks</p>
+            </div>
+            <button id="toggleDeployFormBtn" class="btn btn-secondary" type="button">+ Deploy</button>
+          </div>
+
+          <form id="deployForm" class="inline-form hidden">
+            <select id="deployService"></select>
+            <input type="text" id="deployVersion" placeholder="v2.19.0" required />
+            <select id="deployEnv">
+              <option value="production">production</option>
+              <option value="staging">staging</option>
+              <option value="canary">canary</option>
+            </select>
+            <input type="text" id="deployNotes" placeholder="Release notes" required />
+            <button class="btn btn-primary" type="submit">Ship Release</button>
+          </form>
+
+          <div id="deploymentsList" class="timeline-list"></div>
+        </article>
+      </section>
+
+      <!-- Structured Log Stream -->
+      <section class="panel">
+        <div class="panel-header">
+          <div>
+            <h2>Structured Log Explorer</h2>
+            <p class="panel-subtitle">Real-time service logs with trace IDs and latency markers</p>
+          </div>
+          <div class="log-controls">
+            <div class="pill-group" id="logLevelTabs">
+              <button class="tab-btn active" data-level="ALL">ALL</button>
+              <button class="tab-btn" data-level="INFO">INFO</button>
+              <button class="tab-btn" data-level="WARN">WARN</button>
+              <button class="tab-btn" data-level="ERROR">ERROR</button>
+            </div>
+            <input id="logSearchInput" type="search" placeholder="Search trace ID or message…" />
+          </div>
+        </div>
+        <div id="logsTable" class="logs-table"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./static/js/demo_sim.js"></script>
+  <script src="./static/js/app.js"></script>
+</body>
+</html>
